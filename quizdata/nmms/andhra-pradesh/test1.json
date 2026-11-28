@@ -1,0 +1,4800 @@
+{
+ "id": "ap-2026-test1",
+ "title": "Practice Test 1",
+ "marks": 1,
+ "negative": 0,
+ "parts": [
+  {
+   "id": "I",
+   "minutes": 90,
+   "name": {
+    "en": "Part I: Mental Ability Test",
+    "te": "భాగం I: మానసిక సామర్థ్య పరీక్ష"
+   }
+  },
+  {
+   "id": "II",
+   "minutes": 90,
+   "name": {
+    "en": "Part II: Scholastic Aptitude Test",
+    "te": "భాగం II: విద్యా సామర్థ్య పరీక్ష"
+   }
+  }
+ ],
+ "sections": [
+  {
+   "id": "mat-figure-number",
+   "part": "I",
+   "name": {
+    "en": "Missing number in figures",
+    "te": "పటాలలో లోపించిన సంఖ్య"
+   },
+   "directions": {
+    "en": "In each question, a set of figures carries certain numbers that follow the same pattern. Find the missing number from the four alternatives.",
+    "te": "ప్రతి ప్రశ్నలోని పటాలలో సంఖ్యలు ఒకే నియమాన్ని పాటిస్తాయి. లోపించిన సంఖ్యను నాలుగు ప్రత్యామ్నాయాల నుండి కనుక్కోండి."
+   }
+  },
+  {
+   "id": "mat-arithmetic",
+   "part": "I",
+   "name": {
+    "en": "Simple arithmetic",
+    "te": "సరళ అంకగణితం"
+   },
+   "directions": {
+    "en": "The following questions are based on simple arithmetic calculations. Choose the right answer.",
+    "te": "కింది ప్రశ్నలు సరళ అంకగణిత గణనలపై ఆధారపడినవి. సరైన సమాధానం ఎంచుకోండి."
+   }
+  },
+  {
+   "id": "mat-number-series",
+   "part": "I",
+   "name": {
+    "en": "Number series",
+    "te": "సంఖ్యా శ్రేణులు"
+   },
+   "directions": {
+    "en": "In each number series, one number is missing (?). Find it from the four alternatives.",
+    "te": "ప్రతి సంఖ్యా శ్రేణిలో ఒక సంఖ్య (?) లోపించింది. దాన్ని నాలుగు ప్రత్యామ్నాయాల నుండి కనుక్కోండి."
+   }
+  },
+  {
+   "id": "mat-signs",
+   "part": "I",
+   "name": {
+    "en": "Correct order of signs",
+    "te": "గుర్తుల సరైన క్రమం"
+   },
+   "directions": {
+    "en": "Each equation has become wrong because its signs are in the wrong order. Choose the order of signs that, put in place from left to right, makes the equation correct.",
+    "te": "ప్రతి సమీకరణంలో గుర్తులు తప్పు క్రమంలో ఉన్నాయి. ఎడమ నుండి కుడికి వరుసగా ఉంచితే సమీకరణం సరైనదయ్యే గుర్తుల క్రమాన్ని ఎంచుకోండి."
+   }
+  },
+  {
+   "id": "mat-word-analogy",
+   "part": "I",
+   "name": {
+    "en": "Word analogy",
+    "te": "పద సాదృశ్యం"
+   },
+   "directions": {
+    "en": "Two words on one side of :: are related. Find the word that is related in the same way to the word on the other side.",
+    "te": ":: కి ఒక వైపున ఉన్న రెండు పదాల మధ్య ఒక సంబంధం ఉంది. మరో వైపున ఉన్న పదానికి అదే సంబంధం ఉన్న పదాన్ని కనుక్కోండి."
+   }
+  },
+  {
+   "id": "mat-odd-figure",
+   "part": "I",
+   "name": {
+    "en": "Odd figure out",
+    "te": "భిన్నమైన పటం"
+   },
+   "directions": {
+    "en": "Three of the four figures (1), (2), (3), (4) are alike in a certain way. Choose the figure that is different.",
+    "te": "(1), (2), (3), (4) పటాలలో మూడు ఒక విధంగా ఒకేలా ఉన్నాయి. భిన్నమైన పటాన్ని ఎంచుకోండి."
+   }
+  },
+  {
+   "id": "mat-pattern",
+   "part": "I",
+   "name": {
+    "en": "Pattern completion",
+    "te": "పటం పూర్తి చేయడం"
+   },
+   "directions": {
+    "en": "Choose the figure which, when placed in the blank (?) of figure (X), completes the pattern.",
+    "te": "పటం (X) లోని ఖాళీ (?) లో ఉంచితే నమూనాను పూర్తి చేసే పటాన్ని ఎంచుకోండి."
+   }
+  },
+  {
+   "id": "mat-figure-analogy",
+   "part": "I",
+   "name": {
+    "en": "Figure analogy",
+    "te": "పటాల సాదృశ్యం"
+   },
+   "directions": {
+    "en": "Figures (A) and (B) are related. Choose the answer figure that is related to (C) in the same way, to replace (D).",
+    "te": "పటాలు (A), (B) ల మధ్య ఒక సంబంధం ఉంది. (C) తో అదే సంబంధం ఉన్న పటాన్ని ఎంచుకుని (D) స్థానంలో ఉంచండి."
+   }
+  },
+  {
+   "id": "mat-square",
+   "part": "I",
+   "name": {
+    "en": "Square construction",
+    "te": "చతురస్ర నిర్మాణం"
+   },
+   "directions": {
+    "en": "Choose the figure that fits exactly into figure (X) to form a complete square. Pieces may be turned but not flipped over.",
+    "te": "పటం (X) లో సరిగ్గా సరిపోయి పూర్తి చతురస్రం ఏర్పరిచే పటాన్ని ఎంచుకోండి. ముక్కలను తిప్పవచ్చు కానీ బోర్లా వేయకూడదు."
+   }
+  },
+  {
+   "id": "physics",
+   "part": "II",
+   "name": {
+    "en": "Physics",
+    "te": "భౌతిక శాస్త్రం"
+   }
+  },
+  {
+   "id": "chemistry",
+   "part": "II",
+   "name": {
+    "en": "Chemistry",
+    "te": "రసాయన శాస్త్రం"
+   }
+  },
+  {
+   "id": "biology",
+   "part": "II",
+   "name": {
+    "en": "Biology",
+    "te": "జీవ శాస్త్రం"
+   }
+  },
+  {
+   "id": "maths",
+   "part": "II",
+   "name": {
+    "en": "Mathematics",
+    "te": "గణితం"
+   }
+  },
+  {
+   "id": "history",
+   "part": "II",
+   "name": {
+    "en": "History",
+    "te": "చరిత్ర"
+   }
+  },
+  {
+   "id": "geography",
+   "part": "II",
+   "name": {
+    "en": "Geography",
+    "te": "భూగోళ శాస్త్రం"
+   }
+  },
+  {
+   "id": "civics",
+   "part": "II",
+   "name": {
+    "en": "Political Science",
+    "te": "పౌర శాస్త్రం"
+   }
+  },
+  {
+   "id": "economics",
+   "part": "II",
+   "name": {
+    "en": "Economics",
+    "te": "అర్థ శాస్త్రం"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "id": "t1-mat-figure-number-01",
+   "section": "mat-figure-number",
+   "topic": "Missing number in figures",
+   "answer": 2,
+   "verification_status": "draft",
+   "en": {
+    "question": "Find the missing number.",
+    "options": [
+     "7",
+     "13",
+     "11",
+     "9"
+    ]
+   },
+   "te": {
+    "question": "లోపించిన సంఖ్యను కనుక్కోండి.",
+    "options": [
+     "7",
+     "13",
+     "11",
+     "9"
+    ]
+   },
+   "image": "figs/t1/q001.png",
+   "imageRatio": 2.405
+  },
+  {
+   "id": "t1-mat-figure-number-02",
+   "section": "mat-figure-number",
+   "topic": "Missing number in figures",
+   "answer": 0,
+   "verification_status": "draft",
+   "en": {
+    "question": "Find the missing number.",
+    "options": [
+     "85",
+     "79",
+     "91",
+     "112"
+    ]
+   },
+   "te": {
+    "question": "లోపించిన సంఖ్యను కనుక్కోండి.",
+    "options": [
+     "85",
+     "79",
+     "91",
+     "112"
+    ]
+   },
+   "image": "figs/t1/q002.png",
+   "imageRatio": 2.405
+  },
+  {
+   "id": "t1-mat-figure-number-03",
+   "section": "mat-figure-number",
+   "topic": "Missing number in figures",
+   "answer": 3,
+   "verification_status": "draft",
+   "en": {
+    "question": "Find the missing number.",
+    "options": [
+     "22",
+     "14",
+     "20",
+     "18"
+    ]
+   },
+   "te": {
+    "question": "లోపించిన సంఖ్యను కనుక్కోండి.",
+    "options": [
+     "22",
+     "14",
+     "20",
+     "18"
+    ]
+   },
+   "image": "figs/t1/q003.png",
+   "imageRatio": 2.405
+  },
+  {
+   "id": "t1-mat-figure-number-04",
+   "section": "mat-figure-number",
+   "topic": "Missing number in figures",
+   "answer": 1,
+   "verification_status": "draft",
+   "en": {
+    "question": "Find the missing number.",
+    "options": [
+     "17",
+     "20",
+     "23",
+     "26"
+    ]
+   },
+   "te": {
+    "question": "లోపించిన సంఖ్యను కనుక్కోండి.",
+    "options": [
+     "17",
+     "20",
+     "23",
+     "26"
+    ]
+   },
+   "image": "figs/t1/q004.png",
+   "imageRatio": 2.405
+  },
+  {
+   "id": "t1-mat-figure-number-05",
+   "section": "mat-figure-number",
+   "topic": "Missing number in figures",
+   "answer": 1,
+   "verification_status": "draft",
+   "en": {
+    "question": "Find the missing number.",
+    "options": [
+     "14",
+     "8",
+     "10",
+     "4"
+    ]
+   },
+   "te": {
+    "question": "లోపించిన సంఖ్యను కనుక్కోండి.",
+    "options": [
+     "14",
+     "8",
+     "10",
+     "4"
+    ]
+   },
+   "image": "figs/t1/q005.png",
+   "imageRatio": 2.405
+  },
+  {
+   "id": "t1-mat-figure-number-06",
+   "section": "mat-figure-number",
+   "topic": "Missing number in figures",
+   "answer": 1,
+   "verification_status": "draft",
+   "en": {
+    "question": "Find the missing number.",
+    "options": [
+     "64",
+     "63",
+     "58",
+     "78"
+    ]
+   },
+   "te": {
+    "question": "లోపించిన సంఖ్యను కనుక్కోండి.",
+    "options": [
+     "64",
+     "63",
+     "58",
+     "78"
+    ]
+   },
+   "image": "figs/t1/q006.png",
+   "imageRatio": 2.405
+  },
+  {
+   "id": "t1-mat-figure-number-07",
+   "section": "mat-figure-number",
+   "topic": "Missing number in figures",
+   "answer": 2,
+   "verification_status": "draft",
+   "en": {
+    "question": "Find the missing number.",
+    "options": [
+     "105",
+     "162",
+     "132",
+     "131"
+    ]
+   },
+   "te": {
+    "question": "లోపించిన సంఖ్యను కనుక్కోండి.",
+    "options": [
+     "105",
+     "162",
+     "132",
+     "131"
+    ]
+   },
+   "image": "figs/t1/q007.png",
+   "imageRatio": 2.405
+  },
+  {
+   "id": "t1-mat-figure-number-08",
+   "section": "mat-figure-number",
+   "topic": "Missing number in figures",
+   "answer": 2,
+   "verification_status": "draft",
+   "en": {
+    "question": "Find the missing number.",
+    "options": [
+     "16",
+     "15",
+     "12",
+     "11"
+    ]
+   },
+   "te": {
+    "question": "లోపించిన సంఖ్యను కనుక్కోండి.",
+    "options": [
+     "16",
+     "15",
+     "12",
+     "11"
+    ]
+   },
+   "image": "figs/t1/q008.png",
+   "imageRatio": 2.405
+  },
+  {
+   "id": "t1-mat-figure-number-09",
+   "section": "mat-figure-number",
+   "topic": "Missing number in figures",
+   "answer": 3,
+   "verification_status": "draft",
+   "en": {
+    "question": "Find the missing number.",
+    "options": [
+     "17",
+     "7",
+     "8",
+     "11"
+    ]
+   },
+   "te": {
+    "question": "లోపించిన సంఖ్యను కనుక్కోండి.",
+    "options": [
+     "17",
+     "7",
+     "8",
+     "11"
+    ]
+   },
+   "image": "figs/t1/q009.png",
+   "imageRatio": 2.831
+  },
+  {
+   "id": "t1-mat-figure-number-10",
+   "section": "mat-figure-number",
+   "topic": "Missing number in figures",
+   "answer": 3,
+   "verification_status": "draft",
+   "en": {
+    "question": "Find the missing number.",
+    "options": [
+     "3",
+     "5",
+     "6",
+     "9"
+    ]
+   },
+   "te": {
+    "question": "లోపించిన సంఖ్యను కనుక్కోండి.",
+    "options": [
+     "3",
+     "5",
+     "6",
+     "9"
+    ]
+   },
+   "image": "figs/t1/q010.png",
+   "imageRatio": 2.831
+  },
+  {
+   "id": "t1-mat-arithmetic-01",
+   "section": "mat-arithmetic",
+   "topic": "Simple arithmetic",
+   "answer": 2,
+   "verification_status": "draft",
+   "en": {
+    "question": "40% of 40 − 75% of 12 = ?",
+    "options": [
+     "4",
+     "5",
+     "7",
+     "10"
+    ]
+   },
+   "te": {
+    "question": "40 లో 40% − 12 లో 75% = ?",
+    "options": [
+     "4",
+     "5",
+     "7",
+     "10"
+    ]
+   }
+  },
+  {
+   "id": "t1-mat-arithmetic-02",
+   "section": "mat-arithmetic",
+   "topic": "Simple arithmetic",
+   "answer": 3,
+   "verification_status": "draft",
+   "en": {
+    "question": "√361 × 5 + 6 × 4 − 2⁴ = ?",
+    "options": [
+     "101",
+     "113",
+     "99",
+     "103"
+    ]
+   },
+   "te": {
+    "question": "√361 × 5 + 6 × 4 − 2⁴ = ?",
+    "options": [
+     "101",
+     "113",
+     "99",
+     "103"
+    ]
+   }
+  },
+  {
+   "id": "t1-mat-arithmetic-03",
+   "section": "mat-arithmetic",
+   "topic": "Simple arithmetic",
+   "answer": 2,
+   "verification_status": "draft",
+   "en": {
+    "question": "What is 3/4 of 5/6 of 120?",
+    "options": [
+     "87",
+     "95",
+     "75",
+     "51"
+    ]
+   },
+   "te": {
+    "question": "120 లో 5/6 లో 3/4 ఎంత?",
+    "options": [
+     "87",
+     "95",
+     "75",
+     "51"
+    ]
+   }
+  },
+  {
+   "id": "t1-mat-arithmetic-04",
+   "section": "mat-arithmetic",
+   "topic": "Simple arithmetic",
+   "answer": 0,
+   "verification_status": "draft",
+   "en": {
+    "question": "(126² − 74²) ÷ 4 = ?",
+    "options": [
+     "2600",
+     "2528",
+     "2802",
+     "2693"
+    ]
+   },
+   "te": {
+    "question": "(126² − 74²) ÷ 4 = ?",
+    "options": [
+     "2600",
+     "2528",
+     "2802",
+     "2693"
+    ]
+   }
+  },
+  {
+   "id": "t1-mat-arithmetic-05",
+   "section": "mat-arithmetic",
+   "topic": "Simple arithmetic",
+   "answer": 0,
+   "verification_status": "draft",
+   "en": {
+    "question": "If 1274 ÷ 13 = 98, then 1.274 ÷ 1.3 = ?",
+    "options": [
+     "0.98",
+     "0.098",
+     "1.96",
+     "9.8"
+    ]
+   },
+   "te": {
+    "question": "1274 ÷ 13 = 98 అయితే, 1.274 ÷ 1.3 = ?",
+    "options": [
+     "0.98",
+     "0.098",
+     "1.96",
+     "9.8"
+    ]
+   }
+  },
+  {
+   "id": "t1-mat-arithmetic-06",
+   "section": "mat-arithmetic",
+   "topic": "Simple arithmetic",
+   "answer": 0,
+   "verification_status": "draft",
+   "en": {
+    "question": "If a : b = 3 : 5, then (a + b) ÷ (a − b) = ?",
+    "options": [
+     "-4",
+     "-3",
+     "-2",
+     "-6"
+    ]
+   },
+   "te": {
+    "question": "a : b = 3 : 5 అయితే, (a + b) ÷ (a − b) = ?",
+    "options": [
+     "-4",
+     "-3",
+     "-2",
+     "-6"
+    ]
+   }
+  },
+  {
+   "id": "t1-mat-arithmetic-07",
+   "section": "mat-arithmetic",
+   "topic": "Simple arithmetic",
+   "answer": 2,
+   "verification_status": "draft",
+   "en": {
+    "question": "24 ÷ [4 + 2 × (−6 − 1)] + [−10 − (−5)] = ?",
+    "options": [
+     "-14.8",
+     "-0.74",
+     "-7.4",
+     "-74"
+    ]
+   },
+   "te": {
+    "question": "24 ÷ [4 + 2 × (−6 − 1)] + [−10 − (−5)] = ?",
+    "options": [
+     "-14.8",
+     "-0.74",
+     "-7.4",
+     "-74"
+    ]
+   }
+  },
+  {
+   "id": "t1-mat-arithmetic-08",
+   "section": "mat-arithmetic",
+   "topic": "Simple arithmetic",
+   "answer": 2,
+   "verification_status": "draft",
+   "en": {
+    "question": "36 ÷ ____ = 3600  (fill in the blank)",
+    "options": [
+     "0.02",
+     "0.001",
+     "0.01",
+     "0.1"
+    ]
+   },
+   "te": {
+    "question": "36 ÷ ____ = 3600  (ఖాళీని పూరించండి)",
+    "options": [
+     "0.02",
+     "0.001",
+     "0.01",
+     "0.1"
+    ]
+   }
+  },
+  {
+   "id": "t1-mat-arithmetic-09",
+   "section": "mat-arithmetic",
+   "topic": "Simple arithmetic",
+   "answer": 0,
+   "verification_status": "draft",
+   "en": {
+    "question": "(1.2)² − (0.8)² = ?",
+    "options": [
+     "0.8",
+     "0.08",
+     "8",
+     "1.6"
+    ]
+   },
+   "te": {
+    "question": "(1.2)² − (0.8)² = ?",
+    "options": [
+     "0.8",
+     "0.08",
+     "8",
+     "1.6"
+    ]
+   }
+  },
+  {
+   "id": "t1-mat-arithmetic-10",
+   "section": "mat-arithmetic",
+   "topic": "Simple arithmetic",
+   "answer": 3,
+   "verification_status": "draft",
+   "en": {
+    "question": "(4¹² + 8⁸ + 16⁶) ÷ (4¹⁰ + 2²⁰ + 16⁵) = ?",
+    "options": [
+     "19",
+     "14",
+     "17",
+     "16"
+    ]
+   },
+   "te": {
+    "question": "(4¹² + 8⁸ + 16⁶) ÷ (4¹⁰ + 2²⁰ + 16⁵) = ?",
+    "options": [
+     "19",
+     "14",
+     "17",
+     "16"
+    ]
+   }
+  },
+  {
+   "id": "t1-mat-number-series-01",
+   "section": "mat-number-series",
+   "topic": "Number series",
+   "answer": 2,
+   "verification_status": "draft",
+   "en": {
+    "question": "7, 10, 16, 25, 37, 52, ?",
+    "options": [
+     "79",
+     "62",
+     "70",
+     "65"
+    ]
+   },
+   "te": {
+    "question": "7, 10, 16, 25, 37, 52, ?",
+    "options": [
+     "79",
+     "62",
+     "70",
+     "65"
+    ]
+   }
+  },
+  {
+   "id": "t1-mat-number-series-02",
+   "section": "mat-number-series",
+   "topic": "Number series",
+   "answer": 2,
+   "verification_status": "draft",
+   "en": {
+    "question": "6, 15, ?, 69, 141, 285",
+    "options": [
+     "31",
+     "35",
+     "33",
+     "39"
+    ]
+   },
+   "te": {
+    "question": "6, 15, ?, 69, 141, 285",
+    "options": [
+     "31",
+     "35",
+     "33",
+     "39"
+    ]
+   }
+  },
+  {
+   "id": "t1-mat-number-series-03",
+   "section": "mat-number-series",
+   "topic": "Number series",
+   "answer": 2,
+   "verification_status": "draft",
+   "en": {
+    "question": "5, 10, 17, 26, ?, 50",
+    "options": [
+     "43",
+     "28",
+     "37",
+     "36"
+    ]
+   },
+   "te": {
+    "question": "5, 10, 17, 26, ?, 50",
+    "options": [
+     "43",
+     "28",
+     "37",
+     "36"
+    ]
+   }
+  },
+  {
+   "id": "t1-mat-number-series-04",
+   "section": "mat-number-series",
+   "topic": "Number series",
+   "answer": 2,
+   "verification_status": "draft",
+   "en": {
+    "question": "7, 26, 63, ?, 215, 342",
+    "options": [
+     "122",
+     "125",
+     "124",
+     "100"
+    ]
+   },
+   "te": {
+    "question": "7, 26, 63, ?, 215, 342",
+    "options": [
+     "122",
+     "125",
+     "124",
+     "100"
+    ]
+   }
+  },
+  {
+   "id": "t1-mat-number-series-05",
+   "section": "mat-number-series",
+   "topic": "Number series",
+   "answer": 1,
+   "verification_status": "draft",
+   "en": {
+    "question": "1, 2, 6, 24, 120, ?",
+    "options": [
+     "670",
+     "720",
+     "876",
+     "677"
+    ]
+   },
+   "te": {
+    "question": "1, 2, 6, 24, 120, ?",
+    "options": [
+     "670",
+     "720",
+     "876",
+     "677"
+    ]
+   }
+  },
+  {
+   "id": "t1-mat-number-series-06",
+   "section": "mat-number-series",
+   "topic": "Number series",
+   "answer": 2,
+   "verification_status": "draft",
+   "en": {
+    "question": "1, 3, 4, 7, 11, 18, ?",
+    "options": [
+     "32",
+     "30",
+     "29",
+     "28"
+    ]
+   },
+   "te": {
+    "question": "1, 3, 4, 7, 11, 18, ?",
+    "options": [
+     "32",
+     "30",
+     "29",
+     "28"
+    ]
+   }
+  },
+  {
+   "id": "t1-mat-number-series-07",
+   "section": "mat-number-series",
+   "topic": "Number series",
+   "answer": 3,
+   "verification_status": "draft",
+   "en": {
+    "question": "8, 16, 19, ?, 41, 82, 85",
+    "options": [
+     "41",
+     "40",
+     "32",
+     "38"
+    ]
+   },
+   "te": {
+    "question": "8, 16, 19, ?, 41, 82, 85",
+    "options": [
+     "41",
+     "40",
+     "32",
+     "38"
+    ]
+   }
+  },
+  {
+   "id": "t1-mat-number-series-08",
+   "section": "mat-number-series",
+   "topic": "Number series",
+   "answer": 3,
+   "verification_status": "draft",
+   "en": {
+    "question": "10, 12, 16, 24, 40, 72, ?",
+    "options": [
+     "124",
+     "145",
+     "154",
+     "136"
+    ]
+   },
+   "te": {
+    "question": "10, 12, 16, 24, 40, 72, ?",
+    "options": [
+     "124",
+     "145",
+     "154",
+     "136"
+    ]
+   }
+  },
+  {
+   "id": "t1-mat-number-series-09",
+   "section": "mat-number-series",
+   "topic": "Number series",
+   "answer": 2,
+   "verification_status": "draft",
+   "en": {
+    "question": "92, 91, 88, 83, 76, 67, ?",
+    "options": [
+     "58",
+     "54",
+     "56",
+     "53"
+    ]
+   },
+   "te": {
+    "question": "92, 91, 88, 83, 76, 67, ?",
+    "options": [
+     "58",
+     "54",
+     "56",
+     "53"
+    ]
+   }
+  },
+  {
+   "id": "t1-mat-number-series-10",
+   "section": "mat-number-series",
+   "topic": "Number series",
+   "answer": 2,
+   "verification_status": "draft",
+   "en": {
+    "question": "5, 9, 25, 97, 481, ?",
+    "options": [
+     "2721",
+     "3127",
+     "2881",
+     "3094"
+    ]
+   },
+   "te": {
+    "question": "5, 9, 25, 97, 481, ?",
+    "options": [
+     "2721",
+     "3127",
+     "2881",
+     "3094"
+    ]
+   }
+  },
+  {
+   "id": "t1-mat-signs-01",
+   "section": "mat-signs",
+   "topic": "Correct order of signs",
+   "answer": 2,
+   "verification_status": "draft",
+   "en": {
+    "question": "2 = 32 − 8 × 8",
+    "options": [
+     "×, =, −",
+     "÷, −, =",
+     "×, ÷, =",
+     "÷, =, −"
+    ]
+   },
+   "te": {
+    "question": "2 = 32 − 8 × 8",
+    "options": [
+     "×, =, −",
+     "÷, −, =",
+     "×, ÷, =",
+     "÷, =, −"
+    ]
+   }
+  },
+  {
+   "id": "t1-mat-signs-02",
+   "section": "mat-signs",
+   "topic": "Correct order of signs",
+   "answer": 2,
+   "verification_status": "draft",
+   "en": {
+    "question": "8 − 3 + 6 = 5",
+    "options": [
+     "÷, +, =",
+     "=, ×, ÷",
+     "+, −, =",
+     "+, =, ÷"
+    ]
+   },
+   "te": {
+    "question": "8 − 3 + 6 = 5",
+    "options": [
+     "÷, +, =",
+     "=, ×, ÷",
+     "+, −, =",
+     "+, =, ÷"
+    ]
+   }
+  },
+  {
+   "id": "t1-mat-signs-03",
+   "section": "mat-signs",
+   "topic": "Correct order of signs",
+   "answer": 3,
+   "verification_status": "draft",
+   "en": {
+    "question": "46 + 53 × 27 = 34",
+    "options": [
+     "−, =, ÷",
+     "÷, =, +",
+     "+, =, ÷",
+     "=, +, −"
+    ]
+   },
+   "te": {
+    "question": "46 + 53 × 27 = 34",
+    "options": [
+     "−, =, ÷",
+     "÷, =, +",
+     "+, =, ÷",
+     "=, +, −"
+    ]
+   }
+  },
+  {
+   "id": "t1-mat-signs-04",
+   "section": "mat-signs",
+   "topic": "Correct order of signs",
+   "answer": 1,
+   "verification_status": "draft",
+   "en": {
+    "question": "54 = 34 − 5 + 83",
+    "options": [
+     "×, +, =",
+     "+, −, =",
+     "−, =, +",
+     "=, −, ÷"
+    ]
+   },
+   "te": {
+    "question": "54 = 34 − 5 + 83",
+    "options": [
+     "×, +, =",
+     "+, −, =",
+     "−, =, +",
+     "=, −, ÷"
+    ]
+   }
+  },
+  {
+   "id": "t1-mat-signs-05",
+   "section": "mat-signs",
+   "topic": "Correct order of signs",
+   "answer": 1,
+   "verification_status": "draft",
+   "en": {
+    "question": "23 ÷ 38 = 33 + 28",
+    "options": [
+     "×, =, −",
+     "+, −, =",
+     "×, ÷, =",
+     "−, =, ÷"
+    ]
+   },
+   "te": {
+    "question": "23 ÷ 38 = 33 + 28",
+    "options": [
+     "×, =, −",
+     "+, −, =",
+     "×, ÷, =",
+     "−, =, ÷"
+    ]
+   }
+  },
+  {
+   "id": "t1-mat-signs-06",
+   "section": "mat-signs",
+   "topic": "Correct order of signs",
+   "answer": 2,
+   "verification_status": "draft",
+   "en": {
+    "question": "57 × 22 + 14 = 21",
+    "options": [
+     "×, =, ÷",
+     "−, ÷, =",
+     "−, =, +",
+     "=, ×, +"
+    ]
+   },
+   "te": {
+    "question": "57 × 22 + 14 = 21",
+    "options": [
+     "×, =, ÷",
+     "−, ÷, =",
+     "−, =, +",
+     "=, ×, +"
+    ]
+   }
+  },
+  {
+   "id": "t1-mat-signs-07",
+   "section": "mat-signs",
+   "topic": "Correct order of signs",
+   "answer": 3,
+   "verification_status": "draft",
+   "en": {
+    "question": "7 × 43 = 2 − 38",
+    "options": [
+     "÷, =, −",
+     "−, =, ×",
+     "=, −, ÷",
+     "=, +, −"
+    ]
+   },
+   "te": {
+    "question": "7 × 43 = 2 − 38",
+    "options": [
+     "÷, =, −",
+     "−, =, ×",
+     "=, −, ÷",
+     "=, +, −"
+    ]
+   }
+  },
+  {
+   "id": "t1-mat-signs-08",
+   "section": "mat-signs",
+   "topic": "Correct order of signs",
+   "answer": 2,
+   "verification_status": "draft",
+   "en": {
+    "question": "53 ÷ 36 × 4 = 13",
+    "options": [
+     "=, +, ÷",
+     "×, −, =",
+     "−, =, +",
+     "×, +, ="
+    ]
+   },
+   "te": {
+    "question": "53 ÷ 36 × 4 = 13",
+    "options": [
+     "=, +, ÷",
+     "×, −, =",
+     "−, =, +",
+     "×, +, ="
+    ]
+   }
+  },
+  {
+   "id": "t1-mat-signs-09",
+   "section": "mat-signs",
+   "topic": "Correct order of signs",
+   "answer": 0,
+   "verification_status": "draft",
+   "en": {
+    "question": "27 + 33 = 10 − 50",
+    "options": [
+     "+, −, =",
+     "−, +, =",
+     "÷, =, +",
+     "=, ×, −"
+    ]
+   },
+   "te": {
+    "question": "27 + 33 = 10 − 50",
+    "options": [
+     "+, −, =",
+     "−, +, =",
+     "÷, =, +",
+     "=, ×, −"
+    ]
+   }
+  },
+  {
+   "id": "t1-mat-signs-10",
+   "section": "mat-signs",
+   "topic": "Correct order of signs",
+   "answer": 2,
+   "verification_status": "draft",
+   "en": {
+    "question": "45 − 40 ÷ 20 = 65",
+    "options": [
+     "÷, =, ×",
+     "×, ÷, =",
+     "+, −, =",
+     "÷, =, −"
+    ]
+   },
+   "te": {
+    "question": "45 − 40 ÷ 20 = 65",
+    "options": [
+     "÷, =, ×",
+     "×, ÷, =",
+     "+, −, =",
+     "÷, =, −"
+    ]
+   }
+  },
+  {
+   "id": "t1-mat-word-analogy-01",
+   "section": "mat-word-analogy",
+   "topic": "Word analogy",
+   "answer": 2,
+   "verification_status": "draft",
+   "en": {
+    "question": "Doctor : Hospital :: Farmer : ?",
+    "options": [
+     "Court",
+     "Office",
+     "Field",
+     "Factory"
+    ]
+   },
+   "te": {
+    "question": "డాక్టర్ : ఆసుపత్రి :: రైతు : ?",
+    "options": [
+     "న్యాయస్థానం",
+     "కార్యాలయం",
+     "పొలం",
+     "కర్మాగారం"
+    ]
+   }
+  },
+  {
+   "id": "t1-mat-word-analogy-02",
+   "section": "mat-word-analogy",
+   "topic": "Word analogy",
+   "answer": 0,
+   "verification_status": "draft",
+   "en": {
+    "question": "Pen : Write :: Knife : ?",
+    "options": [
+     "Cut",
+     "Draw",
+     "Cook",
+     "Sew"
+    ]
+   },
+   "te": {
+    "question": "పెన్ : రాయటం :: కత్తి : ?",
+    "options": [
+     "కోయటం",
+     "గీయటం",
+     "వండటం",
+     "కుట్టటం"
+    ]
+   }
+  },
+  {
+   "id": "t1-mat-word-analogy-03",
+   "section": "mat-word-analogy",
+   "topic": "Word analogy",
+   "answer": 0,
+   "verification_status": "draft",
+   "en": {
+    "question": "Thermometer : Temperature :: Barometer : ?",
+    "options": [
+     "Atmospheric pressure",
+     "Rainfall",
+     "Humidity",
+     "Speed"
+    ]
+   },
+   "te": {
+    "question": "థర్మామీటర్ : ఉష్ణోగ్రత :: బారోమీటర్ : ?",
+    "options": [
+     "వాతావరణ పీడనం",
+     "వర్షపాతం",
+     "తేమ",
+     "వడి"
+    ]
+   }
+  },
+  {
+   "id": "t1-mat-word-analogy-04",
+   "section": "mat-word-analogy",
+   "topic": "Word analogy",
+   "answer": 1,
+   "verification_status": "draft",
+   "en": {
+    "question": "India : Rupee :: Japan : ?",
+    "options": [
+     "Dollar",
+     "Yen",
+     "Yuan",
+     "Euro"
+    ]
+   },
+   "te": {
+    "question": "భారతదేశం : రూపాయి :: జపాన్ : ?",
+    "options": [
+     "డాలర్",
+     "యెన్",
+     "యువాన్",
+     "యూరో"
+    ]
+   }
+  },
+  {
+   "id": "t1-mat-word-analogy-05",
+   "section": "mat-word-analogy",
+   "topic": "Word analogy",
+   "answer": 0,
+   "verification_status": "draft",
+   "en": {
+    "question": "Bird : Nest :: Bee : ?",
+    "options": [
+     "Hive",
+     "Stable",
+     "Burrow",
+     "Den"
+    ]
+   },
+   "te": {
+    "question": "పక్షి : గూడు :: తేనెటీగ : ?",
+    "options": [
+     "తేనెపట్టు",
+     "గుర్రపుశాల",
+     "బొరియ",
+     "గుహ"
+    ]
+   }
+  },
+  {
+   "id": "t1-mat-word-analogy-06",
+   "section": "mat-word-analogy",
+   "topic": "Word analogy",
+   "answer": 0,
+   "verification_status": "draft",
+   "en": {
+    "question": "Telangana : Hyderabad :: Karnataka : ?",
+    "options": [
+     "Bengaluru",
+     "Mysuru",
+     "Panaji",
+     "Chennai"
+    ]
+   },
+   "te": {
+    "question": "తెలంగాణ : హైదరాబాద్ :: కర్ణాటక : ?",
+    "options": [
+     "బెంగళూరు",
+     "మైసూరు",
+     "పనాజీ",
+     "చెన్నై"
+    ]
+   }
+  },
+  {
+   "id": "t1-mat-word-analogy-07",
+   "section": "mat-word-analogy",
+   "topic": "Word analogy",
+   "answer": 2,
+   "verification_status": "draft",
+   "en": {
+    "question": "Cricket : Bat :: Badminton : ?",
+    "options": [
+     "Glove",
+     "Net",
+     "Racket",
+     "Stick"
+    ]
+   },
+   "te": {
+    "question": "క్రికెట్ : బ్యాట్ :: బ్యాడ్మింటన్ : ?",
+    "options": [
+     "గ్లవ్",
+     "నెట్",
+     "రాకెట్",
+     "కర్ర"
+    ]
+   }
+  },
+  {
+   "id": "t1-mat-word-analogy-08",
+   "section": "mat-word-analogy",
+   "topic": "Word analogy",
+   "answer": 1,
+   "verification_status": "draft",
+   "en": {
+    "question": "ACE : BDF :: GIK : ?",
+    "options": [
+     "IJL",
+     "HJL",
+     "HJK",
+     "HIJ"
+    ]
+   },
+   "te": {
+    "question": "ACE : BDF :: GIK : ?",
+    "options": [
+     "IJL",
+     "HJL",
+     "HJK",
+     "HIJ"
+    ]
+   }
+  },
+  {
+   "id": "t1-mat-word-analogy-09",
+   "section": "mat-word-analogy",
+   "topic": "Word analogy",
+   "answer": 1,
+   "verification_status": "draft",
+   "en": {
+    "question": "4 : 64 :: 5 : ?",
+    "options": [
+     "25",
+     "125",
+     "625",
+     "120"
+    ]
+   },
+   "te": {
+    "question": "4 : 64 :: 5 : ?",
+    "options": [
+     "25",
+     "125",
+     "625",
+     "120"
+    ]
+   }
+  },
+  {
+   "id": "t1-mat-word-analogy-10",
+   "section": "mat-word-analogy",
+   "topic": "Word analogy",
+   "answer": 0,
+   "verification_status": "draft",
+   "en": {
+    "question": "Ornithology : Birds :: Botany : ?",
+    "options": [
+     "Plants",
+     "Insects",
+     "Animals",
+     "Rocks"
+    ]
+   },
+   "te": {
+    "question": "ఆర్నిథాలజీ : పక్షులు :: బోటనీ : ?",
+    "options": [
+     "మొక్కలు",
+     "కీటకాలు",
+     "జంతువులు",
+     "శిలలు"
+    ]
+   }
+  },
+  {
+   "id": "t1-mat-odd-figure-01",
+   "section": "mat-odd-figure",
+   "topic": "Odd figure out",
+   "answer": 1,
+   "verification_status": "draft",
+   "en": {
+    "question": "",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "te": {
+    "question": "",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "image": "figs/t1/q051.png",
+   "imageRatio": 3.183
+  },
+  {
+   "id": "t1-mat-odd-figure-02",
+   "section": "mat-odd-figure",
+   "topic": "Odd figure out",
+   "answer": 1,
+   "verification_status": "draft",
+   "en": {
+    "question": "",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "te": {
+    "question": "",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "image": "figs/t1/q052.png",
+   "imageRatio": 3.183
+  },
+  {
+   "id": "t1-mat-odd-figure-03",
+   "section": "mat-odd-figure",
+   "topic": "Odd figure out",
+   "answer": 1,
+   "verification_status": "draft",
+   "en": {
+    "question": "",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "te": {
+    "question": "",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "image": "figs/t1/q053.png",
+   "imageRatio": 3.183
+  },
+  {
+   "id": "t1-mat-odd-figure-04",
+   "section": "mat-odd-figure",
+   "topic": "Odd figure out",
+   "answer": 1,
+   "verification_status": "draft",
+   "en": {
+    "question": "",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "te": {
+    "question": "",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "image": "figs/t1/q054.png",
+   "imageRatio": 3.183
+  },
+  {
+   "id": "t1-mat-odd-figure-05",
+   "section": "mat-odd-figure",
+   "topic": "Odd figure out",
+   "answer": 0,
+   "verification_status": "draft",
+   "en": {
+    "question": "",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "te": {
+    "question": "",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "image": "figs/t1/q055.png",
+   "imageRatio": 3.183
+  },
+  {
+   "id": "t1-mat-odd-figure-06",
+   "section": "mat-odd-figure",
+   "topic": "Odd figure out",
+   "answer": 0,
+   "verification_status": "draft",
+   "en": {
+    "question": "",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "te": {
+    "question": "",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "image": "figs/t1/q056.png",
+   "imageRatio": 3.183
+  },
+  {
+   "id": "t1-mat-odd-figure-07",
+   "section": "mat-odd-figure",
+   "topic": "Odd figure out",
+   "answer": 3,
+   "verification_status": "draft",
+   "en": {
+    "question": "",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "te": {
+    "question": "",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "image": "figs/t1/q057.png",
+   "imageRatio": 3.183
+  },
+  {
+   "id": "t1-mat-odd-figure-08",
+   "section": "mat-odd-figure",
+   "topic": "Odd figure out",
+   "answer": 2,
+   "verification_status": "draft",
+   "en": {
+    "question": "",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "te": {
+    "question": "",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "image": "figs/t1/q058.png",
+   "imageRatio": 3.183
+  },
+  {
+   "id": "t1-mat-odd-figure-09",
+   "section": "mat-odd-figure",
+   "topic": "Odd figure out",
+   "answer": 0,
+   "verification_status": "draft",
+   "en": {
+    "question": "",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "te": {
+    "question": "",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "image": "figs/t1/q059.png",
+   "imageRatio": 3.183
+  },
+  {
+   "id": "t1-mat-odd-figure-10",
+   "section": "mat-odd-figure",
+   "topic": "Odd figure out",
+   "answer": 3,
+   "verification_status": "draft",
+   "en": {
+    "question": "",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "te": {
+    "question": "",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "image": "figs/t1/q060.png",
+   "imageRatio": 3.183
+  },
+  {
+   "id": "t1-mat-pattern-01",
+   "section": "mat-pattern",
+   "topic": "Pattern completion",
+   "answer": 3,
+   "verification_status": "draft",
+   "en": {
+    "question": "",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "te": {
+    "question": "",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "image": "figs/t1/q061.png",
+   "imageRatio": 3.961
+  },
+  {
+   "id": "t1-mat-pattern-02",
+   "section": "mat-pattern",
+   "topic": "Pattern completion",
+   "answer": 3,
+   "verification_status": "draft",
+   "en": {
+    "question": "",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "te": {
+    "question": "",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "image": "figs/t1/q062.png",
+   "imageRatio": 3.961
+  },
+  {
+   "id": "t1-mat-pattern-03",
+   "section": "mat-pattern",
+   "topic": "Pattern completion",
+   "answer": 2,
+   "verification_status": "draft",
+   "en": {
+    "question": "",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "te": {
+    "question": "",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "image": "figs/t1/q063.png",
+   "imageRatio": 3.961
+  },
+  {
+   "id": "t1-mat-pattern-04",
+   "section": "mat-pattern",
+   "topic": "Pattern completion",
+   "answer": 0,
+   "verification_status": "draft",
+   "en": {
+    "question": "",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "te": {
+    "question": "",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "image": "figs/t1/q064.png",
+   "imageRatio": 3.961
+  },
+  {
+   "id": "t1-mat-pattern-05",
+   "section": "mat-pattern",
+   "topic": "Pattern completion",
+   "answer": 3,
+   "verification_status": "draft",
+   "en": {
+    "question": "",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "te": {
+    "question": "",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "image": "figs/t1/q065.png",
+   "imageRatio": 3.961
+  },
+  {
+   "id": "t1-mat-pattern-06",
+   "section": "mat-pattern",
+   "topic": "Pattern completion",
+   "answer": 2,
+   "verification_status": "draft",
+   "en": {
+    "question": "",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "te": {
+    "question": "",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "image": "figs/t1/q066.png",
+   "imageRatio": 3.961
+  },
+  {
+   "id": "t1-mat-pattern-07",
+   "section": "mat-pattern",
+   "topic": "Pattern completion",
+   "answer": 0,
+   "verification_status": "draft",
+   "en": {
+    "question": "",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "te": {
+    "question": "",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "image": "figs/t1/q067.png",
+   "imageRatio": 3.961
+  },
+  {
+   "id": "t1-mat-pattern-08",
+   "section": "mat-pattern",
+   "topic": "Pattern completion",
+   "answer": 0,
+   "verification_status": "draft",
+   "en": {
+    "question": "",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "te": {
+    "question": "",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "image": "figs/t1/q068.png",
+   "imageRatio": 3.961
+  },
+  {
+   "id": "t1-mat-pattern-09",
+   "section": "mat-pattern",
+   "topic": "Pattern completion",
+   "answer": 0,
+   "verification_status": "draft",
+   "en": {
+    "question": "",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "te": {
+    "question": "",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "image": "figs/t1/q069.png",
+   "imageRatio": 3.961
+  },
+  {
+   "id": "t1-mat-pattern-10",
+   "section": "mat-pattern",
+   "topic": "Pattern completion",
+   "answer": 1,
+   "verification_status": "draft",
+   "en": {
+    "question": "",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "te": {
+    "question": "",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "image": "figs/t1/q070.png",
+   "imageRatio": 3.961
+  },
+  {
+   "id": "t1-mat-figure-analogy-01",
+   "section": "mat-figure-analogy",
+   "topic": "Figure analogy",
+   "answer": 2,
+   "verification_status": "draft",
+   "en": {
+    "question": "",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "te": {
+    "question": "",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "image": "figs/t1/q071.png",
+   "imageRatio": 1.618
+  },
+  {
+   "id": "t1-mat-figure-analogy-02",
+   "section": "mat-figure-analogy",
+   "topic": "Figure analogy",
+   "answer": 2,
+   "verification_status": "draft",
+   "en": {
+    "question": "",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "te": {
+    "question": "",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "image": "figs/t1/q072.png",
+   "imageRatio": 1.618
+  },
+  {
+   "id": "t1-mat-figure-analogy-03",
+   "section": "mat-figure-analogy",
+   "topic": "Figure analogy",
+   "answer": 3,
+   "verification_status": "draft",
+   "en": {
+    "question": "",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "te": {
+    "question": "",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "image": "figs/t1/q073.png",
+   "imageRatio": 1.618
+  },
+  {
+   "id": "t1-mat-figure-analogy-04",
+   "section": "mat-figure-analogy",
+   "topic": "Figure analogy",
+   "answer": 3,
+   "verification_status": "draft",
+   "en": {
+    "question": "",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "te": {
+    "question": "",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "image": "figs/t1/q074.png",
+   "imageRatio": 1.618
+  },
+  {
+   "id": "t1-mat-figure-analogy-05",
+   "section": "mat-figure-analogy",
+   "topic": "Figure analogy",
+   "answer": 0,
+   "verification_status": "draft",
+   "en": {
+    "question": "",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "te": {
+    "question": "",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "image": "figs/t1/q075.png",
+   "imageRatio": 1.618
+  },
+  {
+   "id": "t1-mat-figure-analogy-06",
+   "section": "mat-figure-analogy",
+   "topic": "Figure analogy",
+   "answer": 3,
+   "verification_status": "draft",
+   "en": {
+    "question": "",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "te": {
+    "question": "",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "image": "figs/t1/q076.png",
+   "imageRatio": 1.618
+  },
+  {
+   "id": "t1-mat-figure-analogy-07",
+   "section": "mat-figure-analogy",
+   "topic": "Figure analogy",
+   "answer": 3,
+   "verification_status": "draft",
+   "en": {
+    "question": "",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "te": {
+    "question": "",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "image": "figs/t1/q077.png",
+   "imageRatio": 1.618
+  },
+  {
+   "id": "t1-mat-figure-analogy-08",
+   "section": "mat-figure-analogy",
+   "topic": "Figure analogy",
+   "answer": 0,
+   "verification_status": "draft",
+   "en": {
+    "question": "",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "te": {
+    "question": "",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "image": "figs/t1/q078.png",
+   "imageRatio": 1.618
+  },
+  {
+   "id": "t1-mat-figure-analogy-09",
+   "section": "mat-figure-analogy",
+   "topic": "Figure analogy",
+   "answer": 3,
+   "verification_status": "draft",
+   "en": {
+    "question": "",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "te": {
+    "question": "",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "image": "figs/t1/q079.png",
+   "imageRatio": 1.618
+  },
+  {
+   "id": "t1-mat-figure-analogy-10",
+   "section": "mat-figure-analogy",
+   "topic": "Figure analogy",
+   "answer": 2,
+   "verification_status": "draft",
+   "en": {
+    "question": "",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "te": {
+    "question": "",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "image": "figs/t1/q080.png",
+   "imageRatio": 1.618
+  },
+  {
+   "id": "t1-mat-square-01",
+   "section": "mat-square",
+   "topic": "Square construction",
+   "answer": 0,
+   "verification_status": "draft",
+   "en": {
+    "question": "",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "te": {
+    "question": "",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "image": "figs/t1/q081.png",
+   "imageRatio": 3.961
+  },
+  {
+   "id": "t1-mat-square-02",
+   "section": "mat-square",
+   "topic": "Square construction",
+   "answer": 1,
+   "verification_status": "draft",
+   "en": {
+    "question": "",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "te": {
+    "question": "",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "image": "figs/t1/q082.png",
+   "imageRatio": 3.961
+  },
+  {
+   "id": "t1-mat-square-03",
+   "section": "mat-square",
+   "topic": "Square construction",
+   "answer": 0,
+   "verification_status": "draft",
+   "en": {
+    "question": "",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "te": {
+    "question": "",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "image": "figs/t1/q083.png",
+   "imageRatio": 3.961
+  },
+  {
+   "id": "t1-mat-square-04",
+   "section": "mat-square",
+   "topic": "Square construction",
+   "answer": 0,
+   "verification_status": "draft",
+   "en": {
+    "question": "",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "te": {
+    "question": "",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "image": "figs/t1/q084.png",
+   "imageRatio": 3.961
+  },
+  {
+   "id": "t1-mat-square-05",
+   "section": "mat-square",
+   "topic": "Square construction",
+   "answer": 1,
+   "verification_status": "draft",
+   "en": {
+    "question": "",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "te": {
+    "question": "",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "image": "figs/t1/q085.png",
+   "imageRatio": 3.961
+  },
+  {
+   "id": "t1-mat-square-06",
+   "section": "mat-square",
+   "topic": "Square construction",
+   "answer": 3,
+   "verification_status": "draft",
+   "en": {
+    "question": "",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "te": {
+    "question": "",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "image": "figs/t1/q086.png",
+   "imageRatio": 3.961
+  },
+  {
+   "id": "t1-mat-square-07",
+   "section": "mat-square",
+   "topic": "Square construction",
+   "answer": 0,
+   "verification_status": "draft",
+   "en": {
+    "question": "",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "te": {
+    "question": "",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "image": "figs/t1/q087.png",
+   "imageRatio": 3.961
+  },
+  {
+   "id": "t1-mat-square-08",
+   "section": "mat-square",
+   "topic": "Square construction",
+   "answer": 1,
+   "verification_status": "draft",
+   "en": {
+    "question": "",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "te": {
+    "question": "",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "image": "figs/t1/q088.png",
+   "imageRatio": 3.961
+  },
+  {
+   "id": "t1-mat-square-09",
+   "section": "mat-square",
+   "topic": "Square construction",
+   "answer": 1,
+   "verification_status": "draft",
+   "en": {
+    "question": "",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "te": {
+    "question": "",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "image": "figs/t1/q089.png",
+   "imageRatio": 3.961
+  },
+  {
+   "id": "t1-mat-square-10",
+   "section": "mat-square",
+   "topic": "Square construction",
+   "answer": 2,
+   "verification_status": "draft",
+   "en": {
+    "question": "",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "te": {
+    "question": "",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "image": "figs/t1/q090.png",
+   "imageRatio": 3.961
+  },
+  {
+   "id": "t1-physics-01",
+   "section": "physics",
+   "topic": "Motion",
+   "answer": 2,
+   "verification_status": "draft",
+   "en": {
+    "question": "The distance–time graph of an object is a straight line parallel to the time axis. This means the object is",
+    "options": [
+     "moving with uniform speed",
+     "moving backwards",
+     "at rest",
+     "moving with non-uniform speed"
+    ]
+   },
+   "te": {
+    "question": "ఒక వస్తువు దూర–కాల గ్రాఫ్ కాల అక్షానికి సమాంతరంగా ఉన్న సరళరేఖ. అంటే ఆ వస్తువు",
+    "options": [
+     "ఏకరీతి వడితో కదులుతోంది",
+     "వెనుకకు కదులుతోంది",
+     "నిశ్చల స్థితిలో ఉంది",
+     "అసమ వడితో కదులుతోంది"
+    ]
+   }
+  },
+  {
+   "id": "t1-physics-02",
+   "section": "physics",
+   "topic": "Motion",
+   "answer": 0,
+   "verification_status": "draft",
+   "en": {
+    "question": "A bus travels at 72 km/h. Its speed in m/s is",
+    "options": [
+     "20 m/s",
+     "72 m/s",
+     "7.2 m/s",
+     "36 m/s"
+    ]
+   },
+   "te": {
+    "question": "ఒక బస్సు 72 కి.మీ/గం వడితో ప్రయాణిస్తోంది. దాని వడి మీ/సె లలో",
+    "options": [
+     "20 మీ/సె",
+     "72 మీ/సె",
+     "7.2 మీ/సె",
+     "36 మీ/సె"
+    ]
+   }
+  },
+  {
+   "id": "t1-physics-03",
+   "section": "physics",
+   "topic": "Motion",
+   "answer": 3,
+   "verification_status": "draft",
+   "en": {
+    "question": "A cyclist covers 12 km in the first hour and 8 km in the next hour. His average speed is",
+    "options": [
+     "20 km/h",
+     "12 km/h",
+     "8 km/h",
+     "10 km/h"
+    ]
+   },
+   "te": {
+    "question": "ఒక సైకిలిస్ట్ మొదటి గంటలో 12 కి.మీ, తర్వాతి గంటలో 8 కి.మీ ప్రయాణించాడు. అతని సగటు వడి",
+    "options": [
+     "20 కి.మీ/గం",
+     "12 కి.మీ/గం",
+     "8 కి.మీ/గం",
+     "10 కి.మీ/గం"
+    ]
+   }
+  },
+  {
+   "id": "t1-physics-04",
+   "section": "physics",
+   "topic": "Force and friction",
+   "answer": 3,
+   "verification_status": "draft",
+   "en": {
+    "question": "Which of the following increases friction?",
+    "options": [
+     "Polishing a surface",
+     "Using ball bearings",
+     "Oiling the parts of a machine",
+     "Treads on vehicle tyres"
+    ]
+   },
+   "te": {
+    "question": "కింది వాటిలో ఘర్షణను పెంచేది ఏది?",
+    "options": [
+     "ఉపరితలాన్ని పాలిష్ చేయటం",
+     "బాల్ బేరింగ్‌లు వాడటం",
+     "యంత్ర భాగాలకు నూనె వేయటం",
+     "వాహనాల టైర్లపై గాట్లు (ట్రెడ్స్)"
+    ]
+   }
+  },
+  {
+   "id": "t1-physics-05",
+   "section": "physics",
+   "topic": "Pressure",
+   "answer": 0,
+   "verification_status": "draft",
+   "en": {
+    "question": "Assertion (A): It is easier to cut vegetables with a sharp knife than with a blunt one.\nReason (R): A sharp edge has a smaller area, so the same force produces more pressure.",
+    "options": [
+     "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+     "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+     "(A) is true, but (R) is false.",
+     "(A) is false, but (R) is true."
+    ]
+   },
+   "te": {
+    "question": "నిశ్చితం (A): మొద్దు కత్తి కంటే పదునైన కత్తితో కూరగాయలు సులభంగా కోయవచ్చు.\nకారణం (R): పదునైన అంచు వైశాల్యం తక్కువ, కాబట్టి అదే బలం ఎక్కువ పీడనం కలిగిస్తుంది.",
+    "options": [
+     "(A), (R) రెండూ సత్యం; (R), (A) కి సరైన వివరణ.",
+     "(A), (R) రెండూ సత్యం; కానీ (R), (A) కి సరైన వివరణ కాదు.",
+     "(A) సత్యం, కానీ (R) అసత్యం.",
+     "(A) అసత్యం, కానీ (R) సత్యం."
+    ]
+   }
+  },
+  {
+   "id": "t1-physics-06",
+   "section": "physics",
+   "topic": "Pressure",
+   "answer": 1,
+   "verification_status": "draft",
+   "en": {
+    "question": "The pressure of a liquid at the bottom of a container depends on",
+    "options": [
+     "the area of the base only",
+     "the depth of the liquid",
+     "the shape of the container",
+     "the colour of the liquid"
+    ]
+   },
+   "te": {
+    "question": "ఒక పాత్ర అడుగున ద్రవ పీడనం దేనిపై ఆధారపడుతుంది?",
+    "options": [
+     "అడుగు వైశాల్యం మాత్రమే",
+     "ద్రవం లోతు",
+     "పాత్ర ఆకారం",
+     "ద్రవం రంగు"
+    ]
+   }
+  },
+  {
+   "id": "t1-physics-07",
+   "section": "physics",
+   "topic": "Heat",
+   "answer": 3,
+   "verification_status": "draft",
+   "en": {
+    "question": "A sea breeze blows from the sea to the land during the day because",
+    "options": [
+     "water gets heated faster than land",
+     "the moon pulls the air towards land",
+     "the sea is always colder at night",
+     "land gets heated faster than water"
+    ]
+   },
+   "te": {
+    "question": "పగటిపూట సముద్రం నుండి భూమి వైపు సముద్ర పవనం వీస్తుంది ఎందుకంటే",
+    "options": [
+     "భూమి కంటే నీరు త్వరగా వేడెక్కుతుంది",
+     "చంద్రుడు గాలిని భూమి వైపు లాగుతాడు",
+     "రాత్రి సముద్రం ఎప్పుడూ చల్లగా ఉంటుంది",
+     "నీటి కంటే భూమి త్వరగా వేడెక్కుతుంది"
+    ]
+   }
+  },
+  {
+   "id": "t1-physics-08",
+   "section": "physics",
+   "topic": "Heat",
+   "answer": 2,
+   "verification_status": "draft",
+   "en": {
+    "question": "In which mode of heat transfer is no medium needed?",
+    "options": [
+     "Convection",
+     "All three need a medium",
+     "Radiation",
+     "Conduction"
+    ]
+   },
+   "te": {
+    "question": "ఏ ఉష్ణ ప్రసార పద్ధతిలో యానకం అవసరం లేదు?",
+    "options": [
+     "సంవహనం",
+     "మూడింటికీ యానకం అవసరం",
+     "వికిరణం",
+     "వహనం"
+    ]
+   }
+  },
+  {
+   "id": "t1-physics-09",
+   "section": "physics",
+   "topic": "Effects of electric current",
+   "answer": 3,
+   "verification_status": "draft",
+   "en": {
+    "question": "Which effect of electric current is used in an electric iron?",
+    "options": [
+     "Magnetic effect",
+     "Chemical effect",
+     "Lighting effect",
+     "Heating effect"
+    ]
+   },
+   "te": {
+    "question": "విద్యుత్ ఇస్త్రీ పెట్టెలో విద్యుత్ ప్రవాహం యొక్క ఏ ఫలితం ఉపయోగపడుతుంది?",
+    "options": [
+     "అయస్కాంత ఫలితం",
+     "రసాయన ఫలితం",
+     "కాంతి ఫలితం",
+     "ఉష్ణ ఫలితం"
+    ]
+   }
+  },
+  {
+   "id": "t1-physics-10",
+   "section": "physics",
+   "topic": "Effects of electric current",
+   "answer": 2,
+   "verification_status": "draft",
+   "en": {
+    "question": "How many of the following statements are true?\na) A fuse wire melts when a very large current flows.\nb) An electromagnet stays magnetic even after the current is switched off.\nc) A battery is a combination of two or more cells.\nd) The filament of an electric bulb is made of tungsten.",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "te": {
+    "question": "కింది వాక్యాలలో ఎన్ని సత్యం?\na) చాలా ఎక్కువ విద్యుత్ ప్రవహించినప్పుడు ఫ్యూజ్ తీగ కరుగుతుంది.\nb) విద్యుత్ ఆపివేసిన తర్వాత కూడా విద్యుదయస్కాంతం అయస్కాంతంగానే ఉంటుంది.\nc) రెండు లేదా అంతకంటే ఎక్కువ ఘటాల కలయికే బ్యాటరీ.\nd) విద్యుత్ బల్బు ఫిలమెంట్ టంగ్‌స్టన్‌తో తయారవుతుంది.",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   }
+  },
+  {
+   "id": "t1-physics-11",
+   "section": "physics",
+   "topic": "Light",
+   "answer": 1,
+   "verification_status": "draft",
+   "en": {
+    "question": "The image formed by a plane mirror is",
+    "options": [
+     "real and inverted",
+     "virtual, erect and of the same size",
+     "real and diminished",
+     "virtual and magnified"
+    ]
+   },
+   "te": {
+    "question": "సమతల దర్పణం ఏర్పరిచే ప్రతిబింబం",
+    "options": [
+     "నిజ, తలకిందులు",
+     "మిథ్యా, నిటారు, అదే పరిమాణం",
+     "నిజ, చిన్నది",
+     "మిథ్యా, పెద్దది"
+    ]
+   }
+  },
+  {
+   "id": "t1-physics-12",
+   "section": "physics",
+   "topic": "Sound",
+   "answer": 0,
+   "verification_status": "draft",
+   "en": {
+    "question": "Sound cannot travel through",
+    "options": [
+     "vacuum",
+     "air",
+     "water",
+     "steel"
+    ]
+   },
+   "te": {
+    "question": "ధ్వని దేని ద్వారా ప్రయాణించలేదు?",
+    "options": [
+     "శూన్యం",
+     "గాలి",
+     "నీరు",
+     "ఉక్కు"
+    ]
+   }
+  },
+  {
+   "id": "t1-chemistry-01",
+   "section": "chemistry",
+   "topic": "Acids, bases and salts",
+   "answer": 2,
+   "verification_status": "draft",
+   "en": {
+    "question": "Which indicator turns red in an acidic solution and blue in a basic solution?",
+    "options": [
+     "Turmeric",
+     "Methyl orange",
+     "Litmus",
+     "Phenolphthalein"
+    ]
+   },
+   "te": {
+    "question": "ఆమ్ల ద్రావణంలో ఎరుపుగా, క్షార ద్రావణంలో నీలంగా మారే సూచిక ఏది?",
+    "options": [
+     "పసుపు",
+     "మిథైల్ ఆరెంజ్",
+     "లిట్మస్",
+     "ఫినాఫ్తలీన్"
+    ]
+   }
+  },
+  {
+   "id": "t1-chemistry-02",
+   "section": "chemistry",
+   "topic": "Acids, bases and salts",
+   "answer": 3,
+   "verification_status": "draft",
+   "en": {
+    "question": "Turmeric indicator turns ______ in a basic solution.",
+    "options": [
+     "blue",
+     "green",
+     "yellow",
+     "reddish-brown"
+    ]
+   },
+   "te": {
+    "question": "క్షార ద్రావణంలో పసుపు సూచిక ______ రంగులోకి మారుతుంది.",
+    "options": [
+     "నీలం",
+     "ఆకుపచ్చ",
+     "పసుపు",
+     "ఎరుపు-గోధుమ"
+    ]
+   }
+  },
+  {
+   "id": "t1-chemistry-03",
+   "section": "chemistry",
+   "topic": "Acids, bases and salts",
+   "answer": 1,
+   "verification_status": "draft",
+   "en": {
+    "question": "Match the acid with its source.\ni) Lactic acid    a) Ant sting\nii) Citric acid    b) Vinegar\niii) Acetic acid   c) Curd\niv) Formic acid   d) Orange",
+    "options": [
+     "i-d, ii-c, iii-a, iv-b",
+     "i-c, ii-d, iii-b, iv-a",
+     "i-c, ii-b, iii-d, iv-a",
+     "i-a, ii-d, iii-b, iv-c"
+    ]
+   },
+   "te": {
+    "question": "ఆమ్లాన్ని దాని మూలంతో జతపరచండి.\ni) లాక్టిక్ ఆమ్లం    a) చీమ కుట్టు\nii) సిట్రిక్ ఆమ్లం    b) వెనిగర్\niii) ఎసిటిక్ ఆమ్లం   c) పెరుగు\niv) ఫార్మిక్ ఆమ్లం   d) నారింజ",
+    "options": [
+     "i-d, ii-c, iii-a, iv-b",
+     "i-c, ii-d, iii-b, iv-a",
+     "i-c, ii-b, iii-d, iv-a",
+     "i-a, ii-d, iii-b, iv-c"
+    ]
+   }
+  },
+  {
+   "id": "t1-chemistry-04",
+   "section": "chemistry",
+   "topic": "Acids, bases and salts",
+   "answer": 1,
+   "verification_status": "draft",
+   "en": {
+    "question": "When an acid reacts with a base, the products formed are",
+    "options": [
+     "gas and water",
+     "salt and water",
+     "only salt",
+     "a base and water"
+    ]
+   },
+   "te": {
+    "question": "ఆమ్లం క్షారంతో చర్య జరిపినప్పుడు ఏర్పడేవి",
+    "options": [
+     "వాయువు, నీరు",
+     "లవణం, నీరు",
+     "లవణం మాత్రమే",
+     "క్షారం, నీరు"
+    ]
+   }
+  },
+  {
+   "id": "t1-chemistry-05",
+   "section": "chemistry",
+   "topic": "Coal and petroleum",
+   "answer": 2,
+   "verification_status": "draft",
+   "en": {
+    "question": "Which of the following is the cleanest fuel?",
+    "options": [
+     "Petrol",
+     "Kerosene",
+     "CNG",
+     "Coal"
+    ]
+   },
+   "te": {
+    "question": "కింది వాటిలో అత్యంత శుభ్రమైన ఇంధనం ఏది?",
+    "options": [
+     "పెట్రోల్",
+     "కిరోసిన్",
+     "CNG",
+     "బొగ్గు"
+    ]
+   }
+  },
+  {
+   "id": "t1-chemistry-06",
+   "section": "chemistry",
+   "topic": "Coal and petroleum",
+   "answer": 0,
+   "verification_status": "draft",
+   "en": {
+    "question": "Coke, obtained from coal, is mainly used in",
+    "options": [
+     "the manufacture of steel",
+     "surfacing roads",
+     "making soft drinks",
+     "making perfumes"
+    ]
+   },
+   "te": {
+    "question": "బొగ్గు నుండి లభించే కోక్‌ను ముఖ్యంగా దేనికి ఉపయోగిస్తారు?",
+    "options": [
+     "ఉక్కు తయారీకి",
+     "రోడ్లు వేయటానికి",
+     "శీతల పానీయాల తయారీకి",
+     "సుగంధ ద్రవ్యాల తయారీకి"
+    ]
+   }
+  },
+  {
+   "id": "t1-chemistry-07",
+   "section": "chemistry",
+   "topic": "Physical and chemical changes",
+   "answer": 2,
+   "verification_status": "draft",
+   "en": {
+    "question": "How many of the following are physical changes?\na) Melting of wax\nb) Burning of paper\nc) Dissolving salt in water\nd) Cooking of food\ne) Freezing of water",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "te": {
+    "question": "కింది వాటిలో ఎన్ని భౌతిక మార్పులు?\na) మైనం కరగటం\nb) కాగితం కాలటం\nc) ఉప్పు నీటిలో కరగటం\nd) ఆహారం వండటం\ne) నీరు గడ్డకట్టటం",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   }
+  },
+  {
+   "id": "t1-chemistry-08",
+   "section": "chemistry",
+   "topic": "Physical and chemical changes",
+   "answer": 3,
+   "verification_status": "draft",
+   "en": {
+    "question": "For iron to rust, it needs",
+    "options": [
+     "only oxygen",
+     "only water",
+     "neither oxygen nor water",
+     "both oxygen and water"
+    ]
+   },
+   "te": {
+    "question": "ఇనుము తుప్పు పట్టటానికి అవసరమైనవి",
+    "options": [
+     "ఆక్సిజన్ మాత్రమే",
+     "నీరు మాత్రమే",
+     "ఆక్సిజన్, నీరు ఏవీ కాదు",
+     "ఆక్సిజన్, నీరు రెండూ"
+    ]
+   }
+  },
+  {
+   "id": "t1-chemistry-09",
+   "section": "chemistry",
+   "topic": "Metals and non-metals",
+   "answer": 2,
+   "verification_status": "draft",
+   "en": {
+    "question": "Which metal is stored in kerosene?",
+    "options": [
+     "Aluminium",
+     "Copper",
+     "Sodium",
+     "Iron"
+    ]
+   },
+   "te": {
+    "question": "ఏ లోహాన్ని కిరోసిన్‌లో నిల్వ చేస్తారు?",
+    "options": [
+     "అల్యూమినియం",
+     "రాగి",
+     "సోడియం",
+     "ఇనుము"
+    ]
+   }
+  },
+  {
+   "id": "t1-chemistry-10",
+   "section": "chemistry",
+   "topic": "Metals and non-metals",
+   "answer": 0,
+   "verification_status": "draft",
+   "en": {
+    "question": "Assertion (A): Copper vessels get a green coating in moist air.\nReason (R): Copper reacts with moisture, carbon dioxide and oxygen in the air.",
+    "options": [
+     "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+     "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+     "(A) is true, but (R) is false.",
+     "(A) is false, but (R) is true."
+    ]
+   },
+   "te": {
+    "question": "నిశ్చితం (A): తేమ గాలిలో రాగి పాత్రలపై ఆకుపచ్చ పొర ఏర్పడుతుంది.\nకారణం (R): రాగి గాలిలోని తేమ, కార్బన్ డయాక్సైడ్, ఆక్సిజన్‌లతో చర్య జరుపుతుంది.",
+    "options": [
+     "(A), (R) రెండూ సత్యం; (R), (A) కి సరైన వివరణ.",
+     "(A), (R) రెండూ సత్యం; కానీ (R), (A) కి సరైన వివరణ కాదు.",
+     "(A) సత్యం, కానీ (R) అసత్యం.",
+     "(A) అసత్యం, కానీ (R) సత్యం."
+    ]
+   }
+  },
+  {
+   "id": "t1-chemistry-11",
+   "section": "chemistry",
+   "topic": "Synthetic fibres and plastics",
+   "answer": 2,
+   "verification_status": "draft",
+   "en": {
+    "question": "Which of the following is a thermosetting plastic?",
+    "options": [
+     "Polythene",
+     "Nylon",
+     "Bakelite",
+     "PVC"
+    ]
+   },
+   "te": {
+    "question": "కింది వాటిలో థర్మోసెట్టింగ్ ప్లాస్టిక్ ఏది?",
+    "options": [
+     "పాలిథీన్",
+     "నైలాన్",
+     "బేకలైట్",
+     "PVC"
+    ]
+   }
+  },
+  {
+   "id": "t1-biology-01",
+   "section": "biology",
+   "topic": "Microorganisms",
+   "answer": 0,
+   "verification_status": "draft",
+   "en": {
+    "question": "Malaria is caused by a",
+    "options": [
+     "protozoan",
+     "virus",
+     "bacterium",
+     "fungus"
+    ]
+   },
+   "te": {
+    "question": "మలేరియా దేని వల్ల వస్తుంది?",
+    "options": [
+     "ప్రోటోజోవా",
+     "వైరస్",
+     "బ్యాక్టీరియా",
+     "శిలీంధ్రం"
+    ]
+   }
+  },
+  {
+   "id": "t1-biology-02",
+   "section": "biology",
+   "topic": "Microorganisms",
+   "answer": 3,
+   "verification_status": "draft",
+   "en": {
+    "question": "Which microorganism makes bread dough rise?",
+    "options": [
+     "Penicillium",
+     "Rhizobium",
+     "Lactobacillus",
+     "Yeast"
+    ]
+   },
+   "te": {
+    "question": "రొట్టె పిండి ఉబ్బటానికి కారణమైన సూక్ష్మజీవి ఏది?",
+    "options": [
+     "పెన్సిలియం",
+     "రైజోబియం",
+     "లాక్టోబాసిల్లస్",
+     "ఈస్ట్"
+    ]
+   }
+  },
+  {
+   "id": "t1-biology-03",
+   "section": "biology",
+   "topic": "Cell",
+   "answer": 0,
+   "verification_status": "draft",
+   "en": {
+    "question": "The cell organelle called the 'powerhouse of the cell' is",
+    "options": [
+     "mitochondria",
+     "nucleus",
+     "vacuole",
+     "ribosome"
+    ]
+   },
+   "te": {
+    "question": "'కణ శక్తి కేంద్రం' అని పిలిచే కణాంగం",
+    "options": [
+     "మైటోకాండ్రియా",
+     "కేంద్రకం",
+     "రిక్తిక",
+     "రైబోజోమ్"
+    ]
+   }
+  },
+  {
+   "id": "t1-biology-04",
+   "section": "biology",
+   "topic": "Respiration",
+   "answer": 3,
+   "verification_status": "draft",
+   "en": {
+    "question": "In anaerobic respiration in yeast, glucose breaks down into",
+    "options": [
+     "water, carbon dioxide and energy",
+     "oxygen and energy",
+     "lactic acid and energy",
+     "alcohol, carbon dioxide and energy"
+    ]
+   },
+   "te": {
+    "question": "ఈస్ట్‌లో అవాయు శ్వాసక్రియలో గ్లూకోజ్ విడిపోయి ఏర్పడేవి",
+    "options": [
+     "నీరు, కార్బన్ డయాక్సైడ్, శక్తి",
+     "ఆక్సిజన్, శక్తి",
+     "లాక్టిక్ ఆమ్లం, శక్తి",
+     "ఆల్కహాల్, కార్బన్ డయాక్సైడ్, శక్తి"
+    ]
+   }
+  },
+  {
+   "id": "t1-biology-05",
+   "section": "biology",
+   "topic": "Respiration",
+   "answer": 2,
+   "verification_status": "draft",
+   "en": {
+    "question": "Muscle cramps after heavy exercise are caused by the build-up of",
+    "options": [
+     "carbon dioxide",
+     "alcohol",
+     "lactic acid",
+     "oxygen"
+    ]
+   },
+   "te": {
+    "question": "తీవ్ర వ్యాయామం తర్వాత కండరాల నొప్పికి కారణం దేని చేరిక?",
+    "options": [
+     "కార్బన్ డయాక్సైడ్",
+     "ఆల్కహాల్",
+     "లాక్టిక్ ఆమ్లం",
+     "ఆక్సిజన్"
+    ]
+   }
+  },
+  {
+   "id": "t1-biology-06",
+   "section": "biology",
+   "topic": "Reproduction in animals",
+   "answer": 2,
+   "verification_status": "draft",
+   "en": {
+    "question": "Which group contains only oviparous (egg-laying) animals?",
+    "options": [
+     "Hen, cow, frog",
+     "Cow, dog, cat",
+     "Hen, frog, lizard",
+     "Human, bat, whale"
+    ]
+   },
+   "te": {
+    "question": "కింది వాటిలో అండజ (గుడ్లు పెట్టే) జంతువులు మాత్రమే ఉన్న సమూహం ఏది?",
+    "options": [
+     "కోడి, ఆవు, కప్ప",
+     "ఆవు, కుక్క, పిల్లి",
+     "కోడి, కప్ప, బల్లి",
+     "మనిషి, గబ్బిలం, తిమింగలం"
+    ]
+   }
+  },
+  {
+   "id": "t1-biology-07",
+   "section": "biology",
+   "topic": "Reproduction in animals",
+   "answer": 3,
+   "verification_status": "draft",
+   "en": {
+    "question": "The correct sequence of stages in the life cycle of a frog is",
+    "options": [
+     "Egg → Larva → Pupa → Adult",
+     "Tadpole → Egg → Adult",
+     "Egg → Adult",
+     "Egg → Tadpole → Adult"
+    ]
+   },
+   "te": {
+    "question": "కప్ప జీవిత చక్రంలో దశల సరైన క్రమం",
+    "options": [
+     "గుడ్డు → లార్వా → ప్యూపా → ప్రౌఢ దశ",
+     "టాడ్‌పోల్ → గుడ్డు → ప్రౌఢ దశ",
+     "గుడ్డు → ప్రౌఢ దశ",
+     "గుడ్డు → టాడ్‌పోల్ → ప్రౌఢ కప్ప"
+    ]
+   }
+  },
+  {
+   "id": "t1-biology-08",
+   "section": "biology",
+   "topic": "Crop production",
+   "answer": 3,
+   "verification_status": "draft",
+   "en": {
+    "question": "Which of the following is a Kharif crop?",
+    "options": [
+     "Wheat",
+     "Mustard",
+     "Gram",
+     "Paddy"
+    ]
+   },
+   "te": {
+    "question": "కింది వాటిలో ఖరీఫ్ పంట ఏది?",
+    "options": [
+     "గోధుమ",
+     "ఆవాలు",
+     "శనగ",
+     "వరి"
+    ]
+   }
+  },
+  {
+   "id": "t1-biology-09",
+   "section": "biology",
+   "topic": "Crop production",
+   "answer": 1,
+   "verification_status": "draft",
+   "en": {
+    "question": "Leguminous plants increase soil fertility because their root nodules contain",
+    "options": [
+     "Lactobacillus",
+     "Rhizobium",
+     "Penicillium",
+     "Yeast"
+    ]
+   },
+   "te": {
+    "question": "లెగ్యూమ్ మొక్కలు నేల సారాన్ని పెంచుతాయి, ఎందుకంటే వాటి వేరు బుడిపెలలో ఉండేది",
+    "options": [
+     "లాక్టోబాసిల్లస్",
+     "రైజోబియం",
+     "పెన్సిలియం",
+     "ఈస్ట్"
+    ]
+   }
+  },
+  {
+   "id": "t1-biology-10",
+   "section": "biology",
+   "topic": "Conservation",
+   "answer": 1,
+   "verification_status": "draft",
+   "en": {
+    "question": "Which of the following statements are correct?\nA: Deforestation can lead to floods.\nB: Hunting is allowed in wildlife sanctuaries.\nC: Endemic species are found only in a particular area.\nD: The Red Data Book records endangered species.",
+    "options": [
+     "A, B and C",
+     "A, C and D",
+     "B, C and D",
+     "A, B and D"
+    ]
+   },
+   "te": {
+    "question": "కింది వాక్యాలలో సరైనవి ఏవి?\nA: అడవుల నరికివేత వరదలకు దారితీయవచ్చు.\nB: వన్యప్రాణి అభయారణ్యాలలో వేట అనుమతి ఉంది.\nC: స్థానిక (ఎండెమిక్) జాతులు ఒక నిర్దిష్ట ప్రాంతంలోనే ఉంటాయి.\nD: అంతరించిపోతున్న జాతుల వివరాలు రెడ్ డేటా బుక్‌లో ఉంటాయి.",
+    "options": [
+     "A, B, C",
+     "A, C, D",
+     "B, C, D",
+     "A, B, D"
+    ]
+   }
+  },
+  {
+   "id": "t1-biology-11",
+   "section": "biology",
+   "topic": "Excretion",
+   "answer": 1,
+   "verification_status": "draft",
+   "en": {
+    "question": "The main nitrogenous waste excreted by humans is",
+    "options": [
+     "ammonia",
+     "urea",
+     "carbon dioxide",
+     "uric acid"
+    ]
+   },
+   "te": {
+    "question": "మానవులు విసర్జించే ప్రధాన నత్రజని వ్యర్థం",
+    "options": [
+     "అమ్మోనియా",
+     "యూరియా",
+     "కార్బన్ డయాక్సైడ్",
+     "యూరిక్ ఆమ్లం"
+    ]
+   }
+  },
+  {
+   "id": "t1-biology-12",
+   "section": "biology",
+   "topic": "Microorganisms",
+   "answer": 1,
+   "verification_status": "draft",
+   "en": {
+    "question": "Match the scientist with the discovery.\ni) Edward Jenner      a) Penicillin\nii) Alexander Fleming  b) Smallpox vaccine\niii) Louis Pasteur      c) Pasteurisation",
+    "options": [
+     "i-a, ii-b, iii-c",
+     "i-b, ii-a, iii-c",
+     "i-b, ii-c, iii-a",
+     "i-c, ii-a, iii-b"
+    ]
+   },
+   "te": {
+    "question": "శాస్త్రవేత్తను ఆవిష్కరణతో జతపరచండి.\ni) ఎడ్వర్డ్ జెన్నర్      a) పెన్సిలిన్\nii) అలెగ్జాండర్ ఫ్లెమింగ్  b) మశూచి టీకా\niii) లూయీ పాశ్చర్      c) పాశ్చరైజేషన్",
+    "options": [
+     "i-a, ii-b, iii-c",
+     "i-b, ii-a, iii-c",
+     "i-b, ii-c, iii-a",
+     "i-c, ii-a, iii-b"
+    ]
+   }
+  },
+  {
+   "id": "t1-maths-01",
+   "section": "maths",
+   "topic": "Square roots",
+   "answer": 0,
+   "verification_status": "draft",
+   "en": {
+    "question": "If √15129 = 123, then √151.29 + √1.5129 = ?",
+    "options": [
+     "13.53",
+     "12.53",
+     "135.3",
+     "1.353"
+    ]
+   },
+   "te": {
+    "question": "√15129 = 123 అయితే, √151.29 + √1.5129 = ?",
+    "options": [
+     "13.53",
+     "12.53",
+     "135.3",
+     "1.353"
+    ]
+   }
+  },
+  {
+   "id": "t1-maths-02",
+   "section": "maths",
+   "topic": "Exponents",
+   "answer": 0,
+   "verification_status": "draft",
+   "en": {
+    "question": "(2⁵ × 2³) ÷ 2⁶ = ?",
+    "options": [
+     "4",
+     "16",
+     "2",
+     "8"
+    ]
+   },
+   "te": {
+    "question": "(2⁵ × 2³) ÷ 2⁶ = ?",
+    "options": [
+     "4",
+     "16",
+     "2",
+     "8"
+    ]
+   }
+  },
+  {
+   "id": "t1-maths-03",
+   "section": "maths",
+   "topic": "Squares",
+   "answer": 0,
+   "verification_status": "draft",
+   "en": {
+    "question": "The smallest number by which 72 must be multiplied to make it a perfect square is",
+    "options": [
+     "2",
+     "3",
+     "4",
+     "6"
+    ]
+   },
+   "te": {
+    "question": "72 ను పరిపూర్ణ వర్గం చేయటానికి గుణించాల్సిన కనిష్ఠ సంఖ్య",
+    "options": [
+     "2",
+     "3",
+     "4",
+     "6"
+    ]
+   }
+  },
+  {
+   "id": "t1-maths-04",
+   "section": "maths",
+   "topic": "Cube roots",
+   "answer": 0,
+   "verification_status": "draft",
+   "en": {
+    "question": "The cube root of 0.027 is",
+    "options": [
+     "0.3",
+     "0.9",
+     "3",
+     "0.03"
+    ]
+   },
+   "te": {
+    "question": "0.027 యొక్క ఘనమూలం",
+    "options": [
+     "0.3",
+     "0.9",
+     "3",
+     "0.03"
+    ]
+   }
+  },
+  {
+   "id": "t1-maths-05",
+   "section": "maths",
+   "topic": "Percentage and discount",
+   "answer": 2,
+   "verification_status": "draft",
+   "en": {
+    "question": "A shirt marked ₹800 is sold at a 15% discount. Its selling price is",
+    "options": [
+     "₹720",
+     "₹785",
+     "₹680",
+     "₹650"
+    ]
+   },
+   "te": {
+    "question": "₹800 ముద్రిత వెల గల చొక్కాను 15% తగ్గింపుతో అమ్మారు. అమ్మకపు వెల",
+    "options": [
+     "₹720",
+     "₹785",
+     "₹680",
+     "₹650"
+    ]
+   }
+  },
+  {
+   "id": "t1-maths-06",
+   "section": "maths",
+   "topic": "Profit and loss",
+   "answer": 2,
+   "verification_status": "draft",
+   "en": {
+    "question": "A cycle bought for ₹2,000 is sold for ₹2,300. The profit percentage is",
+    "options": [
+     "30%",
+     "12%",
+     "15%",
+     "10%"
+    ]
+   },
+   "te": {
+    "question": "₹2,000 కు కొన్న సైకిల్‌ను ₹2,300 కు అమ్మారు. లాభ శాతం",
+    "options": [
+     "30%",
+     "12%",
+     "15%",
+     "10%"
+    ]
+   }
+  },
+  {
+   "id": "t1-maths-07",
+   "section": "maths",
+   "topic": "Simple interest",
+   "answer": 2,
+   "verification_status": "draft",
+   "en": {
+    "question": "The simple interest on ₹5,000 at 8% per annum for 3 years is",
+    "options": [
+     "₹400",
+     "₹1,500",
+     "₹1,200",
+     "₹1,000"
+    ]
+   },
+   "te": {
+    "question": "₹5,000 పై సంవత్సరానికి 8% చొప్పున 3 సంవత్సరాలకు సాధారణ వడ్డీ",
+    "options": [
+     "₹400",
+     "₹1,500",
+     "₹1,200",
+     "₹1,000"
+    ]
+   }
+  },
+  {
+   "id": "t1-maths-08",
+   "section": "maths",
+   "topic": "Average",
+   "answer": 2,
+   "verification_status": "draft",
+   "en": {
+    "question": "The average of the first 10 natural numbers is",
+    "options": [
+     "55",
+     "5",
+     "5.5",
+     "6"
+    ]
+   },
+   "te": {
+    "question": "మొదటి 10 సహజ సంఖ్యల సగటు",
+    "options": [
+     "55",
+     "5",
+     "5.5",
+     "6"
+    ]
+   }
+  },
+  {
+   "id": "t1-maths-09",
+   "section": "maths",
+   "topic": "Ratio",
+   "answer": 3,
+   "verification_status": "draft",
+   "en": {
+    "question": "₹420 is divided between A and B in the ratio 3 : 4. B's share is",
+    "options": [
+     "₹280",
+     "₹210",
+     "₹180",
+     "₹240"
+    ]
+   },
+   "te": {
+    "question": "₹420 ని A, B ల మధ్య 3 : 4 నిష్పత్తిలో పంచారు. B వాటా",
+    "options": [
+     "₹280",
+     "₹210",
+     "₹180",
+     "₹240"
+    ]
+   }
+  },
+  {
+   "id": "t1-maths-10",
+   "section": "maths",
+   "topic": "Linear equations",
+   "answer": 2,
+   "verification_status": "draft",
+   "en": {
+    "question": "If 3x − 7 = 2x + 5, then x = ?",
+    "options": [
+     "2",
+     "−12",
+     "12",
+     "−2"
+    ]
+   },
+   "te": {
+    "question": "3x − 7 = 2x + 5 అయితే x = ?",
+    "options": [
+     "2",
+     "−12",
+     "12",
+     "−2"
+    ]
+   }
+  },
+  {
+   "id": "t1-maths-11",
+   "section": "maths",
+   "topic": "Algebraic identities",
+   "answer": 3,
+   "verification_status": "draft",
+   "en": {
+    "question": "(a + b)² − (a − b)² = ?",
+    "options": [
+     "2ab",
+     "0",
+     "2a² + 2b²",
+     "4ab"
+    ]
+   },
+   "te": {
+    "question": "(a + b)² − (a − b)² = ?",
+    "options": [
+     "2ab",
+     "0",
+     "2a² + 2b²",
+     "4ab"
+    ]
+   }
+  },
+  {
+   "id": "t1-maths-12",
+   "section": "maths",
+   "topic": "Triangles",
+   "answer": 3,
+   "verification_status": "draft",
+   "en": {
+    "question": "In triangle ABC, ∠A = 55° and ∠B = 65°. The exterior angle at C is",
+    "options": [
+     "60°",
+     "110°",
+     "125°",
+     "120°"
+    ]
+   },
+   "te": {
+    "question": "త్రిభుజం ABC లో ∠A = 55°, ∠B = 65°. C వద్ద బాహ్య కోణం",
+    "options": [
+     "60°",
+     "110°",
+     "125°",
+     "120°"
+    ]
+   }
+  },
+  {
+   "id": "t1-maths-13",
+   "section": "maths",
+   "topic": "Polygons",
+   "answer": 3,
+   "verification_status": "draft",
+   "en": {
+    "question": "The sum of the interior angles of a hexagon is",
+    "options": [
+     "540°",
+     "1080°",
+     "900°",
+     "720°"
+    ]
+   },
+   "te": {
+    "question": "షడ్భుజి అంతర కోణాల మొత్తం",
+    "options": [
+     "540°",
+     "1080°",
+     "900°",
+     "720°"
+    ]
+   }
+  },
+  {
+   "id": "t1-maths-14",
+   "section": "maths",
+   "topic": "Mensuration",
+   "answer": 1,
+   "verification_status": "draft",
+   "en": {
+    "question": "The area of a trapezium with parallel sides 12 cm and 8 cm and height 5 cm is",
+    "options": [
+     "100 sq.cm",
+     "50 sq.cm",
+     "40 sq.cm",
+     "60 sq.cm"
+    ]
+   },
+   "te": {
+    "question": "సమాంతర భుజాలు 12 సెం.మీ, 8 సెం.మీ, ఎత్తు 5 సెం.మీ గల సమలంబ చతుర్భుజ వైశాల్యం",
+    "options": [
+     "100 చ.సెం.మీ",
+     "50 చ.సెం.మీ",
+     "40 చ.సెం.మీ",
+     "60 చ.సెం.మీ"
+    ]
+   }
+  },
+  {
+   "id": "t1-maths-15",
+   "section": "maths",
+   "topic": "Mensuration",
+   "answer": 1,
+   "verification_status": "draft",
+   "en": {
+    "question": "The perimeter of a square is 48 m. Its area is",
+    "options": [
+     "96 sq.m",
+     "144 sq.m",
+     "192 sq.m",
+     "48 sq.m"
+    ]
+   },
+   "te": {
+    "question": "ఒక చతురస్రం చుట్టుకొలత 48 మీ. దాని వైశాల్యం",
+    "options": [
+     "96 చ.మీ",
+     "144 చ.మీ",
+     "192 చ.మీ",
+     "48 చ.మీ"
+    ]
+   }
+  },
+  {
+   "id": "t1-maths-16",
+   "section": "maths",
+   "topic": "Circles",
+   "answer": 3,
+   "verification_status": "draft",
+   "en": {
+    "question": "The circumference of a circle of radius 7 cm is (π = 22/7)",
+    "options": [
+     "88 cm",
+     "154 cm",
+     "22 cm",
+     "44 cm"
+    ]
+   },
+   "te": {
+    "question": "7 సెం.మీ వ్యాసార్ధం గల వృత్త పరిధి (π = 22/7)",
+    "options": [
+     "88 సెం.మీ",
+     "154 సెం.మీ",
+     "22 సెం.మీ",
+     "44 సెం.మీ"
+    ]
+   }
+  },
+  {
+   "id": "t1-maths-17",
+   "section": "maths",
+   "topic": "Probability",
+   "answer": 2,
+   "verification_status": "draft",
+   "en": {
+    "question": "A bag has 3 red and 5 blue balls. The probability of drawing a red ball is",
+    "options": [
+     "5/8",
+     "1/3",
+     "3/8",
+     "3/5"
+    ]
+   },
+   "te": {
+    "question": "ఒక సంచిలో 3 ఎరుపు, 5 నీలం బంతులు ఉన్నాయి. ఎరుపు బంతి వచ్చే సంభావ్యత",
+    "options": [
+     "5/8",
+     "1/3",
+     "3/8",
+     "3/5"
+    ]
+   }
+  },
+  {
+   "id": "t1-maths-18",
+   "section": "maths",
+   "topic": "Statistics",
+   "answer": 0,
+   "verification_status": "draft",
+   "en": {
+    "question": "The median of 7, 3, 9, 5, 11 is",
+    "options": [
+     "7",
+     "35",
+     "5",
+     "9"
+    ]
+   },
+   "te": {
+    "question": "7, 3, 9, 5, 11 ల మధ్యగతం",
+    "options": [
+     "7",
+     "35",
+     "5",
+     "9"
+    ]
+   }
+  },
+  {
+   "id": "t1-maths-19",
+   "section": "maths",
+   "topic": "Symmetry",
+   "answer": 1,
+   "verification_status": "draft",
+   "en": {
+    "question": "The number of lines of symmetry of a regular hexagon is",
+    "options": [
+     "4",
+     "6",
+     "8",
+     "3"
+    ]
+   },
+   "te": {
+    "question": "క్రమ షడ్భుజికి గల సౌష్ఠవ రేఖల సంఖ్య",
+    "options": [
+     "4",
+     "6",
+     "8",
+     "3"
+    ]
+   }
+  },
+  {
+   "id": "t1-maths-20",
+   "section": "maths",
+   "topic": "Direct proportion",
+   "answer": 2,
+   "verification_status": "draft",
+   "en": {
+    "question": "If 6 pens cost ₹90, the cost of 10 pens is",
+    "options": [
+     "₹120",
+     "₹160",
+     "₹150",
+     "₹180"
+    ]
+   },
+   "te": {
+    "question": "6 పెన్నుల ఖరీదు ₹90 అయితే 10 పెన్నుల ఖరీదు",
+    "options": [
+     "₹120",
+     "₹160",
+     "₹150",
+     "₹180"
+    ]
+   }
+  },
+  {
+   "id": "t1-history-01",
+   "section": "history",
+   "topic": "Kakatiyas",
+   "answer": 1,
+   "verification_status": "draft",
+   "en": {
+    "question": "The Thousand Pillar Temple at Hanumakonda was built by",
+    "options": [
+     "Rudramadevi",
+     "Rudradeva",
+     "Prataparudra",
+     "Ganapatideva"
+    ]
+   },
+   "te": {
+    "question": "హనుమకొండలోని వేయి స్తంభాల గుడిని నిర్మించినది",
+    "options": [
+     "రుద్రమదేవి",
+     "రుద్రదేవుడు",
+     "ప్రతాపరుద్రుడు",
+     "గణపతిదేవుడు"
+    ]
+   }
+  },
+  {
+   "id": "t1-history-02",
+   "section": "history",
+   "topic": "Kakatiyas",
+   "answer": 3,
+   "verification_status": "draft",
+   "en": {
+    "question": "Rudramadevi was a ruler of the",
+    "options": [
+     "Cholas",
+     "Hoysalas",
+     "Yadavas",
+     "Kakatiyas"
+    ]
+   },
+   "te": {
+    "question": "రుద్రమదేవి ఏ వంశానికి చెందిన పాలకురాలు?",
+    "options": [
+     "చోళులు",
+     "హొయసలలు",
+     "యాదవులు",
+     "కాకతీయులు"
+    ]
+   }
+  },
+  {
+   "id": "t1-history-03",
+   "section": "history",
+   "topic": "Vijayanagara",
+   "answer": 1,
+   "verification_status": "draft",
+   "en": {
+    "question": "'Amuktamalyada' was written by",
+    "options": [
+     "Bammera Pothana",
+     "Sri Krishnadevaraya",
+     "Allasani Peddana",
+     "Tenali Ramakrishna"
+    ]
+   },
+   "te": {
+    "question": "'ఆముక్తమాల్యద' రచించినది",
+    "options": [
+     "బమ్మెర పోతన",
+     "శ్రీకృష్ణదేవరాయలు",
+     "అల్లసాని పెద్దన",
+     "తెనాలి రామకృష్ణ"
+    ]
+   }
+  },
+  {
+   "id": "t1-history-04",
+   "section": "history",
+   "topic": "Vijayanagara",
+   "answer": 0,
+   "verification_status": "draft",
+   "en": {
+    "question": "The Vijayanagara Empire was founded by",
+    "options": [
+     "Harihara and Bukka",
+     "Deva Raya II",
+     "Alauddin Khilji",
+     "Sri Krishnadevaraya"
+    ]
+   },
+   "te": {
+    "question": "విజయనగర సామ్రాజ్యాన్ని స్థాపించినవారు",
+    "options": [
+     "హరిహర, బుక్కరాయలు",
+     "రెండవ దేవరాయలు",
+     "అల్లావుద్దీన్ ఖిల్జీ",
+     "శ్రీకృష్ణదేవరాయలు"
+    ]
+   }
+  },
+  {
+   "id": "t1-history-05",
+   "section": "history",
+   "topic": "Delhi Sultanate",
+   "answer": 1,
+   "verification_status": "draft",
+   "en": {
+    "question": "The correct chronological order of the dynasties of the Delhi Sultanate is",
+    "options": [
+     "Tughlaq – Slave – Khilji – Sayyid – Lodi",
+     "Slave – Khilji – Tughlaq – Sayyid – Lodi",
+     "Slave – Tughlaq – Khilji – Sayyid – Lodi",
+     "Khilji – Slave – Tughlaq – Lodi – Sayyid"
+    ]
+   },
+   "te": {
+    "question": "ఢిల్లీ సుల్తానుల వంశాల సరైన కాలక్రమం",
+    "options": [
+     "తుగ్లక్ – బానిస – ఖిల్జీ – సయ్యద్ – లోడి",
+     "బానిస – ఖిల్జీ – తుగ్లక్ – సయ్యద్ – లోడి",
+     "బానిస – తుగ్లక్ – ఖిల్జీ – సయ్యద్ – లోడి",
+     "ఖిల్జీ – బానిస – తుగ్లక్ – లోడి – సయ్యద్"
+    ]
+   }
+  },
+  {
+   "id": "t1-history-06",
+   "section": "history",
+   "topic": "Delhi Sultanate",
+   "answer": 1,
+   "verification_status": "draft",
+   "en": {
+    "question": "Market control reforms were introduced by",
+    "options": [
+     "Iltutmish",
+     "Alauddin Khilji",
+     "Muhammad bin Tughlaq",
+     "Balban"
+    ]
+   },
+   "te": {
+    "question": "మార్కెట్ నియంత్రణ సంస్కరణలు ప్రవేశపెట్టినది",
+    "options": [
+     "ఇల్టుట్మిష్",
+     "అల్లావుద్దీన్ ఖిల్జీ",
+     "మహమ్మద్ బిన్ తుగ్లక్",
+     "బాల్బన్"
+    ]
+   }
+  },
+  {
+   "id": "t1-history-07",
+   "section": "history",
+   "topic": "Mughals",
+   "answer": 3,
+   "verification_status": "draft",
+   "en": {
+    "question": "The Mansabdari system was introduced by",
+    "options": [
+     "Aurangzeb",
+     "Humayun",
+     "Babur",
+     "Akbar"
+    ]
+   },
+   "te": {
+    "question": "మన్సబ్దారీ విధానాన్ని ప్రవేశపెట్టినది",
+    "options": [
+     "ఔరంగజేబు",
+     "హుమాయూన్",
+     "బాబర్",
+     "అక్బర్"
+    ]
+   }
+  },
+  {
+   "id": "t1-history-08",
+   "section": "history",
+   "topic": "British rule",
+   "answer": 3,
+   "verification_status": "draft",
+   "en": {
+    "question": "The Doctrine of Lapse was introduced by",
+    "options": [
+     "Lord Cornwallis",
+     "Lord Wellesley",
+     "Lord Curzon",
+     "Lord Dalhousie"
+    ]
+   },
+   "te": {
+    "question": "రాజ్య సంక్రమణ సిద్ధాంతాన్ని ప్రవేశపెట్టినది",
+    "options": [
+     "లార్డ్ కారన్‌వాలిస్",
+     "లార్డ్ వెల్లస్లీ",
+     "లార్డ్ కర్జన్",
+     "లార్డ్ డల్హౌసీ"
+    ]
+   }
+  },
+  {
+   "id": "t1-history-09",
+   "section": "history",
+   "topic": "British rule",
+   "answer": 1,
+   "verification_status": "draft",
+   "en": {
+    "question": "The Permanent Settlement was introduced in Bengal in",
+    "options": [
+     "1857",
+     "1793",
+     "1765",
+     "1905"
+    ]
+   },
+   "te": {
+    "question": "బెంగాల్‌లో శాశ్వత శిస్తు విధానం ప్రవేశపెట్టిన సంవత్సరం",
+    "options": [
+     "1857",
+     "1793",
+     "1765",
+     "1905"
+    ]
+   }
+  },
+  {
+   "id": "t1-history-10",
+   "section": "history",
+   "topic": "Revolt of 1857",
+   "answer": 3,
+   "verification_status": "draft",
+   "en": {
+    "question": "Who led the Revolt of 1857 at Jhansi?",
+    "options": [
+     "Kunwar Singh",
+     "Tantia Tope",
+     "Begum Hazrat Mahal",
+     "Rani Lakshmibai"
+    ]
+   },
+   "te": {
+    "question": "1857 తిరుగుబాటులో ఝాన్సీలో నాయకత్వం వహించినది",
+    "options": [
+     "కున్వర్ సింగ్",
+     "తాంతియా తోపే",
+     "బేగం హజ్రత్ మహల్",
+     "రాణి లక్ష్మీబాయి"
+    ]
+   }
+  },
+  {
+   "id": "t1-geography-01",
+   "section": "geography",
+   "topic": "Maps",
+   "answer": 0,
+   "verification_status": "draft",
+   "en": {
+    "question": "In a physical map, blue colour shows",
+    "options": [
+     "water bodies",
+     "plateaus",
+     "plains",
+     "mountains"
+    ]
+   },
+   "te": {
+    "question": "భౌతిక పటంలో నీలం రంగు దేనిని సూచిస్తుంది?",
+    "options": [
+     "జలాశయాలు",
+     "పీఠభూములు",
+     "మైదానాలు",
+     "పర్వతాలు"
+    ]
+   }
+  },
+  {
+   "id": "t1-geography-02",
+   "section": "geography",
+   "topic": "Latitudes",
+   "answer": 0,
+   "verification_status": "draft",
+   "en": {
+    "question": "The 0° latitude is called the",
+    "options": [
+     "Equator",
+     "Prime Meridian",
+     "Tropic of Cancer",
+     "Arctic Circle"
+    ]
+   },
+   "te": {
+    "question": "0° అక్షాంశాన్ని ఏమంటారు?",
+    "options": [
+     "భూమధ్యరేఖ",
+     "ప్రధాన రేఖాంశం",
+     "కర్కట రేఖ",
+     "ఆర్కిటిక్ వృత్తం"
+    ]
+   }
+  },
+  {
+   "id": "t1-geography-03",
+   "section": "geography",
+   "topic": "Environment days",
+   "answer": 2,
+   "verification_status": "draft",
+   "en": {
+    "question": "World Water Day is observed on",
+    "options": [
+     "5 June",
+     "22 April",
+     "22 March",
+     "5 December"
+    ]
+   },
+   "te": {
+    "question": "ప్రపంచ జల దినోత్సవం జరుపుకునే రోజు",
+    "options": [
+     "జూన్ 5",
+     "ఏప్రిల్ 22",
+     "మార్చి 22",
+     "డిసెంబర్ 5"
+    ]
+   }
+  },
+  {
+   "id": "t1-geography-04",
+   "section": "geography",
+   "topic": "Forests",
+   "answer": 0,
+   "verification_status": "draft",
+   "en": {
+    "question": "Mangrove forests in Andhra Pradesh are mainly found in the",
+    "options": [
+     "Krishna–Godavari delta",
+     "Seshachalam hills",
+     "Anantapur district",
+     "Nallamala hills"
+    ]
+   },
+   "te": {
+    "question": "ఆంధ్రప్రదేశ్‌లో మడ అడవులు ప్రధానంగా ఎక్కడ ఉన్నాయి?",
+    "options": [
+     "కృష్ణా–గోదావరి డెల్టా",
+     "శేషాచలం కొండలు",
+     "అనంతపురం జిల్లా",
+     "నల్లమల కొండలు"
+    ]
+   }
+  },
+  {
+   "id": "t1-geography-05",
+   "section": "geography",
+   "topic": "Resources",
+   "answer": 0,
+   "verification_status": "draft",
+   "en": {
+    "question": "Using resources carefully so that future generations can also use them is called",
+    "options": [
+     "sustainable development",
+     "development",
+     "urbanisation",
+     "exploitation"
+    ]
+   },
+   "te": {
+    "question": "భవిష్యత్ తరాలు కూడా వాడుకునేలా వనరులను జాగ్రత్తగా వాడటాన్ని ఏమంటారు?",
+    "options": [
+     "సుస్థిర అభివృద్ధి",
+     "అభివృద్ధి",
+     "పట్టణీకరణ",
+     "దోపిడీ"
+    ]
+   }
+  },
+  {
+   "id": "t1-geography-06",
+   "section": "geography",
+   "topic": "Soils",
+   "answer": 3,
+   "verification_status": "draft",
+   "en": {
+    "question": "Which soil is best suited for growing cotton?",
+    "options": [
+     "Red soil",
+     "Sandy soil",
+     "Laterite soil",
+     "Black soil"
+    ]
+   },
+   "te": {
+    "question": "పత్తి పండించటానికి అత్యంత అనువైన నేల",
+    "options": [
+     "ఎర్ర నేల",
+     "ఇసుక నేల",
+     "లాటరైట్ నేల",
+     "నల్ల నేల"
+    ]
+   }
+  },
+  {
+   "id": "t1-geography-07",
+   "section": "geography",
+   "topic": "Earth",
+   "answer": 2,
+   "verification_status": "draft",
+   "en": {
+    "question": "The innermost layer of the earth is the",
+    "options": [
+     "lithosphere",
+     "mantle",
+     "core",
+     "crust"
+    ]
+   },
+   "te": {
+    "question": "భూమి లోపలి అత్యంత లోతైన పొర",
+    "options": [
+     "శిలావరణం",
+     "మాంటిల్",
+     "కేంద్రమండలం (కోర్)",
+     "భూపటలం"
+    ]
+   }
+  },
+  {
+   "id": "t1-geography-08",
+   "section": "geography",
+   "topic": "Minerals",
+   "answer": 1,
+   "verification_status": "draft",
+   "en": {
+    "question": "Which mineral is used to make aluminium?",
+    "options": [
+     "Mica",
+     "Bauxite",
+     "Coal",
+     "Iron ore"
+    ]
+   },
+   "te": {
+    "question": "అల్యూమినియం తయారీకి ఉపయోగించే ఖనిజం",
+    "options": [
+     "అభ్రకం",
+     "బాక్సైట్",
+     "బొగ్గు",
+     "ఇనుప ఖనిజం"
+    ]
+   }
+  },
+  {
+   "id": "t1-geography-09",
+   "section": "geography",
+   "topic": "Agriculture",
+   "answer": 0,
+   "verification_status": "draft",
+   "en": {
+    "question": "Intensive subsistence farming is mainly practised in",
+    "options": [
+     "the densely populated monsoon regions of Asia",
+     "polar regions",
+     "the grasslands of Australia",
+     "hot deserts"
+    ]
+   },
+   "te": {
+    "question": "సాంద్ర జీవనాధార వ్యవసాయం ప్రధానంగా ఎక్కడ జరుగుతుంది?",
+    "options": [
+     "జనసాంద్రత ఎక్కువగా ఉన్న ఆసియా రుతుపవన ప్రాంతాలు",
+     "ధ్రువ ప్రాంతాలు",
+     "ఆస్ట్రేలియా గడ్డి మైదానాలు",
+     "ఉష్ణ ఎడారులు"
+    ]
+   }
+  },
+  {
+   "id": "t1-geography-10",
+   "section": "geography",
+   "topic": "Agriculture",
+   "answer": 3,
+   "verification_status": "draft",
+   "en": {
+    "question": "Shifting cultivation in North-East India is called",
+    "options": [
+     "Roca",
+     "Milpa",
+     "Ladang",
+     "Jhum"
+    ]
+   },
+   "te": {
+    "question": "ఈశాన్య భారతదేశంలో పోడు వ్యవసాయాన్ని ఏమంటారు?",
+    "options": [
+     "రోకా",
+     "మిల్పా",
+     "లడాంగ్",
+     "ఝూమ్"
+    ]
+   }
+  },
+  {
+   "id": "t1-civics-01",
+   "section": "civics",
+   "topic": "Constitution",
+   "answer": 1,
+   "verification_status": "draft",
+   "en": {
+    "question": "The Constitution of India came into force on",
+    "options": [
+     "2 October 1950",
+     "26 January 1950",
+     "15 August 1947",
+     "26 November 1949"
+    ]
+   },
+   "te": {
+    "question": "భారత రాజ్యాంగం అమలులోకి వచ్చిన రోజు",
+    "options": [
+     "అక్టోబర్ 2, 1950",
+     "జనవరి 26, 1950",
+     "ఆగస్టు 15, 1947",
+     "నవంబర్ 26, 1949"
+    ]
+   }
+  },
+  {
+   "id": "t1-civics-02",
+   "section": "civics",
+   "topic": "Fundamental rights",
+   "answer": 2,
+   "verification_status": "draft",
+   "en": {
+    "question": "The Right to Education is a fundamental right for children aged",
+    "options": [
+     "5 to 15 years",
+     "3 to 10 years",
+     "6 to 14 years",
+     "6 to 18 years"
+    ]
+   },
+   "te": {
+    "question": "విద్యా హక్కు ఏ వయసు పిల్లలకు ప్రాథమిక హక్కు?",
+    "options": [
+     "5 నుండి 15 సంవత్సరాలు",
+     "3 నుండి 10 సంవత్సరాలు",
+     "6 నుండి 14 సంవత్సరాలు",
+     "6 నుండి 18 సంవత్సరాలు"
+    ]
+   }
+  },
+  {
+   "id": "t1-civics-03",
+   "section": "civics",
+   "topic": "Fundamental rights",
+   "answer": 0,
+   "verification_status": "draft",
+   "en": {
+    "question": "Banning child labour in factories comes under the",
+    "options": [
+     "Right against Exploitation",
+     "Right to Freedom of Religion",
+     "Right to Equality",
+     "Cultural and Educational Rights"
+    ]
+   },
+   "te": {
+    "question": "కర్మాగారాల్లో బాల కార్మికుల నిషేధం ఏ హక్కు కిందకు వస్తుంది?",
+    "options": [
+     "పీడనాన్ని నిరోధించే హక్కు",
+     "మత స్వేచ్ఛ హక్కు",
+     "సమానత్వ హక్కు",
+     "సాంస్కృతిక, విద్యా హక్కులు"
+    ]
+   }
+  },
+  {
+   "id": "t1-civics-04",
+   "section": "civics",
+   "topic": "Union government",
+   "answer": 3,
+   "verification_status": "draft",
+   "en": {
+    "question": "The President of India is elected by",
+    "options": [
+     "the Prime Minister",
+     "the people directly",
+     "the judges of the Supreme Court",
+     "the elected members of Parliament and State Legislative Assemblies"
+    ]
+   },
+   "te": {
+    "question": "భారత రాష్ట్రపతిని ఎన్నుకునేది",
+    "options": [
+     "ప్రధానమంత్రి",
+     "ప్రజలు నేరుగా",
+     "సుప్రీంకోర్టు న్యాయమూర్తులు",
+     "పార్లమెంటు, రాష్ట్ర శాసనసభల ఎన్నికైన సభ్యులు"
+    ]
+   }
+  },
+  {
+   "id": "t1-civics-05",
+   "section": "civics",
+   "topic": "Parliament",
+   "answer": 3,
+   "verification_status": "draft",
+   "en": {
+    "question": "The Rajya Sabha is a permanent house. One-third of its members retire every",
+    "options": [
+     "5 years",
+     "1 year",
+     "6 years",
+     "2 years"
+    ]
+   },
+   "te": {
+    "question": "రాజ్యసభ శాశ్వత సభ. దాని సభ్యులలో మూడింట ఒక వంతు ఎన్ని సంవత్సరాలకు ఒకసారి పదవీ విరమణ చేస్తారు?",
+    "options": [
+     "5 సంవత్సరాలు",
+     "1 సంవత్సరం",
+     "6 సంవత్సరాలు",
+     "2 సంవత్సరాలు"
+    ]
+   }
+  },
+  {
+   "id": "t1-civics-06",
+   "section": "civics",
+   "topic": "Parliament",
+   "answer": 2,
+   "verification_status": "draft",
+   "en": {
+    "question": "The minimum age to become a member of the Lok Sabha is",
+    "options": [
+     "21 years",
+     "30 years",
+     "25 years",
+     "18 years"
+    ]
+   },
+   "te": {
+    "question": "లోక్‌సభ సభ్యుడు కావటానికి కనీస వయసు",
+    "options": [
+     "21 సంవత్సరాలు",
+     "30 సంవత్సరాలు",
+     "25 సంవత్సరాలు",
+     "18 సంవత్సరాలు"
+    ]
+   }
+  },
+  {
+   "id": "t1-civics-07",
+   "section": "civics",
+   "topic": "Judiciary",
+   "answer": 1,
+   "verification_status": "draft",
+   "en": {
+    "question": "The Chief Justice of India is appointed by the",
+    "options": [
+     "Prime Minister",
+     "President",
+     "Law Minister",
+     "Parliament"
+    ]
+   },
+   "te": {
+    "question": "భారత ప్రధాన న్యాయమూర్తిని నియమించేది",
+    "options": [
+     "ప్రధానమంత్రి",
+     "రాష్ట్రపతి",
+     "న్యాయశాఖ మంత్రి",
+     "పార్లమెంటు"
+    ]
+   }
+  },
+  {
+   "id": "t1-civics-08",
+   "section": "civics",
+   "topic": "Local government",
+   "answer": 1,
+   "verification_status": "draft",
+   "en": {
+    "question": "Panchayat elections in a state are conducted by the",
+    "options": [
+     "Gram Sabha",
+     "State Election Commission",
+     "Election Commission of India",
+     "District Collector"
+    ]
+   },
+   "te": {
+    "question": "ఒక రాష్ట్రంలో పంచాయతీ ఎన్నికలు నిర్వహించేది",
+    "options": [
+     "గ్రామ సభ",
+     "రాష్ట్ర ఎన్నికల సంఘం",
+     "భారత ఎన్నికల సంఘం",
+     "జిల్లా కలెక్టర్"
+    ]
+   }
+  },
+  {
+   "id": "t1-civics-09",
+   "section": "civics",
+   "topic": "Secularism",
+   "answer": 0,
+   "verification_status": "draft",
+   "en": {
+    "question": "Assertion (A): India is a secular country.\nReason (R): The State does not favour or promote any one religion.",
+    "options": [
+     "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+     "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+     "(A) is true, but (R) is false.",
+     "(A) is false, but (R) is true."
+    ]
+   },
+   "te": {
+    "question": "నిశ్చితం (A): భారతదేశం లౌకిక దేశం.\nకారణం (R): ప్రభుత్వం ఏ ఒక్క మతానికీ ప్రాధాన్యం ఇవ్వదు.",
+    "options": [
+     "(A), (R) రెండూ సత్యం; (R), (A) కి సరైన వివరణ.",
+     "(A), (R) రెండూ సత్యం; కానీ (R), (A) కి సరైన వివరణ కాదు.",
+     "(A) సత్యం, కానీ (R) అసత్యం.",
+     "(A) అసత్యం, కానీ (R) సత్యం."
+    ]
+   }
+  },
+  {
+   "id": "t1-civics-10",
+   "section": "civics",
+   "topic": "Traffic signs",
+   "answer": 3,
+   "verification_status": "draft",
+   "en": {
+    "question": "A traffic sign with a red circle and a red diagonal line across a picture is a",
+    "options": [
+     "cautionary sign",
+     "mandatory sign",
+     "information sign",
+     "prohibitory sign"
+    ]
+   },
+   "te": {
+    "question": "ఎరుపు వృత్తం, దానిపై ఎరుపు అడ్డగీత ఉన్న ట్రాఫిక్ గుర్తు",
+    "options": [
+     "హెచ్చరిక గుర్తు",
+     "తప్పనిసరి గుర్తు",
+     "సమాచార గుర్తు",
+     "నిషేధ గుర్తు"
+    ]
+   }
+  },
+  {
+   "id": "t1-economics-01",
+   "section": "economics",
+   "topic": "Sectors of economy",
+   "answer": 2,
+   "verification_status": "draft",
+   "en": {
+    "question": "Which of the following belongs to the primary sector?",
+    "options": [
+     "Making cars",
+     "Banking",
+     "Fishing",
+     "Transport"
+    ]
+   },
+   "te": {
+    "question": "కింది వాటిలో ప్రాథమిక రంగానికి చెందినది",
+    "options": [
+     "కార్ల తయారీ",
+     "బ్యాంకింగ్",
+     "చేపలు పట్టటం",
+     "రవాణా"
+    ]
+   }
+  },
+  {
+   "id": "t1-economics-02",
+   "section": "economics",
+   "topic": "Consumer rights",
+   "answer": 0,
+   "verification_status": "draft",
+   "en": {
+    "question": "The Consumer Protection Act was first passed in India in",
+    "options": [
+     "1986",
+     "2005",
+     "1947",
+     "1991"
+    ]
+   },
+   "te": {
+    "question": "భారతదేశంలో వినియోగదారుల రక్షణ చట్టం మొదట చేసిన సంవత్సరం",
+    "options": [
+     "1986",
+     "2005",
+     "1947",
+     "1991"
+    ]
+   }
+  },
+  {
+   "id": "t1-economics-03",
+   "section": "economics",
+   "topic": "Markets",
+   "answer": 2,
+   "verification_status": "draft",
+   "en": {
+    "question": "Goods in weekly markets are often cheaper because",
+    "options": [
+     "only big companies sell there",
+     "they are open 24 hours",
+     "shopkeepers there have low costs such as no rent",
+     "they sell only imported goods"
+    ]
+   },
+   "te": {
+    "question": "వారపు సంతల్లో వస్తువులు తరచుగా చౌకగా ఉంటాయి ఎందుకంటే",
+    "options": [
+     "అక్కడ పెద్ద కంపెనీలే అమ్ముతాయి",
+     "అవి 24 గంటలు తెరిచి ఉంటాయి",
+     "అక్కడి దుకాణదారులకు అద్దె లేకపోవటం వంటి తక్కువ ఖర్చులు ఉంటాయి",
+     "అక్కడ దిగుమతి వస్తువులే అమ్ముతారు"
+    ]
+   }
+  },
+  {
+   "id": "t1-economics-04",
+   "section": "economics",
+   "topic": "Sectors of economy",
+   "answer": 1,
+   "verification_status": "draft",
+   "en": {
+    "question": "Amul is an example of the",
+    "options": [
+     "public sector",
+     "co-operative sector",
+     "joint sector",
+     "private sector"
+    ]
+   },
+   "te": {
+    "question": "అమూల్ దేనికి ఉదాహరణ?",
+    "options": [
+     "ప్రభుత్వ రంగం",
+     "సహకార రంగం",
+     "ఉమ్మడి రంగం",
+     "ప్రైవేటు రంగం"
+    ]
+   }
+  },
+  {
+   "id": "t1-economics-05",
+   "section": "economics",
+   "topic": "Taxes",
+   "answer": 2,
+   "verification_status": "draft",
+   "en": {
+    "question": "GST stands for",
+    "options": [
+     "General Sales Tax",
+     "Goods Supply Tax",
+     "Goods and Services Tax",
+     "Government Service Tax"
+    ]
+   },
+   "te": {
+    "question": "GST పూర్తి రూపం",
+    "options": [
+     "సాధారణ అమ్మకపు పన్ను",
+     "వస్తు సరఫరా పన్ను",
+     "వస్తు, సేవల పన్ను (Goods and Services Tax)",
+     "ప్రభుత్వ సేవా పన్ను"
+    ]
+   }
+  }
+ ]
+}
