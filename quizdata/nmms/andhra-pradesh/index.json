@@ -4,14 +4,7 @@
    "id": "ap-2026-test1",
    "title": "Practice Test 1",
    "file": "test1.json",
-   "opensOn": null,
-   "questions": 180
-  },
-  {
-   "id": "ap-2026-test2",
-   "title": "Practice Test 2",
-   "file": "test2.json",
-   "opensOn": null,
+   "opensOn": "2026-12-06",
    "questions": 180
   }
  ]

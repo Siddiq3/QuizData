@@ -201,7 +201,7 @@
    "section": "mat-figure-number",
    "topic": "Missing number in figures",
    "answer": 2,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "Find the missing number.",
     "options": [
@@ -228,7 +228,7 @@
    "section": "mat-figure-number",
    "topic": "Missing number in figures",
    "answer": 0,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "Find the missing number.",
     "options": [
@@ -255,7 +255,7 @@
    "section": "mat-figure-number",
    "topic": "Missing number in figures",
    "answer": 3,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "Find the missing number.",
     "options": [
@@ -282,7 +282,7 @@
    "section": "mat-figure-number",
    "topic": "Missing number in figures",
    "answer": 1,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "Find the missing number.",
     "options": [
@@ -309,7 +309,7 @@
    "section": "mat-figure-number",
    "topic": "Missing number in figures",
    "answer": 1,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "Find the missing number.",
     "options": [
@@ -336,7 +336,7 @@
    "section": "mat-figure-number",
    "topic": "Missing number in figures",
    "answer": 1,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "Find the missing number.",
     "options": [
@@ -363,7 +363,7 @@
    "section": "mat-figure-number",
    "topic": "Missing number in figures",
    "answer": 2,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "Find the missing number.",
     "options": [
@@ -390,7 +390,7 @@
    "section": "mat-figure-number",
    "topic": "Missing number in figures",
    "answer": 2,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "Find the missing number.",
     "options": [
@@ -417,7 +417,7 @@
    "section": "mat-figure-number",
    "topic": "Missing number in figures",
    "answer": 3,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "Find the missing number.",
     "options": [
@@ -444,7 +444,7 @@
    "section": "mat-figure-number",
    "topic": "Missing number in figures",
    "answer": 3,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "Find the missing number.",
     "options": [
@@ -471,7 +471,7 @@
    "section": "mat-arithmetic",
    "topic": "Simple arithmetic",
    "answer": 2,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "40% of 40 − 75% of 12 = ?",
     "options": [
@@ -496,7 +496,7 @@
    "section": "mat-arithmetic",
    "topic": "Simple arithmetic",
    "answer": 3,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "√361 × 5 + 6 × 4 − 2⁴ = ?",
     "options": [
@@ -521,7 +521,7 @@
    "section": "mat-arithmetic",
    "topic": "Simple arithmetic",
    "answer": 2,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "What is 3/4 of 5/6 of 120?",
     "options": [
@@ -546,7 +546,7 @@
    "section": "mat-arithmetic",
    "topic": "Simple arithmetic",
    "answer": 0,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "(126² − 74²) ÷ 4 = ?",
     "options": [
@@ -571,7 +571,7 @@
    "section": "mat-arithmetic",
    "topic": "Simple arithmetic",
    "answer": 0,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "If 1274 ÷ 13 = 98, then 1.274 ÷ 1.3 = ?",
     "options": [
@@ -596,7 +596,7 @@
    "section": "mat-arithmetic",
    "topic": "Simple arithmetic",
    "answer": 0,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "If a : b = 3 : 5, then (a + b) ÷ (a − b) = ?",
     "options": [
@@ -621,7 +621,7 @@
    "section": "mat-arithmetic",
    "topic": "Simple arithmetic",
    "answer": 2,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "24 ÷ [4 + 2 × (−6 − 1)] + [−10 − (−5)] = ?",
     "options": [
@@ -646,7 +646,7 @@
    "section": "mat-arithmetic",
    "topic": "Simple arithmetic",
    "answer": 2,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "36 ÷ ____ = 3600  (fill in the blank)",
     "options": [
@@ -671,7 +671,7 @@
    "section": "mat-arithmetic",
    "topic": "Simple arithmetic",
    "answer": 0,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "(1.2)² − (0.8)² = ?",
     "options": [
@@ -696,7 +696,7 @@
    "section": "mat-arithmetic",
    "topic": "Simple arithmetic",
    "answer": 3,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "(4¹² + 8⁸ + 16⁶) ÷ (4¹⁰ + 2²⁰ + 16⁵) = ?",
     "options": [
@@ -721,7 +721,7 @@
    "section": "mat-number-series",
    "topic": "Number series",
    "answer": 2,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "7, 10, 16, 25, 37, 52, ?",
     "options": [
@@ -746,7 +746,7 @@
    "section": "mat-number-series",
    "topic": "Number series",
    "answer": 2,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "6, 15, ?, 69, 141, 285",
     "options": [
@@ -771,7 +771,7 @@
    "section": "mat-number-series",
    "topic": "Number series",
    "answer": 2,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "5, 10, 17, 26, ?, 50",
     "options": [
@@ -796,7 +796,7 @@
    "section": "mat-number-series",
    "topic": "Number series",
    "answer": 2,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "7, 26, 63, ?, 215, 342",
     "options": [
@@ -821,7 +821,7 @@
    "section": "mat-number-series",
    "topic": "Number series",
    "answer": 1,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "1, 2, 6, 24, 120, ?",
     "options": [
@@ -846,7 +846,7 @@
    "section": "mat-number-series",
    "topic": "Number series",
    "answer": 2,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "1, 3, 4, 7, 11, 18, ?",
     "options": [
@@ -871,7 +871,7 @@
    "section": "mat-number-series",
    "topic": "Number series",
    "answer": 3,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "8, 16, 19, ?, 41, 82, 85",
     "options": [
@@ -896,7 +896,7 @@
    "section": "mat-number-series",
    "topic": "Number series",
    "answer": 3,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "10, 12, 16, 24, 40, 72, ?",
     "options": [
@@ -921,7 +921,7 @@
    "section": "mat-number-series",
    "topic": "Number series",
    "answer": 2,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "92, 91, 88, 83, 76, 67, ?",
     "options": [
@@ -946,7 +946,7 @@
    "section": "mat-number-series",
    "topic": "Number series",
    "answer": 2,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "5, 9, 25, 97, 481, ?",
     "options": [
@@ -971,7 +971,7 @@
    "section": "mat-signs",
    "topic": "Correct order of signs",
    "answer": 2,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "2 = 32 − 8 × 8",
     "options": [
@@ -996,7 +996,7 @@
    "section": "mat-signs",
    "topic": "Correct order of signs",
    "answer": 2,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "8 − 3 + 6 = 5",
     "options": [
@@ -1021,7 +1021,7 @@
    "section": "mat-signs",
    "topic": "Correct order of signs",
    "answer": 3,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "46 + 53 × 27 = 34",
     "options": [
@@ -1046,7 +1046,7 @@
    "section": "mat-signs",
    "topic": "Correct order of signs",
    "answer": 1,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "54 = 34 − 5 + 83",
     "options": [
@@ -1071,7 +1071,7 @@
    "section": "mat-signs",
    "topic": "Correct order of signs",
    "answer": 1,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "23 ÷ 38 = 33 + 28",
     "options": [
@@ -1096,7 +1096,7 @@
    "section": "mat-signs",
    "topic": "Correct order of signs",
    "answer": 2,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "57 × 22 + 14 = 21",
     "options": [
@@ -1121,7 +1121,7 @@
    "section": "mat-signs",
    "topic": "Correct order of signs",
    "answer": 3,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "7 × 43 = 2 − 38",
     "options": [
@@ -1146,7 +1146,7 @@
    "section": "mat-signs",
    "topic": "Correct order of signs",
    "answer": 2,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "53 ÷ 36 × 4 = 13",
     "options": [
@@ -1171,7 +1171,7 @@
    "section": "mat-signs",
    "topic": "Correct order of signs",
    "answer": 0,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "27 + 33 = 10 − 50",
     "options": [
@@ -1196,7 +1196,7 @@
    "section": "mat-signs",
    "topic": "Correct order of signs",
    "answer": 2,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "45 − 40 ÷ 20 = 65",
     "options": [
@@ -1221,7 +1221,7 @@
    "section": "mat-word-analogy",
    "topic": "Word analogy",
    "answer": 2,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "Doctor : Hospital :: Farmer : ?",
     "options": [
@@ -1246,7 +1246,7 @@
    "section": "mat-word-analogy",
    "topic": "Word analogy",
    "answer": 0,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "Pen : Write :: Knife : ?",
     "options": [
@@ -1271,7 +1271,7 @@
    "section": "mat-word-analogy",
    "topic": "Word analogy",
    "answer": 0,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "Thermometer : Temperature :: Barometer : ?",
     "options": [
@@ -1296,7 +1296,7 @@
    "section": "mat-word-analogy",
    "topic": "Word analogy",
    "answer": 1,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "India : Rupee :: Japan : ?",
     "options": [
@@ -1321,7 +1321,7 @@
    "section": "mat-word-analogy",
    "topic": "Word analogy",
    "answer": 0,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "Bird : Nest :: Bee : ?",
     "options": [
@@ -1346,7 +1346,7 @@
    "section": "mat-word-analogy",
    "topic": "Word analogy",
    "answer": 0,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "Telangana : Hyderabad :: Karnataka : ?",
     "options": [
@@ -1371,7 +1371,7 @@
    "section": "mat-word-analogy",
    "topic": "Word analogy",
    "answer": 2,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "Cricket : Bat :: Badminton : ?",
     "options": [
@@ -1396,7 +1396,7 @@
    "section": "mat-word-analogy",
    "topic": "Word analogy",
    "answer": 1,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "ACE : BDF :: GIK : ?",
     "options": [
@@ -1421,7 +1421,7 @@
    "section": "mat-word-analogy",
    "topic": "Word analogy",
    "answer": 1,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "4 : 64 :: 5 : ?",
     "options": [
@@ -1446,7 +1446,7 @@
    "section": "mat-word-analogy",
    "topic": "Word analogy",
    "answer": 0,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "Ornithology : Birds :: Botany : ?",
     "options": [
@@ -1471,7 +1471,7 @@
    "section": "mat-odd-figure",
    "topic": "Odd figure out",
    "answer": 1,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "",
     "options": [
@@ -1498,7 +1498,7 @@
    "section": "mat-odd-figure",
    "topic": "Odd figure out",
    "answer": 1,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "",
     "options": [
@@ -1525,7 +1525,7 @@
    "section": "mat-odd-figure",
    "topic": "Odd figure out",
    "answer": 1,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "",
     "options": [
@@ -1552,7 +1552,7 @@
    "section": "mat-odd-figure",
    "topic": "Odd figure out",
    "answer": 1,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "",
     "options": [
@@ -1579,7 +1579,7 @@
    "section": "mat-odd-figure",
    "topic": "Odd figure out",
    "answer": 0,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "",
     "options": [
@@ -1606,7 +1606,7 @@
    "section": "mat-odd-figure",
    "topic": "Odd figure out",
    "answer": 0,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "",
     "options": [
@@ -1633,7 +1633,7 @@
    "section": "mat-odd-figure",
    "topic": "Odd figure out",
    "answer": 3,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "",
     "options": [
@@ -1660,7 +1660,7 @@
    "section": "mat-odd-figure",
    "topic": "Odd figure out",
    "answer": 2,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "",
     "options": [
@@ -1687,7 +1687,7 @@
    "section": "mat-odd-figure",
    "topic": "Odd figure out",
    "answer": 0,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "",
     "options": [
@@ -1714,7 +1714,7 @@
    "section": "mat-odd-figure",
    "topic": "Odd figure out",
    "answer": 3,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "",
     "options": [
@@ -1741,7 +1741,7 @@
    "section": "mat-pattern",
    "topic": "Pattern completion",
    "answer": 3,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "",
     "options": [
@@ -1768,7 +1768,7 @@
    "section": "mat-pattern",
    "topic": "Pattern completion",
    "answer": 3,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "",
     "options": [
@@ -1795,7 +1795,7 @@
    "section": "mat-pattern",
    "topic": "Pattern completion",
    "answer": 2,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "",
     "options": [
@@ -1822,7 +1822,7 @@
    "section": "mat-pattern",
    "topic": "Pattern completion",
    "answer": 0,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "",
     "options": [
@@ -1849,7 +1849,7 @@
    "section": "mat-pattern",
    "topic": "Pattern completion",
    "answer": 3,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "",
     "options": [
@@ -1876,7 +1876,7 @@
    "section": "mat-pattern",
    "topic": "Pattern completion",
    "answer": 2,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "",
     "options": [
@@ -1903,7 +1903,7 @@
    "section": "mat-pattern",
    "topic": "Pattern completion",
    "answer": 0,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "",
     "options": [
@@ -1930,7 +1930,7 @@
    "section": "mat-pattern",
    "topic": "Pattern completion",
    "answer": 0,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "",
     "options": [
@@ -1957,7 +1957,7 @@
    "section": "mat-pattern",
    "topic": "Pattern completion",
    "answer": 0,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "",
     "options": [
@@ -1984,7 +1984,7 @@
    "section": "mat-pattern",
    "topic": "Pattern completion",
    "answer": 1,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "",
     "options": [
@@ -2011,7 +2011,7 @@
    "section": "mat-figure-analogy",
    "topic": "Figure analogy",
    "answer": 2,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "",
     "options": [
@@ -2038,7 +2038,7 @@
    "section": "mat-figure-analogy",
    "topic": "Figure analogy",
    "answer": 2,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "",
     "options": [
@@ -2065,7 +2065,7 @@
    "section": "mat-figure-analogy",
    "topic": "Figure analogy",
    "answer": 3,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "",
     "options": [
@@ -2092,7 +2092,7 @@
    "section": "mat-figure-analogy",
    "topic": "Figure analogy",
    "answer": 3,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "",
     "options": [
@@ -2119,7 +2119,7 @@
    "section": "mat-figure-analogy",
    "topic": "Figure analogy",
    "answer": 0,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "",
     "options": [
@@ -2146,7 +2146,7 @@
    "section": "mat-figure-analogy",
    "topic": "Figure analogy",
    "answer": 3,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "",
     "options": [
@@ -2173,7 +2173,7 @@
    "section": "mat-figure-analogy",
    "topic": "Figure analogy",
    "answer": 3,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "",
     "options": [
@@ -2200,7 +2200,7 @@
    "section": "mat-figure-analogy",
    "topic": "Figure analogy",
    "answer": 0,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "",
     "options": [
@@ -2227,7 +2227,7 @@
    "section": "mat-figure-analogy",
    "topic": "Figure analogy",
    "answer": 3,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "",
     "options": [
@@ -2254,7 +2254,7 @@
    "section": "mat-figure-analogy",
    "topic": "Figure analogy",
    "answer": 2,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "",
     "options": [
@@ -2281,7 +2281,7 @@
    "section": "mat-square",
    "topic": "Square construction",
    "answer": 0,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "",
     "options": [
@@ -2308,7 +2308,7 @@
    "section": "mat-square",
    "topic": "Square construction",
    "answer": 1,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "",
     "options": [
@@ -2335,7 +2335,7 @@
    "section": "mat-square",
    "topic": "Square construction",
    "answer": 0,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "",
     "options": [
@@ -2362,7 +2362,7 @@
    "section": "mat-square",
    "topic": "Square construction",
    "answer": 0,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "",
     "options": [
@@ -2389,7 +2389,7 @@
    "section": "mat-square",
    "topic": "Square construction",
    "answer": 1,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "",
     "options": [
@@ -2416,7 +2416,7 @@
    "section": "mat-square",
    "topic": "Square construction",
    "answer": 3,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "",
     "options": [
@@ -2443,7 +2443,7 @@
    "section": "mat-square",
    "topic": "Square construction",
    "answer": 0,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "",
     "options": [
@@ -2470,7 +2470,7 @@
    "section": "mat-square",
    "topic": "Square construction",
    "answer": 1,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "",
     "options": [
@@ -2497,7 +2497,7 @@
    "section": "mat-square",
    "topic": "Square construction",
    "answer": 1,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "",
     "options": [
@@ -2524,7 +2524,7 @@
    "section": "mat-square",
    "topic": "Square construction",
    "answer": 2,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "",
     "options": [
@@ -2551,7 +2551,7 @@
    "section": "physics",
    "topic": "Motion",
    "answer": 2,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "The distance–time graph of an object is a straight line parallel to the time axis. This means the object is",
     "options": [
@@ -2576,7 +2576,7 @@
    "section": "physics",
    "topic": "Motion",
    "answer": 0,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "A bus travels at 72 km/h. Its speed in m/s is",
     "options": [
@@ -2601,7 +2601,7 @@
    "section": "physics",
    "topic": "Motion",
    "answer": 3,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "A cyclist covers 12 km in the first hour and 8 km in the next hour. His average speed is",
     "options": [
@@ -2626,7 +2626,7 @@
    "section": "physics",
    "topic": "Force and friction",
    "answer": 3,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "Which of the following increases friction?",
     "options": [
@@ -2651,7 +2651,7 @@
    "section": "physics",
    "topic": "Pressure",
    "answer": 0,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "Assertion (A): It is easier to cut vegetables with a sharp knife than with a blunt one.\nReason (R): A sharp edge has a smaller area, so the same force produces more pressure.",
     "options": [
@@ -2676,7 +2676,7 @@
    "section": "physics",
    "topic": "Pressure",
    "answer": 1,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "The pressure of a liquid at the bottom of a container depends on",
     "options": [
@@ -2701,7 +2701,7 @@
    "section": "physics",
    "topic": "Heat",
    "answer": 3,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "A sea breeze blows from the sea to the land during the day because",
     "options": [
@@ -2726,7 +2726,7 @@
    "section": "physics",
    "topic": "Heat",
    "answer": 2,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "In which mode of heat transfer is no medium needed?",
     "options": [
@@ -2751,7 +2751,7 @@
    "section": "physics",
    "topic": "Effects of electric current",
    "answer": 3,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "Which effect of electric current is used in an electric iron?",
     "options": [
@@ -2776,7 +2776,7 @@
    "section": "physics",
    "topic": "Effects of electric current",
    "answer": 2,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "How many of the following statements are true?\na) A fuse wire melts when a very large current flows.\nb) An electromagnet stays magnetic even after the current is switched off.\nc) A battery is a combination of two or more cells.\nd) The filament of an electric bulb is made of tungsten.",
     "options": [
@@ -2801,7 +2801,7 @@
    "section": "physics",
    "topic": "Light",
    "answer": 1,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "The image formed by a plane mirror is",
     "options": [
@@ -2826,7 +2826,7 @@
    "section": "physics",
    "topic": "Sound",
    "answer": 0,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "Sound cannot travel through",
     "options": [
@@ -2851,7 +2851,7 @@
    "section": "chemistry",
    "topic": "Acids, bases and salts",
    "answer": 2,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "Which indicator turns red in an acidic solution and blue in a basic solution?",
     "options": [
@@ -2876,7 +2876,7 @@
    "section": "chemistry",
    "topic": "Acids, bases and salts",
    "answer": 3,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "Turmeric indicator turns ______ in a basic solution.",
     "options": [
@@ -2901,7 +2901,7 @@
    "section": "chemistry",
    "topic": "Acids, bases and salts",
    "answer": 1,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "Match the acid with its source.\ni) Lactic acid    a) Ant sting\nii) Citric acid    b) Vinegar\niii) Acetic acid   c) Curd\niv) Formic acid   d) Orange",
     "options": [
@@ -2926,7 +2926,7 @@
    "section": "chemistry",
    "topic": "Acids, bases and salts",
    "answer": 1,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "When an acid reacts with a base, the products formed are",
     "options": [
@@ -2951,7 +2951,7 @@
    "section": "chemistry",
    "topic": "Coal and petroleum",
    "answer": 2,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "Which of the following is the cleanest fuel?",
     "options": [
@@ -2976,7 +2976,7 @@
    "section": "chemistry",
    "topic": "Coal and petroleum",
    "answer": 0,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "Coke, obtained from coal, is mainly used in",
     "options": [
@@ -3001,7 +3001,7 @@
    "section": "chemistry",
    "topic": "Physical and chemical changes",
    "answer": 2,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "How many of the following are physical changes?\na) Melting of wax\nb) Burning of paper\nc) Dissolving salt in water\nd) Cooking of food\ne) Freezing of water",
     "options": [
@@ -3026,7 +3026,7 @@
    "section": "chemistry",
    "topic": "Physical and chemical changes",
    "answer": 3,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "For iron to rust, it needs",
     "options": [
@@ -3051,7 +3051,7 @@
    "section": "chemistry",
    "topic": "Metals and non-metals",
    "answer": 2,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "Which metal is stored in kerosene?",
     "options": [
@@ -3076,7 +3076,7 @@
    "section": "chemistry",
    "topic": "Metals and non-metals",
    "answer": 0,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "Assertion (A): Copper vessels get a green coating in moist air.\nReason (R): Copper reacts with moisture, carbon dioxide and oxygen in the air.",
     "options": [
@@ -3101,7 +3101,7 @@
    "section": "chemistry",
    "topic": "Synthetic fibres and plastics",
    "answer": 2,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "Which of the following is a thermosetting plastic?",
     "options": [
@@ -3126,7 +3126,7 @@
    "section": "biology",
    "topic": "Microorganisms",
    "answer": 0,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "Malaria is caused by a",
     "options": [
@@ -3151,7 +3151,7 @@
    "section": "biology",
    "topic": "Microorganisms",
    "answer": 3,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "Which microorganism makes bread dough rise?",
     "options": [
@@ -3176,7 +3176,7 @@
    "section": "biology",
    "topic": "Cell",
    "answer": 0,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "The cell organelle called the 'powerhouse of the cell' is",
     "options": [
@@ -3201,7 +3201,7 @@
    "section": "biology",
    "topic": "Respiration",
    "answer": 3,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "In anaerobic respiration in yeast, glucose breaks down into",
     "options": [
@@ -3226,7 +3226,7 @@
    "section": "biology",
    "topic": "Respiration",
    "answer": 2,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "Muscle cramps after heavy exercise are caused by the build-up of",
     "options": [
@@ -3251,7 +3251,7 @@
    "section": "biology",
    "topic": "Reproduction in animals",
    "answer": 2,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "Which group contains only oviparous (egg-laying) animals?",
     "options": [
@@ -3276,7 +3276,7 @@
    "section": "biology",
    "topic": "Reproduction in animals",
    "answer": 3,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "The correct sequence of stages in the life cycle of a frog is",
     "options": [
@@ -3301,7 +3301,7 @@
    "section": "biology",
    "topic": "Crop production",
    "answer": 3,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "Which of the following is a Kharif crop?",
     "options": [
@@ -3326,7 +3326,7 @@
    "section": "biology",
    "topic": "Crop production",
    "answer": 1,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "Leguminous plants increase soil fertility because their root nodules contain",
     "options": [
@@ -3351,7 +3351,7 @@
    "section": "biology",
    "topic": "Conservation",
    "answer": 1,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "Which of the following statements are correct?\nA: Deforestation can lead to floods.\nB: Hunting is allowed in wildlife sanctuaries.\nC: Endemic species are found only in a particular area.\nD: The Red Data Book records endangered species.",
     "options": [
@@ -3376,7 +3376,7 @@
    "section": "biology",
    "topic": "Excretion",
    "answer": 1,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "The main nitrogenous waste excreted by humans is",
     "options": [
@@ -3401,7 +3401,7 @@
    "section": "biology",
    "topic": "Microorganisms",
    "answer": 1,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "Match the scientist with the discovery.\ni) Edward Jenner      a) Penicillin\nii) Alexander Fleming  b) Smallpox vaccine\niii) Louis Pasteur      c) Pasteurisation",
     "options": [
@@ -3426,7 +3426,7 @@
    "section": "maths",
    "topic": "Square roots",
    "answer": 0,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "If √15129 = 123, then √151.29 + √1.5129 = ?",
     "options": [
@@ -3451,7 +3451,7 @@
    "section": "maths",
    "topic": "Exponents",
    "answer": 0,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "(2⁵ × 2³) ÷ 2⁶ = ?",
     "options": [
@@ -3476,7 +3476,7 @@
    "section": "maths",
    "topic": "Squares",
    "answer": 0,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "The smallest number by which 72 must be multiplied to make it a perfect square is",
     "options": [
@@ -3501,7 +3501,7 @@
    "section": "maths",
    "topic": "Cube roots",
    "answer": 0,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "The cube root of 0.027 is",
     "options": [
@@ -3526,7 +3526,7 @@
    "section": "maths",
    "topic": "Percentage and discount",
    "answer": 2,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "A shirt marked ₹800 is sold at a 15% discount. Its selling price is",
     "options": [
@@ -3551,7 +3551,7 @@
    "section": "maths",
    "topic": "Profit and loss",
    "answer": 2,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "A cycle bought for ₹2,000 is sold for ₹2,300. The profit percentage is",
     "options": [
@@ -3576,7 +3576,7 @@
    "section": "maths",
    "topic": "Simple interest",
    "answer": 2,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "The simple interest on ₹5,000 at 8% per annum for 3 years is",
     "options": [
@@ -3601,7 +3601,7 @@
    "section": "maths",
    "topic": "Average",
    "answer": 2,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "The average of the first 10 natural numbers is",
     "options": [
@@ -3626,7 +3626,7 @@
    "section": "maths",
    "topic": "Ratio",
    "answer": 3,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "₹420 is divided between A and B in the ratio 3 : 4. B's share is",
     "options": [
@@ -3651,7 +3651,7 @@
    "section": "maths",
    "topic": "Linear equations",
    "answer": 2,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "If 3x − 7 = 2x + 5, then x = ?",
     "options": [
@@ -3676,7 +3676,7 @@
    "section": "maths",
    "topic": "Algebraic identities",
    "answer": 3,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "(a + b)² − (a − b)² = ?",
     "options": [
@@ -3701,7 +3701,7 @@
    "section": "maths",
    "topic": "Triangles",
    "answer": 3,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "In triangle ABC, ∠A = 55° and ∠B = 65°. The exterior angle at C is",
     "options": [
@@ -3726,7 +3726,7 @@
    "section": "maths",
    "topic": "Polygons",
    "answer": 3,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "The sum of the interior angles of a hexagon is",
     "options": [
@@ -3751,7 +3751,7 @@
    "section": "maths",
    "topic": "Mensuration",
    "answer": 1,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "The area of a trapezium with parallel sides 12 cm and 8 cm and height 5 cm is",
     "options": [
@@ -3776,7 +3776,7 @@
    "section": "maths",
    "topic": "Mensuration",
    "answer": 1,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "The perimeter of a square is 48 m. Its area is",
     "options": [
@@ -3801,7 +3801,7 @@
    "section": "maths",
    "topic": "Circles",
    "answer": 3,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "The circumference of a circle of radius 7 cm is (π = 22/7)",
     "options": [
@@ -3826,7 +3826,7 @@
    "section": "maths",
    "topic": "Probability",
    "answer": 2,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "A bag has 3 red and 5 blue balls. The probability of drawing a red ball is",
     "options": [
@@ -3851,7 +3851,7 @@
    "section": "maths",
    "topic": "Statistics",
    "answer": 0,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "The median of 7, 3, 9, 5, 11 is",
     "options": [
@@ -3876,7 +3876,7 @@
    "section": "maths",
    "topic": "Symmetry",
    "answer": 1,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "The number of lines of symmetry of a regular hexagon is",
     "options": [
@@ -3901,7 +3901,7 @@
    "section": "maths",
    "topic": "Direct proportion",
    "answer": 2,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "If 6 pens cost ₹90, the cost of 10 pens is",
     "options": [
@@ -3926,7 +3926,7 @@
    "section": "history",
    "topic": "Kakatiyas",
    "answer": 1,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "The Thousand Pillar Temple at Hanumakonda was built by",
     "options": [
@@ -3951,7 +3951,7 @@
    "section": "history",
    "topic": "Kakatiyas",
    "answer": 3,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "Rudramadevi was a ruler of the",
     "options": [
@@ -3976,7 +3976,7 @@
    "section": "history",
    "topic": "Vijayanagara",
    "answer": 1,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "'Amuktamalyada' was written by",
     "options": [
@@ -4001,7 +4001,7 @@
    "section": "history",
    "topic": "Vijayanagara",
    "answer": 0,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "The Vijayanagara Empire was founded by",
     "options": [
@@ -4026,7 +4026,7 @@
    "section": "history",
    "topic": "Delhi Sultanate",
    "answer": 1,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "The correct chronological order of the dynasties of the Delhi Sultanate is",
     "options": [
@@ -4051,7 +4051,7 @@
    "section": "history",
    "topic": "Delhi Sultanate",
    "answer": 1,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "Market control reforms were introduced by",
     "options": [
@@ -4076,7 +4076,7 @@
    "section": "history",
    "topic": "Mughals",
    "answer": 3,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "The Mansabdari system was introduced by",
     "options": [
@@ -4101,7 +4101,7 @@
    "section": "history",
    "topic": "British rule",
    "answer": 3,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "The Doctrine of Lapse was introduced by",
     "options": [
@@ -4126,7 +4126,7 @@
    "section": "history",
    "topic": "British rule",
    "answer": 1,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "The Permanent Settlement was introduced in Bengal in",
     "options": [
@@ -4151,7 +4151,7 @@
    "section": "history",
    "topic": "Revolt of 1857",
    "answer": 3,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "Who led the Revolt of 1857 at Jhansi?",
     "options": [
@@ -4176,7 +4176,7 @@
    "section": "geography",
    "topic": "Maps",
    "answer": 0,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "In a physical map, blue colour shows",
     "options": [
@@ -4201,7 +4201,7 @@
    "section": "geography",
    "topic": "Latitudes",
    "answer": 0,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "The 0° latitude is called the",
     "options": [
@@ -4226,7 +4226,7 @@
    "section": "geography",
    "topic": "Environment days",
    "answer": 2,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "World Water Day is observed on",
     "options": [
@@ -4251,7 +4251,7 @@
    "section": "geography",
    "topic": "Forests",
    "answer": 0,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "Mangrove forests in Andhra Pradesh are mainly found in the",
     "options": [
@@ -4276,7 +4276,7 @@
    "section": "geography",
    "topic": "Resources",
    "answer": 0,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "Using resources carefully so that future generations can also use them is called",
     "options": [
@@ -4301,7 +4301,7 @@
    "section": "geography",
    "topic": "Soils",
    "answer": 3,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "Which soil is best suited for growing cotton?",
     "options": [
@@ -4326,7 +4326,7 @@
    "section": "geography",
    "topic": "Earth",
    "answer": 2,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "The innermost layer of the earth is the",
     "options": [
@@ -4351,7 +4351,7 @@
    "section": "geography",
    "topic": "Minerals",
    "answer": 1,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "Which mineral is used to make aluminium?",
     "options": [
@@ -4376,7 +4376,7 @@
    "section": "geography",
    "topic": "Agriculture",
    "answer": 0,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "Intensive subsistence farming is mainly practised in",
     "options": [
@@ -4401,7 +4401,7 @@
    "section": "geography",
    "topic": "Agriculture",
    "answer": 3,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "Shifting cultivation in North-East India is called",
     "options": [
@@ -4426,7 +4426,7 @@
    "section": "civics",
    "topic": "Constitution",
    "answer": 1,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "The Constitution of India came into force on",
     "options": [
@@ -4451,7 +4451,7 @@
    "section": "civics",
    "topic": "Fundamental rights",
    "answer": 2,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "The Right to Education is a fundamental right for children aged",
     "options": [
@@ -4476,7 +4476,7 @@
    "section": "civics",
    "topic": "Fundamental rights",
    "answer": 0,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "Banning child labour in factories comes under the",
     "options": [
@@ -4501,7 +4501,7 @@
    "section": "civics",
    "topic": "Union government",
    "answer": 3,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "The President of India is elected by",
     "options": [
@@ -4526,7 +4526,7 @@
    "section": "civics",
    "topic": "Parliament",
    "answer": 3,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "The Rajya Sabha is a permanent house. One-third of its members retire every",
     "options": [
@@ -4551,7 +4551,7 @@
    "section": "civics",
    "topic": "Parliament",
    "answer": 2,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "The minimum age to become a member of the Lok Sabha is",
     "options": [
@@ -4576,7 +4576,7 @@
    "section": "civics",
    "topic": "Judiciary",
    "answer": 1,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "The Chief Justice of India is appointed by the",
     "options": [
@@ -4601,7 +4601,7 @@
    "section": "civics",
    "topic": "Local government",
    "answer": 1,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "Panchayat elections in a state are conducted by the",
     "options": [
@@ -4626,7 +4626,7 @@
    "section": "civics",
    "topic": "Secularism",
    "answer": 0,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "Assertion (A): India is a secular country.\nReason (R): The State does not favour or promote any one religion.",
     "options": [
@@ -4651,7 +4651,7 @@
    "section": "civics",
    "topic": "Traffic signs",
    "answer": 3,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "A traffic sign with a red circle and a red diagonal line across a picture is a",
     "options": [
@@ -4676,7 +4676,7 @@
    "section": "economics",
    "topic": "Sectors of economy",
    "answer": 2,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "Which of the following belongs to the primary sector?",
     "options": [
@@ -4701,7 +4701,7 @@
    "section": "economics",
    "topic": "Consumer rights",
    "answer": 0,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "The Consumer Protection Act was first passed in India in",
     "options": [
@@ -4726,7 +4726,7 @@
    "section": "economics",
    "topic": "Markets",
    "answer": 2,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "Goods in weekly markets are often cheaper because",
     "options": [
@@ -4751,7 +4751,7 @@
    "section": "economics",
    "topic": "Sectors of economy",
    "answer": 1,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "Amul is an example of the",
     "options": [
@@ -4776,7 +4776,7 @@
    "section": "economics",
    "topic": "Taxes",
    "answer": 2,
-   "verification_status": "draft",
+   "verification_status": "approved",
    "en": {
     "question": "GST stands for",
     "options": [
