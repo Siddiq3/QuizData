@@ -1,0 +1,4715 @@
+{
+ "subject": "biology",
+ "name": {
+  "en": "Biological Science",
+  "te": "జీవ శాస్త్రం"
+ },
+ "source": "Mission March SSC-2027 Phase-II question bank, bse.ap.gov.in",
+ "chapters": [
+  "13. Our Environment",
+  "5. Life Processes",
+  "6. Control And Coordination",
+  "7. How Do Organisms Reproduce?",
+  "8. Heredity"
+ ],
+ "items": [
+  {
+   "type": "question",
+   "chapter": "5. Life Processes",
+   "level": 1,
+   "marks": 8,
+   "question": "Write the experimental procedure that you followed in your laboratory to prove the action of saliva on starch.",
+   "options": null,
+   "page": 12,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0001"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Life Processes",
+   "level": 1,
+   "marks": 8,
+   "question": "Describe the procedure followed by you to prove the importance of chlorophyll in photosynthesis. Mention the materials used in the experiment.",
+   "options": null,
+   "page": 12,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0002"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Life Processes",
+   "level": 1,
+   "marks": 8,
+   "question": "Write the procedure followed by you to prove that carbon dioxide is essential for photosynthesis.",
+   "options": null,
+   "page": 12,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0003"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Life Processes",
+   "level": 1,
+   "marks": 4,
+   "question": "Ravi and Raju are close friends and are preparing for the SSC exams. Ravi thinks smoking relaxes him, but Raju says yoga is better. Who is incorrect? How can you make him aware of the truth?",
+   "options": null,
+   "page": 12,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0004"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Life Processes",
+   "level": 1,
+   "marks": 4,
+   "question": "Radha said that plants do not excrete waste, but Raghu had a different opinion that plants can manage their waste. How do you resolve this conflict of opinion?",
+   "options": null,
+   "page": 12,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0005"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Life Processes",
+   "level": 1,
+   "marks": 4,
+   "question": "Moksha said that photosynthesis occurred during daytime and respiration occurred only during night-time in plants, but Revathi had a different opinion on this. How do you resolve this conflict?",
+   "options": null,
+   "page": 12,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0006"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Life Processes",
+   "level": 1,
+   "marks": 4,
+   "question": "One student said digestion begins in the mouth; another student argued that digestion begins in the stomach. What is your opinion? How do you resolve this argument?",
+   "options": null,
+   "page": 12,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0007"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Life Processes",
+   "level": 1,
+   "marks": 4,
+   "question": "Ramesh said that plants need only carbon dioxide and no oxygen, whereas Priya said that plants require oxygen also. How do you resolve this conflict of opinion?",
+   "options": null,
+   "page": 12,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0008"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Life Processes",
+   "level": 1,
+   "marks": 4,
+   "question": "Write the differences between autotrophic and heterotrophic nutrition.",
+   "options": null,
+   "page": 12,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0009"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Life Processes",
+   "level": 1,
+   "marks": 4,
+   "question": "Write the differences between aerobic respiration and anaerobic respiration.",
+   "options": null,
+   "page": 12,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0010"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Life Processes",
+   "level": 1,
+   "marks": 4,
+   "question": "Write the differences between arteries and veins.",
+   "options": null,
+   "page": 12,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0011"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Life Processes",
+   "level": 1,
+   "marks": 4,
+   "question": "Write the differences between xylem and phloem.",
+   "options": null,
+   "page": 12,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0012"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Life Processes",
+   "level": 1,
+   "marks": 4,
+   "question": "Write the differences between blood and lymph.",
+   "options": null,
+   "page": 12,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0013"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Life Processes",
+   "level": 1,
+   "marks": 4,
+   "question": "Draw a neat labelled diagram of stomata.",
+   "options": null,
+   "page": 12,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0014"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Life Processes",
+   "level": 1,
+   "marks": 4,
+   "question": "Draw a neat labelled diagram of nutrition stages in Amoeba.",
+   "options": null,
+   "page": 12,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0015"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Life Processes",
+   "level": 1,
+   "marks": 4,
+   "question": "Draw a neat labelled diagram of the human excretory system.",
+   "options": null,
+   "page": 12,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0016"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Life Processes",
+   "level": 1,
+   "marks": 2,
+   "question": "What questions will you ask a pulmonologist to keep your lungs healthy?",
+   "options": null,
+   "page": 12,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0017"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Life Processes",
+   "level": 1,
+   "marks": 2,
+   "question": "If you have a chance for an interview with a cardiologist what questions would you prepare?",
+   "options": null,
+   "page": 12,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0018"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Life Processes",
+   "level": 1,
+   "marks": 2,
+   "question": "To keep your kidneys healthy, what questions will you ask a nephrologist?",
+   "options": null,
+   "page": 12,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0019"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Life Processes",
+   "level": 1,
+   "marks": 2,
+   "question": "How are fats digested?",
+   "options": null,
+   "page": 14,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0020"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Life Processes",
+   "level": 1,
+   "marks": 2,
+   "question": "What are the components of the circulatory system?",
+   "options": null,
+   "page": 14,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0021"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Life Processes",
+   "level": 1,
+   "marks": 2,
+   "question": "What are the functions of stomata?",
+   "options": null,
+   "page": 14,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0022"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Life Processes",
+   "level": 1,
+   "marks": 1,
+   "question": "Expand HCl.",
+   "options": null,
+   "page": 14,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0023"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Life Processes",
+   "level": 1,
+   "marks": 1,
+   "question": "Expand ATP.",
+   "options": null,
+   "page": 14,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0024"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Life Processes",
+   "level": 1,
+   "marks": 1,
+   "question": "Expand ADP.",
+   "options": null,
+   "page": 14,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0025"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Life Processes",
+   "level": 1,
+   "marks": 1,
+   "question": "KOH – identify the compound.",
+   "options": null,
+   "page": 14,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0026"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Life Processes",
+   "level": 1,
+   "marks": 1,
+   "question": "The xylem in plants is responsible for transport of __________.",
+   "options": null,
+   "page": 14,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0027"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Life Processes",
+   "level": 1,
+   "marks": 1,
+   "question": "In which form is energy derived from the food stored in animals?",
+   "options": null,
+   "page": 14,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0028"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Life Processes",
+   "level": 1,
+   "marks": 1,
+   "question": "Write the factors of photosynthesis.",
+   "options": null,
+   "page": 14,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0029"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Life Processes",
+   "level": 1,
+   "marks": 1,
+   "question": "What are the end products of photosynthesis?",
+   "options": null,
+   "page": 14,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0030"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Life Processes",
+   "level": 1,
+   "marks": 1,
+   "question": "Give examples for parasitic nutrition.",
+   "options": null,
+   "page": 14,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0031"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Life Processes",
+   "level": 1,
+   "marks": 1,
+   "question": "Name the enzymes that acts on proteins.",
+   "options": null,
+   "page": 14,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0032"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Life Processes",
+   "level": 1,
+   "marks": 1,
+   "question": "Name the digestive juice without digestive enzymes.",
+   "options": null,
+   "page": 14,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0033"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Life Processes",
+   "level": 1,
+   "marks": 1,
+   "question": "Which type of nutrition is found in Amoeba?",
+   "options": null,
+   "page": 14,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0034"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Life Processes",
+   "level": 1,
+   "marks": 1,
+   "question": "Which animals respire through skin?",
+   "options": null,
+   "page": 14,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0035"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Life Processes",
+   "level": 1,
+   "marks": 1,
+   "question": "Write the balanced chemical equation of photosynthesis.",
+   "options": null,
+   "page": 14,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0036"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Life Processes",
+   "level": 1,
+   "marks": 1,
+   "question": "What are the fluids present in our body that help in transportation?",
+   "options": null,
+   "page": 14,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0037"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Life Processes",
+   "level": 1,
+   "marks": 1,
+   "question": "Name the basic filtration unit in the kidney.",
+   "options": null,
+   "page": 14,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0038"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Life Processes",
+   "level": 1,
+   "marks": 1,
+   "question": "Name the cells that regulate the opening and closing of stomata.",
+   "options": null,
+   "page": 14,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0039"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Life Processes",
+   "level": 1,
+   "marks": 1,
+   "question": "Identify the given diagram:",
+   "options": null,
+   "page": 14,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0040"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Life Processes",
+   "level": 1,
+   "marks": 1,
+   "question": "Identify the given diagram:",
+   "options": null,
+   "page": 14,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0041"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Life Processes",
+   "level": 1,
+   "marks": 1,
+   "question": "Identify the given picture and name the instrument:",
+   "options": null,
+   "page": 14,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0042"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Life Processes",
+   "level": 1,
+   "marks": 1,
+   "question": "Rama is diagnosed with severe haemoglobin shortage and he always feels fatigued. How do you relate the shortage of haemoglobin to his fatigue?",
+   "options": null,
+   "page": 16,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0043"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Life Processes",
+   "level": 1,
+   "marks": 1,
+   "question": "Catalysts are chemical substances that help in the completion of chemical reactions. Digestive enzymes help in the breakdown of complex food molecules and complete digestion. How do you describe digestive enzymes chemically?",
+   "options": null,
+   "page": 16,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0044"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Life Processes",
+   "level": 1,
+   "marks": 1,
+   "question": "Due to a large number of plants, forests experience heavy rainfall. Usually excess water is removed from plants through stomata in the form of vapour. How do you relate transpiration to heavy rainfall?",
+   "options": null,
+   "page": 16,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0045"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Life Processes",
+   "level": 1,
+   "marks": 1,
+   "question": "After eating a spicy meal, a person experiences acidity in the stomach. When he takes milk of magnesia, the acidity is relieved. How is the acidity relieved?",
+   "options": null,
+   "page": 16,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0046"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Life Processes",
+   "level": 1,
+   "marks": 1,
+   "question": "A runner breathes normally while jogging, but he breathes rapidly and feels muscle cramps after sprinting. Why does this change occur in the situation?",
+   "options": null,
+   "page": 16,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0047"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Life Processes",
+   "level": 1,
+   "marks": 1,
+   "question": "Lungs contain numerous alveoli for gaseous exchange and kidneys contain nephrons for blood filtration. How do you combine these units with respect to their structure and function?",
+   "options": null,
+   "page": 16,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0048"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Life Processes",
+   "level": 2,
+   "marks": 8,
+   "question": "Describe the procedure followed by you to prove that exhaled air has more carbon dioxide than inhaled air.",
+   "options": null,
+   "page": 16,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0049"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Life Processes",
+   "level": 2,
+   "marks": 8,
+   "question": "Describe an activity followed by you to observe transpiration in plants.",
+   "options": null,
+   "page": 16,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0050"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Life Processes",
+   "level": 2,
+   "marks": 8,
+   "question": "What is fermentation? In which organism can we observe it? Write an activity to observe it?",
+   "options": null,
+   "page": 16,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0051"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Life Processes",
+   "level": 2,
+   "marks": 4,
+   "question": "Riya said that Amoeba has holozoic nutrition, but Rafi said that humans have holozoic nutrition. Which statement is correct? Justify your answer.",
+   "options": null,
+   "page": 16,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0052"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Life Processes",
+   "level": 2,
+   "marks": 4,
+   "question": "Seema said that all organ donation occurs just after the donor has died, but Rama said that some organs can be donated while the donor is alive. How do you resolve the conflict?",
+   "options": null,
+   "page": 16,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0053"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Life Processes",
+   "level": 2,
+   "marks": 4,
+   "question": "One student said tooth decay is caused by the action of bacteria, but another argued that tooth decay is caused by fungal action. What is your opinion? Justify your answer.",
+   "options": null,
+   "page": 16,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0054"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Life Processes",
+   "level": 2,
+   "marks": 4,
+   "question": "Write the differences between single circulation and double circulation of blood.",
+   "options": null,
+   "page": 16,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0055"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Life Processes",
+   "level": 2,
+   "marks": 4,
+   "question": "Write the difference between excretion in plants and animals.",
+   "options": null,
+   "page": 16,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0056"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Life Processes",
+   "level": 2,
+   "marks": 4,
+   "question": "Compare the structures and functions of alveoli and nephrons.",
+   "options": null,
+   "page": 16,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0057"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Life Processes",
+   "level": 2,
+   "marks": 4,
+   "question": "Draw a neat labelled diagram of the human digestive system.",
+   "options": null,
+   "page": 16,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0058"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Life Processes",
+   "level": 2,
+   "marks": 4,
+   "question": "Draw a neat labelled diagram of a nephron.",
+   "options": null,
+   "page": 16,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0059"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Life Processes",
+   "level": 2,
+   "marks": 2,
+   "question": "Write two questions you want to ask a physician to know more about haemoglobin.",
+   "options": null,
+   "page": 16,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0060"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Life Processes",
+   "level": 2,
+   "marks": 2,
+   "question": "How do plants get rid of their waste?",
+   "options": null,
+   "page": 18,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0061"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Life Processes",
+   "level": 2,
+   "marks": 2,
+   "question": "What is an artificial kidney?",
+   "options": null,
+   "page": 18,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0062"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Life Processes",
+   "level": 2,
+   "marks": 2,
+   "question": "Why are the walls of the ventricles thicker than atria?",
+   "options": null,
+   "page": 18,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0063"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Life Processes",
+   "level": 2,
+   "marks": 2,
+   "question": "Write the process of digestion in amoeba.",
+   "options": null,
+   "page": 18,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0064"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Life Processes",
+   "level": 2,
+   "marks": 1,
+   "question": "Write the formula of Glucose.",
+   "options": null,
+   "page": 18,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0065"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Life Processes",
+   "level": 2,
+   "marks": 1,
+   "question": "In which form are carbohydrates are stored in plants?",
+   "options": null,
+   "page": 18,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0066"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Life Processes",
+   "level": 2,
+   "marks": 1,
+   "question": "What are the end products of anaerobic respiration?",
+   "options": null,
+   "page": 18,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0067"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Life Processes",
+   "level": 2,
+   "marks": 1,
+   "question": "What are the end products of fermentation?",
+   "options": null,
+   "page": 18,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0068"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Life Processes",
+   "level": 2,
+   "marks": 1,
+   "question": "What are the transport tissues in plants?",
+   "options": null,
+   "page": 18,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0069"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Life Processes",
+   "level": 2,
+   "marks": 1,
+   "question": "Which process is involved in the removal of waste in unicellular organisms?",
+   "options": null,
+   "page": 18,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0070"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Life Processes",
+   "level": 2,
+   "marks": 1,
+   "question": "What are the nitrogenous waste products removed from the blood by the kidneys?",
+   "options": null,
+   "page": 18,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0071"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Life Processes",
+   "level": 2,
+   "marks": 1,
+   "question": "During hot summer days, Ravi excretes more urine but on hot summer days but less uring on cool days. (The source includes the idea that increased water intake can affect urine output.)",
+   "options": null,
+   "page": 18,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0072"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Life Processes",
+   "level": 2,
+   "marks": 1,
+   "question": "Some desert plants take up carbon dioxide at night and keep their stomata closed during the day to prevent water loss. How do you relate this to photosynthesis?",
+   "options": null,
+   "page": 18,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0073"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Life Processes",
+   "level": 2,
+   "marks": 1,
+   "question": "The small intestine contains villi to increase surface area. Lungs contain alveoli to increase surface area. How do you relate the functioning of these structures?",
+   "options": null,
+   "page": 18,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0074"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Life Processes",
+   "level": 2,
+   "marks": 1,
+   "question": "Goats have a longer small intestine, whereas tigers have a shorter small intestine. How do you relate this to their food habits?",
+   "options": null,
+   "page": 18,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0075"
+  },
+  {
+   "type": "question",
+   "chapter": "6. Control And Coordination",
+   "level": 1,
+   "marks": 8,
+   "question": "Describe the procedure you followed to demonstrate phototropism in plants?",
+   "options": null,
+   "page": 18,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0076"
+  },
+  {
+   "type": "question",
+   "chapter": "6. Control And Coordination",
+   "level": 1,
+   "marks": 8,
+   "question": "How is the structure of neuron suitable for the transmission of information? Analyze your answer?",
+   "options": null,
+   "page": 18,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0077"
+  },
+  {
+   "type": "question",
+   "chapter": "6. Control And Coordination",
+   "level": 1,
+   "marks": 8,
+   "question": "How do you analyze the differences between stimulus and response?",
+   "options": null,
+   "page": 18,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0078"
+  },
+  {
+   "type": "question",
+   "chapter": "6. Control And Coordination",
+   "level": 1,
+   "marks": 4,
+   "question": "What is a synapse? What happens at the synapse between two neurons?",
+   "options": null,
+   "page": 18,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0079"
+  },
+  {
+   "type": "question",
+   "chapter": "6. Control And Coordination",
+   "level": 1,
+   "marks": 4,
+   "question": "What are the differences between voluntary actions and involuntary actions?",
+   "options": null,
+   "page": 18,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0080"
+  },
+  {
+   "type": "question",
+   "chapter": "6. Control And Coordination",
+   "level": 1,
+   "marks": 4,
+   "question": "Write the differences between receptor and effector.",
+   "options": null,
+   "page": 18,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0081"
+  },
+  {
+   "type": "question",
+   "chapter": "6. Control And Coordination",
+   "level": 1,
+   "marks": 4,
+   "question": "Write the differences between Reflex actions and Involuntary actions.",
+   "options": null,
+   "page": 18,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0082"
+  },
+  {
+   "type": "question",
+   "chapter": "6. Control And Coordination",
+   "level": 1,
+   "marks": 2,
+   "question": "What would happen if all body functions were controlled only by the brain?",
+   "options": null,
+   "page": 18,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0083"
+  },
+  {
+   "type": "question",
+   "chapter": "6. Control And Coordination",
+   "level": 1,
+   "marks": 2,
+   "question": "What would happen if a young shoot tip is removed and then exposed to sunlight?",
+   "options": null,
+   "page": 18,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0084"
+  },
+  {
+   "type": "question",
+   "chapter": "6. Control And Coordination",
+   "level": 1,
+   "marks": 2,
+   "question": "What would happen if a plant is kept in complete darkness for several days?",
+   "options": null,
+   "page": 18,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0085"
+  },
+  {
+   "type": "question",
+   "chapter": "6. Control And Coordination",
+   "level": 1,
+   "marks": 2,
+   "question": "What would happen if the cerebellum is injured in an accident?",
+   "options": null,
+   "page": 18,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0086"
+  },
+  {
+   "type": "question",
+   "chapter": "6. Control And Coordination",
+   "level": 1,
+   "marks": 2,
+   "question": "What would happen if a plant is placed horizontally for several days?",
+   "options": null,
+   "page": 18,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0087"
+  },
+  {
+   "type": "question",
+   "chapter": "6. Control And Coordination",
+   "level": 1,
+   "marks": 2,
+   "question": "What questions would you ask to investigate the role of auxins in plants?",
+   "options": null,
+   "page": 20,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0088"
+  },
+  {
+   "type": "question",
+   "chapter": "6. Control And Coordination",
+   "level": 1,
+   "marks": 2,
+   "question": "What questions would you ask about insulin deficiency?",
+   "options": null,
+   "page": 20,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0089"
+  },
+  {
+   "type": "question",
+   "chapter": "6. Control And Coordination",
+   "level": 1,
+   "marks": 2,
+   "question": "What questions would you ask your teacher to know more about reflex actions?",
+   "options": null,
+   "page": 20,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0090"
+  },
+  {
+   "type": "question",
+   "chapter": "6. Control And Coordination",
+   "level": 1,
+   "marks": 2,
+   "question": "“All body functions were controlled only by the brain.” Do you agree? Support your answer.",
+   "options": null,
+   "page": 20,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0091"
+  },
+  {
+   "type": "question",
+   "chapter": "6. Control And Coordination",
+   "level": 1,
+   "marks": 2,
+   "question": "A health campaign is being organized to create awareness about iodized salt usage. What would be your contribution as the team leader of your school Health and Wellness Club.",
+   "options": null,
+   "page": 20,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0092"
+  },
+  {
+   "type": "question",
+   "chapter": "6. Control And Coordination",
+   "level": 1,
+   "marks": 2,
+   "question": "The 10th class science club students are interested to participate in a science fest in their school by showing different tropic movements of plants. How should they prepare for this fest?",
+   "options": null,
+   "page": 20,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0093"
+  },
+  {
+   "type": "question",
+   "chapter": "6. Control And Coordination",
+   "level": 1,
+   "marks": 2,
+   "question": "NGC club students want to grow some plants showing tropic movements in their school garden. How do they prepare their garden to get better results?",
+   "options": null,
+   "page": 20,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0094"
+  },
+  {
+   "type": "question",
+   "chapter": "6. Control And Coordination",
+   "level": 1,
+   "marks": 1,
+   "question": "The structural and functional unit of the nervous system is",
+   "options": [
+    "Brain.",
+    "Neuron.",
+    "Spinal cord.",
+    "Nerve."
+   ],
+   "page": 20,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0095"
+  },
+  {
+   "type": "question",
+   "chapter": "6. Control And Coordination",
+   "level": 1,
+   "marks": 1,
+   "question": "Which part of the brain control thinking and reasoning?",
+   "options": [
+    "Cerebellum.",
+    "Medulla oblongata",
+    "Cerebrum.",
+    "Hypothalamus."
+   ],
+   "page": 20,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0096"
+  },
+  {
+   "type": "question",
+   "chapter": "6. Control And Coordination",
+   "level": 1,
+   "marks": 1,
+   "question": "The gap between the two neurons.",
+   "options": [
+    "Axon",
+    "Synapse",
+    "Dendrites",
+    "Cyton"
+   ],
+   "page": 20,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0097"
+  },
+  {
+   "type": "question",
+   "chapter": "6. Control And Coordination",
+   "level": 1,
+   "marks": 1,
+   "question": "Which part of the brain maintains the posture and balance of the body as well as precision of voluntary actions?",
+   "options": [
+    "Cerebrum",
+    "Cerebellum",
+    "Hypothalamus",
+    "Diencephalon."
+   ],
+   "page": 20,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0098"
+  },
+  {
+   "type": "question",
+   "chapter": "6. Control And Coordination",
+   "level": 1,
+   "marks": 1,
+   "question": "If a potted plant in kept in a dark room with a single small window letting in sunlight, the shoot bends towards the light which plant hormone is primarily responsible for this growth?",
+   "options": [
+    "Auxin",
+    "Gibberellin",
+    "Cytokinin",
+    "ABA"
+   ],
+   "page": 20,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0099"
+  },
+  {
+   "type": "question",
+   "chapter": "6. Control And Coordination",
+   "level": 1,
+   "marks": 1,
+   "question": "A climber plant grows by coiling around a nearby stick. Which stimulus causes this response?",
+   "options": [
+    "Light",
+    "Water",
+    "Touch",
+    "Gravity"
+   ],
+   "page": 20,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0100"
+  },
+  {
+   "type": "question",
+   "chapter": "6. Control And Coordination",
+   "level": 1,
+   "marks": 1,
+   "question": "A potted plant in placed near a window. After a few days, its stem bends towards the sun light, which hormone is mainly responsible for this response?",
+   "options": [
+    "ABA",
+    "Gibberellin",
+    "Auxin",
+    "Cytokinin"
+   ],
+   "page": 20,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0101"
+  },
+  {
+   "type": "question",
+   "chapter": "6. Control And Coordination",
+   "level": 1,
+   "marks": 1,
+   "question": "Which hormone deficiency leads to high blood sugar levels and diabetes?",
+   "options": [
+    "Thyroxin",
+    "Adrenaline",
+    "Growth hormone",
+    "Insulin"
+   ],
+   "page": 20,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0102"
+  },
+  {
+   "type": "question",
+   "chapter": "6. Control And Coordination",
+   "level": 1,
+   "marks": 1,
+   "question": "Which of the following is the male sex hormone?",
+   "options": [
+    "Testosterone",
+    "Estrogen",
+    "Progesterone",
+    "Thyroxin"
+   ],
+   "page": 20,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0103"
+  },
+  {
+   "type": "question",
+   "chapter": "6. Control And Coordination",
+   "level": 1,
+   "marks": 1,
+   "question": "Estrogen is a hormone secreted by which female reproductive organ?",
+   "options": [
+    "uterus",
+    "Fallopian tube",
+    "Ovary",
+    "Pituitary gland"
+   ],
+   "page": 20,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0104"
+  },
+  {
+   "type": "question",
+   "chapter": "6. Control And Coordination",
+   "level": 1,
+   "marks": 1,
+   "question": "Peripheral nervous system consists of _________________ and _________________",
+   "options": null,
+   "page": 22,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0105"
+  },
+  {
+   "type": "question",
+   "chapter": "6. Control And Coordination",
+   "level": 1,
+   "marks": 1,
+   "question": "Central Nervous system consists of _________________ and _____________________",
+   "options": null,
+   "page": 22,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0106"
+  },
+  {
+   "type": "question",
+   "chapter": "6. Control And Coordination",
+   "level": 1,
+   "marks": 1,
+   "question": "A quick sudden, immediate response of the body to certain stimuli is __________________",
+   "options": null,
+   "page": 22,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0107"
+  },
+  {
+   "type": "question",
+   "chapter": "6. Control And Coordination",
+   "level": 1,
+   "marks": 1,
+   "question": "The main thinking part of the brain is ______________________",
+   "options": null,
+   "page": 22,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0108"
+  },
+  {
+   "type": "question",
+   "chapter": "6. Control And Coordination",
+   "level": 1,
+   "marks": 1,
+   "question": "Involuntary actions are controlled by the ___________________ and _____________",
+   "options": null,
+   "page": 22,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0109"
+  },
+  {
+   "type": "question",
+   "chapter": "6. Control And Coordination",
+   "level": 1,
+   "marks": 1,
+   "question": "The movement of a plant part in response to a chemical stimulus is ___________________",
+   "options": null,
+   "page": 22,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0110"
+  },
+  {
+   "type": "question",
+   "chapter": "6. Control And Coordination",
+   "level": 1,
+   "marks": 1,
+   "question": "Plant roots show negative _____________ because they grow away from light.",
+   "options": null,
+   "page": 22,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0111"
+  },
+  {
+   "type": "question",
+   "chapter": "6. Control And Coordination",
+   "level": 1,
+   "marks": 1,
+   "question": "_________ and __________ hormones help in the growth of the stem of a plant.",
+   "options": null,
+   "page": 22,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0112"
+  },
+  {
+   "type": "question",
+   "chapter": "6. Control And Coordination",
+   "level": 1,
+   "marks": 1,
+   "question": "Deficiency of growth hormone in childhood leads to ______________________",
+   "options": null,
+   "page": 22,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0113"
+  },
+  {
+   "type": "question",
+   "chapter": "6. Control And Coordination",
+   "level": 1,
+   "marks": 1,
+   "question": "Blood Sugar levels are regulated by _____________________ gland.",
+   "options": null,
+   "page": 22,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0114"
+  },
+  {
+   "type": "question",
+   "chapter": "6. Control And Coordination",
+   "level": 2,
+   "marks": 8,
+   "question": "Compare and contrast nervous and hormonal co-ordination mechanism in animals.",
+   "options": null,
+   "page": 22,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0115"
+  },
+  {
+   "type": "question",
+   "chapter": "6. Control And Coordination",
+   "level": 2,
+   "marks": 8,
+   "question": "How does chemical co-ordination occur in plants.",
+   "options": null,
+   "page": 22,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0116"
+  },
+  {
+   "type": "question",
+   "chapter": "6. Control And Coordination",
+   "level": 2,
+   "marks": 8,
+   "question": "How is the brain protected? Explain its structure briefly.",
+   "options": null,
+   "page": 22,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0117"
+  },
+  {
+   "type": "question",
+   "chapter": "6. Control And Coordination",
+   "level": 2,
+   "marks": 8,
+   "question": "Analyse the various components of a reflex arc and their functions.",
+   "options": null,
+   "page": 22,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0118"
+  },
+  {
+   "type": "question",
+   "chapter": "6. Control And Coordination",
+   "level": 2,
+   "marks": 4,
+   "question": "What are the differences between Reflex action and Walking?",
+   "options": null,
+   "page": 22,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0119"
+  },
+  {
+   "type": "question",
+   "chapter": "6. Control And Coordination",
+   "level": 2,
+   "marks": 2,
+   "question": "What will be the consequences if iodine is deficient in our daily food for a long time?",
+   "options": null,
+   "page": 22,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0120"
+  },
+  {
+   "type": "question",
+   "chapter": "6. Control And Coordination",
+   "level": 2,
+   "marks": 2,
+   "question": "If you meet a doctor what type of questions would you ask about Pancreas related problem?",
+   "options": null,
+   "page": 22,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0121"
+  },
+  {
+   "type": "question",
+   "chapter": "6. Control And Coordination",
+   "level": 2,
+   "marks": 2,
+   "question": "A group of students is performing the phototropism experiment. Explain how dividing responsibilities among members improves the reliability of the experiment.",
+   "options": null,
+   "page": 22,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0122"
+  },
+  {
+   "type": "question",
+   "chapter": "6. Control And Coordination",
+   "level": 2,
+   "marks": 2,
+   "question": "A group of students is testing human reflex arc reactions. Suggest how they should divide specific roles among the members for better testing of the reflex arc.",
+   "options": null,
+   "page": 22,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0123"
+  },
+  {
+   "type": "question",
+   "chapter": "6. Control And Coordination",
+   "level": 2,
+   "marks": 2,
+   "question": "A group of students conducts anti – smoking campaign targeted at teenagers. Explain how dividing responsibilities among the students.",
+   "options": null,
+   "page": 22,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0124"
+  },
+  {
+   "type": "question",
+   "chapter": "6. Control And Coordination",
+   "level": 2,
+   "marks": 2,
+   "question": "In community health camp students observed a rise in adult – onset diabetes. What life style awareness should be spread by the students?",
+   "options": null,
+   "page": 22,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0125"
+  },
+  {
+   "type": "question",
+   "chapter": "6. Control And Coordination",
+   "level": 2,
+   "marks": 1,
+   "question": "Involuntary actions such as blood pressure, salivation and Vomiting are controlled by which part of the brain.",
+   "options": [
+    "Forebrain",
+    "Cerebellum",
+    "Midbrain",
+    "Medulla"
+   ],
+   "page": 22,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0126"
+  },
+  {
+   "type": "question",
+   "chapter": "6. Control And Coordination",
+   "level": 2,
+   "marks": 1,
+   "question": "Which of the following plant hormone inhibits plant growth?",
+   "options": [
+    "Auxin",
+    "ABA",
+    "Gibberellin",
+    "Cytokinin"
+   ],
+   "page": 22,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0127"
+  },
+  {
+   "type": "question",
+   "chapter": "6. Control And Coordination",
+   "level": 2,
+   "marks": 1,
+   "question": "A doctor taps below a patient’s knee cap to check the knee jerk response. Which Biological process is being tested?",
+   "options": [
+    "Hormonal co-ordination",
+    "Reflex action.",
+    "Voluntary movement",
+    "Knee strength"
+   ],
+   "page": 22,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0128"
+  },
+  {
+   "type": "question",
+   "chapter": "6. Control And Coordination",
+   "level": 2,
+   "marks": 1,
+   "question": "In ‘X’ in the following pathway. Receptors → Sensory neuron → X → Motor neuron → Effector organ.",
+   "options": null,
+   "page": 24,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0129"
+  },
+  {
+   "type": "question",
+   "chapter": "6. Control And Coordination",
+   "level": 2,
+   "marks": 1,
+   "question": "The precision of voluntary actions like walking in a straight line, riding a bicycle are controlled by __________________________",
+   "options": null,
+   "page": 24,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0130"
+  },
+  {
+   "type": "question",
+   "chapter": "6. Control And Coordination",
+   "level": 2,
+   "marks": 1,
+   "question": "Directional growth in plants in response to an external stimulus are called _____________",
+   "options": null,
+   "page": 24,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0131"
+  },
+  {
+   "type": "question",
+   "chapter": "6. Control And Coordination",
+   "level": 2,
+   "marks": 1,
+   "question": "Menstrual cycle is regulated by _______________ and __________________ hormones.",
+   "options": null,
+   "page": 24,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0132"
+  },
+  {
+   "type": "question",
+   "chapter": "7. How Do Organisms Reproduce?",
+   "level": 1,
+   "marks": 8,
+   "question": "Describe the procedure you followed in your laboratory to observe spore formation in Rhizopus.",
+   "options": null,
+   "page": 24,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0133"
+  },
+  {
+   "type": "question",
+   "chapter": "7. How Do Organisms Reproduce?",
+   "level": 1,
+   "marks": 8,
+   "question": "Write the procedure to observe budding in Yeast.",
+   "options": null,
+   "page": 24,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0134"
+  },
+  {
+   "type": "question",
+   "chapter": "7. How Do Organisms Reproduce?",
+   "level": 1,
+   "marks": 4,
+   "question": "Draw a neat labelled diagram showing fertilization process in flower",
+   "options": null,
+   "page": 24,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0135"
+  },
+  {
+   "type": "question",
+   "chapter": "7. How Do Organisms Reproduce?",
+   "level": 1,
+   "marks": 4,
+   "question": "Draw a neat labelled diagram of the male reproductive system.",
+   "options": null,
+   "page": 24,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0136"
+  },
+  {
+   "type": "question",
+   "chapter": "7. How Do Organisms Reproduce?",
+   "level": 1,
+   "marks": 4,
+   "question": "Draw a neat labelled diagram of the female reproductive system.",
+   "options": null,
+   "page": 24,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0137"
+  },
+  {
+   "type": "question",
+   "chapter": "7. How Do Organisms Reproduce?",
+   "level": 1,
+   "marks": 4,
+   "question": "Draw a neat labelled diagram of the L.S. of flower.",
+   "options": null,
+   "page": 24,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0138"
+  },
+  {
+   "type": "question",
+   "chapter": "7. How Do Organisms Reproduce?",
+   "level": 1,
+   "marks": 2,
+   "question": "Write two slogans to create awareness about HIV/AIDS.",
+   "options": null,
+   "page": 24,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0139"
+  },
+  {
+   "type": "question",
+   "chapter": "7. How Do Organisms Reproduce?",
+   "level": 1,
+   "marks": 2,
+   "question": "Write two slogans to create awareness about the harmful effects of female foeticide",
+   "options": null,
+   "page": 24,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0140"
+  },
+  {
+   "type": "question",
+   "chapter": "7. How Do Organisms Reproduce?",
+   "level": 1,
+   "marks": 2,
+   "question": "Write two slogans to promote girl child and oppose female foeticide.",
+   "options": null,
+   "page": 24,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0141"
+  },
+  {
+   "type": "question",
+   "chapter": "7. How Do Organisms Reproduce?",
+   "level": 1,
+   "marks": 2,
+   "question": "Write two slogans against child marriages (or) underage marriages.",
+   "options": null,
+   "page": 24,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0142"
+  },
+  {
+   "type": "question",
+   "chapter": "7. How Do Organisms Reproduce?",
+   "level": 1,
+   "marks": 1,
+   "question": "Write the full form of HIV",
+   "options": null,
+   "page": 24,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0143"
+  },
+  {
+   "type": "question",
+   "chapter": "7. How Do Organisms Reproduce?",
+   "level": 1,
+   "marks": 1,
+   "question": "Write the full form of AIDS",
+   "options": null,
+   "page": 24,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0144"
+  },
+  {
+   "type": "question",
+   "chapter": "7. How Do Organisms Reproduce?",
+   "level": 1,
+   "marks": 1,
+   "question": "Write a non-surgical contraceptive method used in females",
+   "options": null,
+   "page": 24,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0145"
+  },
+  {
+   "type": "question",
+   "chapter": "7. How Do Organisms Reproduce?",
+   "level": 1,
+   "marks": 1,
+   "question": "A large germ cell with food reserves is ___________.",
+   "options": null,
+   "page": 24,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0146"
+  },
+  {
+   "type": "question",
+   "chapter": "7. How Do Organisms Reproduce?",
+   "level": 1,
+   "marks": 1,
+   "question": "A small germ cell with motility is ___________.",
+   "options": null,
+   "page": 24,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0147"
+  },
+  {
+   "type": "question",
+   "chapter": "7. How Do Organisms Reproduce?",
+   "level": 1,
+   "marks": 1,
+   "question": "Name the hormone secreted by testes",
+   "options": null,
+   "page": 24,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0148"
+  },
+  {
+   "type": "question",
+   "chapter": "7. How Do Organisms Reproduce?",
+   "level": 1,
+   "marks": 1,
+   "question": "Name one sexually transmitted disease",
+   "options": null,
+   "page": 24,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0149"
+  },
+  {
+   "type": "question",
+   "chapter": "7. How Do Organisms Reproduce?",
+   "level": 1,
+   "marks": 1,
+   "question": "What is fertilization?",
+   "options": null,
+   "page": 24,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0150"
+  },
+  {
+   "type": "question",
+   "chapter": "7. How Do Organisms Reproduce?",
+   "level": 1,
+   "marks": 1,
+   "question": "Name the flower parts in which germ cells are present.",
+   "options": null,
+   "page": 24,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0151"
+  },
+  {
+   "type": "question",
+   "chapter": "7. How Do Organisms Reproduce?",
+   "level": 1,
+   "marks": 1,
+   "question": "What is the gestation period in humans?",
+   "options": null,
+   "page": 24,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0152"
+  },
+  {
+   "type": "question",
+   "chapter": "7. How Do Organisms Reproduce?",
+   "level": 1,
+   "marks": 1,
+   "question": "Name an organism in which binary fission is seen",
+   "options": null,
+   "page": 24,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0153"
+  },
+  {
+   "type": "question",
+   "chapter": "7. How Do Organisms Reproduce?",
+   "level": 1,
+   "marks": 1,
+   "question": "Name an organism in which budding is seen",
+   "options": null,
+   "page": 24,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0154"
+  },
+  {
+   "type": "question",
+   "chapter": "7. How Do Organisms Reproduce?",
+   "level": 1,
+   "marks": 1,
+   "question": "Name the plant which can reproduce through leaf buds",
+   "options": null,
+   "page": 24,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0155"
+  },
+  {
+   "type": "question",
+   "chapter": "7. How Do Organisms Reproduce?",
+   "level": 1,
+   "marks": 1,
+   "question": "Name the organism in which spore formation is seen",
+   "options": null,
+   "page": 24,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0156"
+  },
+  {
+   "type": "question",
+   "chapter": "7. How Do Organisms Reproduce?",
+   "level": 1,
+   "marks": 1,
+   "question": "Pollen grains are present in which part of a flower?",
+   "options": null,
+   "page": 24,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0157"
+  },
+  {
+   "type": "question",
+   "chapter": "7. How Do Organisms Reproduce?",
+   "level": 1,
+   "marks": 1,
+   "question": "Identify this picture and write the name of the plant",
+   "options": null,
+   "page": 26,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0158"
+  },
+  {
+   "type": "question",
+   "chapter": "7. How Do Organisms Reproduce?",
+   "level": 1,
+   "marks": 1,
+   "question": "Identify the part ‘A’ & ‘B’",
+   "options": null,
+   "page": 26,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0159"
+  },
+  {
+   "type": "question",
+   "chapter": "7. How Do Organisms Reproduce?",
+   "level": 1,
+   "marks": 1,
+   "question": "Ovules are present in which part of the flower.",
+   "options": null,
+   "page": 26,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0160"
+  },
+  {
+   "type": "question",
+   "chapter": "7. How Do Organisms Reproduce?",
+   "level": 1,
+   "marks": 1,
+   "question": "Name the organism that reproduces through regeneration.",
+   "options": null,
+   "page": 26,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0161"
+  },
+  {
+   "type": "question",
+   "chapter": "7. How Do Organisms Reproduce?",
+   "level": 1,
+   "marks": 1,
+   "question": "A student observes that pollen from a flower lands on the stigma of the same flower which of the following is correct? () A. Cross pollination B. Self pollination C. Fruit formation D. Seed formation",
+   "options": null,
+   "page": 26,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0162"
+  },
+  {
+   "type": "question",
+   "chapter": "7. How Do Organisms Reproduce?",
+   "level": 1,
+   "marks": 1,
+   "question": "“Ramesh said testes produce only sperm.” Which of the following is correct to clear this misconception. A. Testes produce both sperm and testosterone B. Testes produce only testosterone C. Testes produce urine and sperm D. Testes produce sperm and enzymes",
+   "options": null,
+   "page": 26,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0163"
+  },
+  {
+   "type": "question",
+   "chapter": "7. How Do Organisms Reproduce?",
+   "level": 2,
+   "marks": 8,
+   "question": "Describe the procedure to grow new plants vegetatively using a potato",
+   "options": null,
+   "page": 26,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0164"
+  },
+  {
+   "type": "question",
+   "chapter": "7. How Do Organisms Reproduce?",
+   "level": 2,
+   "marks": 8,
+   "question": "Describe the procedure followed by you to grow a money plant vegetatively.",
+   "options": null,
+   "page": 26,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0165"
+  },
+  {
+   "type": "question",
+   "chapter": "7. How Do Organisms Reproduce?",
+   "level": 2,
+   "marks": 8,
+   "question": "Describe the procedure followed by you to observe spirogyra filaments in pond water",
+   "options": null,
+   "page": 26,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0166"
+  },
+  {
+   "type": "question",
+   "chapter": "7. How Do Organisms Reproduce?",
+   "level": 2,
+   "marks": 4,
+   "question": "Draw a neat labelled diagram of the budding process seen in Hydra",
+   "options": null,
+   "page": 26,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0167"
+  },
+  {
+   "type": "question",
+   "chapter": "7. How Do Organisms Reproduce?",
+   "level": 2,
+   "marks": 4,
+   "question": "Draw a neat labelled diagram showing stages of binary fission in Amoeba",
+   "options": null,
+   "page": 26,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0168"
+  },
+  {
+   "type": "question",
+   "chapter": "7. How Do Organisms Reproduce?",
+   "level": 2,
+   "marks": 2,
+   "question": "Write two slogans to create awareness about good touch and bad touch.",
+   "options": null,
+   "page": 26,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0169"
+  },
+  {
+   "type": "question",
+   "chapter": "7. How Do Organisms Reproduce?",
+   "level": 2,
+   "marks": 2,
+   "question": "Write two slogans to create awareness regarding drug abuse.",
+   "options": null,
+   "page": 26,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0170"
+  },
+  {
+   "type": "question",
+   "chapter": "7. How Do Organisms Reproduce?",
+   "level": 2,
+   "marks": 1,
+   "question": "Name the structure that supplies nutrients to the embryo during pregnancy",
+   "options": null,
+   "page": 26,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0171"
+  },
+  {
+   "type": "question",
+   "chapter": "7. How Do Organisms Reproduce?",
+   "level": 2,
+   "marks": 1,
+   "question": "Write full form of DNA",
+   "options": null,
+   "page": 26,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0172"
+  },
+  {
+   "type": "question",
+   "chapter": "7. How Do Organisms Reproduce?",
+   "level": 2,
+   "marks": 1,
+   "question": "Which surgical contraceptive method is followed in females?",
+   "options": null,
+   "page": 26,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0173"
+  },
+  {
+   "type": "question",
+   "chapter": "7. How Do Organisms Reproduce?",
+   "level": 2,
+   "marks": 1,
+   "question": "Which surgical contraceptive method is used in men?",
+   "options": null,
+   "page": 26,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0174"
+  },
+  {
+   "type": "question",
+   "chapter": "7. How Do Organisms Reproduce?",
+   "level": 2,
+   "marks": 1,
+   "question": "Name the glands present in the male reproductive system.",
+   "options": null,
+   "page": 26,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0175"
+  },
+  {
+   "type": "question",
+   "chapter": "7. How Do Organisms Reproduce?",
+   "level": 2,
+   "marks": 1,
+   "question": "The testes are located outside the body in a sac called ___________.",
+   "options": null,
+   "page": 26,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0176"
+  },
+  {
+   "type": "question",
+   "chapter": "8. Heredity",
+   "level": 1,
+   "marks": 8,
+   "question": "Explain Mendel’s Monohybrid Cross experiment with the Punnett square. (OR) “Traits may be dominant or recessive”. Analyse the statement as per Mendel’s experiments.",
+   "options": null,
+   "page": 28,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0177"
+  },
+  {
+   "type": "question",
+   "chapter": "8. Heredity",
+   "level": 1,
+   "marks": 8,
+   "question": "Explain Sex Determination in human beings. (OR) Male / Father is responsible for sex determination of baby. Do you agree? If so analyze in detail.",
+   "options": null,
+   "page": 28,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0178"
+  },
+  {
+   "type": "question",
+   "chapter": "8. Heredity",
+   "level": 1,
+   "marks": 8,
+   "question": "Explain Mendel’s Dihybrid Cross experiment with the Punnett square. (OR) “Traits are inherited independently.” Analyse the statement as per Mendel’s experiments.",
+   "options": null,
+   "page": 28,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0179"
+  },
+  {
+   "type": "question",
+   "chapter": "8. Heredity",
+   "level": 1,
+   "marks": 2,
+   "question": "What are autosomes and sex chromosomes (allosomes)?",
+   "options": null,
+   "page": 28,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0180"
+  },
+  {
+   "type": "question",
+   "chapter": "8. Heredity",
+   "level": 1,
+   "marks": 2,
+   "question": "What are the contrasting visible characters observed in the pea plant by Mendel?",
+   "options": null,
+   "page": 28,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0181"
+  },
+  {
+   "type": "question",
+   "chapter": "8. Heredity",
+   "level": 1,
+   "marks": 2,
+   "question": "What are sex chromosomes? State the combination of sex chromosomes present in the human males and females.",
+   "options": null,
+   "page": 28,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0182"
+  },
+  {
+   "type": "question",
+   "chapter": "8. Heredity",
+   "level": 1,
+   "marks": 2,
+   "question": "What determines sex in reptiles and snails?",
+   "options": null,
+   "page": 28,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0183"
+  },
+  {
+   "type": "question",
+   "chapter": "8. Heredity",
+   "level": 1,
+   "marks": 2,
+   "question": "Trait ‘A’ exists in 10% of a population of an asexually reproducing species and Trait ‘B’ exists in 60% of the same population. Which trait existed first in the population? Why?",
+   "options": null,
+   "page": 28,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0184"
+  },
+  {
+   "type": "question",
+   "chapter": "8. Heredity",
+   "level": 1,
+   "marks": 1,
+   "question": "Write the phenotypic ratio of a monohybrid cross.",
+   "options": null,
+   "page": 28,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0185"
+  },
+  {
+   "type": "question",
+   "chapter": "8. Heredity",
+   "level": 1,
+   "marks": 1,
+   "question": "Write the genotypic ratio of a monohybrid cross.",
+   "options": null,
+   "page": 28,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0186"
+  },
+  {
+   "type": "question",
+   "chapter": "8. Heredity",
+   "level": 1,
+   "marks": 1,
+   "question": "Write the phenotypic ratio of a dihybrid cross.",
+   "options": null,
+   "page": 28,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0187"
+  },
+  {
+   "type": "question",
+   "chapter": "8. Heredity",
+   "level": 1,
+   "marks": 1,
+   "question": "Male germ cell contains ………….. a. 22+ X b. 22+ Y c. 22+ XY d. Option a or b",
+   "options": null,
+   "page": 28,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0188"
+  },
+  {
+   "type": "question",
+   "chapter": "8. Heredity",
+   "level": 1,
+   "marks": 1,
+   "question": "What are variations?",
+   "options": null,
+   "page": 28,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0189"
+  },
+  {
+   "type": "question",
+   "chapter": "8. Heredity",
+   "level": 1,
+   "marks": 1,
+   "question": "Give two examples of variations in humans.",
+   "options": null,
+   "page": 28,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0190"
+  },
+  {
+   "type": "question",
+   "chapter": "8. Heredity",
+   "level": 1,
+   "marks": 1,
+   "question": "Female germ cell contains …………..",
+   "options": [
+    "22+ X",
+    "22+ XX",
+    "22+ Y",
+    "All the above"
+   ],
+   "page": 28,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0191"
+  },
+  {
+   "type": "question",
+   "chapter": "8. Heredity",
+   "level": 1,
+   "marks": 1,
+   "question": "Which type of reproduction produces a maximum number of successful variations?",
+   "options": null,
+   "page": 28,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0192"
+  },
+  {
+   "type": "question",
+   "chapter": "8. Heredity",
+   "level": 1,
+   "marks": 1,
+   "question": "Who is called the father of genetics?",
+   "options": null,
+   "page": 28,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0193"
+  },
+  {
+   "type": "question",
+   "chapter": "8. Heredity",
+   "level": 1,
+   "marks": 1,
+   "question": "In the genotype ‘T’, identify the recessive allele.",
+   "options": null,
+   "page": 28,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0194"
+  },
+  {
+   "type": "question",
+   "chapter": "8. Heredity",
+   "level": 1,
+   "marks": 1,
+   "question": "In the genotype ‘RrYy’, identify the dominant alleles.",
+   "options": null,
+   "page": 28,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0195"
+  },
+  {
+   "type": "question",
+   "chapter": "8. Heredity",
+   "level": 2,
+   "marks": 8,
+   "question": "Explain how traits get expressed in organisms with an example. (OR) Explain the role of genes in inheritance.",
+   "options": null,
+   "page": 30,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0196"
+  },
+  {
+   "type": "question",
+   "chapter": "8. Heredity",
+   "level": 2,
+   "marks": 8,
+   "question": "How is the equal genetic contribution of male and female parents ensured in the progeny?",
+   "options": null,
+   "page": 30,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0197"
+  },
+  {
+   "type": "question",
+   "chapter": "8. Heredity",
+   "level": 2,
+   "marks": 2,
+   "question": "Define dominant and recessive traits based on Mendel’s experiments.",
+   "options": null,
+   "page": 30,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0198"
+  },
+  {
+   "type": "question",
+   "chapter": "8. Heredity",
+   "level": 2,
+   "marks": 2,
+   "question": "What is a gene? How do genes control traits in living organisms?",
+   "options": null,
+   "page": 30,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0199"
+  },
+  {
+   "type": "question",
+   "chapter": "8. Heredity",
+   "level": 2,
+   "marks": 2,
+   "question": "Why do sexually reproducing organisms show greater variations?",
+   "options": null,
+   "page": 30,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0200"
+  },
+  {
+   "type": "question",
+   "chapter": "8. Heredity",
+   "level": 2,
+   "marks": 1,
+   "question": "Give two examles of organisms in which sex determination is not genetical.",
+   "options": null,
+   "page": 30,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0201"
+  },
+  {
+   "type": "question",
+   "chapter": "8. Heredity",
+   "level": 2,
+   "marks": 1,
+   "question": "Name the information source for making proteins in the cells.",
+   "options": null,
+   "page": 30,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0202"
+  },
+  {
+   "type": "question",
+   "chapter": "8. Heredity",
+   "level": 2,
+   "marks": 1,
+   "question": "What will be the sex of a child, if sperm carrying ‘Y’ chromosome fertilizes ovum?",
+   "options": null,
+   "page": 30,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0203"
+  },
+  {
+   "type": "question",
+   "chapter": "13. Our Environment",
+   "level": 1,
+   "marks": 4,
+   "question": "“The use of disposable paper cups is environmentally preferable to plastic cups or clay cups for serving tea in trains.” Support the statement.",
+   "options": null,
+   "page": 30,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0204"
+  },
+  {
+   "type": "question",
+   "chapter": "13. Our Environment",
+   "level": 1,
+   "marks": 4,
+   "question": "“Pesticide residues in our food items cannot be completely removed by surface washing.” Support the statement using the concept of Biological Magnification.",
+   "options": null,
+   "page": 30,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0205"
+  },
+  {
+   "type": "question",
+   "chapter": "13. Our Environment",
+   "level": 1,
+   "marks": 4,
+   "question": "“The amount of energy transferred from one trophic level to another in a food chain gradually decreases.” Justify the statement.",
+   "options": null,
+   "page": 30,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0206"
+  },
+  {
+   "type": "question",
+   "chapter": "13. Our Environment",
+   "level": 1,
+   "marks": 4,
+   "question": "“The depletion of the atmospheric ozone layer poses a severe threat to the health of living organisms on Earth.” — Justify the statement.",
+   "options": null,
+   "page": 30,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0207"
+  },
+  {
+   "type": "question",
+   "chapter": "13. Our Environment",
+   "level": 1,
+   "marks": 4,
+   "question": "Suggest any two methods to help in reducing the problem of waste disposal",
+   "options": null,
+   "page": 30,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0208"
+  },
+  {
+   "type": "question",
+   "chapter": "13. Our Environment",
+   "level": 1,
+   "marks": 4,
+   "question": "Suggest a few environmentally friendly practices to reduce waste in your locality",
+   "options": null,
+   "page": 30,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0209"
+  },
+  {
+   "type": "question",
+   "chapter": "13. Our Environment",
+   "level": 1,
+   "marks": 4,
+   "question": "What precautions do you suggest to reduce the biodegradable wastes?",
+   "options": null,
+   "page": 30,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0210"
+  },
+  {
+   "type": "question",
+   "chapter": "13. Our Environment",
+   "level": 1,
+   "marks": 4,
+   "question": "Suggest what methods could be applied to reduce our intake of pesticides?",
+   "options": null,
+   "page": 30,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0211"
+  },
+  {
+   "type": "question",
+   "chapter": "13. Our Environment",
+   "level": 1,
+   "marks": 4,
+   "question": "Write some suggestions to protect the ozone layer.",
+   "options": null,
+   "page": 30,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0212"
+  },
+  {
+   "type": "question",
+   "chapter": "13. Our Environment",
+   "level": 1,
+   "marks": 4,
+   "question": "Contribute some safe methods to maintain non-biodegradable substances generated in your house?",
+   "options": null,
+   "page": 30,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0213"
+  },
+  {
+   "type": "question",
+   "chapter": "13. Our Environment",
+   "level": 1,
+   "marks": 2,
+   "question": "Write two slogans on “Prevention of food wastage”",
+   "options": null,
+   "page": 30,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0214"
+  },
+  {
+   "type": "question",
+   "chapter": "13. Our Environment",
+   "level": 1,
+   "marks": 2,
+   "question": "Write two slogans to promote awareness in your classmates about eco-friendly activities",
+   "options": null,
+   "page": 30,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0215"
+  },
+  {
+   "type": "question",
+   "chapter": "13. Our Environment",
+   "level": 1,
+   "marks": 2,
+   "question": "Write two slogans to create awareness on ozone depletion.",
+   "options": null,
+   "page": 30,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0216"
+  },
+  {
+   "type": "question",
+   "chapter": "13. Our Environment",
+   "level": 1,
+   "marks": 2,
+   "question": "Write two slogans to create awareness on waste management",
+   "options": null,
+   "page": 30,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0217"
+  },
+  {
+   "type": "question",
+   "chapter": "13. Our Environment",
+   "level": 1,
+   "marks": 2,
+   "question": "What would happen if there were no decomposers in an ecosystem?",
+   "options": null,
+   "page": 32,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0218"
+  },
+  {
+   "type": "question",
+   "chapter": "13. Our Environment",
+   "level": 1,
+   "marks": 2,
+   "question": "What would happen if all the producers are removed from an ecosystem?",
+   "options": null,
+   "page": 32,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0219"
+  },
+  {
+   "type": "question",
+   "chapter": "13. Our Environment",
+   "level": 1,
+   "marks": 1,
+   "question": "Identify the given picture.",
+   "options": null,
+   "page": 32,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0220"
+  },
+  {
+   "type": "question",
+   "chapter": "13. Our Environment",
+   "level": 1,
+   "marks": 1,
+   "question": "Identify the producer shown in the food chain.",
+   "options": null,
+   "page": 32,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0221"
+  },
+  {
+   "type": "question",
+   "chapter": "13. Our Environment",
+   "level": 1,
+   "marks": 1,
+   "question": "Identify the primary consumer?",
+   "options": null,
+   "page": 32,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0222"
+  },
+  {
+   "type": "question",
+   "chapter": "13. Our Environment",
+   "level": 1,
+   "marks": 1,
+   "question": "Which organism is the secondary consumer?",
+   "options": null,
+   "page": 32,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0223"
+  },
+  {
+   "type": "question",
+   "chapter": "13. Our Environment",
+   "level": 1,
+   "marks": 1,
+   "question": "Identify the tertiary consumer.",
+   "options": null,
+   "page": 32,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0224"
+  },
+  {
+   "type": "question",
+   "chapter": "13. Our Environment",
+   "level": 1,
+   "marks": 1,
+   "question": "Which organism occupies the highest trophic level?",
+   "options": null,
+   "page": 32,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0225"
+  },
+  {
+   "type": "question",
+   "chapter": "13. Our Environment",
+   "level": 1,
+   "marks": 1,
+   "question": "Observe the information given in the picture and find out the source of energy for herbivores.",
+   "options": null,
+   "page": 32,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0226"
+  },
+  {
+   "type": "question",
+   "chapter": "13. Our Environment",
+   "level": 1,
+   "marks": 1,
+   "question": "In which direction does energy flow?",
+   "options": null,
+   "page": 32,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0227"
+  },
+  {
+   "type": "question",
+   "chapter": "13. Our Environment",
+   "level": 1,
+   "marks": 1,
+   "question": "Identify the given picture",
+   "options": null,
+   "page": 32,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0228"
+  },
+  {
+   "type": "question",
+   "chapter": "13. Our Environment",
+   "level": 1,
+   "marks": 1,
+   "question": "Identify the organisms that occupy the first trophic level.",
+   "options": null,
+   "page": 32,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0229"
+  },
+  {
+   "type": "question",
+   "chapter": "13. Our Environment",
+   "level": 1,
+   "marks": 1,
+   "question": "Identify the organisms that occupy the top trophic level.",
+   "options": null,
+   "page": 32,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0230"
+  },
+  {
+   "type": "question",
+   "chapter": "13. Our Environment",
+   "level": 1,
+   "marks": 1,
+   "question": "What does this diagram indicate?",
+   "options": null,
+   "page": 32,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0231"
+  },
+  {
+   "type": "question",
+   "chapter": "13. Our Environment",
+   "level": 1,
+   "marks": 1,
+   "question": "What can you conclude regarding the energy availability at each trophic level, from the information given in the picture. Observe the direction of the arrows. What do the arrows represent?",
+   "options": null,
+   "page": 32,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0232"
+  },
+  {
+   "type": "question",
+   "chapter": "13. Our Environment",
+   "level": 1,
+   "marks": 1,
+   "question": "Observe the given diagram and identify the source of energy shown at the bottom.",
+   "options": null,
+   "page": 32,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0233"
+  },
+  {
+   "type": "question",
+   "chapter": "13. Our Environment",
+   "level": 1,
+   "marks": 1,
+   "question": "Find out a,b and c, related to which ecosystems.",
+   "options": null,
+   "page": 34,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0234"
+  },
+  {
+   "type": "question",
+   "chapter": "13. Our Environment",
+   "level": 1,
+   "marks": 1,
+   "question": "What is shown in the picture?",
+   "options": null,
+   "page": 34,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0235"
+  },
+  {
+   "type": "question",
+   "chapter": "13. Our Environment",
+   "level": 1,
+   "marks": 1,
+   "question": "Which process is shown in the picture? O + O2 → O3",
+   "options": null,
+   "page": 34,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0236"
+  },
+  {
+   "type": "question",
+   "chapter": "13. Our Environment",
+   "level": 1,
+   "marks": 1,
+   "question": "What is the source of energy for producers?",
+   "options": null,
+   "page": 34,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0237"
+  },
+  {
+   "type": "question",
+   "chapter": "13. Our Environment",
+   "level": 1,
+   "marks": 1,
+   "question": "How much percent of solar energy do terrestrial plants capture and utilise from sunlight that falls on them?",
+   "options": null,
+   "page": 34,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0238"
+  },
+  {
+   "type": "question",
+   "chapter": "13. Our Environment",
+   "level": 1,
+   "marks": 1,
+   "question": "How much energy is transferred from one trophic level to the next trophic level of an ecosystem?",
+   "options": null,
+   "page": 34,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0239"
+  },
+  {
+   "type": "question",
+   "chapter": "13. Our Environment",
+   "level": 1,
+   "marks": 1,
+   "question": "What are the abiotic components of an ecosystem?",
+   "options": null,
+   "page": 34,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0240"
+  },
+  {
+   "type": "question",
+   "chapter": "13. Our Environment",
+   "level": 1,
+   "marks": 1,
+   "question": "What are the biotic components of an ecosystem?",
+   "options": null,
+   "page": 34,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0241"
+  },
+  {
+   "type": "question",
+   "chapter": "13. Our Environment",
+   "level": 1,
+   "marks": 1,
+   "question": "Expand UNEP.",
+   "options": null,
+   "page": 34,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0242"
+  },
+  {
+   "type": "question",
+   "chapter": "13. Our Environment",
+   "level": 1,
+   "marks": 1,
+   "question": "Expand CFC.",
+   "options": null,
+   "page": 34,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0243"
+  },
+  {
+   "type": "question",
+   "chapter": "13. Our Environment",
+   "level": 1,
+   "marks": 1,
+   "question": "What is the chemical name of O3.",
+   "options": null,
+   "page": 34,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0244"
+  },
+  {
+   "type": "question",
+   "chapter": "13. Our Environment",
+   "level": 1,
+   "marks": 1,
+   "question": "A farmer named Ramaiah is continuously cultivating a paddy crop in his field. Gradually, his crop yield is decreasing, production cost increased, and he is facing repeated losses. What should Ramaiah do to make his farm profitable again?",
+   "options": [
+    "Use more fertilisers.",
+    "Follow new irrigation techniques.",
+    "Have to change the crop.",
+    "Use effective chemical pesticides."
+   ],
+   "page": 34,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0245"
+  },
+  {
+   "type": "question",
+   "chapter": "13. Our Environment",
+   "level": 1,
+   "marks": 1,
+   "question": "Raghu is a farmer who cultivates paddy and grains on his land. He recently learned that thyroid problems, infertility, hormonal imbalances, and cancers are linked to the use of chemicals in our daily lives. He immediately wants to contribute to a chemical-free environment. What practical changes can he make, starting with his own farming practices?",
+   "options": [
+    "Increase the use of chemical pesticides to ensure zero crop loss, assuming they will not enter the water table.",
+    "Replace chemical fertilisers and pesticides with organic manures and bio-pesticides to prevent chemical leaching and the accumulation of toxins in the food chain.",
+    "Burn all the crop residue after harvest to ensure that no chemical traces remain on the field surface.",
+    "Only use chemicals during the night so that they evaporate before the sun rises, preventing them from affecting the crops"
+   ],
+   "page": 36,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0246"
+  },
+  {
+   "type": "question",
+   "chapter": "13. Our Environment",
+   "level": 1,
+   "marks": 1,
+   "question": "In the 1980s, the ozone layer around the Earth started to diminish. The countries started to change their strategies. The main switching strategy followed by the Nations to mitigate the issue was",
+   "options": [
+    "To reduce the release of CO‚ by planting trees.",
+    "To reduce the usage of electricity to reduce the release of harmful gases.",
+    "To use alternatives for refrigerators.",
+    "To change the fuels in vehicles"
+   ],
+   "page": 36,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0247"
+  },
+  {
+   "type": "question",
+   "chapter": "13. Our Environment",
+   "level": 1,
+   "marks": 1,
+   "question": "What probable better changes can a coffee shop owner apply when he came to be aware of the adversities of plastics?",
+   "options": [
+    "He can replace the plastic tables with metal ones.",
+    "He can switch to clay cups from plastic cups.",
+    "He can use plastic material for packing food.",
+    "He can use reusable plastic cups."
+   ],
+   "page": 36,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0248"
+  },
+  {
+   "type": "question",
+   "chapter": "13. Our Environment",
+   "level": 2,
+   "marks": 4,
+   "question": "“Non-biodegradable pesticides applied to crops result in the accumulation of toxic chemicals at the highest concentration in the human body.” Do you agree? Support your statement.",
+   "options": null,
+   "page": 36,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0249"
+  },
+  {
+   "type": "question",
+   "chapter": "13. Our Environment",
+   "level": 2,
+   "marks": 4,
+   "question": "What eco-friendly precautions and practices should be adopted at home for proper garbage management?",
+   "options": null,
+   "page": 36,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0250"
+  },
+  {
+   "type": "question",
+   "chapter": "13. Our Environment",
+   "level": 2,
+   "marks": 4,
+   "question": "Most of the waste substances which are generated everyday are non-biodegradable and they cause both health and environmental issues. Suggest some solutions to get rid of these wastes.",
+   "options": null,
+   "page": 36,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0251"
+  },
+  {
+   "type": "question",
+   "chapter": "13. Our Environment",
+   "level": 2,
+   "marks": 4,
+   "question": "Suggest some methods to prevent effects of Bio magnification caused by pesticides.",
+   "options": null,
+   "page": 36,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0252"
+  },
+  {
+   "type": "question",
+   "chapter": "13. Our Environment",
+   "level": 2,
+   "marks": 4,
+   "question": "What precautions and measures should be taken to prevent the depletion of the ozone layer?",
+   "options": null,
+   "page": 36,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0253"
+  },
+  {
+   "type": "question",
+   "chapter": "13. Our Environment",
+   "level": 2,
+   "marks": 2,
+   "question": "What would happen if all the predators/ carnivores are removed from an ecosystem?",
+   "options": null,
+   "page": 38,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0254"
+  },
+  {
+   "type": "question",
+   "chapter": "13. Our Environment",
+   "level": 2,
+   "marks": 2,
+   "question": "What questions do you ask to know more about ozone depletion?",
+   "options": null,
+   "page": 38,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0255"
+  },
+  {
+   "type": "question",
+   "chapter": "13. Our Environment",
+   "level": 2,
+   "marks": 2,
+   "question": "What are the questions you would ask to know about electronic waste management?",
+   "options": null,
+   "page": 38,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0256"
+  },
+  {
+   "type": "question",
+   "chapter": "13. Our Environment",
+   "level": 2,
+   "marks": 1,
+   "question": "Identify the biodegradable substance among the following. Lead, Plastic, Cotton",
+   "options": null,
+   "page": 38,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0257"
+  },
+  {
+   "type": "question",
+   "chapter": "13. Our Environment",
+   "level": 2,
+   "marks": 1,
+   "question": "Identify the non-biodegradable substance among the following. Cow dung, kitchen waste, Mercury",
+   "options": null,
+   "page": 38,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0258"
+  },
+  {
+   "type": "question",
+   "chapter": "13. Our Environment",
+   "level": 2,
+   "marks": 1,
+   "question": "Give examples of decomposers.",
+   "options": null,
+   "page": 38,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0259"
+  },
+  {
+   "type": "question",
+   "chapter": "13. Our Environment",
+   "level": 2,
+   "marks": 1,
+   "question": "Autotrophs: Producers ; Heterotrophs: ___________",
+   "options": null,
+   "page": 38,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0260"
+  },
+  {
+   "type": "question",
+   "chapter": "13. Our Environment",
+   "level": 2,
+   "marks": 1,
+   "question": "Producers → Herbivores → ___________",
+   "options": null,
+   "page": 38,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0261"
+  },
+  {
+   "type": "question",
+   "chapter": "13. Our Environment",
+   "level": 2,
+   "marks": 1,
+   "question": "Producers → ___________ → Secondary Consumers",
+   "options": null,
+   "page": 38,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0262"
+  },
+  {
+   "type": "question",
+   "chapter": "13. Our Environment",
+   "level": 2,
+   "marks": 1,
+   "question": "A farmer realizes that non-biodegradable chemical pesticides accumulate internally in crops via Biological Magnification and cannot be removed by surface washing. Which flexible farming alternative solves this problem?",
+   "options": [
+    "Washing harvested crops with chemical detergents before sale.",
+    "Switching to organic farming methods and bio-pesticides (like neem extracts).",
+    "Increasing the application of synthetic fertilizers.",
+    "Cultivating crops exclusively near industrial water outlets."
+   ],
+   "page": 38,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0263"
+  },
+  {
+   "type": "question",
+   "chapter": "13. Our Environment",
+   "level": 2,
+   "marks": 1,
+   "question": "A homemaker named Geetha collects kitchen waste (vegetable peels) and plastic wrappers together in a compost pit. After a month, she observes that vegetable peels de-composed as manure, but plastic wrappers remained unchanged. What alternate habit should Geetha adopt to manage non-biodegradable waste effectively?",
+   "options": [
+    "Burn all plastic wrappers in her open yard daily.",
+    "Separate kitchen waste for composting and carry reusable cloth bags for shopping.",
+    "Throw all mixed waste directly into open water drains.",
+    "Bury plastic wrappers deeper into the soil pit."
+   ],
+   "page": 38,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0264"
+  },
+  {
+   "type": "question",
+   "chapter": "13. Our Environment",
+   "level": 2,
+   "marks": 1,
+   "question": "A forest officer named David observed that a seasonal disease drastically reduced the grasshopper population in a grassland ecosystem. However, the insect-eating bird population survived because the ecosystem forms a complex food web rather than a single food chain. What ecological flexibility saved the birds?",
+   "options": [
+    "Birds can switch to feeding on alternative insect species available in the web.",
+    "Birds can directly absorb solar energy for survival.",
+    "Decomposers transformed into primary producers.",
+    "Energy transfer efficiency increased automatically from 10% to 100%"
+   ],
+   "page": 38,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0265"
+  },
+  {
+   "type": "question",
+   "chapter": "13. Our Environment",
+   "level": 2,
+   "marks": 1,
+   "question": "A refrigerator technician named Rajesh is replacing old cooling equipment. To protect the ozone layer from depletion, what technical alternative must Rajesh recommend?",
+   "options": [
+    "Use appliances that use mandatory CFC-free refrigerants.",
+    "Refill the cooling coils with pure ozone gas.",
+    "Increase the concentration of Chlorofluorocarbons (CFCs).",
+    "Replace electric refrigerators with traditional ice boxes."
+   ],
+   "page": 38,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "biology-0266"
+  }
+ ]
+}

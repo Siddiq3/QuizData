@@ -1,0 +1,5630 @@
+{
+ "subject": "social",
+ "name": {
+  "en": "Social Studies",
+  "te": "సాంఘిక శాస్త్రం"
+ },
+ "source": "Mission March SSC-2027 Phase-II question bank, bse.ap.gov.in",
+ "chapters": [
+  "C1. Power Sharing",
+  "C2. Federalism",
+  "C3. Gender, Religion And Caste",
+  "C4. Political Parties",
+  "C5. Outcomes Of Democracy",
+  "E1. Development",
+  "E2. Sectors Of The Indian Economy",
+  "E3. Money And Credit",
+  "E4. Globalisation And The Indian Economy",
+  "G1. Resources And Development",
+  "G2. Forest And Wildlife Resources",
+  "G3. Water Resources",
+  "G4. Agriculture",
+  "G5. Minerals And Energy Resources",
+  "G6. Manufacturing Industries",
+  "H1. The Rise Of Nationalism In Europe",
+  "H2. Nationalism In India",
+  "H3. The Making Of A Global World",
+  "H5. Print Culture And The Modern World",
+  "Map Pointing"
+ ],
+ "items": [
+  {
+   "type": "question",
+   "chapter": "G1. Resources And Development",
+   "level": 1,
+   "marks": 2,
+   "question": "Name three states having black soil and the crop which is mainly grown in it.",
+   "options": null,
+   "page": 14,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0001"
+  },
+  {
+   "type": "question",
+   "chapter": "G1. Resources And Development",
+   "level": 1,
+   "marks": 2,
+   "question": "What are biotic and abiotic resources? Give examples.",
+   "options": null,
+   "page": 14,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0002"
+  },
+  {
+   "type": "question",
+   "chapter": "G1. Resources And Development",
+   "level": 1,
+   "marks": 2,
+   "question": "What steps can be taken to control soil erosion in the hilly areas?",
+   "options": null,
+   "page": 14,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0003"
+  },
+  {
+   "type": "question",
+   "chapter": "G1. Resources And Development",
+   "level": 1,
+   "marks": 2,
+   "question": "Compare Bhangar and Khadar.",
+   "options": null,
+   "page": 14,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0004"
+  },
+  {
+   "type": "question",
+   "chapter": "G1. Resources And Development",
+   "level": 1,
+   "marks": 2,
+   "question": "What are the methods of soil conservation?",
+   "options": null,
+   "page": 14,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0005"
+  },
+  {
+   "type": "question",
+   "chapter": "G1. Resources And Development",
+   "level": 1,
+   "marks": 1,
+   "question": "Who was the author of the book \"Small is Beautiful\"?",
+   "options": null,
+   "page": 14,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0006"
+  },
+  {
+   "type": "question",
+   "chapter": "G1. Resources And Development",
+   "level": 1,
+   "marks": 1,
+   "question": "Where was the first International Earth Summit held?",
+   "options": null,
+   "page": 14,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0007"
+  },
+  {
+   "type": "question",
+   "chapter": "G1. Resources And Development",
+   "level": 1,
+   "marks": 1,
+   "question": "\"There is enough for everybody's need and not for anybody's greed.\" Who said these words?",
+   "options": null,
+   "page": 14,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0008"
+  },
+  {
+   "type": "question",
+   "chapter": "G1. Resources And Development",
+   "level": 1,
+   "marks": 1,
+   "question": "Which is the main cause of land degradation in Punjab?",
+   "options": null,
+   "page": 14,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0009"
+  },
+  {
+   "type": "question",
+   "chapter": "G1. Resources And Development",
+   "level": 1,
+   "marks": 1,
+   "question": "What is sustainable development?",
+   "options": null,
+   "page": 14,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0010"
+  },
+  {
+   "type": "question",
+   "chapter": "G1. Resources And Development",
+   "level": 1,
+   "marks": 1,
+   "question": "What should be the percentage of forest in geographical area according to National Forest Policy 1952?",
+   "options": null,
+   "page": 14,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0011"
+  },
+  {
+   "type": "question",
+   "chapter": "G1. Resources And Development",
+   "level": 1,
+   "marks": 1,
+   "question": "On the basis of exhaustibility resources can be classified as:",
+   "options": null,
+   "page": 14,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0012"
+  },
+  {
+   "type": "question",
+   "chapter": "G1. Resources And Development",
+   "level": 1,
+   "marks": 1,
+   "question": "Which type of soil is ideal for growing cotton?",
+   "options": null,
+   "page": 14,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0013"
+  },
+  {
+   "type": "question",
+   "chapter": "G1. Resources And Development",
+   "level": 1,
+   "marks": 1,
+   "question": "Find the odd one out:",
+   "options": [
+    "Wind",
+    "Water",
+    "Solar energy",
+    "Metal"
+   ],
+   "page": 14,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0014"
+  },
+  {
+   "type": "question",
+   "chapter": "G1. Resources And Development",
+   "level": 1,
+   "marks": 1,
+   "question": "Give any two examples for renewable resources.",
+   "options": null,
+   "page": 14,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0015"
+  },
+  {
+   "type": "question",
+   "chapter": "G1. Resources And Development",
+   "level": 2,
+   "marks": 2,
+   "question": "Explain the land use pattern in India and why forest area has not increased much since 1960–61?",
+   "options": null,
+   "page": 14,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0016"
+  },
+  {
+   "type": "question",
+   "chapter": "G1. Resources And Development",
+   "level": 2,
+   "marks": 2,
+   "question": "What type of soil is found in the river deltas of the eastern coast? Give three main features of this type of soil.",
+   "options": null,
+   "page": 14,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0017"
+  },
+  {
+   "type": "question",
+   "chapter": "G1. Resources And Development",
+   "level": 2,
+   "marks": 2,
+   "question": "How has technical and economic development led to more consumption of resources?",
+   "options": null,
+   "page": 14,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0018"
+  },
+  {
+   "type": "question",
+   "chapter": "G1. Resources And Development",
+   "level": 2,
+   "marks": 1,
+   "question": "Give any two examples of non-renewable resources.",
+   "options": null,
+   "page": 14,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0019"
+  },
+  {
+   "type": "question",
+   "chapter": "G1. Resources And Development",
+   "level": 2,
+   "marks": 1,
+   "question": "Which type of soil is predominantly found in Maharashtra?",
+   "options": null,
+   "page": 14,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0020"
+  },
+  {
+   "type": "question",
+   "chapter": "G1. Resources And Development",
+   "level": 2,
+   "marks": 1,
+   "question": "Solar Energy:: Renewable Resources Fossil Fuels:: ___________",
+   "options": null,
+   "page": 14,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0021"
+  },
+  {
+   "type": "question",
+   "chapter": "G1. Resources And Development",
+   "level": 2,
+   "marks": 1,
+   "question": "New alluvial soil is called......",
+   "options": null,
+   "page": 14,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0022"
+  },
+  {
+   "type": "question",
+   "chapter": "G1. Resources And Development",
+   "level": 2,
+   "marks": 1,
+   "question": "Old alluvial soil is called......",
+   "options": null,
+   "page": 14,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0023"
+  },
+  {
+   "type": "question",
+   "chapter": "G1. Resources And Development",
+   "level": 2,
+   "marks": 1,
+   "question": "A farmer wants to grow crops in very fertile, newly deposited soil near a river flood plain. Which type of soil do we find there?",
+   "options": [
+    "Terai",
+    "Bhabar",
+    "Khadar",
+    "Bhangar"
+   ],
+   "page": 14,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0024"
+  },
+  {
+   "type": "question",
+   "chapter": "G1. Resources And Development",
+   "level": 2,
+   "marks": 1,
+   "question": "Observe the following information and draw a pie graph. Plains: 43 ; Plateaus: 27 ; Mountains: 30",
+   "options": null,
+   "page": 16,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0025"
+  },
+  {
+   "type": "question",
+   "chapter": "G1. Resources And Development",
+   "level": 2,
+   "marks": 1,
+   "question": "Expand UNCED.",
+   "options": null,
+   "page": 16,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0026"
+  },
+  {
+   "type": "question",
+   "chapter": "G1. Resources And Development",
+   "level": 2,
+   "marks": 1,
+   "question": "What are the reasons for land degradation?",
+   "options": null,
+   "page": 16,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0027"
+  },
+  {
+   "type": "question",
+   "chapter": "G1. Resources And Development",
+   "level": 2,
+   "marks": 1,
+   "question": "What are the steps to be taken for conservation of land?",
+   "options": null,
+   "page": 16,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0028"
+  },
+  {
+   "type": "question",
+   "chapter": "G1. Resources And Development",
+   "level": 2,
+   "marks": 1,
+   "question": "What is meant by sheet erosion?",
+   "options": null,
+   "page": 16,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0029"
+  },
+  {
+   "type": "question",
+   "chapter": "G1. Resources And Development",
+   "level": 2,
+   "marks": 1,
+   "question": "What is agenda 21?",
+   "options": null,
+   "page": 16,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0030"
+  },
+  {
+   "type": "question",
+   "chapter": "G1. Resources And Development",
+   "level": 2,
+   "marks": 1,
+   "question": "In which one of the following states is terrace cultivation practised?",
+   "options": [
+    "Punjab",
+    "Plains of Uttar Pradesh",
+    "Haryana",
+    "Uttarakhand"
+   ],
+   "page": 16,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0031"
+  },
+  {
+   "type": "question",
+   "chapter": "G1. Resources And Development",
+   "level": 2,
+   "marks": 1,
+   "question": "On the basis of their origin, resources can be classified into which two categories?",
+   "options": null,
+   "page": 16,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0032"
+  },
+  {
+   "type": "question",
+   "chapter": "G1. Resources And Development",
+   "level": 2,
+   "marks": 1,
+   "question": "Laterite has been derived from the Latin word 'later.' Which means:",
+   "options": [
+    "Stone",
+    "Brick",
+    "Soil",
+    "Rock"
+   ],
+   "page": 16,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0033"
+  },
+  {
+   "type": "question",
+   "chapter": "G2. Forest And Wildlife Resources",
+   "level": 1,
+   "marks": 4,
+   "question": "What is bio-diversity? Why is bio-diversity important for human life?",
+   "options": null,
+   "page": 16,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0034"
+  },
+  {
+   "type": "question",
+   "chapter": "G2. Forest And Wildlife Resources",
+   "level": 1,
+   "marks": 4,
+   "question": "How have human activities affected the depletion of flora and fauna? Explain.",
+   "options": null,
+   "page": 16,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0035"
+  },
+  {
+   "type": "question",
+   "chapter": "G2. Forest And Wildlife Resources",
+   "level": 1,
+   "marks": 4,
+   "question": "Distinguish between reserved forests and protected forests.",
+   "options": null,
+   "page": 16,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0036"
+  },
+  {
+   "type": "question",
+   "chapter": "G2. Forest And Wildlife Resources",
+   "level": 1,
+   "marks": 4,
+   "question": "Why is it necessary to increase forest area in India?",
+   "options": null,
+   "page": 16,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0037"
+  },
+  {
+   "type": "question",
+   "chapter": "G2. Forest And Wildlife Resources",
+   "level": 2,
+   "marks": 4,
+   "question": "Write a note on good practices for conserving forests and wildlife.",
+   "options": null,
+   "page": 16,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0038"
+  },
+  {
+   "type": "question",
+   "chapter": "G2. Forest And Wildlife Resources",
+   "level": 2,
+   "marks": 4,
+   "question": "Write about Project Tiger.",
+   "options": null,
+   "page": 16,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0039"
+  },
+  {
+   "type": "question",
+   "chapter": "G2. Forest And Wildlife Resources",
+   "level": 2,
+   "marks": 4,
+   "question": "Distinguish between national parks and wild life sanctuaries.",
+   "options": null,
+   "page": 16,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0040"
+  },
+  {
+   "type": "question",
+   "chapter": "G2. Forest And Wildlife Resources",
+   "level": 2,
+   "marks": 4,
+   "question": "Describe how communities have conserved and protected forests and wildlife.",
+   "options": null,
+   "page": 16,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0041"
+  },
+  {
+   "type": "question",
+   "chapter": "G3. Water Resources",
+   "level": 1,
+   "marks": 8,
+   "question": "Classify and write the do’s and don’ts to be followed during floods.",
+   "options": null,
+   "page": 16,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0042"
+  },
+  {
+   "type": "question",
+   "chapter": "G3. Water Resources",
+   "level": 1,
+   "marks": 8,
+   "question": "Compare the advantages and disadvantages of multi-purpose river projects.",
+   "options": null,
+   "page": 16,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0043"
+  },
+  {
+   "type": "question",
+   "chapter": "G3. Water Resources",
+   "level": 1,
+   "marks": 8,
+   "question": "Discuss how rainwater harvesting in semi-arid regions of Rajasthan is carried out.",
+   "options": null,
+   "page": 16,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0044"
+  },
+  {
+   "type": "question",
+   "chapter": "G3. Water Resources",
+   "level": 1,
+   "marks": 8,
+   "question": "Explain the importance of water resources.",
+   "options": null,
+   "page": 16,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0045"
+  },
+  {
+   "type": "question",
+   "chapter": "G3. Water Resources",
+   "level": 2,
+   "marks": 8,
+   "question": "What is water scarcity? What are its main causes? Suggest some measures to overcome it.",
+   "options": null,
+   "page": 16,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0046"
+  },
+  {
+   "type": "question",
+   "chapter": "G3. Water Resources",
+   "level": 2,
+   "marks": 8,
+   "question": "Discuss how modern adaptations of traditional rainwater harvesting methods are being carried out to conserve and store water.",
+   "options": null,
+   "page": 16,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0047"
+  },
+  {
+   "type": "question",
+   "chapter": "G3. Water Resources",
+   "level": 2,
+   "marks": 8,
+   "question": "Explain how water becomes a renewable resource.",
+   "options": null,
+   "page": 16,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0048"
+  },
+  {
+   "type": "question",
+   "chapter": "G4. Agriculture",
+   "level": 1,
+   "marks": 8,
+   "question": "What initiatives have been taken by the government to ensure an increase in agricultural production? Explain.",
+   "options": null,
+   "page": 18,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0049"
+  },
+  {
+   "type": "question",
+   "chapter": "G4. Agriculture",
+   "level": 1,
+   "marks": 8,
+   "question": "Explain the various institutional reform programmes introduced by the government in the interest of farmers.",
+   "options": null,
+   "page": 18,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0050"
+  },
+  {
+   "type": "question",
+   "chapter": "G4. Agriculture",
+   "level": 1,
+   "marks": 8,
+   "question": "Describe the geographical conditions required for rice cultivation.",
+   "options": null,
+   "page": 18,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0051"
+  },
+  {
+   "type": "question",
+   "chapter": "G4. Agriculture",
+   "level": 1,
+   "marks": 8,
+   "question": "What problems are faced by farmers in Indian agriculture?",
+   "options": null,
+   "page": 18,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0052"
+  },
+  {
+   "type": "question",
+   "chapter": "G4. Agriculture",
+   "level": 2,
+   "marks": 8,
+   "question": "Explain the cropping seasons in India.",
+   "options": null,
+   "page": 18,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0053"
+  },
+  {
+   "type": "question",
+   "chapter": "G4. Agriculture",
+   "level": 2,
+   "marks": 8,
+   "question": "Explain about one important beverage crop and geographical conditions required for its growth.",
+   "options": null,
+   "page": 18,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0054"
+  },
+  {
+   "type": "question",
+   "chapter": "G4. Agriculture",
+   "level": 2,
+   "marks": 8,
+   "question": "Differentiate between intensive subsistence farming and commercial farming.",
+   "options": null,
+   "page": 18,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0055"
+  },
+  {
+   "type": "question",
+   "chapter": "G5. Minerals And Energy Resources",
+   "level": 1,
+   "marks": 4,
+   "question": "Distinguish between conventional and non-conventional sources of energy.",
+   "options": null,
+   "page": 18,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0056"
+  },
+  {
+   "type": "question",
+   "chapter": "G5. Minerals And Energy Resources",
+   "level": 1,
+   "marks": 4,
+   "question": "How can we work together to conserve mineral resources and protect the environment for future generations?",
+   "options": null,
+   "page": 18,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0057"
+  },
+  {
+   "type": "question",
+   "chapter": "G5. Minerals And Energy Resources",
+   "level": 1,
+   "marks": 4,
+   "question": "Why do you think solar energy has a bright future in India? Analyse the statement.",
+   "options": null,
+   "page": 18,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0058"
+  },
+  {
+   "type": "question",
+   "chapter": "G5. Minerals And Energy Resources",
+   "level": 2,
+   "marks": 4,
+   "question": "Classify ferrous minerals and non-ferrous minerals.",
+   "options": null,
+   "page": 18,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0059"
+  },
+  {
+   "type": "question",
+   "chapter": "G5. Minerals And Energy Resources",
+   "level": 2,
+   "marks": 4,
+   "question": "Analyse the distribution of coal in India.",
+   "options": null,
+   "page": 18,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0060"
+  },
+  {
+   "type": "question",
+   "chapter": "G5. Minerals And Energy Resources",
+   "level": 2,
+   "marks": 4,
+   "question": "\"Minerals are an indispensable part of our lives.\" Analyse the statement with suitable examples.",
+   "options": null,
+   "page": 18,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0061"
+  },
+  {
+   "type": "question",
+   "chapter": "G5. Minerals And Energy Resources",
+   "level": 2,
+   "marks": 4,
+   "question": "Why should we be willing to adopt non-conventional energy resources instead of depending only on conventional energy resources?",
+   "options": null,
+   "page": 18,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0062"
+  },
+  {
+   "type": "question",
+   "chapter": "G6. Manufacturing Industries",
+   "level": 1,
+   "marks": 2,
+   "question": "What are basic industries? Give one example.",
+   "options": null,
+   "page": 18,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0063"
+  },
+  {
+   "type": "question",
+   "chapter": "G6. Manufacturing Industries",
+   "level": 1,
+   "marks": 2,
+   "question": "What are agro-based industries? Give one example.",
+   "options": null,
+   "page": 18,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0064"
+  },
+  {
+   "type": "question",
+   "chapter": "G6. Manufacturing Industries",
+   "level": 1,
+   "marks": 2,
+   "question": "Mention the steps taken by industries to minimise environmental degradation.",
+   "options": null,
+   "page": 18,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0065"
+  },
+  {
+   "type": "question",
+   "chapter": "G6. Manufacturing Industries",
+   "level": 1,
+   "marks": 1,
+   "question": "Which is the basic raw material used in the aluminium industry?",
+   "options": null,
+   "page": 18,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0066"
+  },
+  {
+   "type": "question",
+   "chapter": "G6. Manufacturing Industries",
+   "level": 1,
+   "marks": 1,
+   "question": "Expand OIL.",
+   "options": null,
+   "page": 18,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0067"
+  },
+  {
+   "type": "question",
+   "chapter": "G6. Manufacturing Industries",
+   "level": 1,
+   "marks": 1,
+   "question": "When was the first successful textile mill established in Mumbai?",
+   "options": null,
+   "page": 18,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0068"
+  },
+  {
+   "type": "question",
+   "chapter": "G6. Manufacturing Industries",
+   "level": 1,
+   "marks": 1,
+   "question": "Expand NTPC.",
+   "options": null,
+   "page": 20,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0069"
+  },
+  {
+   "type": "question",
+   "chapter": "G6. Manufacturing Industries",
+   "level": 1,
+   "marks": 1,
+   "question": "Which fibre is called the 'Golden Fibre'?",
+   "options": null,
+   "page": 20,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0070"
+  },
+  {
+   "type": "question",
+   "chapter": "G6. Manufacturing Industries",
+   "level": 1,
+   "marks": 1,
+   "question": "Expand BHEL.",
+   "options": null,
+   "page": 20,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0071"
+  },
+  {
+   "type": "question",
+   "chapter": "G6. Manufacturing Industries",
+   "level": 1,
+   "marks": 1,
+   "question": "Expand TISCO.",
+   "options": null,
+   "page": 20,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0072"
+  },
+  {
+   "type": "question",
+   "chapter": "G6. Manufacturing Industries",
+   "level": 1,
+   "marks": 1,
+   "question": "Find out which is not related to Agro-based Industries.",
+   "options": [
+    "Sugar",
+    "Rubber",
+    "Cement",
+    "Coffee"
+   ],
+   "page": 20,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0073"
+  },
+  {
+   "type": "question",
+   "chapter": "G6. Manufacturing Industries",
+   "level": 1,
+   "marks": 1,
+   "question": "What is manufacturing?",
+   "options": null,
+   "page": 20,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0074"
+  },
+  {
+   "type": "question",
+   "chapter": "G6. Manufacturing Industries",
+   "level": 2,
+   "marks": 2,
+   "question": "What are mineral-based industries and consumer based industries? Give one example of each.",
+   "options": null,
+   "page": 20,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0075"
+  },
+  {
+   "type": "question",
+   "chapter": "G6. Manufacturing Industries",
+   "level": 2,
+   "marks": 2,
+   "question": "What are the factors responsible for most of the jute mills being located in the Hugli basin?",
+   "options": null,
+   "page": 20,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0076"
+  },
+  {
+   "type": "question",
+   "chapter": "G6. Manufacturing Industries",
+   "level": 2,
+   "marks": 2,
+   "question": "How do industries pollute the environment?",
+   "options": null,
+   "page": 20,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0077"
+  },
+  {
+   "type": "question",
+   "chapter": "G6. Manufacturing Industries",
+   "level": 2,
+   "marks": 2,
+   "question": "What factors led to the concentration of the cotton textile industry in Maharashtra and Gujarat in the early years? NOTE: (G - 7) LIFELINES OF NATIONAL ECONOMY No theory questions will be asked from this chpater.This chapter is given only for Map Pointing work",
+   "options": null,
+   "page": 20,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0078"
+  },
+  {
+   "type": "question",
+   "chapter": "H1. The Rise Of Nationalism In Europe",
+   "level": 1,
+   "marks": 4,
+   "question": "Imagine that you were a journalist. Write a news report on the Unification of Germany.",
+   "options": null,
+   "page": 20,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0079"
+  },
+  {
+   "type": "question",
+   "chapter": "H1. The Rise Of Nationalism In Europe",
+   "level": 1,
+   "marks": 4,
+   "question": "Imagine that you were a French revolutionary. What different strategies would you use to create a sense of collective identity among the French people?",
+   "options": null,
+   "page": 20,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0080"
+  },
+  {
+   "type": "question",
+   "chapter": "H1. The Rise Of Nationalism In Europe",
+   "level": 1,
+   "marks": 4,
+   "question": "How did culture help promote a sense of nationalism among the people of Europe?",
+   "options": null,
+   "page": 20,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0081"
+  },
+  {
+   "type": "question",
+   "chapter": "H1. The Rise Of Nationalism In Europe",
+   "level": 1,
+   "marks": 4,
+   "question": "Imagine that you were a citizen living under Napoleon’s rule. Write a diary entry describing the changes introduced by him.",
+   "options": null,
+   "page": 20,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0082"
+  },
+  {
+   "type": "question",
+   "chapter": "H1. The Rise Of Nationalism In Europe",
+   "level": 1,
+   "marks": 1,
+   "question": "Name the French painter who imagined an ideal world.",
+   "options": null,
+   "page": 20,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0083"
+  },
+  {
+   "type": "question",
+   "chapter": "H1. The Rise Of Nationalism In Europe",
+   "level": 1,
+   "marks": 1,
+   "question": "Who hosted the “Congress of Vienna”?",
+   "options": null,
+   "page": 20,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0084"
+  },
+  {
+   "type": "question",
+   "chapter": "H1. The Rise Of Nationalism In Europe",
+   "level": 1,
+   "marks": 1,
+   "question": "What is the meaning of “Plebiscite”?",
+   "options": null,
+   "page": 20,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0085"
+  },
+  {
+   "type": "question",
+   "chapter": "H1. The Rise Of Nationalism In Europe",
+   "level": 1,
+   "marks": 1,
+   "question": "“When France sneezes, the rest of Europe catches cold.” Who said these words?",
+   "options": null,
+   "page": 20,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0086"
+  },
+  {
+   "type": "question",
+   "chapter": "H1. The Rise Of Nationalism In Europe",
+   "level": 1,
+   "marks": 1,
+   "question": "Fill in the second pair based on the relationship between the first pair. Germany:: Germania:: France:: __________.",
+   "options": null,
+   "page": 20,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0087"
+  },
+  {
+   "type": "question",
+   "chapter": "H1. The Rise Of Nationalism In Europe",
+   "level": 1,
+   "marks": 1,
+   "question": "When did the French Revolution occur?",
+   "options": null,
+   "page": 20,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0088"
+  },
+  {
+   "type": "question",
+   "chapter": "H1. The Rise Of Nationalism In Europe",
+   "level": 1,
+   "marks": 1,
+   "question": "When was the Congress of Vienna held?",
+   "options": null,
+   "page": 20,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0089"
+  },
+  {
+   "type": "question",
+   "chapter": "H1. The Rise Of Nationalism In Europe",
+   "level": 1,
+   "marks": 1,
+   "question": "Fill in the second pair based on the relationship between the first pair. Young Italy:Mazzini:: Red Shirts: _____",
+   "options": null,
+   "page": 22,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0090"
+  },
+  {
+   "type": "question",
+   "chapter": "H1. The Rise Of Nationalism In Europe",
+   "level": 1,
+   "marks": 1,
+   "question": "What do you mean by suffrage?",
+   "options": null,
+   "page": 22,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0091"
+  },
+  {
+   "type": "question",
+   "chapter": "H1. The Rise Of Nationalism In Europe",
+   "level": 1,
+   "marks": 1,
+   "question": "Who described Mazzini as ‘the most dangerous enemy of our social order’?",
+   "options": null,
+   "page": 22,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0092"
+  },
+  {
+   "type": "question",
+   "chapter": "H1. The Rise Of Nationalism In Europe",
+   "level": 1,
+   "marks": 1,
+   "question": "Young Italy founded by: __________",
+   "options": null,
+   "page": 22,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0093"
+  },
+  {
+   "type": "question",
+   "chapter": "H1. The Rise Of Nationalism In Europe",
+   "level": 1,
+   "marks": 1,
+   "question": "Choose the odd one out.",
+   "options": [
+    "Mazzini",
+    "Cavour",
+    "Bismarck",
+    "Garibaldi"
+   ],
+   "page": 22,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0094"
+  },
+  {
+   "type": "question",
+   "chapter": "H1. The Rise Of Nationalism In Europe",
+   "level": 1,
+   "marks": 1,
+   "question": "Who was the architect of unification of Germany?",
+   "options": [
+    "Mazzini",
+    "Garibaldi",
+    "Bismarck",
+    "Cavour"
+   ],
+   "page": 22,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0095"
+  },
+  {
+   "type": "question",
+   "chapter": "H1. The Rise Of Nationalism In Europe",
+   "level": 1,
+   "marks": 1,
+   "question": "Name the Customs Union formed by Prussia in 1834.",
+   "options": null,
+   "page": 22,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0096"
+  },
+  {
+   "type": "question",
+   "chapter": "H1. The Rise Of Nationalism In Europe",
+   "level": 1,
+   "marks": 1,
+   "question": "The cradle of European civilization: A) France B) Italy C) Germany D) Greece",
+   "options": null,
+   "page": 22,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0097"
+  },
+  {
+   "type": "question",
+   "chapter": "H1. The Rise Of Nationalism In Europe",
+   "level": 1,
+   "marks": 1,
+   "question": "William I: Germany:: Victor Emmanuel-II: —————?",
+   "options": null,
+   "page": 22,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0098"
+  },
+  {
+   "type": "question",
+   "chapter": "H1. The Rise Of Nationalism In Europe",
+   "level": 1,
+   "marks": 1,
+   "question": "Name of the German Parliament: —————",
+   "options": null,
+   "page": 22,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0099"
+  },
+  {
+   "type": "question",
+   "chapter": "H1. The Rise Of Nationalism In Europe",
+   "level": 1,
+   "marks": 1,
+   "question": "Which Empire controlled a large part of the Balkan?",
+   "options": null,
+   "page": 22,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0100"
+  },
+  {
+   "type": "question",
+   "chapter": "H1. The Rise Of Nationalism In Europe",
+   "level": 1,
+   "marks": 1,
+   "question": "Find out the wrongly matched pair.",
+   "options": [
+    "Mazzini - German Unification",
+    "Zollverein - Customs Union",
+    "Treaty of Vienna - 1815"
+   ],
+   "page": 22,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0101"
+  },
+  {
+   "type": "question",
+   "chapter": "H1. The Rise Of Nationalism In Europe",
+   "level": 1,
+   "marks": 1,
+   "question": "The word ‘Liberalism’ is derived from which Latin word?",
+   "options": null,
+   "page": 22,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0102"
+  },
+  {
+   "type": "question",
+   "chapter": "H1. The Rise Of Nationalism In Europe",
+   "level": 1,
+   "marks": 1,
+   "question": "Who was the king of France during the 1848 Revolution?",
+   "options": null,
+   "page": 22,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0103"
+  },
+  {
+   "type": "question",
+   "chapter": "H1. The Rise Of Nationalism In Europe",
+   "level": 1,
+   "marks": 1,
+   "question": "Arrange the following events in the correct chronological order 1. Treaty of Vienna 2. Battle of Leipzig 3. Formation of Zollverein 4. Unification of Germany",
+   "options": [
+    "2→ 1 → 3 → 4",
+    "1 → 2 → 3 → 4",
+    "3 → 1 → 2 → 4",
+    "2 → 3 → 1 → 4"
+   ],
+   "page": 22,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0104"
+  },
+  {
+   "type": "question",
+   "chapter": "H1. The Rise Of Nationalism In Europe",
+   "level": 1,
+   "marks": 1,
+   "question": "Arrange the following incidence in the correct choronological order. 1) World War - I 2) Potato Famine in Ireland 3) The Great Depression",
+   "options": null,
+   "page": 22,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0105"
+  },
+  {
+   "type": "question",
+   "chapter": "H1. The Rise Of Nationalism In Europe",
+   "level": 2,
+   "marks": 4,
+   "question": "Imagine that you were an Italian citizen at the time of Italian Unification. Write a diary entry on the roles of Giuseppe Garibaldi and Count Cavour in the Unification of Italy.",
+   "options": null,
+   "page": 22,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0106"
+  },
+  {
+   "type": "question",
+   "chapter": "H1. The Rise Of Nationalism In Europe",
+   "level": 2,
+   "marks": 4,
+   "question": "Imagine that you were a woman in 19th century. Describe the role of women in the national movements.",
+   "options": null,
+   "page": 22,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0107"
+  },
+  {
+   "type": "question",
+   "chapter": "H1. The Rise Of Nationalism In Europe",
+   "level": 2,
+   "marks": 4,
+   "question": "Analyse the main features of the Congress of Vienna (1815) and the rise of the new conservatism.",
+   "options": null,
+   "page": 22,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0108"
+  },
+  {
+   "type": "question",
+   "chapter": "H1. The Rise Of Nationalism In Europe",
+   "level": 2,
+   "marks": 4,
+   "question": "Analyse the process of Italy unification.",
+   "options": null,
+   "page": 22,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0109"
+  },
+  {
+   "type": "question",
+   "chapter": "H2. Nationalism In India",
+   "level": 1,
+   "marks": 8,
+   "question": "“The Salt March was an effective symbol of resistance against colonialism”. Justify the statement.",
+   "options": null,
+   "page": 24,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0110"
+  },
+  {
+   "type": "question",
+   "chapter": "H2. Nationalism In India",
+   "level": 1,
+   "marks": 8,
+   "question": "Imagine that you were a woman participating in the Civil Disobedience Movement. Explore how your participation changed your life, and write the significance of women’s role in the movement.",
+   "options": null,
+   "page": 24,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0111"
+  },
+  {
+   "type": "question",
+   "chapter": "H2. Nationalism In India",
+   "level": 1,
+   "marks": 8,
+   "question": "“Mahatma Gandhi withdrew the non cooperation movement in 1922 after the Chauri Chura incident” How far do you think this decision was justified.",
+   "options": null,
+   "page": 24,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0112"
+  },
+  {
+   "type": "question",
+   "chapter": "H2. Nationalism In India",
+   "level": 2,
+   "marks": 8,
+   "question": "How far did the Non-Cooperation Movement contribute to the national movement. Justify.",
+   "options": null,
+   "page": 24,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0113"
+  },
+  {
+   "type": "question",
+   "chapter": "H2. Nationalism In India",
+   "level": 2,
+   "marks": 8,
+   "question": "Evaluate the various ways in which the first world war contributed to the growth of nationalism in India.",
+   "options": null,
+   "page": 24,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0114"
+  },
+  {
+   "type": "question",
+   "chapter": "H2. Nationalism In India",
+   "level": 2,
+   "marks": 8,
+   "question": "Design a poster encouraging any three social groups to join the Non-Cooperation Movement of 1921, including the hopes and struggles of those groups.",
+   "options": null,
+   "page": 24,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0115"
+  },
+  {
+   "type": "question",
+   "chapter": "H2. Nationalism In India",
+   "level": 2,
+   "marks": 8,
+   "question": "Imagine that you attended the Jallianwala Bagh meeting in 1919. Write a news report based on your experience.",
+   "options": null,
+   "page": 24,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0116"
+  },
+  {
+   "type": "question",
+   "chapter": "H2. Nationalism In India",
+   "level": 2,
+   "marks": 8,
+   "question": "Prepare a newspaper report on the Quit India Movement and its significance.",
+   "options": null,
+   "page": 24,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0117"
+  },
+  {
+   "type": "question",
+   "chapter": "H3. The Making Of A Global World",
+   "level": 1,
+   "marks": 2,
+   "question": "Explain the effects of the Great Depression.",
+   "options": null,
+   "page": 24,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0118"
+  },
+  {
+   "type": "question",
+   "chapter": "H3. The Making Of A Global World",
+   "level": 1,
+   "marks": 2,
+   "question": "Write any two consequences after scrapping of the Corn Laws in Britain.",
+   "options": null,
+   "page": 24,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0119"
+  },
+  {
+   "type": "question",
+   "chapter": "H3. The Making Of A Global World",
+   "level": 1,
+   "marks": 2,
+   "question": "Write about the Silk Routes.",
+   "options": null,
+   "page": 24,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0120"
+  },
+  {
+   "type": "question",
+   "chapter": "H3. The Making Of A Global World",
+   "level": 1,
+   "marks": 2,
+   "question": "Write about the disease rinderpest. How did rinderpest affect the people and economy of Africa?",
+   "options": null,
+   "page": 24,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0121"
+  },
+  {
+   "type": "question",
+   "chapter": "H3. The Making Of A Global World",
+   "level": 1,
+   "marks": 2,
+   "question": "What were the causes of the Great Depression?",
+   "options": null,
+   "page": 24,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0122"
+  },
+  {
+   "type": "question",
+   "chapter": "H3. The Making Of A Global World",
+   "level": 1,
+   "marks": 1,
+   "question": "The Cattle Plague is also known as ___________",
+   "options": null,
+   "page": 24,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0123"
+  },
+  {
+   "type": "question",
+   "chapter": "H3. The Making Of A Global World",
+   "level": 1,
+   "marks": 1,
+   "question": "The First world war started in the year________",
+   "options": null,
+   "page": 24,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0124"
+  },
+  {
+   "type": "question",
+   "chapter": "H3. The Making Of A Global World",
+   "level": 1,
+   "marks": 1,
+   "question": "In which year did the Great Depression begin?",
+   "options": null,
+   "page": 24,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0125"
+  },
+  {
+   "type": "question",
+   "chapter": "H3. The Making Of A Global World",
+   "level": 1,
+   "marks": 1,
+   "question": "Which disease spread from Europe to America in the 16th century?",
+   "options": null,
+   "page": 24,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0126"
+  },
+  {
+   "type": "question",
+   "chapter": "H3. The Making Of A Global World",
+   "level": 1,
+   "marks": 1,
+   "question": "Indentured labour migration in India was abolished in the year",
+   "options": null,
+   "page": 24,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0127"
+  },
+  {
+   "type": "question",
+   "chapter": "H3. The Making Of A Global World",
+   "level": 1,
+   "marks": 1,
+   "question": "Smithfield: England:: Witwatersrand:?",
+   "options": null,
+   "page": 24,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0128"
+  },
+  {
+   "type": "question",
+   "chapter": "H3. The Making Of A Global World",
+   "level": 1,
+   "marks": 1,
+   "question": "Germany: Axis power: Russia: ___________",
+   "options": null,
+   "page": 24,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0129"
+  },
+  {
+   "type": "question",
+   "chapter": "H3. The Making Of A Global World",
+   "level": 1,
+   "marks": 1,
+   "question": "Who were the indentured labourers?",
+   "options": null,
+   "page": 26,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0130"
+  },
+  {
+   "type": "question",
+   "chapter": "H3. The Making Of A Global World",
+   "level": 1,
+   "marks": 1,
+   "question": "Which food crop introduced from the Americas became very important in Ireland?",
+   "options": null,
+   "page": 26,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0131"
+  },
+  {
+   "type": "question",
+   "chapter": "H3. The Making Of A Global World",
+   "level": 1,
+   "marks": 1,
+   "question": "What are Central Powers?",
+   "options": null,
+   "page": 26,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0132"
+  },
+  {
+   "type": "question",
+   "chapter": "H3. The Making Of A Global World",
+   "level": 1,
+   "marks": 1,
+   "question": "What are Allied Powers?",
+   "options": null,
+   "page": 26,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0133"
+  },
+  {
+   "type": "question",
+   "chapter": "H3. The Making Of A Global World",
+   "level": 1,
+   "marks": 1,
+   "question": "In which country did the Great Potato Famine take place?",
+   "options": null,
+   "page": 26,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0134"
+  },
+  {
+   "type": "question",
+   "chapter": "H3. The Making Of A Global World",
+   "level": 1,
+   "marks": 1,
+   "question": "What is ‘El Dorado’ in South America famous for?",
+   "options": null,
+   "page": 26,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0135"
+  },
+  {
+   "type": "question",
+   "chapter": "H3. The Making Of A Global World",
+   "level": 2,
+   "marks": 2,
+   "question": "Explain the effects of the Great Depression on the Indian economy.",
+   "options": null,
+   "page": 26,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0136"
+  },
+  {
+   "type": "question",
+   "chapter": "H3. The Making Of A Global World",
+   "level": 2,
+   "marks": 2,
+   "question": "Mention the movements or flows within international economic exchange",
+   "options": null,
+   "page": 26,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0137"
+  },
+  {
+   "type": "question",
+   "chapter": "H3. The Making Of A Global World",
+   "level": 2,
+   "marks": 2,
+   "question": "Explain the technological progress made during the period of economic depression. NOTE: H-4: THE AGE OF INDUSTRIALISATION - ENTIRE CHAPTER DELETED",
+   "options": null,
+   "page": 26,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0138"
+  },
+  {
+   "type": "question",
+   "chapter": "H5. Print Culture And The Modern World",
+   "level": 1,
+   "marks": 8,
+   "question": "Imagine that you were a freedom fighter. How did “Print culture assist the growth of nationalism in India”? Write in your own words.",
+   "options": null,
+   "page": 26,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0139"
+  },
+  {
+   "type": "question",
+   "chapter": "H5. Print Culture And The Modern World",
+   "level": 1,
+   "marks": 8,
+   "question": "Imagine that you were a poor Indian 19th century. How did the spread of print culture affect poor people in India? Write in your own words.",
+   "options": null,
+   "page": 26,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0140"
+  },
+  {
+   "type": "question",
+   "chapter": "H5. Print Culture And The Modern World",
+   "level": 1,
+   "marks": 8,
+   "question": "Imagine that you were Mahatma Gandhi “The fight for Swaraj is a fight for liberty of speech, liberty of the press, and freedom of association.”. Write in your own words.",
+   "options": null,
+   "page": 26,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0141"
+  },
+  {
+   "type": "question",
+   "chapter": "H5. Print Culture And The Modern World",
+   "level": 1,
+   "marks": 8,
+   "question": "Not everyone welcomed printed books. Do you agree with the statement? Justify your answer with suitable examples.",
+   "options": null,
+   "page": 26,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0142"
+  },
+  {
+   "type": "question",
+   "chapter": "H5. Print Culture And The Modern World",
+   "level": 1,
+   "marks": 2,
+   "question": "How did the print culture spread literacy among poor people in India?",
+   "options": null,
+   "page": 26,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0143"
+  },
+  {
+   "type": "question",
+   "chapter": "H5. Print Culture And The Modern World",
+   "level": 1,
+   "marks": 2,
+   "question": "Write a short note on John Gutenberg and his printing press.",
+   "options": null,
+   "page": 26,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0144"
+  },
+  {
+   "type": "question",
+   "chapter": "H5. Print Culture And The Modern World",
+   "level": 2,
+   "marks": 2,
+   "question": "What was the Vernacular Press Act?",
+   "options": null,
+   "page": 26,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0145"
+  },
+  {
+   "type": "question",
+   "chapter": "H5. Print Culture And The Modern World",
+   "level": 2,
+   "marks": 2,
+   "question": "How can you say that Martin Luther was in favour of print culture?",
+   "options": null,
+   "page": 26,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0146"
+  },
+  {
+   "type": "question",
+   "chapter": "C1. Power Sharing",
+   "level": 1,
+   "marks": 8,
+   "question": "What are the different forms of power sharing in modern democracies? Give an example of each of these.",
+   "options": null,
+   "page": 28,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0147"
+  },
+  {
+   "type": "question",
+   "chapter": "C1. Power Sharing",
+   "level": 1,
+   "marks": 8,
+   "question": "State one prudential reason and one moral reason for power sharing with an example from the Indian context.",
+   "options": null,
+   "page": 28,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0148"
+  },
+  {
+   "type": "question",
+   "chapter": "C1. Power Sharing",
+   "level": 1,
+   "marks": 8,
+   "question": "How did majoritarianism in Sri Lanka create conflict? Explain.",
+   "options": null,
+   "page": 28,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0149"
+  },
+  {
+   "type": "question",
+   "chapter": "C1. Power Sharing",
+   "level": 2,
+   "marks": 8,
+   "question": "Write about the power sharing accommodation in Belgium.",
+   "options": null,
+   "page": 28,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0150"
+  },
+  {
+   "type": "question",
+   "chapter": "C1. Power Sharing",
+   "level": 2,
+   "marks": 8,
+   "question": "Describe the power sharing system in India.",
+   "options": null,
+   "page": 28,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0151"
+  },
+  {
+   "type": "question",
+   "chapter": "C2. Federalism",
+   "level": 1,
+   "marks": 2,
+   "question": "Point out one feature in the practices of Federalism in India that is similar to and one feature that is different from that of Belgium.",
+   "options": null,
+   "page": 28,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0152"
+  },
+  {
+   "type": "question",
+   "chapter": "C2. Federalism",
+   "level": 1,
+   "marks": 2,
+   "question": "What is the main difference between a Federal form of government and a Unitary one? Explain any one example of these.",
+   "options": null,
+   "page": 28,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0153"
+  },
+  {
+   "type": "question",
+   "chapter": "C2. Federalism",
+   "level": 1,
+   "marks": 2,
+   "question": "How many lists are there for the division of powers in India? What are they?",
+   "options": null,
+   "page": 28,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0154"
+  },
+  {
+   "type": "question",
+   "chapter": "C2. Federalism",
+   "level": 1,
+   "marks": 2,
+   "question": "Write any two functions of Gram Sabha.",
+   "options": null,
+   "page": 28,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0155"
+  },
+  {
+   "type": "question",
+   "chapter": "C2. Federalism",
+   "level": 1,
+   "marks": 2,
+   "question": "Write any two key features of federation.",
+   "options": null,
+   "page": 28,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0156"
+  },
+  {
+   "type": "question",
+   "chapter": "C2. Federalism",
+   "level": 1,
+   "marks": 1,
+   "question": "What is Federalism?",
+   "options": null,
+   "page": 28,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0157"
+  },
+  {
+   "type": "question",
+   "chapter": "C2. Federalism",
+   "level": 1,
+   "marks": 1,
+   "question": "Fill in the blank based on first pair. Coming together Federations:: U.S.A:: Holding together Federation: __________",
+   "options": null,
+   "page": 28,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0158"
+  },
+  {
+   "type": "question",
+   "chapter": "C2. Federalism",
+   "level": 1,
+   "marks": 1,
+   "question": "Give any two examples for Union List.",
+   "options": null,
+   "page": 28,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0159"
+  },
+  {
+   "type": "question",
+   "chapter": "C2. Federalism",
+   "level": 1,
+   "marks": 1,
+   "question": "Give any two examples for State List.",
+   "options": null,
+   "page": 28,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0160"
+  },
+  {
+   "type": "question",
+   "chapter": "C2. Federalism",
+   "level": 1,
+   "marks": 1,
+   "question": "Give any two examples for Concurrent List.",
+   "options": null,
+   "page": 28,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0161"
+  },
+  {
+   "type": "question",
+   "chapter": "C2. Federalism",
+   "level": 1,
+   "marks": 1,
+   "question": "Give any two examples for Residuary List.",
+   "options": null,
+   "page": 28,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0162"
+  },
+  {
+   "type": "question",
+   "chapter": "C2. Federalism",
+   "level": 1,
+   "marks": 1,
+   "question": "States with special status under Article 371 are __________.",
+   "options": null,
+   "page": 28,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0163"
+  },
+  {
+   "type": "question",
+   "chapter": "C2. Federalism",
+   "level": 1,
+   "marks": 1,
+   "question": "States that were created on the basis of culture, ethnicity or geography: __________.",
+   "options": null,
+   "page": 28,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0164"
+  },
+  {
+   "type": "question",
+   "chapter": "C2. Federalism",
+   "level": 1,
+   "marks": 1,
+   "question": "How many languages are recognised as Scheduled Languages by the Constitution of India?",
+   "options": null,
+   "page": 28,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0165"
+  },
+  {
+   "type": "question",
+   "chapter": "C2. Federalism",
+   "level": 1,
+   "marks": 1,
+   "question": "What is a coalition government?",
+   "options": null,
+   "page": 30,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0166"
+  },
+  {
+   "type": "question",
+   "chapter": "C2. Federalism",
+   "level": 1,
+   "marks": 1,
+   "question": "The __________ plays an important role in overseeing the implementation of constitutional provisions and procedures.",
+   "options": null,
+   "page": 30,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0167"
+  },
+  {
+   "type": "question",
+   "chapter": "C2. Federalism",
+   "level": 1,
+   "marks": 1,
+   "question": "Who presides over the meetings of a Municipal Corporation?",
+   "options": null,
+   "page": 30,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0168"
+  },
+  {
+   "type": "question",
+   "chapter": "C2. Federalism",
+   "level": 1,
+   "marks": 1,
+   "question": "Expand S.R.C __________.",
+   "options": null,
+   "page": 30,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0169"
+  },
+  {
+   "type": "question",
+   "chapter": "C2. Federalism",
+   "level": 1,
+   "marks": 1,
+   "question": "The 22 languages are included in the ________ schedule of the Indian Constitution.",
+   "options": null,
+   "page": 30,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0170"
+  },
+  {
+   "type": "question",
+   "chapter": "C2. Federalism",
+   "level": 1,
+   "marks": 1,
+   "question": "Find out the odd one.",
+   "options": [
+    "Chandigarh",
+    "Andhra Pradesh",
+    "Ladakh",
+    "Delhi"
+   ],
+   "page": 30,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0171"
+  },
+  {
+   "type": "question",
+   "chapter": "C2. Federalism",
+   "level": 1,
+   "marks": 1,
+   "question": "India is following __________ form of government.",
+   "options": [
+    "Monarchy",
+    "Unitary",
+    "Federal",
+    "Dictator"
+   ],
+   "page": 30,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0172"
+  },
+  {
+   "type": "question",
+   "chapter": "C2. Federalism",
+   "level": 1,
+   "marks": 1,
+   "question": "What is a Unitary Government?",
+   "options": null,
+   "page": 30,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0173"
+  },
+  {
+   "type": "question",
+   "chapter": "C2. Federalism",
+   "level": 1,
+   "marks": 1,
+   "question": "Special Status article",
+   "options": [
+    "Article 371",
+    "Article 271",
+    "Article 152",
+    "Article 172"
+   ],
+   "page": 30,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0174"
+  },
+  {
+   "type": "question",
+   "chapter": "C2. Federalism",
+   "level": 1,
+   "marks": 1,
+   "question": "“The federal system has dual objectives”. Mention the dual objectives.",
+   "options": null,
+   "page": 30,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0175"
+  },
+  {
+   "type": "question",
+   "chapter": "C2. Federalism",
+   "level": 1,
+   "marks": 1,
+   "question": "Which independent institution conducts panchayat and municipal elections in a state?",
+   "options": null,
+   "page": 30,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0176"
+  },
+  {
+   "type": "question",
+   "chapter": "C2. Federalism",
+   "level": 1,
+   "marks": 1,
+   "question": "Which of the following is incorrect, related to the federal structure in India?",
+   "options": [
+    "The Indian union was formed by holding together.",
+    "All states in the Indian union do not have identical powers.",
+    "The Parliament on its own can change the federal structure.",
+    "Legislative powers have been distributed between the union government and the state government in three lists constitutionally."
+   ],
+   "page": 30,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0177"
+  },
+  {
+   "type": "question",
+   "chapter": "C2. Federalism",
+   "level": 2,
+   "marks": 2,
+   "question": "How does constitutional status for local government deepen democracy in India?",
+   "options": null,
+   "page": 30,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0178"
+  },
+  {
+   "type": "question",
+   "chapter": "C2. Federalism",
+   "level": 2,
+   "marks": 2,
+   "question": "Compare the powers and functions of State and Central Governments in India.",
+   "options": null,
+   "page": 30,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0179"
+  },
+  {
+   "type": "question",
+   "chapter": "C2. Federalism",
+   "level": 2,
+   "marks": 2,
+   "question": "Write any two provisions of the Indian Constitution that make India a federation.",
+   "options": null,
+   "page": 30,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0180"
+  },
+  {
+   "type": "question",
+   "chapter": "C3. Gender, Religion And Caste",
+   "level": 1,
+   "marks": 4,
+   "question": "Describe the necessity of women empowerment.",
+   "options": null,
+   "page": 30,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0181"
+  },
+  {
+   "type": "question",
+   "chapter": "C3. Gender, Religion And Caste",
+   "level": 1,
+   "marks": 4,
+   "question": "Mention the different aspects of life in which women tole discrimination or disadvantagedin India.",
+   "options": null,
+   "page": 30,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0182"
+  },
+  {
+   "type": "question",
+   "chapter": "C3. Gender, Religion And Caste",
+   "level": 1,
+   "marks": 4,
+   "question": "“Caste alone cannot determine election results in India”- Give reasons.",
+   "options": null,
+   "page": 30,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0183"
+  },
+  {
+   "type": "question",
+   "chapter": "C3. Gender, Religion And Caste",
+   "level": 1,
+   "marks": 2,
+   "question": "Write any two slogans to promote women empowerment.",
+   "options": null,
+   "page": 30,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0184"
+  },
+  {
+   "type": "question",
+   "chapter": "C3. Gender, Religion And Caste",
+   "level": 1,
+   "marks": 2,
+   "question": "In your opinion what are some of the problems faced by women today?",
+   "options": null,
+   "page": 30,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0185"
+  },
+  {
+   "type": "question",
+   "chapter": "C3. Gender, Religion And Caste",
+   "level": 1,
+   "marks": 2,
+   "question": "Your school celebrates the festivals of different religions. How does this show that India is a secular state? Justify.",
+   "options": null,
+   "page": 32,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0186"
+  },
+  {
+   "type": "question",
+   "chapter": "C3. Gender, Religion And Caste",
+   "level": 1,
+   "marks": 2,
+   "question": "How could you say that India is a secular state?",
+   "options": null,
+   "page": 32,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0187"
+  },
+  {
+   "type": "question",
+   "chapter": "C3. Gender, Religion And Caste",
+   "level": 1,
+   "marks": 2,
+   "question": "Write any two slogans to promote gender equality.",
+   "options": null,
+   "page": 32,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0188"
+  },
+  {
+   "type": "question",
+   "chapter": "C3. Gender, Religion And Caste",
+   "level": 2,
+   "marks": 4,
+   "question": "“Women still face disadvantage discrimination and oppression in various ways in India”- Give reasons.",
+   "options": null,
+   "page": 32,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0189"
+  },
+  {
+   "type": "question",
+   "chapter": "C3. Gender, Religion And Caste",
+   "level": 2,
+   "marks": 4,
+   "question": "“Women representatives are low in India’s legislative bodies”- Give reasons.",
+   "options": null,
+   "page": 32,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0190"
+  },
+  {
+   "type": "question",
+   "chapter": "C3. Gender, Religion And Caste",
+   "level": 2,
+   "marks": 4,
+   "question": "“Caste has still not disappeared from contemporary India”- Give reasons.",
+   "options": null,
+   "page": 32,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0191"
+  },
+  {
+   "type": "question",
+   "chapter": "C3. Gender, Religion And Caste",
+   "level": 2,
+   "marks": 4,
+   "question": "Demonstrate with two examples how household work shows gender inequality.",
+   "options": null,
+   "page": 32,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0192"
+  },
+  {
+   "type": "question",
+   "chapter": "C3. Gender, Religion And Caste",
+   "level": 2,
+   "marks": 2,
+   "question": "“Two candidates from the same caste contest an election, but voters choose one based on development work”. Why did caste alonenot influence the election outcome?",
+   "options": null,
+   "page": 32,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0193"
+  },
+  {
+   "type": "question",
+   "chapter": "C3. Gender, Religion And Caste",
+   "level": 2,
+   "marks": 2,
+   "question": "“In 2023, Women’s Reservation Act 2023 has been passed which will give 33% reservation of seats to women in Lok Sabha and Legislative Assemblies”. How do you think this act will help eliminate gender discrimination in India?",
+   "options": null,
+   "page": 32,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0194"
+  },
+  {
+   "type": "question",
+   "chapter": "C4. Political Parties",
+   "level": 1,
+   "marks": 8,
+   "question": "What are the characteristics of a political party?",
+   "options": null,
+   "page": 32,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0195"
+  },
+  {
+   "type": "question",
+   "chapter": "C4. Political Parties",
+   "level": 1,
+   "marks": 8,
+   "question": "Why are political parties necessary in democracy? Explain.",
+   "options": null,
+   "page": 32,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0196"
+  },
+  {
+   "type": "question",
+   "chapter": "C4. Political Parties",
+   "level": 1,
+   "marks": 8,
+   "question": "Suggest some reforms to strengthen parties so, that they perform their functions effecitively.",
+   "options": null,
+   "page": 32,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0197"
+  },
+  {
+   "type": "question",
+   "chapter": "C4. Political Parties",
+   "level": 1,
+   "marks": 1,
+   "question": "What is a political party?",
+   "options": null,
+   "page": 32,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0198"
+  },
+  {
+   "type": "question",
+   "chapter": "C4. Political Parties",
+   "level": 1,
+   "marks": 1,
+   "question": "Who is the present Chief Election Commissioner of India?",
+   "options": null,
+   "page": 32,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0199"
+  },
+  {
+   "type": "question",
+   "chapter": "C4. Political Parties",
+   "level": 1,
+   "marks": 1,
+   "question": "China: One party system:: India: ……………………..",
+   "options": null,
+   "page": 32,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0200"
+  },
+  {
+   "type": "question",
+   "chapter": "C4. Political Parties",
+   "level": 1,
+   "marks": 1,
+   "question": "Find out the odd one out TDP, BJP, YSR Congress, Janasena",
+   "options": null,
+   "page": 32,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0201"
+  },
+  {
+   "type": "question",
+   "chapter": "C4. Political Parties",
+   "level": 1,
+   "marks": 1,
+   "question": "What is a national party? Give two examples.",
+   "options": null,
+   "page": 32,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0202"
+  },
+  {
+   "type": "question",
+   "chapter": "C4. Political Parties",
+   "level": 1,
+   "marks": 1,
+   "question": "What is a regional party? Give two examples.",
+   "options": null,
+   "page": 34,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0203"
+  },
+  {
+   "type": "question",
+   "chapter": "C4. Political Parties",
+   "level": 1,
+   "marks": 1,
+   "question": "Which autonomous constitutional body allocates election symbols to political parties?",
+   "options": null,
+   "page": 34,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0204"
+  },
+  {
+   "type": "question",
+   "chapter": "C4. Political Parties",
+   "level": 2,
+   "marks": 8,
+   "question": "State the various functions political parties perform in a democracy.",
+   "options": null,
+   "page": 34,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0205"
+  },
+  {
+   "type": "question",
+   "chapter": "C4. Political Parties",
+   "level": 2,
+   "marks": 8,
+   "question": "Explain how political parties faced challenges in various ways? (or) “Now a days political parties are facing many challenges in democracy. Explain.",
+   "options": null,
+   "page": 34,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0206"
+  },
+  {
+   "type": "question",
+   "chapter": "C4. Political Parties",
+   "level": 2,
+   "marks": 8,
+   "question": "Why do people criticise political parties? Explain.",
+   "options": null,
+   "page": 34,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0207"
+  },
+  {
+   "type": "question",
+   "chapter": "C4. Political Parties",
+   "level": 2,
+   "marks": 1,
+   "question": "What is an alliance or front?",
+   "options": null,
+   "page": 34,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0208"
+  },
+  {
+   "type": "question",
+   "chapter": "C4. Political Parties",
+   "level": 2,
+   "marks": 1,
+   "question": "Complete the table with following: Andhra Pradesh, BRS, Telangana, DMK, TDP, Tamil Nadu State Regional parties BRS",
+   "options": null,
+   "page": 34,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0209"
+  },
+  {
+   "type": "question",
+   "chapter": "C5. Outcomes Of Democracy",
+   "level": 1,
+   "marks": 4,
+   "question": "What are the conditions under which democracies accommodate social diversities?",
+   "options": null,
+   "page": 34,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0210"
+  },
+  {
+   "type": "question",
+   "chapter": "C5. Outcomes Of Democracy",
+   "level": 1,
+   "marks": 4,
+   "question": "Democracy can’t reduce inequality of income between different citizens. Do you agree? Justify.",
+   "options": null,
+   "page": 34,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0211"
+  },
+  {
+   "type": "question",
+   "chapter": "C5. Outcomes Of Democracy",
+   "level": 1,
+   "marks": 4,
+   "question": "Write four slogans to promote democracy.",
+   "options": null,
+   "page": 34,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0212"
+  },
+  {
+   "type": "question",
+   "chapter": "C5. Outcomes Of Democracy",
+   "level": 1,
+   "marks": 4,
+   "question": "What are the challenges to democracy? Give examples.",
+   "options": null,
+   "page": 34,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0213"
+  },
+  {
+   "type": "question",
+   "chapter": "C5. Outcomes Of Democracy",
+   "level": 1,
+   "marks": 4,
+   "question": "Give four proofs that democracy is the best form of governance.",
+   "options": null,
+   "page": 34,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0214"
+  },
+  {
+   "type": "question",
+   "chapter": "C5. Outcomes Of Democracy",
+   "level": 1,
+   "marks": 4,
+   "question": "What is the importance of unity for the development or India, today?",
+   "options": null,
+   "page": 34,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0215"
+  },
+  {
+   "type": "question",
+   "chapter": "C5. Outcomes Of Democracy",
+   "level": 2,
+   "marks": 4,
+   "question": "How do we say democracy is better form of Government when compared with dictatorship?",
+   "options": null,
+   "page": 34,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0216"
+  },
+  {
+   "type": "question",
+   "chapter": "C5. Outcomes Of Democracy",
+   "level": 2,
+   "marks": 4,
+   "question": "Democracy produce an accountable responsive and legitimate government. Justify.",
+   "options": null,
+   "page": 34,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0217"
+  },
+  {
+   "type": "question",
+   "chapter": "C5. Outcomes Of Democracy",
+   "level": 2,
+   "marks": 4,
+   "question": "“Democracy alone cannot solve all socio-economic and political problems.\" Explain this statement with examples from daily life.”",
+   "options": null,
+   "page": 34,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0218"
+  },
+  {
+   "type": "question",
+   "chapter": "E1. Development",
+   "level": 1,
+   "marks": 4,
+   "question": "Write a paragraph on your notion of what should India do, to become a developed country. (Or) Design a development model for a poor nation in the context of economic development.",
+   "options": null,
+   "page": 36,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0219"
+  },
+  {
+   "type": "question",
+   "chapter": "E1. Development",
+   "level": 1,
+   "marks": 4,
+   "question": "As a future leader, create a plan for development while protecting natural resources for future generations.",
+   "options": null,
+   "page": 36,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0220"
+  },
+  {
+   "type": "question",
+   "chapter": "E1. Development",
+   "level": 1,
+   "marks": 4,
+   "question": "If you were the CM of Andhra Pradesh what would you do to increase literacy?",
+   "options": null,
+   "page": 36,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0221"
+  },
+  {
+   "type": "question",
+   "chapter": "E1. Development",
+   "level": 1,
+   "marks": 4,
+   "question": "What could be some of the development goals for your village or town? Create your own words.",
+   "options": null,
+   "page": 36,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0222"
+  },
+  {
+   "type": "question",
+   "chapter": "E1. Development",
+   "level": 1,
+   "marks": 4,
+   "question": "Why is average income and an important criterion for development? Justify with suitable examples.",
+   "options": null,
+   "page": 36,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0223"
+  },
+  {
+   "type": "question",
+   "chapter": "E1. Development",
+   "level": 1,
+   "marks": 4,
+   "question": "Why is groundwater overused? Can there be development without overusing natural resources.",
+   "options": null,
+   "page": 36,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0224"
+  },
+  {
+   "type": "question",
+   "chapter": "E1. Development",
+   "level": 1,
+   "marks": 4,
+   "question": "List a few examples of environmental degradation that you may have observed around you.",
+   "options": null,
+   "page": 36,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0225"
+  },
+  {
+   "type": "question",
+   "chapter": "E1. Development",
+   "level": 1,
+   "marks": 4,
+   "question": "In what respects is the criterion used by the UNDP for measure development different from the one used by the World Bank?",
+   "options": null,
+   "page": 36,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0226"
+  },
+  {
+   "type": "question",
+   "chapter": "E1. Development",
+   "level": 1,
+   "marks": 4,
+   "question": "Why do we use averages? Are there any limitations to their use? Illustrate with your own examples related to development.",
+   "options": null,
+   "page": 36,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0227"
+  },
+  {
+   "type": "question",
+   "chapter": "E1. Development",
+   "level": 1,
+   "marks": 4,
+   "question": "Why is the issue of sustainability important for development?",
+   "options": null,
+   "page": 36,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0228"
+  },
+  {
+   "type": "question",
+   "chapter": "E1. Development",
+   "level": 1,
+   "marks": 1,
+   "question": "Development of a country can generally be determined by:",
+   "options": [
+    "Per Capita Income",
+    "Average literacy level",
+    "Health status of people",
+    "Above all"
+   ],
+   "page": 36,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0229"
+  },
+  {
+   "type": "question",
+   "chapter": "E1. Development",
+   "level": 1,
+   "marks": 1,
+   "question": "Name the state with highest literacy rate.",
+   "options": null,
+   "page": 36,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0230"
+  },
+  {
+   "type": "question",
+   "chapter": "E1. Development",
+   "level": 1,
+   "marks": 1,
+   "question": "Expand GDP.",
+   "options": null,
+   "page": 36,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0231"
+  },
+  {
+   "type": "question",
+   "chapter": "E1. Development",
+   "level": 1,
+   "marks": 1,
+   "question": "Expand HDI.",
+   "options": null,
+   "page": 36,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0232"
+  },
+  {
+   "type": "question",
+   "chapter": "E1. Development",
+   "level": 1,
+   "marks": 1,
+   "question": "Expand BMI.",
+   "options": null,
+   "page": 36,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0233"
+  },
+  {
+   "type": "question",
+   "chapter": "E1. Development",
+   "level": 1,
+   "marks": 1,
+   "question": "Expand WTO.",
+   "options": null,
+   "page": 36,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0234"
+  },
+  {
+   "type": "question",
+   "chapter": "E1. Development",
+   "level": 1,
+   "marks": 1,
+   "question": "Expand UNDP.",
+   "options": null,
+   "page": 36,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0235"
+  },
+  {
+   "type": "question",
+   "chapter": "E1. Development",
+   "level": 1,
+   "marks": 1,
+   "question": "Define the literacy rate.",
+   "options": null,
+   "page": 36,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0236"
+  },
+  {
+   "type": "question",
+   "chapter": "E1. Development",
+   "level": 1,
+   "marks": 1,
+   "question": "Define the Infant Mortality Rate.",
+   "options": null,
+   "page": 36,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0237"
+  },
+  {
+   "type": "question",
+   "chapter": "E1. Development",
+   "level": 1,
+   "marks": 1,
+   "question": "Define the term Net Attendance Rate.",
+   "options": null,
+   "page": 36,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0238"
+  },
+  {
+   "type": "question",
+   "chapter": "E1. Development",
+   "level": 1,
+   "marks": 1,
+   "question": "What is per capita income?",
+   "options": null,
+   "page": 36,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0239"
+  },
+  {
+   "type": "question",
+   "chapter": "E1. Development",
+   "level": 1,
+   "marks": 1,
+   "question": "Which institute publishes HDI Report.",
+   "options": null,
+   "page": 36,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0240"
+  },
+  {
+   "type": "question",
+   "chapter": "E1. Development",
+   "level": 1,
+   "marks": 1,
+   "question": "According to the World Bank, in which group was India included in 2019?",
+   "options": null,
+   "page": 36,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0241"
+  },
+  {
+   "type": "question",
+   "chapter": "E1. Development",
+   "level": 1,
+   "marks": 1,
+   "question": "On which river was the Sardar Sarovar Dam constructed?",
+   "options": null,
+   "page": 36,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0242"
+  },
+  {
+   "type": "question",
+   "chapter": "E1. Development",
+   "level": 1,
+   "marks": 1,
+   "question": "How is the average income of a country calculated?",
+   "options": null,
+   "page": 36,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0243"
+  },
+  {
+   "type": "question",
+   "chapter": "E1. Development",
+   "level": 2,
+   "marks": 1,
+   "question": "Mention any four characteristics of development with reference to India.",
+   "options": null,
+   "page": 38,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0244"
+  },
+  {
+   "type": "question",
+   "chapter": "E1. Development",
+   "level": 2,
+   "marks": 1,
+   "question": "Find out the present sources of energy that are used by the people in India. What could be the other possibilities 50 years from now?",
+   "options": null,
+   "page": 38,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0245"
+  },
+  {
+   "type": "question",
+   "chapter": "E1. Development",
+   "level": 2,
+   "marks": 1,
+   "question": "\"The Earth has enough resources to meet the needs of all but not enough to satisfy the greed of even one person”. How is this statement relevant to the discussion of development? Discuss.",
+   "options": null,
+   "page": 38,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0246"
+  },
+  {
+   "type": "question",
+   "chapter": "E1. Development",
+   "level": 2,
+   "marks": 1,
+   "question": "What is the main criterion used by the World Bank in classifying different countries? What are the limitations of this criterion, if any?",
+   "options": null,
+   "page": 38,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0247"
+  },
+  {
+   "type": "question",
+   "chapter": "E1. Development",
+   "level": 2,
+   "marks": 1,
+   "question": "Although there is enough food available in the country around one-fifth of the population suffers from undernourishment. Do you agree with this statement? Justify your answer.",
+   "options": null,
+   "page": 38,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0248"
+  },
+  {
+   "type": "question",
+   "chapter": "E2. Sectors Of The Indian Economy",
+   "level": 1,
+   "marks": 8,
+   "question": "Observe this graph and answer the following question. The contribution of the tertiary sector significantly increased between 1973-74 and 2013-14. What different factors could explain this change?",
+   "options": null,
+   "page": 38,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0249"
+  },
+  {
+   "type": "question",
+   "chapter": "E2. Sectors Of The Indian Economy",
+   "level": 1,
+   "marks": 8,
+   "question": "Analyse the graph and draw a suitable conclusion.",
+   "options": null,
+   "page": 38,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0250"
+  },
+  {
+   "type": "question",
+   "chapter": "E2. Sectors Of The Indian Economy",
+   "level": 1,
+   "marks": 8,
+   "question": "Vimala works in the organised sector, while Narasimha works in the unorganised sector. In which sector are the working conditions better? Give reasons.",
+   "options": null,
+   "page": 38,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0251"
+  },
+  {
+   "type": "question",
+   "chapter": "E2. Sectors Of The Indian Economy",
+   "level": 1,
+   "marks": 8,
+   "question": "The tertiary sector is playing significant role in the development in the Indian economy. Do you agree? Give some reasons in support of your answer.",
+   "options": null,
+   "page": 38,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0252"
+  },
+  {
+   "type": "question",
+   "chapter": "E2. Sectors Of The Indian Economy",
+   "level": 2,
+   "marks": 8,
+   "question": "Do you think the classification of economic activities into primary, secondary and tertiary is useful? Analyse the statement.",
+   "options": null,
+   "page": 38,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0253"
+  },
+  {
+   "type": "question",
+   "chapter": "E3. Money And Credit",
+   "level": 1,
+   "marks": 8,
+   "question": "Observe the Pie graphs and analyse it.",
+   "options": null,
+   "page": 40,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0254"
+  },
+  {
+   "type": "question",
+   "chapter": "E3. Money And Credit",
+   "level": 1,
+   "marks": 8,
+   "question": "Observe the pie graph and answer the following question. Graph - 1: Sources of Credit in Rural India 2019. How can banks, cooperative societies, government agencies and rural communities work together to provide effordable credit to rural borrowers?",
+   "options": null,
+   "page": 40,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0255"
+  },
+  {
+   "type": "question",
+   "chapter": "E3. Money And Credit",
+   "level": 1,
+   "marks": 8,
+   "question": "Based on the picture given below analyse how the banks act as intermediaries.",
+   "options": null,
+   "page": 40,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0256"
+  },
+  {
+   "type": "question",
+   "chapter": "E3. Money And Credit",
+   "level": 2,
+   "marks": 8,
+   "question": "A farmer borrowed money from a bank at a low rate of interest for agriculture. Another farmer borrowed money from a moneylender at a high rate of interest. After harvest, the first farmer repaid the loan easily, but the second farmer faced difficulties. Analyse the above situation and explain the role of formal and informal sources of credit.",
+   "options": null,
+   "page": 42,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0257"
+  },
+  {
+   "type": "question",
+   "chapter": "E3. Money And Credit",
+   "level": 2,
+   "marks": 8,
+   "question": "What is the basic idea behind the SHGs for the poor? Analyse the statement.",
+   "options": null,
+   "page": 42,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0258"
+  },
+  {
+   "type": "question",
+   "chapter": "E3. Money And Credit",
+   "level": 2,
+   "marks": 8,
+   "question": "Cheap and affordable credit is crucial for a country's development. Analyse with examples.",
+   "options": null,
+   "page": 42,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0259"
+  },
+  {
+   "type": "question",
+   "chapter": "E3. Money And Credit",
+   "level": 2,
+   "marks": 8,
+   "question": "Compare formal and informal sources of credit. Which is better for borrowers? Analyse the statement.",
+   "options": null,
+   "page": 42,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0260"
+  },
+  {
+   "type": "question",
+   "chapter": "E4. Globalisation And The Indian Economy",
+   "level": 1,
+   "marks": 2,
+   "question": "“The impact of globalisation has not been uniform.” Analyse this statement.",
+   "options": null,
+   "page": 42,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0261"
+  },
+  {
+   "type": "question",
+   "chapter": "E4. Globalisation And The Indian Economy",
+   "level": 1,
+   "marks": 2,
+   "question": "Analyse the picture in the context of globalisation.",
+   "options": null,
+   "page": 42,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0262"
+  },
+  {
+   "type": "question",
+   "chapter": "E4. Globalisation And The Indian Economy",
+   "level": 1,
+   "marks": 2,
+   "question": "Observe the picture and analyse?",
+   "options": null,
+   "page": 42,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0263"
+  },
+  {
+   "type": "question",
+   "chapter": "E4. Globalisation And The Indian Economy",
+   "level": 1,
+   "marks": 2,
+   "question": "Analyse the difference between foreign trade and foreign investment.",
+   "options": null,
+   "page": 42,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0264"
+  },
+  {
+   "type": "question",
+   "chapter": "E4. Globalisation And The Indian Economy",
+   "level": 1,
+   "marks": 2,
+   "question": "Analyse the impact of globalisation on India.",
+   "options": null,
+   "page": 42,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0265"
+  },
+  {
+   "type": "question",
+   "chapter": "E4. Globalisation And The Indian Economy",
+   "level": 1,
+   "marks": 2,
+   "question": "\"Un checked globalisation might harm local people do you agree.\" Analyse the statement.",
+   "options": null,
+   "page": 42,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0266"
+  },
+  {
+   "type": "question",
+   "chapter": "E4. Globalisation And The Indian Economy",
+   "level": 1,
+   "marks": 2,
+   "question": "As a journalist, write a news report explaining the functions of the World Trade Organisation (WTO) and highlighting its importance.",
+   "options": null,
+   "page": 42,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0267"
+  },
+  {
+   "type": "question",
+   "chapter": "E4. Globalisation And The Indian Economy",
+   "level": 1,
+   "marks": 1,
+   "question": "What is the main aim of the W.T.O?",
+   "options": null,
+   "page": 44,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0268"
+  },
+  {
+   "type": "question",
+   "chapter": "E4. Globalisation And The Indian Economy",
+   "level": 1,
+   "marks": 1,
+   "question": "Give an example of a trade barrier.",
+   "options": null,
+   "page": 44,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0269"
+  },
+  {
+   "type": "question",
+   "chapter": "E4. Globalisation And The Indian Economy",
+   "level": 1,
+   "marks": 1,
+   "question": "Expand the abbreviation MNC.",
+   "options": null,
+   "page": 44,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0270"
+  },
+  {
+   "type": "question",
+   "chapter": "E4. Globalisation And The Indian Economy",
+   "level": 1,
+   "marks": 1,
+   "question": "Expand the abbreviation SEZ.",
+   "options": null,
+   "page": 44,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0271"
+  },
+  {
+   "type": "question",
+   "chapter": "E4. Globalisation And The Indian Economy",
+   "level": 1,
+   "marks": 1,
+   "question": "Expand the abbreviation WTO.",
+   "options": null,
+   "page": 44,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0272"
+  },
+  {
+   "type": "question",
+   "chapter": "E4. Globalisation And The Indian Economy",
+   "level": 1,
+   "marks": 1,
+   "question": "Expand the abbreviation ILO.",
+   "options": null,
+   "page": 44,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0273"
+  },
+  {
+   "type": "question",
+   "chapter": "E4. Globalisation And The Indian Economy",
+   "level": 1,
+   "marks": 1,
+   "question": "Identify the correctly matched pair",
+   "options": [
+    "Tata Motors – Automobile.",
+    "Ranbaxy – Information technology."
+   ],
+   "page": 44,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0274"
+  },
+  {
+   "type": "question",
+   "chapter": "E4. Globalisation And The Indian Economy",
+   "level": 1,
+   "marks": 1,
+   "question": "Find out the mismatched pair:",
+   "options": [
+    "Tata motors —Automobile.",
+    "Asian paints —— paints.",
+    "Ranbaxy —IT."
+   ],
+   "page": 44,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0275"
+  },
+  {
+   "type": "question",
+   "chapter": "E4. Globalisation And The Indian Economy",
+   "level": 1,
+   "marks": 1,
+   "question": "What is the main channel connecting distant countries?",
+   "options": null,
+   "page": 44,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0276"
+  },
+  {
+   "type": "question",
+   "chapter": "E4. Globalisation And The Indian Economy",
+   "level": 1,
+   "marks": 1,
+   "question": "What is tariff?",
+   "options": null,
+   "page": 44,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0277"
+  },
+  {
+   "type": "question",
+   "chapter": "E4. Globalisation And The Indian Economy",
+   "level": 1,
+   "marks": 1,
+   "question": "What are the factors play a major role in the globalization process?",
+   "options": null,
+   "page": 44,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0278"
+  },
+  {
+   "type": "question",
+   "chapter": "E4. Globalisation And The Indian Economy",
+   "level": 1,
+   "marks": 1,
+   "question": "Which MNC belongs to India given below? Infosys, Ford Motors, Google, Samsung.",
+   "options": null,
+   "page": 44,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0279"
+  },
+  {
+   "type": "question",
+   "chapter": "E4. Globalisation And The Indian Economy",
+   "level": 1,
+   "marks": 1,
+   "question": "Arrange the following countries from West to East. Australia, Sri Lanka, Brazil, South Africa.",
+   "options": null,
+   "page": 44,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0280"
+  },
+  {
+   "type": "question",
+   "chapter": "E4. Globalisation And The Indian Economy",
+   "level": 1,
+   "marks": 1,
+   "question": "Arrange the following countries from East to West. England, USA, Japan, India.",
+   "options": null,
+   "page": 44,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0281"
+  },
+  {
+   "type": "question",
+   "chapter": "E4. Globalisation And The Indian Economy",
+   "level": 2,
+   "marks": 2,
+   "question": "What do you understand by globalisation? Write in your own words.",
+   "options": null,
+   "page": 44,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0282"
+  },
+  {
+   "type": "question",
+   "chapter": "E4. Globalisation And The Indian Economy",
+   "level": 2,
+   "marks": 2,
+   "question": "How would flexibility in labour laws help companies? Create your own ideas.",
+   "options": null,
+   "page": 44,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0283"
+  },
+  {
+   "type": "question",
+   "chapter": "E4. Globalisation And The Indian Economy",
+   "level": 2,
+   "marks": 2,
+   "question": "Design two measures to ensure that globalisation benefits local people and small producers.",
+   "options": null,
+   "page": 44,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0284"
+  },
+  {
+   "type": "question",
+   "chapter": "E4. Globalisation And The Indian Economy",
+   "level": 2,
+   "marks": 2,
+   "question": "If you were the Chairman of a manufacturing company, how would you face the challenges posed by globalisation?",
+   "options": null,
+   "page": 44,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0285"
+  },
+  {
+   "type": "question",
+   "chapter": "E4. Globalisation And The Indian Economy",
+   "level": 2,
+   "marks": 2,
+   "question": "Analyse the statement. \"Globalisation has created both opportunities and problems in India.\"",
+   "options": null,
+   "page": 44,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0286"
+  },
+  {
+   "type": "question",
+   "chapter": "E4. Globalisation And The Indian Economy",
+   "level": 2,
+   "marks": 2,
+   "question": "Design two slogans encouraging Indian producers to compete in the global market. PARAKH NORMS - ECONOMICS (E4) - 4. GLOBALISATION AND THE INDIAN ECONOMY SENSITIVITY TYPE QUESTIONS (CONFLICT, OPEN-MINDEDNESS, COLLABORATION)",
+   "options": null,
+   "page": 44,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0287"
+  },
+  {
+   "type": "question",
+   "chapter": "E4. Globalisation And The Indian Economy",
+   "level": 2,
+   "marks": 2,
+   "question": "After liberalisation, Indian and foreign companies work in the same market. How can they collaborate effectively to achieve common goals?",
+   "options": [
+    "Avoid sharing ideas with each other.",
+    "Allow only one company to make all decisions.",
+    "Respect each other's viewpoints, share responsibilities and work towards common goals.",
+    "Prevent other companies from participating."
+   ],
+   "page": 46,
+   "flags": [],
+   "key": "C",
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0288"
+  },
+  {
+   "type": "question",
+   "chapter": "E4. Globalisation And The Indian Economy",
+   "level": 2,
+   "marks": 2,
+   "question": "A small Indian toy producer is facing losses because cheaper imported toys are available in the market. What should be taken to balance the interests of consumers and local producers?",
+   "options": [
+    "Stop all imports immediately",
+    "Ignore the problems of local producers",
+    "Support fair competition while considering the interests of both consumers and local producers",
+    "Allow only foreign companies to sell toys"
+   ],
+   "page": 46,
+   "flags": [],
+   "key": "C",
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0289"
+  },
+  {
+   "type": "question",
+   "chapter": "E4. Globalisation And The Indian Economy",
+   "level": 2,
+   "marks": 2,
+   "question": "Workers want better wages and job security, while employers want to reduce production costs. What is the most appropriate way to address both concerns?",
+   "options": [
+    "Ignore workers' concerns",
+    "Consider both sides and seek a fair solution",
+    "Allow employers to decide everything",
+    "Stop production completely"
+   ],
+   "page": 46,
+   "flags": [],
+   "key": "B",
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0290"
+  },
+  {
+   "type": "question",
+   "chapter": "E4. Globalisation And The Indian Economy",
+   "level": 2,
+   "marks": 2,
+   "question": "Developing countries have concerns about some WTO trade rules. How canwork together to present their concerns?",
+   "options": [
+    "Work separately without discussion",
+    "Cooperate and present their common concerns through negotiations",
+    "Stop all international trade",
+    "Ignore WTO discussions"
+   ],
+   "page": 46,
+   "flags": [],
+   "key": "B",
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0291"
+  },
+  {
+   "type": "question",
+   "chapter": "E4. Globalisation And The Indian Economy",
+   "level": 2,
+   "marks": 2,
+   "question": "Small producers are finding it difficult to compete with MNCs. How can they work together to face these challenges?",
+   "options": [
+    "Work individually and avoid cooperation",
+    "Cooperate to improve technology and marketing",
+    "Stop producing goods",
+    "Depend completely on MNCs"
+   ],
+   "page": 46,
+   "flags": [],
+   "key": "B",
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0292"
+  },
+  {
+   "type": "question",
+   "chapter": "E4. Globalisation And The Indian Economy",
+   "level": 2,
+   "marks": 2,
+   "question": "During a classroom discussion, some students support globalisation while others are concerned about its effects. What should students do to participate respectfully?",
+   "options": [
+    "Listen to different views and consider their reasons",
+    "Accept only their own opinions",
+    "Prevent others from speaking",
+    "Reject opposing views without discussion NOTE: (E-5) Economics: 5. CONSUMER RIGHTS the entire chapter is considered for Internal Project only."
+   ],
+   "page": 46,
+   "flags": [],
+   "key": "A",
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0293"
+  },
+  {
+   "type": "question",
+   "chapter": "Map Pointing",
+   "level": 2,
+   "marks": 2,
+   "question": "Andhra Pradesh 2. Arunachal Pradesh 3. Tamil Nadu 4. Kerala",
+   "options": null,
+   "page": 48,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0294"
+  },
+  {
+   "type": "question",
+   "chapter": "Map Pointing",
+   "level": 2,
+   "marks": 2,
+   "question": "Gujarat 6. Punjab 7. Bihar 8. Rajasthan",
+   "options": null,
+   "page": 48,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0295"
+  },
+  {
+   "type": "question",
+   "chapter": "Map Pointing",
+   "level": 2,
+   "marks": 2,
+   "question": "Meghalaya 10. Ladakh 11. Andaman and Nicobar Islands",
+   "options": null,
+   "page": 48,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0296"
+  },
+  {
+   "type": "question",
+   "chapter": "Map Pointing",
+   "level": 2,
+   "marks": 2,
+   "question": "Lakshadweep 13. Uttar Pradesh 14. Madhya Pradesh Major Cities / Capitals:",
+   "options": null,
+   "page": 48,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0297"
+  },
+  {
+   "type": "question",
+   "chapter": "Map Pointing",
+   "level": 2,
+   "marks": 2,
+   "question": "New Delhi 2. Mumbai 3. Bengaluru 4. Amaravati",
+   "options": null,
+   "page": 48,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0298"
+  },
+  {
+   "type": "question",
+   "chapter": "Map Pointing",
+   "level": 2,
+   "marks": 2,
+   "question": "Kolkata 6. Chennai 7. Hyderabad",
+   "options": null,
+   "page": 48,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0299"
+  },
+  {
+   "type": "question",
+   "chapter": "Map Pointing",
+   "level": 2,
+   "marks": 2,
+   "question": "South Central Railway (Secunderabad) Neighbouring Countries:",
+   "options": null,
+   "page": 48,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0300"
+  },
+  {
+   "type": "question",
+   "chapter": "Map Pointing",
+   "level": 2,
+   "marks": 2,
+   "question": "Pakistan 2. Nepal 3. Bangladesh 4. Sri Lanka 5. Afghanistan Physical Features:",
+   "options": null,
+   "page": 48,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0301"
+  },
+  {
+   "type": "question",
+   "chapter": "Map Pointing",
+   "level": 2,
+   "marks": 2,
+   "question": "Aravalli Mountains 2. Thar Desert",
+   "options": null,
+   "page": 48,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0302"
+  },
+  {
+   "type": "question",
+   "chapter": "Map Pointing",
+   "level": 2,
+   "marks": 2,
+   "question": "Deccan Plateau 4. Chota Nagpur Plateau Ports/Water Bodies:",
+   "options": null,
+   "page": 48,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0303"
+  },
+  {
+   "type": "question",
+   "chapter": "Map Pointing",
+   "level": 2,
+   "marks": 2,
+   "question": "Kandla Port 2. Bay of Bengal 3. Indian Ocean 4. Arabian Sea Rivers:",
+   "options": null,
+   "page": 48,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0304"
+  },
+  {
+   "type": "question",
+   "chapter": "Map Pointing",
+   "level": 2,
+   "marks": 2,
+   "question": "River Ganga 2. River Sindhu (Indus) 3. River Narmada",
+   "options": null,
+   "page": 48,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0305"
+  },
+  {
+   "type": "question",
+   "chapter": "Map Pointing",
+   "level": 2,
+   "marks": 2,
+   "question": "River Godavari 5. River Krishna 6. River Mahanadi Miscellaneous:",
+   "options": null,
+   "page": 48,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0306"
+  },
+  {
+   "type": "question",
+   "chapter": "Map Pointing",
+   "level": 2,
+   "marks": 2,
+   "question": "Assam 2. Kanyakumari 3. Amritsar 4. Paradip Port",
+   "options": null,
+   "page": 48,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0307"
+  },
+  {
+   "type": "question",
+   "chapter": "Map Pointing",
+   "level": 2,
+   "marks": 2,
+   "question": "Indira Gandhi International Airport 6. Subhas Chandra Bose International Airport",
+   "options": null,
+   "page": 48,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0308"
+  },
+  {
+   "type": "question",
+   "chapter": "Map Pointing",
+   "level": 2,
+   "marks": 2,
+   "question": "New Mangalore Port 8. South Coast Railway Headquarters.",
+   "options": null,
+   "page": 48,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0309"
+  },
+  {
+   "type": "question",
+   "chapter": "Map Pointing",
+   "level": 2,
+   "marks": 2,
+   "question": "India 2. Japan 3. China 4. Israel 5. Sri Lanka",
+   "options": null,
+   "page": 48,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0310"
+  },
+  {
+   "type": "question",
+   "chapter": "Map Pointing",
+   "level": 2,
+   "marks": 2,
+   "question": "Saudi Arabia 7. Bangladesh 8. Ukraine 9. France",
+   "options": null,
+   "page": 48,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0311"
+  },
+  {
+   "type": "question",
+   "chapter": "Map Pointing",
+   "level": 2,
+   "marks": 2,
+   "question": "Russia 11. England 12. Germany 13. Belgium",
+   "options": null,
+   "page": 48,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0312"
+  },
+  {
+   "type": "question",
+   "chapter": "Map Pointing",
+   "level": 2,
+   "marks": 2,
+   "question": "Poland 15. Italy 16. Canada 17. Mexico",
+   "options": null,
+   "page": 48,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0313"
+  },
+  {
+   "type": "question",
+   "chapter": "Map Pointing",
+   "level": 2,
+   "marks": 2,
+   "question": "United States of America (USA) 19. South Korea 20. Austria",
+   "options": null,
+   "page": 48,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0314"
+  },
+  {
+   "type": "question",
+   "chapter": "Map Pointing",
+   "level": 2,
+   "marks": 2,
+   "question": "Brazil 22. Argentina 23. Australia 24. Egypt",
+   "options": null,
+   "page": 48,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0315"
+  },
+  {
+   "type": "question",
+   "chapter": "Map Pointing",
+   "level": 2,
+   "marks": 2,
+   "question": "Nigeria 26. South Africa 27. Portugal 28. Iran Seas and Oceans:",
+   "options": null,
+   "page": 48,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0316"
+  },
+  {
+   "type": "question",
+   "chapter": "Map Pointing",
+   "level": 2,
+   "marks": 2,
+   "question": "Red Sea 2. Pacific Ocean 3. Atlantic Ocean",
+   "options": null,
+   "page": 48,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0317"
+  },
+  {
+   "type": "question",
+   "chapter": "Map Pointing",
+   "level": 2,
+   "marks": 2,
+   "question": "Indian Ocean 5. Black Sea 6. Mediterranean Sea",
+   "options": null,
+   "page": 48,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "social-0318"
+  }
+ ]
+}

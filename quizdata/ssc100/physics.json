@@ -1,0 +1,6167 @@
+{
+ "subject": "physics",
+ "name": {
+  "en": "Physical Science",
+  "te": "భౌతిక శాస్త్రం"
+ },
+ "source": "Mission March SSC-2027 Phase-II question bank, bse.ap.gov.in",
+ "chapters": [
+  "1. Chemical Reactions And Equations",
+  "10. The Human Eye And The Colorful World",
+  "11. Electricity",
+  "12. Magnetic Effects Of Electric Current",
+  "2. Acids, Bases And Salts",
+  "3. Metals And Non-Metals",
+  "4. Carbon And Its Compounds",
+  "9. Light Reflection And Refraction"
+ ],
+ "items": [
+  {
+   "type": "question",
+   "chapter": "1. Chemical Reactions And Equations",
+   "level": 1,
+   "marks": 8,
+   "question": "Write the types of chemical reactions. Explain with an example",
+   "options": null,
+   "page": 14,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0001"
+  },
+  {
+   "type": "question",
+   "chapter": "1. Chemical Reactions And Equations",
+   "level": 1,
+   "marks": 8,
+   "question": "Balance the following chemical equations. i) HNO3 + Ca(OH)2 → Ca(NO3)2 + H2O ii) NaOH + H2SO4 → Na2SO4 + H2O iii) NaCl + AgNO3 → AgCl + NaNO3 iv) BaCl2 + H2SO4 → BaSO4 + HCl",
+   "options": null,
+   "page": 14,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0002"
+  },
+  {
+   "type": "question",
+   "chapter": "1. Chemical Reactions And Equations",
+   "level": 1,
+   "marks": 8,
+   "question": "Balance the following chemical equations.",
+   "options": [
+    "Ca (OH)2 + CO2 → CaCO3+H2O",
+    "Zn+ AgNO3 → Zn (NO3) 2+ Ag",
+    "Al + CuCl2 → Al Cl3 + Cu",
+    "BaCl2 +K2SO4 → BaSO4 + KCl."
+   ],
+   "page": 14,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0003"
+  },
+  {
+   "type": "question",
+   "chapter": "1. Chemical Reactions And Equations",
+   "level": 1,
+   "marks": 8,
+   "question": "Balance the following chemical equations.",
+   "options": [
+    "H2 + N2 → NH3",
+    "H2S+O2 → H2O +SO2",
+    "BaCl2 + Al2 (SO4)3 → AlCl3 + BaSO4",
+    "K+ H2O → KOH+H2"
+   ],
+   "page": 14,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0004"
+  },
+  {
+   "type": "question",
+   "chapter": "1. Chemical Reactions And Equations",
+   "level": 1,
+   "marks": 8,
+   "question": "What are the differences between displacement and double displacement reactions? Write equations for these reactions.",
+   "options": null,
+   "page": 14,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0005"
+  },
+  {
+   "type": "question",
+   "chapter": "1. Chemical Reactions And Equations",
+   "level": 1,
+   "marks": 1,
+   "question": "Ravi cleaned the magnesium ribbon with sandpaper before burning it, while Kiran burnt it directly. Whose method is correct? Why?",
+   "options": null,
+   "page": 14,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0006"
+  },
+  {
+   "type": "question",
+   "chapter": "1. Chemical Reactions And Equations",
+   "level": 1,
+   "marks": 1,
+   "question": "Anitha: A chemical equation should always be balanced. Sowmya: Balancing a chemical equation is optional. Whose opinion is correct?",
+   "options": null,
+   "page": 14,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0007"
+  },
+  {
+   "type": "question",
+   "chapter": "1. Chemical Reactions And Equations",
+   "level": 1,
+   "marks": 1,
+   "question": "Arun: Rusting requires both air and moisture. Rohit: Moisture is not necessary for rusting. Whose opinion is correct? 4 Ravi says, \"Rusting of iron is a physical change.\" How would you guide him by asking one question?",
+   "options": null,
+   "page": 14,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0008"
+  },
+  {
+   "type": "question",
+   "chapter": "1. Chemical Reactions And Equations",
+   "level": 1,
+   "marks": 1,
+   "question": "Rahul says that chemical equations need not be balanced. How would you guide him by asking one question?",
+   "options": null,
+   "page": 16,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0009"
+  },
+  {
+   "type": "question",
+   "chapter": "1. Chemical Reactions And Equations",
+   "level": 1,
+   "marks": 1,
+   "question": "What happens when iron nail is exposed to moisture and air?",
+   "options": null,
+   "page": 16,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0010"
+  },
+  {
+   "type": "question",
+   "chapter": "1. Chemical Reactions And Equations",
+   "level": 1,
+   "marks": 1,
+   "question": "Oil and fat containing food items are flushed with nitrogen. Why?",
+   "options": null,
+   "page": 16,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0011"
+  },
+  {
+   "type": "question",
+   "chapter": "1. Chemical Reactions And Equations",
+   "level": 1,
+   "marks": 1,
+   "question": "Why is hydrogen peroxide kept in a coloured bottle?",
+   "options": null,
+   "page": 16,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0012"
+  },
+  {
+   "type": "question",
+   "chapter": "1. Chemical Reactions And Equations",
+   "level": 1,
+   "marks": 1,
+   "question": "Suggest two chemicals to your friend to perform a displacement reaction?",
+   "options": null,
+   "page": 16,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0013"
+  },
+  {
+   "type": "question",
+   "chapter": "1. Chemical Reactions And Equations",
+   "level": 1,
+   "marks": 1,
+   "question": "Why do silver, gold and platinum not corrode in moist air?",
+   "options": null,
+   "page": 16,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0014"
+  },
+  {
+   "type": "question",
+   "chapter": "1. Chemical Reactions And Equations",
+   "level": 1,
+   "marks": 1,
+   "question": "Why do we apply paint on iron articles?",
+   "options": null,
+   "page": 16,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0015"
+  },
+  {
+   "type": "question",
+   "chapter": "1. Chemical Reactions And Equations",
+   "level": 1,
+   "marks": 1,
+   "question": "Why do we keep food in airtight containers?",
+   "options": null,
+   "page": 16,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0016"
+  },
+  {
+   "type": "question",
+   "chapter": "1. Chemical Reactions And Equations",
+   "level": 1,
+   "marks": 1,
+   "question": "Suggest one method to prevent corrosion.",
+   "options": null,
+   "page": 16,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0017"
+  },
+  {
+   "type": "question",
+   "chapter": "1. Chemical Reactions And Equations",
+   "level": 1,
+   "marks": 1,
+   "question": "A magnesium ribbon is burnt in the presence of oxygen to give magnesium oxide. Rewrite the above reaction as chemical equation.",
+   "options": null,
+   "page": 16,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0018"
+  },
+  {
+   "type": "question",
+   "chapter": "1. Chemical Reactions And Equations",
+   "level": 1,
+   "marks": 1,
+   "question": "Why does the colour of copper sulphate solution change when an iron nail is dipped in it?",
+   "options": null,
+   "page": 16,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0019"
+  },
+  {
+   "type": "question",
+   "chapter": "1. Chemical Reactions And Equations",
+   "level": 2,
+   "marks": 8,
+   "question": "Explain the following terms with one example each. i) Corrosion ii) Rancidity iii) Oxidation iv) Reduction",
+   "options": null,
+   "page": 16,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0020"
+  },
+  {
+   "type": "question",
+   "chapter": "1. Chemical Reactions And Equations",
+   "level": 2,
+   "marks": 8,
+   "question": "Balance the following chemical equations. i) CH4 + O2 → CO2 + H2O ii) Fe + H2O → Fe3O4 + H2 iii) Zn + HCl → ZnCl2 + H2 iv) Pb (NO3)2 → PbO + NO2 + O2",
+   "options": null,
+   "page": 16,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0021"
+  },
+  {
+   "type": "question",
+   "chapter": "1. Chemical Reactions And Equations",
+   "level": 2,
+   "marks": 8,
+   "question": "Write the balanced chemical equations for the following reactions.",
+   "options": [
+    "Calcium hydroxide + Carbon dioxide → Calcium carbonate + Water",
+    "Zinc + Silver nitrate → Zinc nitrate + Silver",
+    "Aluminium + Copper chloride → Aluminium chloride + Copper",
+    "Barium chloride + Potassium sulphate → Barium sulphate + Potassium chloride"
+   ],
+   "page": 16,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0022"
+  },
+  {
+   "type": "question",
+   "chapter": "1. Chemical Reactions And Equations",
+   "level": 2,
+   "marks": 1,
+   "question": "Why is exhaled air warmer than inhaled air?",
+   "options": null,
+   "page": 16,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0023"
+  },
+  {
+   "type": "question",
+   "chapter": "1. Chemical Reactions And Equations",
+   "level": 2,
+   "marks": 1,
+   "question": "A solution of substance 'x' is used for white washing. What is `x'?",
+   "options": null,
+   "page": 16,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0024"
+  },
+  {
+   "type": "question",
+   "chapter": "1. Chemical Reactions And Equations",
+   "level": 2,
+   "marks": 1,
+   "question": "Design a balanced chemical equation with two reactants and one product.",
+   "options": null,
+   "page": 16,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0025"
+  },
+  {
+   "type": "question",
+   "chapter": "1. Chemical Reactions And Equations",
+   "level": 2,
+   "marks": 1,
+   "question": "Identify the substances that are oxidized and the substances that are reduced in the fol- lowing reaction. CuO + H2 → Cu + H2O",
+   "options": null,
+   "page": 16,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0026"
+  },
+  {
+   "type": "question",
+   "chapter": "1. Chemical Reactions And Equations",
+   "level": 2,
+   "marks": 1,
+   "question": "When calcium oxide reacts with water, heat is evolved. This reaction is known as……..",
+   "options": null,
+   "page": 18,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0027"
+  },
+  {
+   "type": "question",
+   "chapter": "1. Chemical Reactions And Equations",
+   "level": 2,
+   "marks": 1,
+   "question": "Combine the symbols Ca,C and O to get the formula of substance which gives the wall a shiny white finish in white washing?",
+   "options": null,
+   "page": 18,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0028"
+  },
+  {
+   "type": "question",
+   "chapter": "1. Chemical Reactions And Equations",
+   "level": 2,
+   "marks": 1,
+   "question": "A group of students is preparing fried snacks for distribution in a school exhibition. Different suggestions are given to prevent rancidity of fried snacks. Which suggestion should the group agree upon after discussion?",
+   "options": [
+    "Keep the snacks under sunlight.",
+    "Pack the snacks in airtight packets.",
+    "Store the snacks in an open container.",
+    "Sprinkle water on the snacks before packing."
+   ],
+   "page": 18,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0029"
+  },
+  {
+   "type": "question",
+   "chapter": "1. Chemical Reactions And Equations",
+   "level": 2,
+   "marks": 1,
+   "question": "Kavya believes decomposition and displacement reactions are the same. Ask one guiding question.",
+   "options": null,
+   "page": 18,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0030"
+  },
+  {
+   "type": "question",
+   "chapter": "1. Chemical Reactions And Equations",
+   "level": 2,
+   "marks": 1,
+   "question": "Ravi wants to protect the iron gate of his house from rusting. What would you suggest to him to prevent corrosion?",
+   "options": null,
+   "page": 18,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0031"
+  },
+  {
+   "type": "question",
+   "chapter": "1. Chemical Reactions And Equations",
+   "level": 2,
+   "marks": 1,
+   "question": "A student wants to obtain copper from a copper sulphate solution using a more reactive metal. What would you suggest to the student?",
+   "options": null,
+   "page": 18,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0032"
+  },
+  {
+   "type": "question",
+   "chapter": "1. Chemical Reactions And Equations",
+   "level": 2,
+   "marks": 1,
+   "question": "A group of students is discussing whether chemical equations need to be balanced. Dif- ferent opinions are given. Which opinion should the group agree upon after discussion?",
+   "options": [
+    "Balancing is optional.",
+    "Only equations involving gases need to be balanced.",
+    "Chemical equations should be balanced according to the law of conservation of mass.",
+    "Only complex equations need to be balanced."
+   ],
+   "page": 18,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0033"
+  },
+  {
+   "type": "question",
+   "chapter": "1. Chemical Reactions And Equations",
+   "level": 2,
+   "marks": 1,
+   "question": "A group of students is discussing the conditions necessary for rusting of iron. Which conclusion should the group agree upon after discussion?",
+   "options": [
+    "Rusting requires only sunlight.",
+    "Rusting requires only water.",
+    "Rusting requires both air and moisture.",
+    "Rusting occurs only in dry air."
+   ],
+   "page": 18,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0034"
+  },
+  {
+   "type": "question",
+   "chapter": "1. Chemical Reactions And Equations",
+   "level": 2,
+   "marks": 1,
+   "question": "A group of students observes a magnesium ribbon burning with a bright light and form- ing a new substance. Which conclusion should the group agree upon?",
+   "options": [
+    "It is only a physical change.",
+    "It is a chemical change.",
+    "No change has occurred.",
+    "Only the shape has changed"
+   ],
+   "page": 18,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0035"
+  },
+  {
+   "type": "question",
+   "chapter": "2. Acids, Bases And Salts",
+   "level": 1,
+   "marks": 4,
+   "question": "Draw a neat diagram which shows the reaction of zinc granules with dilute sulphuric acid and testing hydrogen gas by burning matchstick or candle.",
+   "options": null,
+   "page": 20,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0036"
+  },
+  {
+   "type": "question",
+   "chapter": "2. Acids, Bases And Salts",
+   "level": 1,
+   "marks": 4,
+   "question": "Draw a neat labelled diagram which shows the reaction of metal carbonates and metal hydrogen carbonates with acids.",
+   "options": null,
+   "page": 20,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0037"
+  },
+  {
+   "type": "question",
+   "chapter": "2. Acids, Bases And Salts",
+   "level": 1,
+   "marks": 4,
+   "question": "Draw a neat diagram showing acid solution in water conducts electricity.",
+   "options": null,
+   "page": 20,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0038"
+  },
+  {
+   "type": "question",
+   "chapter": "2. Acids, Bases And Salts",
+   "level": 1,
+   "marks": 4,
+   "question": "Draw a diagram to show the water of crystallisation in a salt.",
+   "options": null,
+   "page": 20,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0039"
+  },
+  {
+   "type": "question",
+   "chapter": "2. Acids, Bases And Salts",
+   "level": 1,
+   "marks": 4,
+   "question": "Arun observes that an acidic solution turns blue litmus red. His friend Ravi says that an acid will turn every indicator red. 1) Whose statement is correct? 2) How does blue litmus paper changes in an HCl solution? 3) How does phenolphthalein changes in an acidic solution? 4) Name one olfactory indicator.",
+   "options": null,
+   "page": 20,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0040"
+  },
+  {
+   "type": "question",
+   "chapter": "2. Acids, Bases And Salts",
+   "level": 1,
+   "marks": 4,
+   "question": "Meena is given three colourless solutions labelled A, B and C. Their pH values are 3, 7 and 10 respectively. 1) Which solution is acidic? 2) Which solution is neutral? 3) Which solution is basic? 4) Which solution has the highest concentration of hydrogen ions?",
+   "options": null,
+   "page": 20,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0041"
+  },
+  {
+   "type": "question",
+   "chapter": "2. Acids, Bases And Salts",
+   "level": 1,
+   "marks": 1,
+   "question": "A farmer finds that the soil in a field is too acidic for proper plant growth. What type of substance could be added to the soil to reduce its acidity?",
+   "options": null,
+   "page": 20,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0042"
+  },
+  {
+   "type": "question",
+   "chapter": "2. Acids, Bases And Salts",
+   "level": 1,
+   "marks": 1,
+   "question": "A student wants to test whether a solution is neutral using an indicator. Which pH value should the student look for?",
+   "options": null,
+   "page": 20,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0043"
+  },
+  {
+   "type": "question",
+   "chapter": "2. Acids, Bases And Salts",
+   "level": 1,
+   "marks": 1,
+   "question": "A student is given a solution and wants to find out whether it is acidic or basic. Which simple test can the student perform?",
+   "options": null,
+   "page": 20,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0044"
+  },
+  {
+   "type": "question",
+   "chapter": "2. Acids, Bases And Salts",
+   "level": 1,
+   "marks": 1,
+   "question": "Sai observes that a solution turns blue litmus red. What can Sai conclude about the solu- tion?",
+   "options": null,
+   "page": 20,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0045"
+  },
+  {
+   "type": "question",
+   "chapter": "2. Acids, Bases And Salts",
+   "level": 1,
+   "marks": 1,
+   "question": "A student wants to compare the acidic nature of two solutions using pH values. Which solution should be considered as more acidic: pH 3 or pH 5?",
+   "options": null,
+   "page": 20,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0046"
+  },
+  {
+   "type": "question",
+   "chapter": "2. Acids, Bases And Salts",
+   "level": 1,
+   "marks": 1,
+   "question": "Meena says, \"A substance with pH 7 is always acidic.\" What question would you ask Meena to help her correct her misconception?",
+   "options": null,
+   "page": 20,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0047"
+  },
+  {
+   "type": "question",
+   "chapter": "2. Acids, Bases And Salts",
+   "level": 1,
+   "marks": 1,
+   "question": "Aditya says, \"A base always has a pH less than 7.\" What question would you ask Aditya to help identify the misconception?",
+   "options": null,
+   "page": 20,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0048"
+  },
+  {
+   "type": "question",
+   "chapter": "2. Acids, Bases And Salts",
+   "level": 1,
+   "marks": 1,
+   "question": "Pavan: Adding water to an acid completely removes its acidic nature. Kiran: Adding water to an acid only dilutes it safely. Who is correct?",
+   "options": null,
+   "page": 22,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0049"
+  },
+  {
+   "type": "question",
+   "chapter": "2. Acids, Bases And Salts",
+   "level": 1,
+   "marks": 1,
+   "question": "Ravi: Concentrated acid should be added slowly to water while diluting it. Hari: Water should be added slowly to concentrated acid while diluting it. Who is correct? 10...................... gas is released on the reaction of zinc granules with dilute sulphuric acid.",
+   "options": null,
+   "page": 22,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0050"
+  },
+  {
+   "type": "question",
+   "chapter": "2. Acids, Bases And Salts",
+   "level": 1,
+   "marks": 1,
+   "question": "What type of reaction takes place in the stomach when an antacid tablet is consumed.",
+   "options": null,
+   "page": 22,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0051"
+  },
+  {
+   "type": "question",
+   "chapter": "2. Acids, Bases And Salts",
+   "level": 1,
+   "marks": 1,
+   "question": "Bases which are soluble in water are called........................",
+   "options": null,
+   "page": 22,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0052"
+  },
+  {
+   "type": "question",
+   "chapter": "2. Acids, Bases And Salts",
+   "level": 1,
+   "marks": 1,
+   "question": "Complete the following equation. Acid + Base → Salt +...........................",
+   "options": null,
+   "page": 22,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0053"
+  },
+  {
+   "type": "question",
+   "chapter": "2. Acids, Bases And Salts",
+   "level": 1,
+   "marks": 1,
+   "question": "Write the formula of bleaching powder.",
+   "options": null,
+   "page": 22,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0054"
+  },
+  {
+   "type": "question",
+   "chapter": "2. Acids, Bases And Salts",
+   "level": 2,
+   "marks": 4,
+   "question": "A student observes that when an acid is added to a basic solution, the pH value gradually approaches 7. 1) What is the name of the reaction taking place? 2) What happens when an acid and a base are mixed? 3) What are the usual products formed in this reaction? 4) Give one example of a neutralisation reaction in daily life.",
+   "options": null,
+   "page": 22,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0055"
+  },
+  {
+   "type": "question",
+   "chapter": "2. Acids, Bases And Salts",
+   "level": 2,
+   "marks": 4,
+   "question": "Sowmya observes that a cake becomes soft and spongy when baking powder (baking soda + tartaric acid) is used during its preparation. 1) Name the gas responsible for making the cake rise. 2) Which substance releases this gas on heating? 3) Write the chemical formula of baking soda. 4) Mention one other use of baking soda.",
+   "options": null,
+   "page": 22,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0056"
+  },
+  {
+   "type": "question",
+   "chapter": "2. Acids, Bases And Salts",
+   "level": 2,
+   "marks": 4,
+   "question": "A milkman adds a very little amount of baking soda to fresh milk.",
+   "options": [
+    "Why does he shift the nature of fresh milk to slightly alkaline?",
+    "Why does this milk take a long time to set as curd?"
+   ],
+   "page": 22,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0057"
+  },
+  {
+   "type": "question",
+   "chapter": "2. Acids, Bases And Salts",
+   "level": 2,
+   "marks": 4,
+   "question": "Fresh milk has a pH of 6. How do you think the pH will change as it turns into curd? Explain your answer.",
+   "options": null,
+   "page": 22,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0058"
+  },
+  {
+   "type": "question",
+   "chapter": "2. Acids, Bases And Salts",
+   "level": 2,
+   "marks": 4,
+   "question": "Why does tooth decay start when the pH of the mouth is lower than 5.5",
+   "options": null,
+   "page": 22,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0059"
+  },
+  {
+   "type": "question",
+   "chapter": "2. Acids, Bases And Salts",
+   "level": 2,
+   "marks": 4,
+   "question": "How does the flow of acid rain into a river make the survival of aquatic life in a river difficult?",
+   "options": null,
+   "page": 22,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0060"
+  },
+  {
+   "type": "question",
+   "chapter": "2. Acids, Bases And Salts",
+   "level": 2,
+   "marks": 4,
+   "question": "A student finds that the pH of a solution is 3. Suggest one way to neutralize it.",
+   "options": null,
+   "page": 24,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0061"
+  },
+  {
+   "type": "question",
+   "chapter": "2. Acids, Bases And Salts",
+   "level": 2,
+   "marks": 4,
+   "question": "Give two important uses of washing soda and baking soda.",
+   "options": null,
+   "page": 24,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0062"
+  },
+  {
+   "type": "question",
+   "chapter": "2. Acids, Bases And Salts",
+   "level": 2,
+   "marks": 4,
+   "question": "Give two important uses of Bleaching powder and Plaster of Paris.",
+   "options": null,
+   "page": 24,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0063"
+  },
+  {
+   "type": "question",
+   "chapter": "2. Acids, Bases And Salts",
+   "level": 2,
+   "marks": 4,
+   "question": "What are the applications of pH in daily life?",
+   "options": null,
+   "page": 24,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0064"
+  },
+  {
+   "type": "question",
+   "chapter": "2. Acids, Bases And Salts",
+   "level": 2,
+   "marks": 1,
+   "question": "Chinni wants to remove the acidic effect of an ant bite. What type of substance can be applied to neutralise the acid?",
+   "options": null,
+   "page": 24,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0065"
+  },
+  {
+   "type": "question",
+   "chapter": "2. Acids, Bases And Salts",
+   "level": 2,
+   "marks": 1,
+   "question": "Ravi wants to prepare bleaching powder from chlorine. Which compound should be allowed to react with chlorine?",
+   "options": null,
+   "page": 24,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0066"
+  },
+  {
+   "type": "question",
+   "chapter": "2. Acids, Bases And Salts",
+   "level": 2,
+   "marks": 1,
+   "question": "A food manufacturer wants to increase the shelf life of packaged chips. Which gas should be filled inside the packet to reduce rancidity?",
+   "options": null,
+   "page": 24,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0067"
+  },
+  {
+   "type": "question",
+   "chapter": "2. Acids, Bases And Salts",
+   "level": 2,
+   "marks": 1,
+   "question": "Kiran wants a mild base that can be used in baking to make cakes rise. Which compound should be selected?",
+   "options": null,
+   "page": 24,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0068"
+  },
+  {
+   "type": "question",
+   "chapter": "2. Acids, Bases And Salts",
+   "level": 2,
+   "marks": 1,
+   "question": "A municipality wants to disinfect a large quantity of water before supplying it to the pub- lic. Which chemical should be selected?",
+   "options": null,
+   "page": 24,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0069"
+  },
+  {
+   "type": "question",
+   "chapter": "2. Acids, Bases And Salts",
+   "level": 2,
+   "marks": 1,
+   "question": "Group A argues that all salt solutions are neutral, while Group B argues that salt solutions can be acidic, basic or neutral. Whose argument is correct?",
+   "options": null,
+   "page": 24,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0070"
+  },
+  {
+   "type": "question",
+   "chapter": "2. Acids, Bases And Salts",
+   "level": 2,
+   "marks": 1,
+   "question": "Group A argues that acids turn red litmus blue, while Group B argues that acids turn blue litmus red. Whose argument is correct?",
+   "options": null,
+   "page": 24,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0071"
+  },
+  {
+   "type": "question",
+   "chapter": "2. Acids, Bases And Salts",
+   "level": 2,
+   "marks": 1,
+   "question": "A family wants to remove permanent hardness from water. Which substance would you suggest? Give a reason.",
+   "options": null,
+   "page": 24,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0072"
+  },
+  {
+   "type": "question",
+   "chapter": "2. Acids, Bases And Salts",
+   "level": 2,
+   "marks": 1,
+   "question": "Ravi's mother wants to store pickle in a copper vessel. What would you suggest to her to keep the food safe?",
+   "options": null,
+   "page": 24,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0073"
+  },
+  {
+   "type": "question",
+   "chapter": "2. Acids, Bases And Salts",
+   "level": 2,
+   "marks": 1,
+   "question": "What is a neutralization reaction?",
+   "options": null,
+   "page": 24,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0074"
+  },
+  {
+   "type": "question",
+   "chapter": "2. Acids, Bases And Salts",
+   "level": 2,
+   "marks": 1,
+   "question": "What is the common name of the compound CaOCl2?",
+   "options": null,
+   "page": 24,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0075"
+  },
+  {
+   "type": "question",
+   "chapter": "2. Acids, Bases And Salts",
+   "level": 2,
+   "marks": 1,
+   "question": "A solution turns red litmus blue, its pH is likely to be ()",
+   "options": [
+    "1",
+    "4",
+    "5",
+    "10"
+   ],
+   "page": 24,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0076"
+  },
+  {
+   "type": "question",
+   "chapter": "2. Acids, Bases And Salts",
+   "level": 2,
+   "marks": 1,
+   "question": "Write the formula of Plaster of Paris.",
+   "options": null,
+   "page": 24,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0077"
+  },
+  {
+   "type": "question",
+   "chapter": "2. Acids, Bases And Salts",
+   "level": 2,
+   "marks": 1,
+   "question": "Which one of the following types of medicines is used for treating indigestion? ()",
+   "options": [
+    "Antibiotic",
+    "Analgesic",
+    "Antacid",
+    "Antiseptic"
+   ],
+   "page": 24,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0078"
+  },
+  {
+   "type": "question",
+   "chapter": "2. Acids, Bases And Salts",
+   "level": 2,
+   "marks": 1,
+   "question": "The pH of a neutral solution is................",
+   "options": null,
+   "page": 24,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0079"
+  },
+  {
+   "type": "question",
+   "chapter": "2. Acids, Bases And Salts",
+   "level": 2,
+   "marks": 1,
+   "question": "The process of mixing an acid or base with water is called..................",
+   "options": null,
+   "page": 24,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0080"
+  },
+  {
+   "type": "question",
+   "chapter": "2. Acids, Bases And Salts",
+   "level": 2,
+   "marks": 1,
+   "question": "The nature of Magnesium hydroxide is......................",
+   "options": null,
+   "page": 24,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0081"
+  },
+  {
+   "type": "question",
+   "chapter": "2. Acids, Bases And Salts",
+   "level": 2,
+   "marks": 1,
+   "question": "The pH value of a solution is 10. What colour does Methyl Orange shows in this solution?",
+   "options": null,
+   "page": 26,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0082"
+  },
+  {
+   "type": "question",
+   "chapter": "2. Acids, Bases And Salts",
+   "level": 2,
+   "marks": 1,
+   "question": "Which of the following is not an olfactory indicator?",
+   "options": [
+    "Clove Oil",
+    "Groundnut Oil",
+    "Onion",
+    "Vanilla essence"
+   ],
+   "page": 26,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0083"
+  },
+  {
+   "type": "question",
+   "chapter": "2. Acids, Bases And Salts",
+   "level": 2,
+   "marks": 1,
+   "question": "What type of reaction takes place in stomach when an antacid tablet is consumed?",
+   "options": null,
+   "page": 26,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0084"
+  },
+  {
+   "type": "question",
+   "chapter": "2. Acids, Bases And Salts",
+   "level": 2,
+   "marks": 1,
+   "question": "What is the colour of phenolphthalein indicator in basic solution?",
+   "options": null,
+   "page": 26,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0085"
+  },
+  {
+   "type": "question",
+   "chapter": "2. Acids, Bases And Salts",
+   "level": 2,
+   "marks": 1,
+   "question": "While preparing a dilute sulphuric acid solution, a group of students decides to follow the correct laboratory procedure. Which action should they perform together?",
+   "options": [
+    "Add water slowly to concentrated acid.",
+    "Add concentrated acid slowly to water.",
+    "Mix acid and water at the same time.",
+    "Heat the acid before dilution."
+   ],
+   "page": 26,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0086"
+  },
+  {
+   "type": "question",
+   "chapter": "3. Metals And Non-Metals",
+   "level": 1,
+   "marks": 8,
+   "question": "Explain the experimental procedure to investigate the conditions under which iron rusts? Or Suggest an activity to investigate that the presence of air and water are essential for corrosion.",
+   "options": null,
+   "page": 26,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0087"
+  },
+  {
+   "type": "question",
+   "chapter": "3. Metals And Non-Metals",
+   "level": 1,
+   "marks": 8,
+   "question": "Explain the experimental procedure which proves that metals are good conductors of heat? Or How can you show that metals are good conductors of heat with the help of an activity?",
+   "options": null,
+   "page": 26,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0088"
+  },
+  {
+   "type": "question",
+   "chapter": "3. Metals And Non-Metals",
+   "level": 1,
+   "marks": 8,
+   "question": "How do metals react with solutions of other metal salts? Describe an activity.",
+   "options": null,
+   "page": 26,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0089"
+  },
+  {
+   "type": "question",
+   "chapter": "3. Metals And Non-Metals",
+   "level": 1,
+   "marks": 8,
+   "question": "Describe an activity on metals reacting with water. (Action of steam on a metal)",
+   "options": null,
+   "page": 26,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0090"
+  },
+  {
+   "type": "question",
+   "chapter": "3. Metals And Non-Metals",
+   "level": 1,
+   "marks": 1,
+   "question": "Arun: Metals are generally good conductors of electricity. Rohit: Metals are generally poor conductors of electricity. Whose opinion is correct?",
+   "options": null,
+   "page": 26,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0091"
+  },
+  {
+   "type": "question",
+   "chapter": "3. Metals And Non-Metals",
+   "level": 1,
+   "marks": 1,
+   "question": "Anitha: Sodium can be safely stored in water. Sowmya: Sodium should not be stored in water because it reacts vigorously with water. Whose opinion is correct?",
+   "options": null,
+   "page": 26,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0092"
+  },
+  {
+   "type": "question",
+   "chapter": "3. Metals And Non-Metals",
+   "level": 1,
+   "marks": 1,
+   "question": "Kiran: Copper can displace zinc from zinc sulphate solution. Vijay: Zinc can displace copper from copper sulphate solution. Whose opinion is correct?",
+   "options": null,
+   "page": 28,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0093"
+  },
+  {
+   "type": "question",
+   "chapter": "3. Metals And Non-Metals",
+   "level": 1,
+   "marks": 1,
+   "question": "Aditya has the misconception that non-metals never conduct electricity. What question would you ask to help the student reconsider this idea?",
+   "options": null,
+   "page": 28,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0094"
+  },
+  {
+   "type": "question",
+   "chapter": "3. Metals And Non-Metals",
+   "level": 1,
+   "marks": 1,
+   "question": "Name the hardest natural substance.",
+   "options": null,
+   "page": 28,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0095"
+  },
+  {
+   "type": "question",
+   "chapter": "3. Metals And Non-Metals",
+   "level": 1,
+   "marks": 1,
+   "question": "Which metal is the best conductor of electricity?",
+   "options": null,
+   "page": 28,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0096"
+  },
+  {
+   "type": "question",
+   "chapter": "3. Metals And Non-Metals",
+   "level": 1,
+   "marks": 1,
+   "question": "Name the non-metal that exists as a liquid at room temperature.",
+   "options": null,
+   "page": 28,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0097"
+  },
+  {
+   "type": "question",
+   "chapter": "3. Metals And Non-Metals",
+   "level": 1,
+   "marks": 1,
+   "question": "Which metal is used for galvanising iron?",
+   "options": null,
+   "page": 28,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0098"
+  },
+  {
+   "type": "question",
+   "chapter": "3. Metals And Non-Metals",
+   "level": 1,
+   "marks": 1,
+   "question": "Which metals can be easily cut with a knife?",
+   "options": null,
+   "page": 28,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0099"
+  },
+  {
+   "type": "question",
+   "chapter": "3. Metals And Non-Metals",
+   "level": 1,
+   "marks": 1,
+   "question": "______ is the process of heating sulphide ores in the presence of air.",
+   "options": null,
+   "page": 28,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0100"
+  },
+  {
+   "type": "question",
+   "chapter": "3. Metals And Non-Metals",
+   "level": 1,
+   "marks": 1,
+   "question": "Bauxite is an ore of ______.",
+   "options": null,
+   "page": 28,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0101"
+  },
+  {
+   "type": "question",
+   "chapter": "3. Metals And Non-Metals",
+   "level": 1,
+   "marks": 1,
+   "question": "Brass is an alloy of ______ and ______.",
+   "options": null,
+   "page": 28,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0102"
+  },
+  {
+   "type": "question",
+   "chapter": "3. Metals And Non-Metals",
+   "level": 1,
+   "marks": 1,
+   "question": "Which ore contains mercury?",
+   "options": [
+    "Bauxite",
+    "Cinnabar",
+    "Calamine",
+    "Haematite"
+   ],
+   "page": 28,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0103"
+  },
+  {
+   "type": "question",
+   "chapter": "3. Metals And Non-Metals",
+   "level": 1,
+   "marks": 1,
+   "question": "Which metal is extracted by electrolysis?",
+   "options": [
+    "Copper",
+    "Iron",
+    "Aluminium",
+    "Zinc"
+   ],
+   "page": 28,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0104"
+  },
+  {
+   "type": "question",
+   "chapter": "3. Metals And Non-Metals",
+   "level": 1,
+   "marks": 1,
+   "question": "Which metal is used for making cooking utensils due to its corrosion resistance?",
+   "options": [
+    "Sodium",
+    "Aluminium",
+    "Potassium",
+    "Calcium"
+   ],
+   "page": 28,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0105"
+  },
+  {
+   "type": "question",
+   "chapter": "3. Metals And Non-Metals",
+   "level": 1,
+   "marks": 1,
+   "question": "Chinni leaves an iron nail in water for several days. A reddish-brown layer forms on it. Name the process.",
+   "options": null,
+   "page": 28,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0106"
+  },
+  {
+   "type": "question",
+   "chapter": "3. Metals And Non-Metals",
+   "level": 1,
+   "marks": 1,
+   "question": "A blacksmith heats iron before making agricultural tools. Which property of metals is used here?",
+   "options": null,
+   "page": 28,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0107"
+  },
+  {
+   "type": "question",
+   "chapter": "3. Metals And Non-Metals",
+   "level": 2,
+   "marks": 8,
+   "question": "Conduct an activity to show that metals are good conductors of electricity.",
+   "options": null,
+   "page": 30,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0108"
+  },
+  {
+   "type": "question",
+   "chapter": "3. Metals And Non-Metals",
+   "level": 2,
+   "marks": 8,
+   "question": "Draw a neat diagram to show that highly reactive metals displace less reactive metals from their compounds.",
+   "options": null,
+   "page": 30,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0109"
+  },
+  {
+   "type": "question",
+   "chapter": "3. Metals And Non-Metals",
+   "level": 2,
+   "marks": 8,
+   "question": "Draw the experimental setup to test the action of steam on metal.",
+   "options": null,
+   "page": 30,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0110"
+  },
+  {
+   "type": "question",
+   "chapter": "3. Metals And Non-Metals",
+   "level": 2,
+   "marks": 8,
+   "question": "Write the physical properties of metals and non-metals and provide examples of exceptions?",
+   "options": null,
+   "page": 30,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0111"
+  },
+  {
+   "type": "question",
+   "chapter": "3. Metals And Non-Metals",
+   "level": 2,
+   "marks": 8,
+   "question": "Write any two advantages of",
+   "options": [
+    "Thermite process",
+    "Prevention of corrosion"
+   ],
+   "page": 30,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0112"
+  },
+  {
+   "type": "question",
+   "chapter": "3. Metals And Non-Metals",
+   "level": 2,
+   "marks": 1,
+   "question": "Aditya has the misconception that all metals are hard. What question would you ask to help him to examine his idea?",
+   "options": null,
+   "page": 30,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0113"
+  },
+  {
+   "type": "question",
+   "chapter": "3. Metals And Non-Metals",
+   "level": 2,
+   "marks": 1,
+   "question": "Chinni has the misconception that all non-metals have a dull appearance. What question would you ask to help her to examine her idea?",
+   "options": null,
+   "page": 30,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0114"
+  },
+  {
+   "type": "question",
+   "chapter": "3. Metals And Non-Metals",
+   "level": 2,
+   "marks": 1,
+   "question": "A group of students is discussing which material should be used for electrical wires. Different suggestions are given. Which material should the group agree upon?",
+   "options": [
+    "Copper",
+    "Sulphur",
+    "Phosphorus",
+    "Iodine"
+   ],
+   "page": 30,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0115"
+  },
+  {
+   "type": "question",
+   "chapter": "3. Metals And Non-Metals",
+   "level": 2,
+   "marks": 1,
+   "question": "A group of students is selecting a metal for making cooking utensils. Which properties should the group consider most important?",
+   "options": [
+    "Good thermal conductivity and less reactivity",
+    "Poor thermal conductivity and high reactivity",
+    "Very low melting point and high reactivity",
+    "Very high reactivity with water"
+   ],
+   "page": 30,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0116"
+  },
+  {
+   "type": "question",
+   "chapter": "3. Metals And Non-Metals",
+   "level": 2,
+   "marks": 1,
+   "question": "A group of students wants to choose a material for making jewellery. Which properties would be useful for their selection?",
+   "options": [
+    "Lustre, malleability and less reactivity",
+    "High reactivity, low hardness and dull appearance",
+    "High solubility in water and high reactivity",
+    "Low malleability, dull appearance and high reactivity"
+   ],
+   "page": 30,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0117"
+  },
+  {
+   "type": "question",
+   "chapter": "3. Metals And Non-Metals",
+   "level": 2,
+   "marks": 1,
+   "question": "Name the metal which is in the liquid state.",
+   "options": null,
+   "page": 30,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0118"
+  },
+  {
+   "type": "question",
+   "chapter": "3. Metals And Non-Metals",
+   "level": 2,
+   "marks": 1,
+   "question": "Which metal is coated on iron in galvanization?",
+   "options": null,
+   "page": 30,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0119"
+  },
+  {
+   "type": "question",
+   "chapter": "3. Metals And Non-Metals",
+   "level": 2,
+   "marks": 1,
+   "question": "Why is solder used for welding electrical wires?",
+   "options": null,
+   "page": 30,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0120"
+  },
+  {
+   "type": "question",
+   "chapter": "3. Metals And Non-Metals",
+   "level": 2,
+   "marks": 1,
+   "question": "What are amphoteric oxides?",
+   "options": null,
+   "page": 30,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0121"
+  },
+  {
+   "type": "question",
+   "chapter": "3. Metals And Non-Metals",
+   "level": 2,
+   "marks": 1,
+   "question": "Name two metals which are found in nature in the free state.",
+   "options": null,
+   "page": 30,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0122"
+  },
+  {
+   "type": "question",
+   "chapter": "3. Metals And Non-Metals",
+   "level": 2,
+   "marks": 1,
+   "question": "Formula of cinnabar is:",
+   "options": [
+    "HgSO4",
+    "HgS2",
+    "HgS",
+    "None of these."
+   ],
+   "page": 32,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0123"
+  },
+  {
+   "type": "question",
+   "chapter": "3. Metals And Non-Metals",
+   "level": 2,
+   "marks": 1,
+   "question": "Sudha believed all metals react with water. Which metal’s recation with water would help correct her misconception?",
+   "options": [
+    "Sodium",
+    "Potassium",
+    "Gold",
+    "Calcium"
+   ],
+   "page": 32,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0124"
+  },
+  {
+   "type": "question",
+   "chapter": "3. Metals And Non-Metals",
+   "level": 2,
+   "marks": 1,
+   "question": "Ravi thought all non-metals are poor conductors. Which non-metal proves this idea is not always true?",
+   "options": [
+    "Sulphur",
+    "Graphite",
+    "Bromine",
+    "Phosphorus"
+   ],
+   "page": 32,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0125"
+  },
+  {
+   "type": "question",
+   "chapter": "3. Metals And Non-Metals",
+   "level": 2,
+   "marks": 1,
+   "question": "Radha says iron can displace copper from copper sulphate solution, while Sudha says copper can displace iron from iron sulphate solution. Whose statement is correct?",
+   "options": [
+    "Radha only",
+    "Sudha only",
+    "Both",
+    "Neither"
+   ],
+   "page": 32,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0126"
+  },
+  {
+   "type": "question",
+   "chapter": "3. Metals And Non-Metals",
+   "level": 2,
+   "marks": 1,
+   "question": "Two students are having a conversation. One says \"All metal oxides are basic.\" The other says \"Some metal oxides react with both acids and bases.\" Who is correct?",
+   "options": [
+    "First student only",
+    "Second student only",
+    "Both students",
+    "Neither student"
+   ],
+   "page": 32,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0127"
+  },
+  {
+   "type": "question",
+   "chapter": "3. Metals And Non-Metals",
+   "level": 2,
+   "marks": 1,
+   "question": "During an experiment, a student observes hydrogen gas evolving when zinc reacts with dilute sulphuric acid. What does this indicate?",
+   "options": [
+    "Zinc is less reactive than hydrogen.",
+    "Zinc is more reactive than hydrogen.",
+    "Zinc is a non-metal.",
+    "Zinc is inert."
+   ],
+   "page": 32,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0128"
+  },
+  {
+   "type": "question",
+   "chapter": "3. Metals And Non-Metals",
+   "level": 2,
+   "marks": 1,
+   "question": "Which pair is correctly matched?",
+   "options": [
+    "Galvanisation - Prevents rusting of iron",
+    "Calcination - Purifies gold",
+    "Alloying - Extracts aluminium",
+    "Roasting - Prevents corrosion"
+   ],
+   "page": 32,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0129"
+  },
+  {
+   "type": "question",
+   "chapter": "3. Metals And Non-Metals",
+   "level": 2,
+   "marks": 1,
+   "question": "Ramu learns that silver is the best conductor of electricity. He wonders why copper and aluminium are commonly used for electrical wiring instead of silver. What is the most appropriate reason?",
+   "options": [
+    "Copper and aluminium conduct electricity better than silver.",
+    "Copper and aluminium are cheaper, have good electrical conductivity, and are more practical for wiring.",
+    "Silver cannot be made into wires.",
+    "Silver is a poor conductor of electricity."
+   ],
+   "page": 32,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0130"
+  },
+  {
+   "type": "question",
+   "chapter": "3. Metals And Non-Metals",
+   "level": 2,
+   "marks": 1,
+   "question": "Which non-metal is an essential plant nutrient and is commonly used in fertilisers?",
+   "options": [
+    "Oxygen",
+    "Nitrogen",
+    "Helium",
+    "Neon"
+   ],
+   "page": 32,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0131"
+  },
+  {
+   "type": "question",
+   "chapter": "4. Carbon And Its Compounds",
+   "level": 1,
+   "marks": 8,
+   "question": "Fill the table with suitable answers related to functional groups, structural formulae, examples and suffixes. Structural formula Functional group name Suffix Example R-OH C2H5OH Aldehyde CH3CHO R-COOH Oic Acid -One CH3-CO-CH3",
+   "options": null,
+   "page": 34,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0132"
+  },
+  {
+   "type": "question",
+   "chapter": "4. Carbon And Its Compounds",
+   "level": 1,
+   "marks": 8,
+   "question": "Complete the table of alkanes, alkenes and alkynes based on the number of carbon atoms. Number of Carbons ALKANES ALKENES ALKYNES in Hydrocarbon 2 Acetylene 3 Propene 4 Butane 5 Pentyne",
+   "options": null,
+   "page": 34,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0133"
+  },
+  {
+   "type": "question",
+   "chapter": "4. Carbon And Its Compounds",
+   "level": 1,
+   "marks": 8,
+   "question": "Explain the following",
+   "options": [
+    "The addition reactions of unsaturated hydrocarbons.",
+    "The substitution reactions of saturated hydrocarbons."
+   ],
+   "page": 34,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0134"
+  },
+  {
+   "type": "question",
+   "chapter": "4. Carbon And Its Compounds",
+   "level": 1,
+   "marks": 8,
+   "question": "Explain the cleansing action of soap with a neat labelled diagram.",
+   "options": null,
+   "page": 34,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0135"
+  },
+  {
+   "type": "question",
+   "chapter": "4. Carbon And Its Compounds",
+   "level": 1,
+   "marks": 8,
+   "question": "Distinguish between Soap and Detergent.",
+   "options": null,
+   "page": 34,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0136"
+  },
+  {
+   "type": "question",
+   "chapter": "4. Carbon And Its Compounds",
+   "level": 1,
+   "marks": 2,
+   "question": "Number of covalent bonds present in C2H6 is ___________.",
+   "options": null,
+   "page": 34,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0137"
+  },
+  {
+   "type": "question",
+   "chapter": "4. Carbon And Its Compounds",
+   "level": 1,
+   "marks": 2,
+   "question": "Akash has ethanol and ethanoic acid and wants to prepare a useful product with a pleasant smell. What product should be prepared? Name the reaction involved.",
+   "options": null,
+   "page": 34,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0138"
+  },
+  {
+   "type": "question",
+   "chapter": "4. Carbon And Its Compounds",
+   "level": 1,
+   "marks": 2,
+   "question": "Write the name and formula of the compound formed when a – CH3 group is attached to i) – OH ii) –COOH",
+   "options": null,
+   "page": 34,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0139"
+  },
+  {
+   "type": "question",
+   "chapter": "4. Carbon And Its Compounds",
+   "level": 1,
+   "marks": 2,
+   "question": "What are the two properties of carbon that lead to the huge number of carbon compounds?",
+   "options": null,
+   "page": 34,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0140"
+  },
+  {
+   "type": "question",
+   "chapter": "4. Carbon And Its Compounds",
+   "level": 1,
+   "marks": 2,
+   "question": "Explain combustion with an example.",
+   "options": null,
+   "page": 34,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0141"
+  },
+  {
+   "type": "question",
+   "chapter": "4. Carbon And Its Compounds",
+   "level": 1,
+   "marks": 2,
+   "question": "What is allotropy? Write the allotropes of carbon.",
+   "options": null,
+   "page": 34,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0142"
+  },
+  {
+   "type": "question",
+   "chapter": "4. Carbon And Its Compounds",
+   "level": 1,
+   "marks": 2,
+   "question": "Name the following functional groups: i) – CHO ii) > C=O",
+   "options": null,
+   "page": 36,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0143"
+  },
+  {
+   "type": "question",
+   "chapter": "4. Carbon And Its Compounds",
+   "level": 1,
+   "marks": 2,
+   "question": "Write the molecular formula of an alkane when the number of carbon atoms is i) n =2, ii) n = 4",
+   "options": null,
+   "page": 36,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0144"
+  },
+  {
+   "type": "question",
+   "chapter": "4. Carbon And Its Compounds",
+   "level": 1,
+   "marks": 2,
+   "question": "Give two examples each of saturated and unsaturated hydrocarbons.",
+   "options": null,
+   "page": 36,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0145"
+  },
+  {
+   "type": "question",
+   "chapter": "4. Carbon And Its Compounds",
+   "level": 1,
+   "marks": 2,
+   "question": "Write the name and molecular formula of two saturated hydrocarbons that can be used as fuels?",
+   "options": null,
+   "page": 36,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0146"
+  },
+  {
+   "type": "question",
+   "chapter": "4. Carbon And Its Compounds",
+   "level": 1,
+   "marks": 2,
+   "question": "Why are cooking oils hydrogenated before making vanaspati ghee?",
+   "options": null,
+   "page": 36,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0147"
+  },
+  {
+   "type": "question",
+   "chapter": "4. Carbon And Its Compounds",
+   "level": 1,
+   "marks": 2,
+   "question": "Ethanol is made to react with different substances. Name the products formed when it reacts with: i) concentrated H2SO4 ii) Sodium metal.",
+   "options": null,
+   "page": 36,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0148"
+  },
+  {
+   "type": "question",
+   "chapter": "4. Carbon And Its Compounds",
+   "level": 1,
+   "marks": 2,
+   "question": "Suggest a way to identify whether a carbon compound is saturated or unsaturated.",
+   "options": null,
+   "page": 36,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0149"
+  },
+  {
+   "type": "question",
+   "chapter": "4. Carbon And Its Compounds",
+   "level": 1,
+   "marks": 1,
+   "question": "Sony proposes to make a sweet-smelling compound from ethanol and acetic acid. Which reaction should be carried out?",
+   "options": null,
+   "page": 36,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0150"
+  },
+  {
+   "type": "question",
+   "chapter": "4. Carbon And Its Compounds",
+   "level": 1,
+   "marks": 1,
+   "question": "Write the structural formula of any hydrocarbon with eight carbon atoms.",
+   "options": null,
+   "page": 36,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0151"
+  },
+  {
+   "type": "question",
+   "chapter": "4. Carbon And Its Compounds",
+   "level": 1,
+   "marks": 1,
+   "question": "Identify the functional group present in propanal.",
+   "options": null,
+   "page": 36,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0152"
+  },
+  {
+   "type": "question",
+   "chapter": "4. Carbon And Its Compounds",
+   "level": 1,
+   "marks": 1,
+   "question": "Which of the following undergoes substitution reaction? ()",
+   "options": [
+    "CH4",
+    "C3H6",
+    "C2H2",
+    "C8H4"
+   ],
+   "page": 36,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0153"
+  },
+  {
+   "type": "question",
+   "chapter": "4. Carbon And Its Compounds",
+   "level": 1,
+   "marks": 1,
+   "question": "Which of the following hydrocarbons undergoes addition reaction? ()",
+   "options": [
+    "C2H6",
+    "C3H8",
+    "C3H6",
+    "CH4"
+   ],
+   "page": 36,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0154"
+  },
+  {
+   "type": "question",
+   "chapter": "4. Carbon And Its Compounds",
+   "level": 1,
+   "marks": 1,
+   "question": "Identify the alkene among the following hydrocarbons: ()",
+   "options": [
+    "C2H6",
+    "C3H8",
+    "C3H6",
+    "CH4"
+   ],
+   "page": 36,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0155"
+  },
+  {
+   "type": "question",
+   "chapter": "4. Carbon And Its Compounds",
+   "level": 1,
+   "marks": 1,
+   "question": "The general formula of alkanes is Cn H2n+2. Write the first member of alkanes.",
+   "options": null,
+   "page": 36,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0156"
+  },
+  {
+   "type": "question",
+   "chapter": "4. Carbon And Its Compounds",
+   "level": 1,
+   "marks": 1,
+   "question": "A hydrocarbon has four carbon atoms and ten hydrogen atoms. Write its name.",
+   "options": null,
+   "page": 36,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0157"
+  },
+  {
+   "type": "question",
+   "chapter": "4. Carbon And Its Compounds",
+   "level": 1,
+   "marks": 1,
+   "question": "Which compound is formed when two carbon atoms are linked by a single bond and six hydrogen atoms are added?",
+   "options": null,
+   "page": 36,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0158"
+  },
+  {
+   "type": "question",
+   "chapter": "4. Carbon And Its Compounds",
+   "level": 1,
+   "marks": 1,
+   "question": "How can you convert ethene into ethane?",
+   "options": null,
+   "page": 36,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0159"
+  },
+  {
+   "type": "question",
+   "chapter": "4. Carbon And Its Compounds",
+   "level": 1,
+   "marks": 1,
+   "question": "Give any example of an unsaturated hydrocarbon.",
+   "options": null,
+   "page": 36,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0160"
+  },
+  {
+   "type": "question",
+   "chapter": "4. Carbon And Its Compounds",
+   "level": 1,
+   "marks": 1,
+   "question": "How many hydrogen atoms are present in Butane?",
+   "options": null,
+   "page": 36,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0161"
+  },
+  {
+   "type": "question",
+   "chapter": "4. Carbon And Its Compounds",
+   "level": 1,
+   "marks": 1,
+   "question": "Which type of bond is present between carbon atoms in ethene?",
+   "options": null,
+   "page": 36,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0162"
+  },
+  {
+   "type": "question",
+   "chapter": "4. Carbon And Its Compounds",
+   "level": 2,
+   "marks": 8,
+   "question": "How can ethanol and ethanoic acid be differentiated based on their physical and chemical properties?",
+   "options": null,
+   "page": 36,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0163"
+  },
+  {
+   "type": "question",
+   "chapter": "4. Carbon And Its Compounds",
+   "level": 2,
+   "marks": 8,
+   "question": "Explain the nature of the covalent bond using the bond formation in CH3Cl?",
+   "options": null,
+   "page": 36,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0164"
+  },
+  {
+   "type": "question",
+   "chapter": "4. Carbon And Its Compounds",
+   "level": 2,
+   "marks": 8,
+   "question": "Write the differences between saturated and unsaturated hydrocarbons?",
+   "options": null,
+   "page": 36,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0165"
+  },
+  {
+   "type": "question",
+   "chapter": "4. Carbon And Its Compounds",
+   "level": 2,
+   "marks": 8,
+   "question": "Differentiate between alkanes, alkenes, and alkynes.",
+   "options": null,
+   "page": 36,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0166"
+  },
+  {
+   "type": "question",
+   "chapter": "4. Carbon And Its Compounds",
+   "level": 2,
+   "marks": 2,
+   "question": "Sudha is given the name propan-1-ol and wants to draw its structure. Write the structure and identify the functional group.",
+   "options": null,
+   "page": 38,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0167"
+  },
+  {
+   "type": "question",
+   "chapter": "4. Carbon And Its Compounds",
+   "level": 2,
+   "marks": 2,
+   "question": "Sreekanth needs a form of carbon that can conduct electricity. Which allotrope should be selected? Why?",
+   "options": null,
+   "page": 38,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0168"
+  },
+  {
+   "type": "question",
+   "chapter": "4. Carbon And Its Compounds",
+   "level": 2,
+   "marks": 2,
+   "question": "Differentiate between saturated and unsaturated hydrocarbons with one example each.",
+   "options": null,
+   "page": 38,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0169"
+  },
+  {
+   "type": "question",
+   "chapter": "4. Carbon And Its Compounds",
+   "level": 2,
+   "marks": 2,
+   "question": "Draw the structural isomers of butane. Name them.",
+   "options": null,
+   "page": 38,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0170"
+  },
+  {
+   "type": "question",
+   "chapter": "4. Carbon And Its Compounds",
+   "level": 2,
+   "marks": 2,
+   "question": "Why are carbon compounds poor conductors of electricity?",
+   "options": null,
+   "page": 38,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0171"
+  },
+  {
+   "type": "question",
+   "chapter": "4. Carbon And Its Compounds",
+   "level": 2,
+   "marks": 2,
+   "question": "Ethanoic acid is treated in two different ways. Name the product formed when it is treated with i) Ethanol ii) Sodium Hydroxide",
+   "options": null,
+   "page": 38,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0172"
+  },
+  {
+   "type": "question",
+   "chapter": "4. Carbon And Its Compounds",
+   "level": 2,
+   "marks": 2,
+   "question": "Explain why carbon forms a large number of compounds. Give any two reasons.",
+   "options": null,
+   "page": 38,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0173"
+  },
+  {
+   "type": "question",
+   "chapter": "4. Carbon And Its Compounds",
+   "level": 2,
+   "marks": 2,
+   "question": "Why is a flame of unsaturated hydrocarbons smoky? How can we test for unsaturation?",
+   "options": null,
+   "page": 38,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0174"
+  },
+  {
+   "type": "question",
+   "chapter": "4. Carbon And Its Compounds",
+   "level": 2,
+   "marks": 2,
+   "question": "Write the chemical equation for esterification reaction. Name the ester formed from ethanol and ethanoic acid.",
+   "options": null,
+   "page": 38,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0175"
+  },
+  {
+   "type": "question",
+   "chapter": "4. Carbon And Its Compounds",
+   "level": 2,
+   "marks": 2,
+   "question": "How is soap different from detergent?",
+   "options": null,
+   "page": 38,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0176"
+  },
+  {
+   "type": "question",
+   "chapter": "4. Carbon And Its Compounds",
+   "level": 2,
+   "marks": 2,
+   "question": "What is meant by homologous series? Write two characteristics.",
+   "options": null,
+   "page": 38,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0177"
+  },
+  {
+   "type": "question",
+   "chapter": "4. Carbon And Its Compounds",
+   "level": 2,
+   "marks": 1,
+   "question": "The property of carbon to form chains, branched chains and rings is called:",
+   "options": [
+    "Allotropy",
+    "Catenation",
+    "Isomerism",
+    "Tetravalency"
+   ],
+   "page": 38,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0178"
+  },
+  {
+   "type": "question",
+   "chapter": "4. Carbon And Its Compounds",
+   "level": 2,
+   "marks": 1,
+   "question": "General formula of alkenes is: ()",
+   "options": [
+    "CnH2n+2",
+    "CnH2n",
+    "CnH2n-2",
+    "CnH2n+1"
+   ],
+   "page": 38,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0179"
+  },
+  {
+   "type": "question",
+   "chapter": "4. Carbon And Its Compounds",
+   "level": 2,
+   "marks": 1,
+   "question": "Which of the following is not an allotrope of carbon? ()",
+   "options": [
+    "Diamond",
+    "Graphite",
+    "Fullerene",
+    "Methane"
+   ],
+   "page": 38,
+   "flags": [
+    "needs-image",
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0180"
+  },
+  {
+   "type": "question",
+   "chapter": "4. Carbon And Its Compounds",
+   "level": 2,
+   "marks": 1,
+   "question": "IUPAC name of CH3CH2OH is: ()",
+   "options": [
+    "Methanol",
+    "Ethanol",
+    "Ethanaldehyde",
+    "Ethanoic acid"
+   ],
+   "page": 38,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0181"
+  },
+  {
+   "type": "question",
+   "chapter": "4. Carbon And Its Compounds",
+   "level": 2,
+   "marks": 1,
+   "question": "Which of the following belongs to the same homologous series? ()",
+   "options": [
+    "CH4 and C2H4",
+    "C2H6 and C3H8",
+    "C2H2 and C3H6",
+    "CH3OH and HCHO"
+   ],
+   "page": 38,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0182"
+  },
+  {
+   "type": "question",
+   "chapter": "4. Carbon And Its Compounds",
+   "level": 2,
+   "marks": 1,
+   "question": "Functional group present in CH3COOH is: ()",
+   "options": [
+    "Alcohol",
+    "Aldehyde",
+    "Ketone",
+    "Carboxylic acid"
+   ],
+   "page": 38,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0183"
+  },
+  {
+   "type": "question",
+   "chapter": "4. Carbon And Its Compounds",
+   "level": 2,
+   "marks": 1,
+   "question": "On adding sodium to ethanol, gas evolved is: ()",
+   "options": [
+    "H2",
+    "O2",
+    "CO2",
+    "CH4"
+   ],
+   "page": 38,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0184"
+  },
+  {
+   "type": "question",
+   "chapter": "4. Carbon And Its Compounds",
+   "level": 2,
+   "marks": 1,
+   "question": "Draw the electron dot structure of methane.",
+   "options": null,
+   "page": 38,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0185"
+  },
+  {
+   "type": "question",
+   "chapter": "4. Carbon And Its Compounds",
+   "level": 2,
+   "marks": 1,
+   "question": "Why does carbon form covalent bonds only?",
+   "options": null,
+   "page": 38,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0186"
+  },
+  {
+   "type": "question",
+   "chapter": "4. Carbon And Its Compounds",
+   "level": 2,
+   "marks": 1,
+   "question": "Name the catalyst used in the hydrogenation of vegetable oils.",
+   "options": null,
+   "page": 38,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0187"
+  },
+  {
+   "type": "question",
+   "chapter": "4. Carbon And Its Compounds",
+   "level": 2,
+   "marks": 1,
+   "question": "Why is conversion of ethanol to ethanoic acid considered an oxidation reaction?",
+   "options": null,
+   "page": 38,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0188"
+  },
+  {
+   "type": "question",
+   "chapter": "4. Carbon And Its Compounds",
+   "level": 2,
+   "marks": 1,
+   "question": "Write the IUPAC name of CH3-O-CH3",
+   "options": null,
+   "page": 38,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0189"
+  },
+  {
+   "type": "question",
+   "chapter": "9. Light Reflection And Refraction",
+   "level": 1,
+   "marks": 4,
+   "question": "A student is given a convex mirror of radius of curvature 32 cm. The student wants to determine its focal length and predict the nature of the image formed by it. i) Which relation should be used to find the focal length? ii) Calculate the focal length. iii) What sign should be assigned to the focal length using the Sign Convention? iv) What can be inferred about the nature of the image formed by a convex mirror?",
+   "options": null,
+   "page": 40,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0190"
+  },
+  {
+   "type": "question",
+   "chapter": "9. Light Reflection And Refraction",
+   "level": 1,
+   "marks": 4,
+   "question": "A student is given an unknown spherical mirror. When parallel light rays are incident on it, the reflected rays meet at a point 15 cm in front of the mirror. Answer the following questions: i) Identify the type of mirror. ii) What is the point at which the reflected rays meet called? iii) Find its focal length. iv) Calculate its radius of curvature.",
+   "options": null,
+   "page": 40,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0191"
+  },
+  {
+   "type": "question",
+   "chapter": "9. Light Reflection And Refraction",
+   "level": 1,
+   "marks": 4,
+   "question": "A student is asked to select suitable mirrors for four different purposes: i) To obtain a powerful parallel beam in a vehicle head light ii) To see an enlarged image of the face iii) To see an enlarged image of a tooth iv) To see a wider area behind a vehicle Identify the suitable mirror for each purpose and give the reason for any two choices.",
+   "options": null,
+   "page": 40,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0192"
+  },
+  {
+   "type": "question",
+   "chapter": "9. Light Reflection And Refraction",
+   "level": 1,
+   "marks": 4,
+   "question": "A convex lens has a focal length of 20 cm. An object is placed at the following. distances from the optical centre of the lens. Identify the type of image formed in each case. Object distance 60 cm Type of image formed 60 cm 40 cm 30 cm 10 cm",
+   "options": null,
+   "page": 40,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0193"
+  },
+  {
+   "type": "question",
+   "chapter": "9. Light Reflection And Refraction",
+   "level": 1,
+   "marks": 4,
+   "question": "Draw the ray diagrams of image formed when the object is placed in front of a Concave mirror in the following positions: a) At infinity b) between C and F",
+   "options": null,
+   "page": 40,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0194"
+  },
+  {
+   "type": "question",
+   "chapter": "9. Light Reflection And Refraction",
+   "level": 1,
+   "marks": 4,
+   "question": "Draw the ray diagrams of image formed when the object is placed in front of a Concave mirror in the following positions: a) Beyond C b) At C",
+   "options": null,
+   "page": 42,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0195"
+  },
+  {
+   "type": "question",
+   "chapter": "9. Light Reflection And Refraction",
+   "level": 1,
+   "marks": 4,
+   "question": "Draw the ray diagrams of image formed when the object is placed in front of a bi-Convex lens in the following positions: a) At infinity b) at F1?",
+   "options": null,
+   "page": 42,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0196"
+  },
+  {
+   "type": "question",
+   "chapter": "9. Light Reflection And Refraction",
+   "level": 1,
+   "marks": 4,
+   "question": "Arun wants to create a virtual and erect image by using following lenses or mirrors: Lens / mirror Object to be placed at Concave mirror Convex mirror Concave lens Convex lens",
+   "options": null,
+   "page": 42,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0197"
+  },
+  {
+   "type": "question",
+   "chapter": "9. Light Reflection And Refraction",
+   "level": 1,
+   "marks": 4,
+   "question": "Reflection of light has many useful applications. Suggest any four examples where refraction is used in daily life.",
+   "options": null,
+   "page": 42,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0198"
+  },
+  {
+   "type": "question",
+   "chapter": "9. Light Reflection And Refraction",
+   "level": 1,
+   "marks": 4,
+   "question": "If the radius of curvature of the mirror is double of the focal length, then complete the following table: f (in cm) R (in cm) 12 ______ 24 ______ ______ 15 ______ 20",
+   "options": null,
+   "page": 42,
+   "flags": [
+    "needs-image",
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0199"
+  },
+  {
+   "type": "question",
+   "chapter": "9. Light Reflection And Refraction",
+   "level": 1,
+   "marks": 4,
+   "question": "Observe the table and answer the following questions: Material medium Air ice Ruby Benzene Refractive Index 1.0003 1.31 1.71 1.50 (Note: speed of light in Vacuum is 3 × 108 m/s) (i) What is the speed of light in Ruby? (ii) Calculate the speed of light in air? (iii) In which material medium light travels faster? (iv) In which material medium the speed of light is the lowest?",
+   "options": null,
+   "page": 42,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0200"
+  },
+  {
+   "type": "question",
+   "chapter": "9. Light Reflection And Refraction",
+   "level": 1,
+   "marks": 4,
+   "question": "Fill the following table, which is related to Concave mirror: Position of the object Position of the image Size of the Nature of the image image 1. ____________ At the focus F ____________ Real and inverted 2. Beyond C ____________ Diminished ____________ 3. ____________ Beyond C ____________ Real and inverted 4. Between P and F ____________ Enlarged ____________",
+   "options": null,
+   "page": 42,
+   "flags": [
+    "needs-image",
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0201"
+  },
+  {
+   "type": "question",
+   "chapter": "9. Light Reflection And Refraction",
+   "level": 1,
+   "marks": 2,
+   "question": "In a science activity, Group A says that the angle of incidence is always greater than the angle of reflection, while Group B says that both angles are equal. Which group is correct? Why?",
+   "options": null,
+   "page": 44,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0202"
+  },
+  {
+   "type": "question",
+   "chapter": "9. Light Reflection And Refraction",
+   "level": 1,
+   "marks": 2,
+   "question": "A student was unable to obtain an image on the screen and concluded that the concave mirror used was defective. Is this conclusion always correct? Explain.",
+   "options": null,
+   "page": 44,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0203"
+  },
+  {
+   "type": "question",
+   "chapter": "9. Light Reflection And Refraction",
+   "level": 1,
+   "marks": 2,
+   "question": "Two students disagree about the mirror used as a vehicle rear-view mirror. One prefers a plane mirror, while the other prefers a convex mirror. Whose opinion is correct? Why?",
+   "options": null,
+   "page": 44,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0204"
+  },
+  {
+   "type": "question",
+   "chapter": "9. Light Reflection And Refraction",
+   "level": 1,
+   "marks": 2,
+   "question": "\"Light travels at the same speed in any medium\". Varun made this statement during a discussion. Formulate two questions that would guide him to realise his misconception.",
+   "options": null,
+   "page": 44,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0205"
+  },
+  {
+   "type": "question",
+   "chapter": "9. Light Reflection And Refraction",
+   "level": 1,
+   "marks": 2,
+   "question": "Design a simple experiment to show refraction using materials available at home.",
+   "options": null,
+   "page": 44,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0206"
+  },
+  {
+   "type": "question",
+   "chapter": "9. Light Reflection And Refraction",
+   "level": 1,
+   "marks": 2,
+   "question": "Why do we prefer a Convex mirror as a rearview mirror in vehicles?",
+   "options": null,
+   "page": 44,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0207"
+  },
+  {
+   "type": "question",
+   "chapter": "9. Light Reflection And Refraction",
+   "level": 1,
+   "marks": 2,
+   "question": "Predict and write about the world without lenses.",
+   "options": null,
+   "page": 44,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0208"
+  },
+  {
+   "type": "question",
+   "chapter": "9. Light Reflection And Refraction",
+   "level": 1,
+   "marks": 1,
+   "question": "Pavan: A concave mirror can form both real and virtual images. Naveen: A concave mirror can form only real images. Whose opinion is correct?",
+   "options": null,
+   "page": 44,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0209"
+  },
+  {
+   "type": "question",
+   "chapter": "9. Light Reflection And Refraction",
+   "level": 1,
+   "marks": 1,
+   "question": "Ravi: A convex lens has positive focal length. Kiran: A convex lens has negative focal length. Whose opinion is correct?",
+   "options": null,
+   "page": 44,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0210"
+  },
+  {
+   "type": "question",
+   "chapter": "9. Light Reflection And Refraction",
+   "level": 1,
+   "marks": 1,
+   "question": "A student has the misconception that a concave lens always converges light rays. What question would help the student reconsider this idea?",
+   "options": null,
+   "page": 44,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0211"
+  },
+  {
+   "type": "question",
+   "chapter": "9. Light Reflection And Refraction",
+   "level": 1,
+   "marks": 1,
+   "question": "Keerti: Concave mirror should be used as rearview mirror Vasu: Convex mirror should be used as rearview mirror Whose statement is correct?",
+   "options": null,
+   "page": 44,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0212"
+  },
+  {
+   "type": "question",
+   "chapter": "9. Light Reflection And Refraction",
+   "level": 1,
+   "marks": 1,
+   "question": "I am a point on a lens. When a light ray passes through me it will not deviate. Who am I?",
+   "options": null,
+   "page": 44,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0213"
+  },
+  {
+   "type": "question",
+   "chapter": "9. Light Reflection And Refraction",
+   "level": 1,
+   "marks": 1,
+   "question": "Find the radius of curvature of a Convex mirror whose focal length is 16 cm.",
+   "options": null,
+   "page": 44,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0214"
+  },
+  {
+   "type": "question",
+   "chapter": "9. Light Reflection And Refraction",
+   "level": 1,
+   "marks": 1,
+   "question": "Find the power of a Convex lens having a focal length of 50 cm.",
+   "options": null,
+   "page": 44,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0215"
+  },
+  {
+   "type": "question",
+   "chapter": "9. Light Reflection And Refraction",
+   "level": 2,
+   "marks": 4,
+   "question": "Chandra and Srinu observe a ray of light travelling from air into glass. Chandra: \"The ray bends towards the normal.\" Srinu: \"The ray bends away from the normal.\"",
+   "options": [
+    "Which student's observation is correct?",
+    "Why does the ray bend in this direction?",
+    "What happens to the speed of light when it enters glass from air?",
+    "Compare the refractive indices of glass and air. Which medium has the higher refractive index?"
+   ],
+   "page": 46,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0216"
+  },
+  {
+   "type": "question",
+   "chapter": "9. Light Reflection And Refraction",
+   "level": 2,
+   "marks": 4,
+   "question": "Draw the ray diagrams of image formed when the object is placed in front of a bi-convex lens in the following positions:",
+   "options": [
+    "Beyond 2F1",
+    "At 2F1"
+   ],
+   "page": 46,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0217"
+  },
+  {
+   "type": "question",
+   "chapter": "9. Light Reflection And Refraction",
+   "level": 2,
+   "marks": 4,
+   "question": "Draw the ray diagrams of image formed when the object is placed in front of a bi-convex lens in the following positions:",
+   "options": [
+    "between F1 and 2F1",
+    "At F1"
+   ],
+   "page": 46,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0218"
+  },
+  {
+   "type": "question",
+   "chapter": "9. Light Reflection And Refraction",
+   "level": 2,
+   "marks": 4,
+   "question": "Draw a neat ray diagram of formation of image when the object is placed in front of a Convex lens in the following positions:",
+   "options": [
+    "At infinity",
+    "between F1 and optical centre"
+   ],
+   "page": 46,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0219"
+  },
+  {
+   "type": "question",
+   "chapter": "9. Light Reflection And Refraction",
+   "level": 2,
+   "marks": 4,
+   "question": "An object is placed beyond 2F by a convex lens, where should be the object move to get: (i) real and enlarged image (ii) real and same sized image (iii) virtual and an enlarged image (iv) highly diminished and point sized",
+   "options": null,
+   "page": 46,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0220"
+  },
+  {
+   "type": "question",
+   "chapter": "9. Light Reflection And Refraction",
+   "level": 2,
+   "marks": 4,
+   "question": "Vivek wants to create an enlarged image by using following lenses or mirrors: Lens / mirror Object to be placed at Concave mirror Convex mirror Concave lens Convex lens",
+   "options": null,
+   "page": 46,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0221"
+  },
+  {
+   "type": "question",
+   "chapter": "9. Light Reflection And Refraction",
+   "level": 2,
+   "marks": 4,
+   "question": "Observe the table and answer the following questions: Material medium Air Water Benzene Diamond Speed of light in the medium (m/s) 3 × 108 2.26 × 108 2 × 108 1.24 × 108 (Note: speed of light in Vacuum is 3 × 108 m/s) (i) In which material medium light travels faster? (ii) In which material medium light travels slowly? (iii) Which material medium has the least refractive index? (iv) Calculate the refractive index of Benzene?",
+   "options": null,
+   "page": 48,
+   "flags": [
+    "needs-image",
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0222"
+  },
+  {
+   "type": "question",
+   "chapter": "9. Light Reflection And Refraction",
+   "level": 2,
+   "marks": 4,
+   "question": "Fill the following table that is relate to Convex lens: Position of the object Position of the Image Relative size Nature of the image of the image 1. Beyond 2F1 ____________ ____________ Real and inverted 2. ____________ at 2F1 Same size ____________ 3. Between F1 and 2F1 ____________ Enlarged ____________ 4. ____________ on the same side of ____________ Virtual and erect the lens",
+   "options": null,
+   "page": 48,
+   "flags": [
+    "needs-image",
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0223"
+  },
+  {
+   "type": "question",
+   "chapter": "9. Light Reflection And Refraction",
+   "level": 2,
+   "marks": 2,
+   "question": "Aditya has two convex lenses having focal lengths 20 cm and 50 cm. If he wants to select lens with high power which lens should he select?",
+   "options": null,
+   "page": 48,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0224"
+  },
+  {
+   "type": "question",
+   "chapter": "9. Light Reflection And Refraction",
+   "level": 2,
+   "marks": 2,
+   "question": "A group has two lenses of powers +2 D and –2 D. They need a lens that converges light. Which lens should they select? Why?",
+   "options": null,
+   "page": 48,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0225"
+  },
+  {
+   "type": "question",
+   "chapter": "9. Light Reflection And Refraction",
+   "level": 2,
+   "marks": 2,
+   "question": "Consider the following sentences: Sai: The speed of light in benzene is more than air. Chinni: The speed of light in air is more than benzene. Whose statement is correct?",
+   "options": null,
+   "page": 48,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0226"
+  },
+  {
+   "type": "question",
+   "chapter": "9. Light Reflection And Refraction",
+   "level": 2,
+   "marks": 2,
+   "question": "\"The speed of light doesn't depend on refractive index of medium\". Ashok made this statement during a discussion. Formulate two probing questions that would guide him to realize his misconception.",
+   "options": null,
+   "page": 48,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0227"
+  },
+  {
+   "type": "question",
+   "chapter": "9. Light Reflection And Refraction",
+   "level": 2,
+   "marks": 2,
+   "question": "Mention a device that uses a Concave mirror. State its purpose.",
+   "options": null,
+   "page": 48,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0228"
+  },
+  {
+   "type": "question",
+   "chapter": "9. Light Reflection And Refraction",
+   "level": 2,
+   "marks": 2,
+   "question": "How would you use refraction to make a small object appear larger?",
+   "options": null,
+   "page": 48,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0229"
+  },
+  {
+   "type": "question",
+   "chapter": "9. Light Reflection And Refraction",
+   "level": 2,
+   "marks": 2,
+   "question": "While observing a classmate's experiment with a Convex lens, you notice that the image on the screen becomes larger and then suddenly disappears as the object is moved towards the lens. Predict the position of the object with respect to the lens.",
+   "options": null,
+   "page": 48,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0230"
+  },
+  {
+   "type": "question",
+   "chapter": "9. Light Reflection And Refraction",
+   "level": 2,
+   "marks": 2,
+   "question": "Why should we avoid looking directly at the Sun through a magnifying glass?",
+   "options": null,
+   "page": 48,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0231"
+  },
+  {
+   "type": "question",
+   "chapter": "9. Light Reflection And Refraction",
+   "level": 2,
+   "marks": 2,
+   "question": "The magnification of a plane mirror is +1. What does this mean?",
+   "options": null,
+   "page": 50,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0232"
+  },
+  {
+   "type": "question",
+   "chapter": "9. Light Reflection And Refraction",
+   "level": 2,
+   "marks": 2,
+   "question": "What happens to a light ray travels from denser medium to rarer medium?",
+   "options": null,
+   "page": 50,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0233"
+  },
+  {
+   "type": "question",
+   "chapter": "9. Light Reflection And Refraction",
+   "level": 2,
+   "marks": 2,
+   "question": "Write any two applications of Concave mirrors?",
+   "options": null,
+   "page": 50,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0234"
+  },
+  {
+   "type": "question",
+   "chapter": "9. Light Reflection And Refraction",
+   "level": 2,
+   "marks": 2,
+   "question": "Write any two applications of Convex mirrors?",
+   "options": null,
+   "page": 50,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0235"
+  },
+  {
+   "type": "question",
+   "chapter": "9. Light Reflection And Refraction",
+   "level": 2,
+   "marks": 1,
+   "question": "Srinu has the misconception that a virtual image can be obtained on a screen. What question would help the student identify the condition required for an image to be obtained on a screen?",
+   "options": null,
+   "page": 50,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0236"
+  },
+  {
+   "type": "question",
+   "chapter": "9. Light Reflection And Refraction",
+   "level": 2,
+   "marks": 1,
+   "question": "A group is choosing a mirror for shaving purpose. Some members suggest a plane mirror, while others suggest a concave mirror. Which image property should they consider?",
+   "options": [
+    "The ability to form a diminished image",
+    "The ability to form a magnified and erect image",
+    "The ability to form a real and inverted image",
+    "The ability to provide a wider field of view"
+   ],
+   "page": 50,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0237"
+  },
+  {
+   "type": "question",
+   "chapter": "9. Light Reflection And Refraction",
+   "level": 2,
+   "marks": 1,
+   "question": "Srinu said \"power of my spectacles is 80cm\". Ask him a question to correct his miscon- ception.",
+   "options": null,
+   "page": 50,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0238"
+  },
+  {
+   "type": "question",
+   "chapter": "9. Light Reflection And Refraction",
+   "level": 2,
+   "marks": 1,
+   "question": "The power of a lens is -4.0 D. What is the nature of lens?",
+   "options": null,
+   "page": 50,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0239"
+  },
+  {
+   "type": "question",
+   "chapter": "9. Light Reflection And Refraction",
+   "level": 2,
+   "marks": 1,
+   "question": "A doctor has prescribed a corrective lens of power +1.5 D. Find the focal length of lens.",
+   "options": [
+    "0.66 m",
+    "0.66 cm",
+    "0.77 m",
+    "0.77 cm"
+   ],
+   "page": 50,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0240"
+  },
+  {
+   "type": "question",
+   "chapter": "9. Light Reflection And Refraction",
+   "level": 2,
+   "marks": 1,
+   "question": "Write lens formula.",
+   "options": null,
+   "page": 50,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0241"
+  },
+  {
+   "type": "question",
+   "chapter": "9. Light Reflection And Refraction",
+   "level": 2,
+   "marks": 1,
+   "question": "Write the formula for Magnification.",
+   "options": null,
+   "page": 50,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0242"
+  },
+  {
+   "type": "question",
+   "chapter": "10. The Human Eye And The Colorful World",
+   "level": 1,
+   "marks": 8,
+   "question": "What is Myopia? Explain how the eye defect myopia can be corrected. Explain with a suitable diagram. (OR) Aditya is unable to clearly see letters that are far away from him. Identify the vision defect he has and explain how it can be corrected.",
+   "options": null,
+   "page": 52,
+   "flags": [
+    "needs-image",
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0243"
+  },
+  {
+   "type": "question",
+   "chapter": "10. The Human Eye And The Colorful World",
+   "level": 1,
+   "marks": 8,
+   "question": "What is hypermetropia? Explain how it can be corrected with a suitable diagram. (OR) Sai is unable to clearly see letters that are close to him. Identify the vision defect he has and explain how it can be corrected?",
+   "options": null,
+   "page": 52,
+   "flags": [
+    "needs-image",
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0244"
+  },
+  {
+   "type": "question",
+   "chapter": "10. The Human Eye And The Colorful World",
+   "level": 1,
+   "marks": 8,
+   "question": "Explain the following. i) Twinkling of stars ii) formation of a rainbow",
+   "options": null,
+   "page": 52,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0245"
+  },
+  {
+   "type": "question",
+   "chapter": "10. The Human Eye And The Colorful World",
+   "level": 1,
+   "marks": 8,
+   "question": "Explain the following i) scattering of light ii) dispersion of light iii) presbyopia iv) power of accommodation of the eye lens",
+   "options": null,
+   "page": 52,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0246"
+  },
+  {
+   "type": "question",
+   "chapter": "10. The Human Eye And The Colorful World",
+   "level": 1,
+   "marks": 1,
+   "question": "A person cannot see distant objects clearly. Keerthi says that the person has hypermetropia, while Bhavani says that the person has myopia. Whose assessment is correct?",
+   "options": null,
+   "page": 52,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0247"
+  },
+  {
+   "type": "question",
+   "chapter": "10. The Human Eye And The Colorful World",
+   "level": 1,
+   "marks": 1,
+   "question": "During an observation of the deviation of white light through a glass prism: Amar: Red light undergoes the maximum deviation. Kiran: Violet light undergoes the maximum deviation. Whose observation is correct?",
+   "options": null,
+   "page": 52,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0248"
+  },
+  {
+   "type": "question",
+   "chapter": "10. The Human Eye And The Colorful World",
+   "level": 1,
+   "marks": 1,
+   "question": "A person can clearly see nearby objects but not distant objects. This defect is called:",
+   "options": [
+    "Hypermetropia",
+    "Myopia",
+    "Presbyopia",
+    "Cataract"
+   ],
+   "page": 52,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0249"
+  },
+  {
+   "type": "question",
+   "chapter": "10. The Human Eye And The Colorful World",
+   "level": 1,
+   "marks": 1,
+   "question": "The ability of the eye lens to change its focal length is known as:",
+   "options": [
+    "Refraction",
+    "Accommodation",
+    "Dispersion",
+    "Reflection"
+   ],
+   "page": 52,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0250"
+  },
+  {
+   "type": "question",
+   "chapter": "10. The Human Eye And The Colorful World",
+   "level": 1,
+   "marks": 1,
+   "question": "Which colour of light is scattered the least in the atmosphere?",
+   "options": [
+    "Violet",
+    "Blue",
+    "Green",
+    "Red"
+   ],
+   "page": 52,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0251"
+  },
+  {
+   "type": "question",
+   "chapter": "10. The Human Eye And The Colorful World",
+   "level": 1,
+   "marks": 1,
+   "question": "The retina acts as the:",
+   "options": [
+    "Lens of the eye",
+    "Screen where image is formed",
+    "Colour filter",
+    "Transparent covering"
+   ],
+   "page": 54,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0252"
+  },
+  {
+   "type": "question",
+   "chapter": "10. The Human Eye And The Colorful World",
+   "level": 1,
+   "marks": 1,
+   "question": "Which lens is used to correct hypermetropia?",
+   "options": [
+    "Concave lens",
+    "Convex lens",
+    "Cylindrical lens",
+    "Bifocal lens"
+   ],
+   "page": 54,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0253"
+  },
+  {
+   "type": "question",
+   "chapter": "10. The Human Eye And The Colorful World",
+   "level": 1,
+   "marks": 1,
+   "question": "The least distance of distinct vision for a healthy young adult is…",
+   "options": [
+    "25 m.",
+    "2.5 cm",
+    "25 cm",
+    "2.5 m"
+   ],
+   "page": 54,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0254"
+  },
+  {
+   "type": "question",
+   "chapter": "10. The Human Eye And The Colorful World",
+   "level": 1,
+   "marks": 1,
+   "question": "The change in focal length of an eye lens is caused by an action of the…",
+   "options": [
+    "Cornea",
+    "Iris",
+    "Pupil",
+    "Ciliary muscles"
+   ],
+   "page": 54,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0255"
+  },
+  {
+   "type": "question",
+   "chapter": "10. The Human Eye And The Colorful World",
+   "level": 1,
+   "marks": 1,
+   "question": "The human eye forms the image of an object on its…",
+   "options": [
+    "cornea",
+    "iris",
+    "pupil",
+    "retina"
+   ],
+   "page": 54,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0256"
+  },
+  {
+   "type": "question",
+   "chapter": "10. The Human Eye And The Colorful World",
+   "level": 1,
+   "marks": 1,
+   "question": "Which constituent colour of white light undergoes the maximum deviation when passing through the glass prism?",
+   "options": null,
+   "page": 54,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0257"
+  },
+  {
+   "type": "question",
+   "chapter": "10. The Human Eye And The Colorful World",
+   "level": 1,
+   "marks": 1,
+   "question": "Myopia is corrected using a __________ lens.",
+   "options": null,
+   "page": 54,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0258"
+  },
+  {
+   "type": "question",
+   "chapter": "10. The Human Eye And The Colorful World",
+   "level": 1,
+   "marks": 1,
+   "question": "What is meant by least distance of distinct vision?",
+   "options": null,
+   "page": 54,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0259"
+  },
+  {
+   "type": "question",
+   "chapter": "10. The Human Eye And The Colorful World",
+   "level": 1,
+   "marks": 1,
+   "question": "The splitting of white light into different colours is called __________.",
+   "options": null,
+   "page": 54,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0260"
+  },
+  {
+   "type": "question",
+   "chapter": "10. The Human Eye And The Colorful World",
+   "level": 1,
+   "marks": 1,
+   "question": "The blue colour of the sky is due to __________ of sunlight.",
+   "options": null,
+   "page": 54,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0261"
+  },
+  {
+   "type": "question",
+   "chapter": "10. The Human Eye And The Colorful World",
+   "level": 1,
+   "marks": 1,
+   "question": "The coloured part of the eye is called the __________.",
+   "options": null,
+   "page": 54,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0262"
+  },
+  {
+   "type": "question",
+   "chapter": "10. The Human Eye And The Colorful World",
+   "level": 1,
+   "marks": 1,
+   "question": "A change the curvature of the eye lens can change its_____",
+   "options": null,
+   "page": 54,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0263"
+  },
+  {
+   "type": "question",
+   "chapter": "10. The Human Eye And The Colorful World",
+   "level": 1,
+   "marks": 1,
+   "question": "The formation of a rainbow is due to___",
+   "options": null,
+   "page": 54,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0264"
+  },
+  {
+   "type": "question",
+   "chapter": "10. The Human Eye And The Colorful World",
+   "level": 1,
+   "marks": 1,
+   "question": "The twinkling of stars is due to__",
+   "options": null,
+   "page": 54,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0265"
+  },
+  {
+   "type": "question",
+   "chapter": "10. The Human Eye And The Colorful World",
+   "level": 1,
+   "marks": 1,
+   "question": "What type of image is formed by the eye lens?",
+   "options": null,
+   "page": 54,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0266"
+  },
+  {
+   "type": "question",
+   "chapter": "10. The Human Eye And The Colorful World",
+   "level": 1,
+   "marks": 1,
+   "question": "Which defect makes distant objects appear blurred?",
+   "options": null,
+   "page": 54,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0267"
+  },
+  {
+   "type": "question",
+   "chapter": "10. The Human Eye And The Colorful World",
+   "level": 1,
+   "marks": 1,
+   "question": "Which defect makes nearby objects appear blurred?",
+   "options": null,
+   "page": 54,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0268"
+  },
+  {
+   "type": "question",
+   "chapter": "10. The Human Eye And The Colorful World",
+   "level": 1,
+   "marks": 1,
+   "question": "A back bench student in the classroom cannot see the blackboard clearly. What type of eye defect does he have?",
+   "options": null,
+   "page": 54,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0269"
+  },
+  {
+   "type": "question",
+   "chapter": "10. The Human Eye And The Colorful World",
+   "level": 2,
+   "marks": 8,
+   "question": "Explain the following. i) Ciliary muscles ii) Atmospheric refraction",
+   "options": null,
+   "page": 56,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0270"
+  },
+  {
+   "type": "question",
+   "chapter": "10. The Human Eye And The Colorful World",
+   "level": 2,
+   "marks": 1,
+   "question": "Why does the human eye have a crystalline lens?",
+   "options": [
+    "To absorb light",
+    "To focus light on the retina",
+    "To increase the size of the eye",
+    "To produce light"
+   ],
+   "page": 56,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0271"
+  },
+  {
+   "type": "question",
+   "chapter": "10. The Human Eye And The Colorful World",
+   "level": 2,
+   "marks": 1,
+   "question": "Why does the Sun appear reddish during sunrise?",
+   "options": [
+    "Reflection of sunlight",
+    "Scattering of shorter wavelengths",
+    "Refraction by clouds",
+    "Dispersion by water droplets"
+   ],
+   "page": 56,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0272"
+  },
+  {
+   "type": "question",
+   "chapter": "10. The Human Eye And The Colorful World",
+   "level": 2,
+   "marks": 1,
+   "question": "The colour of the sky appears blue mainly because:",
+   "options": [
+    "Reflection by the atmosphere",
+    "Scattering of blue light",
+    "Refraction by air",
+    "Dispersion by dust"
+   ],
+   "page": 56,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0273"
+  },
+  {
+   "type": "question",
+   "chapter": "10. The Human Eye And The Colorful World",
+   "level": 2,
+   "marks": 1,
+   "question": "Different suggestions are given to correct the vision of a person whose far point is 80 cm from the eye. Which suggestion should the group agree upon after discussion?",
+   "options": [
+    "Use a convex lens of +1.25 D.",
+    "Use a concave lens of -1.25 D.",
+    "Use a concave lens of -0.80 D.",
+    "Use a convex lens of +0.80 D."
+   ],
+   "page": 56,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0274"
+  },
+  {
+   "type": "question",
+   "chapter": "10. The Human Eye And The Colorful World",
+   "level": 2,
+   "marks": 1,
+   "question": "Rani: Stars twinkle because of atmospheric refraction. Suresh: Planets twinkle because of atmospheric refraction. Whose statement is correct?",
+   "options": [
+    "Only Rani's statement is correct.",
+    "Only Suresh's statement is correct.",
+    "Both Rani's and Suresh's statements are correct.",
+    "Both Rani's and Suresh's statements are incorrect."
+   ],
+   "page": 56,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0275"
+  },
+  {
+   "type": "question",
+   "chapter": "10. The Human Eye And The Colorful World",
+   "level": 2,
+   "marks": 1,
+   "question": "During a free eye-checkup camp, a group of students discusses how to help people with refractive defects. Which suggestion best demonstrates concern for improving their vi- sion?",
+   "options": [
+    "Recommend a concave lens for a person with myopia and a convex lens for a person with hypermetropia.",
+    "Recommend a convex lens for both myopia and hypermetropia.",
+    "Recommend a concave lens for both myopia and hypermetropia.",
+    "Advise both people not to use spectacles."
+   ],
+   "page": 56,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0276"
+  },
+  {
+   "type": "question",
+   "chapter": "10. The Human Eye And The Colorful World",
+   "level": 2,
+   "marks": 1,
+   "question": "A student group is discussing on the least distance of distinct vision of a person with normal eyesight. Which observation should the group agree upon after discussion?",
+   "options": [
+    "A normal eye can see objects clearly only beyond 50 cm.",
+    "A normal eye can see objects clearly only beyond 25 cm.",
+    "A normal eye can see objects clearly only before 10 cm.",
+    "A normal eye can see objects clearly only before 25 cm."
+   ],
+   "page": 58,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0277"
+  },
+  {
+   "type": "question",
+   "chapter": "10. The Human Eye And The Colorful World",
+   "level": 2,
+   "marks": 1,
+   "question": "The ability of the eye to focus both near and distant objects is called __________.",
+   "options": null,
+   "page": 58,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0278"
+  },
+  {
+   "type": "question",
+   "chapter": "10. The Human Eye And The Colorful World",
+   "level": 2,
+   "marks": 1,
+   "question": "Which defect makes nearby objects appear blurred?",
+   "options": null,
+   "page": 58,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0279"
+  },
+  {
+   "type": "question",
+   "chapter": "10. The Human Eye And The Colorful World",
+   "level": 2,
+   "marks": 1,
+   "question": "Which colour of light is scattered the most?",
+   "options": null,
+   "page": 58,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0280"
+  },
+  {
+   "type": "question",
+   "chapter": "10. The Human Eye And The Colorful World",
+   "level": 2,
+   "marks": 1,
+   "question": "Which colour reaches us directly at sunrise?",
+   "options": null,
+   "page": 58,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0281"
+  },
+  {
+   "type": "question",
+   "chapter": "10. The Human Eye And The Colorful World",
+   "level": 2,
+   "marks": 1,
+   "question": "A person with a myopic eye cannot see objects beyond 1.2 m. distinctly. What type of corrective lens is needed?",
+   "options": null,
+   "page": 58,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0282"
+  },
+  {
+   "type": "question",
+   "chapter": "10. The Human Eye And The Colorful World",
+   "level": 2,
+   "marks": 1,
+   "question": "What is meant by cataract?",
+   "options": null,
+   "page": 58,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0283"
+  },
+  {
+   "type": "question",
+   "chapter": "10. The Human Eye And The Colorful World",
+   "level": 2,
+   "marks": 1,
+   "question": "What is presbyopia?",
+   "options": null,
+   "page": 58,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0284"
+  },
+  {
+   "type": "question",
+   "chapter": "10. The Human Eye And The Colorful World",
+   "level": 2,
+   "marks": 1,
+   "question": "What is the far Point and near point of the human eye with normal vision?",
+   "options": null,
+   "page": 58,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0285"
+  },
+  {
+   "type": "question",
+   "chapter": "10. The Human Eye And The Colorful World",
+   "level": 2,
+   "marks": 1,
+   "question": "What is the direction of a rainbow formation? What is the position of red colour in the rainbow?",
+   "options": null,
+   "page": 58,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0286"
+  },
+  {
+   "type": "question",
+   "chapter": "10. The Human Eye And The Colorful World",
+   "level": 2,
+   "marks": 1,
+   "question": "A person has hypermetropia and can see nearby objects clearly only up to 1 m. Calculate the power of the lens required to enable the person to see objects clearly at the normal near point of 25 cm.",
+   "options": null,
+   "page": 58,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0287"
+  },
+  {
+   "type": "question",
+   "chapter": "10. The Human Eye And The Colorful World",
+   "level": 2,
+   "marks": 1,
+   "question": "Danger signals are red in colour. Why?",
+   "options": null,
+   "page": 58,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0288"
+  },
+  {
+   "type": "question",
+   "chapter": "10. The Human Eye And The Colorful World",
+   "level": 2,
+   "marks": 1,
+   "question": "Two students have different opinions about the state of the ciliary muscles when viewing a distant object. Pavani says, \"The ciliary muscles relax,\" Bhavani says, \"The ciliary muscles contract.\" Whose opinion is correct?",
+   "options": null,
+   "page": 58,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0289"
+  },
+  {
+   "type": "question",
+   "chapter": "11. Electricity",
+   "level": 1,
+   "marks": 8,
+   "question": "Deduce the expression for the equivalent resistance of three resistors connected in parallel in an electric circuit. (or) Explain the derivation of 1/ R = 1/R1 + 1/R2 +1/R3",
+   "options": null,
+   "page": 58,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0290"
+  },
+  {
+   "type": "question",
+   "chapter": "11. Electricity",
+   "level": 1,
+   "marks": 8,
+   "question": "Deduce the expression for the equivalent resistance of three resistors connected in series in an electric circuit. (OR) Explain the derivation of R = R1 + R2 + R3",
+   "options": null,
+   "page": 58,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0291"
+  },
+  {
+   "type": "question",
+   "chapter": "11. Electricity",
+   "level": 1,
+   "marks": 8,
+   "question": "Define the following: i) Electric current ii) Potential difference iii) Ohm's law iv) Electric power",
+   "options": null,
+   "page": 58,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0292"
+  },
+  {
+   "type": "question",
+   "chapter": "11. Electricity",
+   "level": 1,
+   "marks": 2,
+   "question": "Aditya wants to use an ammeter to measure the electric current and a voltmeter to mea- sure the potential difference in a circuit. How should these two instruments be connected correctly?",
+   "options": null,
+   "page": 60,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0293"
+  },
+  {
+   "type": "question",
+   "chapter": "11. Electricity",
+   "level": 1,
+   "marks": 2,
+   "question": "Ramu is using two wires made of the same material. The first wire is longer than the second wire. If the same potential difference is applied across both wires, which wire would you expect to have a lower electric current? Give a reason.",
+   "options": null,
+   "page": 60,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0294"
+  },
+  {
+   "type": "question",
+   "chapter": "11. Electricity",
+   "level": 1,
+   "marks": 2,
+   "question": "Kiran has a long nichrome wire with high resistance but needs to reduce its resistance for an experiment. Suggest any two different changes that can be made to the wire or the circuit to reduce the resistance.",
+   "options": null,
+   "page": 60,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0295"
+  },
+  {
+   "type": "question",
+   "chapter": "11. Electricity",
+   "level": 1,
+   "marks": 2,
+   "question": "Design a circuit consisting of a battery, two resistors, a plug key and an ammeter. All are connected in series.",
+   "options": null,
+   "page": 60,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0296"
+  },
+  {
+   "type": "question",
+   "chapter": "11. Electricity",
+   "level": 1,
+   "marks": 2,
+   "question": "Design a circuit consisting of a battery with three cells, two resistors connected in parallel, a plug key, and an ammeter. Draw the circuit diagram using standard electrical symbols.",
+   "options": null,
+   "page": 60,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0297"
+  },
+  {
+   "type": "question",
+   "chapter": "11. Electricity",
+   "level": 1,
+   "marks": 2,
+   "question": "Rani wants to change the resistance of a conductor. List any two factors that affect the resistance of a conductor.",
+   "options": null,
+   "page": 60,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0298"
+  },
+  {
+   "type": "question",
+   "chapter": "11. Electricity",
+   "level": 1,
+   "marks": 2,
+   "question": "During an Ohm's law experiment, Amar wants to keep the plug key closed continuously, while Nandu suggests opening it after each observation. Whose suggestion would you support? Give a scientific reason for your answer.",
+   "options": null,
+   "page": 60,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0299"
+  },
+  {
+   "type": "question",
+   "chapter": "11. Electricity",
+   "level": 1,
+   "marks": 2,
+   "question": "To reduce electricity consumption, which should a family reduce first: using a 250 W TV for 1 hour or using a 1200 W grinder for 10 minutes? Justify your answer using the con- cept of electrical energy.",
+   "options": null,
+   "page": 60,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0300"
+  },
+  {
+   "type": "question",
+   "chapter": "11. Electricity",
+   "level": 1,
+   "marks": 2,
+   "question": "Sony wants to reduce the resistance of a conducting wire. List any two changes that can be made to the wire to achieve this.",
+   "options": null,
+   "page": 60,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0301"
+  },
+  {
+   "type": "question",
+   "chapter": "11. Electricity",
+   "level": 1,
+   "marks": 2,
+   "question": "Why is the tungsten used for the filament of electric lamps?",
+   "options": null,
+   "page": 60,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0302"
+  },
+  {
+   "type": "question",
+   "chapter": "11. Electricity",
+   "level": 1,
+   "marks": 2,
+   "question": "Why are copper and aluminium wires usually employed for electricity transmission?",
+   "options": null,
+   "page": 60,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0303"
+  },
+  {
+   "type": "question",
+   "chapter": "11. Electricity",
+   "level": 1,
+   "marks": 2,
+   "question": "Why should we connect electric appliances in parallel in a household circuit? What happens if they are connected in series?",
+   "options": null,
+   "page": 60,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0304"
+  },
+  {
+   "type": "question",
+   "chapter": "11. Electricity",
+   "level": 1,
+   "marks": 2,
+   "question": "List any two electrical appliances used in daily life that generate heat.",
+   "options": null,
+   "page": 60,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0305"
+  },
+  {
+   "type": "question",
+   "chapter": "11. Electricity",
+   "level": 1,
+   "marks": 1,
+   "question": "Mohan wants to control the current in a circuit without changing the battery. Which device should he use?",
+   "options": null,
+   "page": 60,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0306"
+  },
+  {
+   "type": "question",
+   "chapter": "11. Electricity",
+   "level": 1,
+   "marks": 1,
+   "question": "Aditya wants to measure the current flowing through a bulb. How should he connect an ammeter?",
+   "options": null,
+   "page": 60,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0307"
+  },
+  {
+   "type": "question",
+   "chapter": "11. Electricity",
+   "level": 1,
+   "marks": 1,
+   "question": "Ashok wants to measure the potential difference across a bulb. Which instrument should he use?",
+   "options": null,
+   "page": 62,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0308"
+  },
+  {
+   "type": "question",
+   "chapter": "11. Electricity",
+   "level": 1,
+   "marks": 1,
+   "question": "Why are the electric bulbs filled with nitrogen and argon gases?",
+   "options": null,
+   "page": 62,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0309"
+  },
+  {
+   "type": "question",
+   "chapter": "11. Electricity",
+   "level": 1,
+   "marks": 1,
+   "question": "Srinu connects two resistors in series to a battery and observes that the current in the circuit decreases. Explain this observation using Ohm's law.",
+   "options": null,
+   "page": 62,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0310"
+  },
+  {
+   "type": "question",
+   "chapter": "11. Electricity",
+   "level": 1,
+   "marks": 1,
+   "question": "During a laboratory experiment, Reshma observes that the current through a conductor increases in the same proportion as the potential difference. Which condition makes this observation valid?",
+   "options": [
+    "The conductor is heated continuously.",
+    "The temperature of the conductor remains constant.",
+    "The length of the conductor is changed.",
+    "The conductor is replaced with another material."
+   ],
+   "page": 62,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0311"
+  },
+  {
+   "type": "question",
+   "chapter": "11. Electricity",
+   "level": 1,
+   "marks": 1,
+   "question": "A circuit requires an equivalent resistance of less than 2Ω, but you have only two 3Ω resistors. How would you connect them to meet the requirement?",
+   "options": null,
+   "page": 62,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0312"
+  },
+  {
+   "type": "question",
+   "chapter": "11. Electricity",
+   "level": 1,
+   "marks": 1,
+   "question": "Ravi suggests connecting all the appliances in a house in series, while Meena insists they should be connected in parallel. Whose suggestion would you support? Why",
+   "options": null,
+   "page": 62,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0313"
+  },
+  {
+   "type": "question",
+   "chapter": "11. Electricity",
+   "level": 1,
+   "marks": 1,
+   "question": "What is the S.I. unit of resistivity?",
+   "options": [
+    "Ohm",
+    "Ohm-metre",
+    "Ohm / metre",
+    "Ohm square metre"
+   ],
+   "page": 62,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0314"
+  },
+  {
+   "type": "question",
+   "chapter": "11. Electricity",
+   "level": 1,
+   "marks": 1,
+   "question": "Draw the symbol of Rheostat.",
+   "options": null,
+   "page": 62,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0315"
+  },
+  {
+   "type": "question",
+   "chapter": "11. Electricity",
+   "level": 1,
+   "marks": 1,
+   "question": "Latha believes that increasing the length of a conductor is the only method to increase its resistance. What question would you ask to encourage her to reconsider her idea using scientific evidence?",
+   "options": null,
+   "page": 62,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0316"
+  },
+  {
+   "type": "question",
+   "chapter": "11. Electricity",
+   "level": 2,
+   "marks": 8,
+   "question": "Define Ohm's law. Explain an experiment to verify Ohm's law.",
+   "options": null,
+   "page": 62,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0317"
+  },
+  {
+   "type": "question",
+   "chapter": "11. Electricity",
+   "level": 2,
+   "marks": 8,
+   "question": "Explain the factors affecting Resistance.",
+   "options": null,
+   "page": 62,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0318"
+  },
+  {
+   "type": "question",
+   "chapter": "11. Electricity",
+   "level": 2,
+   "marks": 8,
+   "question": "Difference between Resistance and Resistivity.",
+   "options": null,
+   "page": 62,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0319"
+  },
+  {
+   "type": "question",
+   "chapter": "11. Electricity",
+   "level": 2,
+   "marks": 8,
+   "question": "Derive H= i2Rt",
+   "options": null,
+   "page": 62,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0320"
+  },
+  {
+   "type": "question",
+   "chapter": "11. Electricity",
+   "level": 2,
+   "marks": 2,
+   "question": "Gopal is designing an experiment to verify Ohm's law. Which graph should be drawn to show the relationship between voltage and electric current? What should the graph look like?",
+   "options": null,
+   "page": 62,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0321"
+  },
+  {
+   "type": "question",
+   "chapter": "11. Electricity",
+   "level": 2,
+   "marks": 2,
+   "question": "Hari wants to divide a wire made of the same material into two equal parts and use them. What change occurs in the resistance of the wire when its length is reduced? Justify your answer with a reason.",
+   "options": null,
+   "page": 64,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0322"
+  },
+  {
+   "type": "question",
+   "chapter": "11. Electricity",
+   "level": 2,
+   "marks": 2,
+   "question": "Why are coils of electric toasters and electric irons made of an alloy rather than a pure metal?",
+   "options": null,
+   "page": 64,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0323"
+  },
+  {
+   "type": "question",
+   "chapter": "11. Electricity",
+   "level": 2,
+   "marks": 2,
+   "question": "A current of 0.5 A is drawn by a filament of an electric bulb for 10 minutes. Find the amount of electric charge that flows through the circuit.",
+   "options": null,
+   "page": 64,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0324"
+  },
+  {
+   "type": "question",
+   "chapter": "11. Electricity",
+   "level": 2,
+   "marks": 2,
+   "question": "Why does the cord of an electric heater not glow while the heating element does?",
+   "options": null,
+   "page": 64,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0325"
+  },
+  {
+   "type": "question",
+   "chapter": "11. Electricity",
+   "level": 2,
+   "marks": 2,
+   "question": "An electric iron of resistance 20 Ω takes a current of 5 A. Calculate the heat developed in 30 s.",
+   "options": null,
+   "page": 64,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0326"
+  },
+  {
+   "type": "question",
+   "chapter": "11. Electricity",
+   "level": 2,
+   "marks": 2,
+   "question": "How can three resistors of resistances 2 Ω, 3 Ω, and 6 Ω be connected to give a total resistance of (a) 4 Ω, (b) 1 Ω?",
+   "options": null,
+   "page": 64,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0327"
+  },
+  {
+   "type": "question",
+   "chapter": "11. Electricity",
+   "level": 2,
+   "marks": 1,
+   "question": "Two wires, one thin and one thick, are made of the same material and have the same length. Which wire should be selected to obtain a greater electric current at the same potential difference?",
+   "options": null,
+   "page": 64,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0328"
+  },
+  {
+   "type": "question",
+   "chapter": "11. Electricity",
+   "level": 2,
+   "marks": 1,
+   "question": "Aditya says, \"If the voltage is doubled, the current will also double.\" Under what condi- tion is this statement true?",
+   "options": null,
+   "page": 64,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0329"
+  },
+  {
+   "type": "question",
+   "chapter": "11. Electricity",
+   "level": 2,
+   "marks": 1,
+   "question": "Reshma said, \"The current flowing through a conductor is directly proportional to the potential difference across it.\" What condition must be satisfied for this statement to be valid?",
+   "options": null,
+   "page": 64,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0330"
+  },
+  {
+   "type": "question",
+   "chapter": "11. Electricity",
+   "level": 2,
+   "marks": 1,
+   "question": "What is the lowest total resistance possible with the coils of 4 Ω, 8 Ω, 12 Ω?",
+   "options": null,
+   "page": 64,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0331"
+  },
+  {
+   "type": "question",
+   "chapter": "12. Magnetic Effects Of Electric Current",
+   "level": 1,
+   "marks": 8,
+   "question": "Explain the procedure to show that a compass needle is deflected on passing an electric current through a metallic conductor (Oersted's experiment). (OR) Explain an activity to demonstrate that a magnetic field is produced around a current- carrying wire? (OR) Describe an activity to show that a current-carrying wire behaves like a magnet with the help of diagram.",
+   "options": null,
+   "page": 64,
+   "flags": [
+    "needs-image",
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0332"
+  },
+  {
+   "type": "question",
+   "chapter": "12. Magnetic Effects Of Electric Current",
+   "level": 1,
+   "marks": 8,
+   "question": "Describe an activity on the force experienced by a current-carrying conductor placed in a magnetic field.",
+   "options": null,
+   "page": 64,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0333"
+  },
+  {
+   "type": "question",
+   "chapter": "12. Magnetic Effects Of Electric Current",
+   "level": 1,
+   "marks": 8,
+   "question": "Describe, with the help of an activity, how to draw the magnetic field lines around a bar magnet.",
+   "options": null,
+   "page": 64,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0334"
+  },
+  {
+   "type": "question",
+   "chapter": "12. Magnetic Effects Of Electric Current",
+   "level": 1,
+   "marks": 8,
+   "question": "Explain the following 1. Ampere's right hand thumb rule 2. Fleming's left hand rule 3. Short circuit 4. Applications of the magnetic effects of electric current.",
+   "options": null,
+   "page": 66,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0335"
+  },
+  {
+   "type": "question",
+   "chapter": "12. Magnetic Effects Of Electric Current",
+   "level": 2,
+   "marks": 8,
+   "question": "Describe an activity to show the direction of magnetic field lines produced by a current- carrying conductor.",
+   "options": null,
+   "page": 66,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0336"
+  },
+  {
+   "type": "question",
+   "chapter": "12. Magnetic Effects Of Electric Current",
+   "level": 2,
+   "marks": 8,
+   "question": "Write an activity to show the shape and direction of the magnetic field lines around a current-carrying straight conductor.",
+   "options": null,
+   "page": 66,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0337"
+  },
+  {
+   "type": "question",
+   "chapter": "12. Magnetic Effects Of Electric Current",
+   "level": 2,
+   "marks": 8,
+   "question": "Explain an activity to show the pattern of magnetic field lines around a current-carrying circular loop.",
+   "options": null,
+   "page": 66,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0338"
+  },
+  {
+   "type": "question",
+   "chapter": "12. Magnetic Effects Of Electric Current",
+   "level": 2,
+   "marks": 8,
+   "question": "Define a solenoid. Draw the magnetic field lines around a solenoid. What can you infer from the pattern of the magnetic field lines?",
+   "options": null,
+   "page": 66,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "physics-0339"
+  }
+ ]
+}

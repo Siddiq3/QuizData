@@ -1,0 +1,7451 @@
+{
+ "subject": "maths",
+ "name": {
+  "en": "Mathematics",
+  "te": "గణితం"
+ },
+ "source": "Mission March SSC-2027 Phase-II question bank, bse.ap.gov.in",
+ "chapters": [
+  "1. Real Numbers",
+  "10. Circles",
+  "11. Areas Related To Circles",
+  "12. Surface Areas And Volumes",
+  "13. Statistics",
+  "14. Probability",
+  "2. Polynomials",
+  "3. Pair Of Linear Equations In Two Variables",
+  "4. Quadratic Equations",
+  "5. Arithmetic Progressions",
+  "6. Triangles",
+  "7. Coordinate Geometry",
+  "8. Introduction To Trigonometry",
+  "9. Some Applications Of Trigonometry"
+ ],
+ "items": [
+  {
+   "type": "question",
+   "chapter": "1. Real Numbers",
+   "level": 1,
+   "marks": 8,
+   "question": "Select an irrational number of type a then prove that 5 + 2 a is irrational.",
+   "options": null,
+   "page": 14,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0001"
+  },
+  {
+   "type": "question",
+   "chapter": "1. Real Numbers",
+   "level": 1,
+   "marks": 8,
+   "question": "Select an irrational number of type x then prove that 3 – 2 x is an irrational number..",
+   "options": null,
+   "page": 14,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0002"
+  },
+  {
+   "type": "question",
+   "chapter": "1. Real Numbers",
+   "level": 1,
+   "marks": 8,
+   "question": "Choose a suitable value of p such that 2 p – 5 is irrational and prove it.",
+   "options": null,
+   "page": 14,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0003"
+  },
+  {
+   "type": "question",
+   "chapter": "1. Real Numbers",
+   "level": 1,
+   "marks": 8,
+   "question": "Choose a suitable value of p such that p is irrational and prove it.",
+   "options": null,
+   "page": 14,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0004"
+  },
+  {
+   "type": "question",
+   "chapter": "1. Real Numbers",
+   "level": 1,
+   "marks": 8,
+   "question": "Given 3 is irrational show that 2 5 3− is irrational by using method of contradiction.",
+   "options": null,
+   "page": 14,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0005"
+  },
+  {
+   "type": "question",
+   "chapter": "1. Real Numbers",
+   "level": 1,
+   "marks": 1,
+   "question": "State the Fundamental Theorem of Arithmetic.",
+   "options": null,
+   "page": 14,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0006"
+  },
+  {
+   "type": "question",
+   "chapter": "1. Real Numbers",
+   "level": 1,
+   "marks": 1,
+   "question": "Prime factorisation of 72 is",
+   "options": [
+    "2² × 3²",
+    "2³ × 3²",
+    "2³ × 3³",
+    "2 × 3³"
+   ],
+   "page": 14,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0007"
+  },
+  {
+   "type": "question",
+   "chapter": "1. Real Numbers",
+   "level": 1,
+   "marks": 1,
+   "question": "HCF of 30 and 40 is",
+   "options": [
+    "5",
+    "10",
+    "15",
+    "1"
+   ],
+   "page": 14,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0008"
+  },
+  {
+   "type": "question",
+   "chapter": "1. Real Numbers",
+   "level": 1,
+   "marks": 1,
+   "question": "LCM of 12, 15, and 20 is",
+   "options": [
+    "30",
+    "40",
+    "50",
+    "60"
+   ],
+   "page": 14,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0009"
+  },
+  {
+   "type": "question",
+   "chapter": "1. Real Numbers",
+   "level": 2,
+   "marks": 8,
+   "question": "Select an irrational number of type p then prove that p is also an irrational number..",
+   "options": null,
+   "page": 14,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0010"
+  },
+  {
+   "type": "question",
+   "chapter": "1. Real Numbers",
+   "level": 2,
+   "marks": 8,
+   "question": "Select p and q as two distinct prime numbers, prove that p + q is an irrational number..",
+   "options": null,
+   "page": 14,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0011"
+  },
+  {
+   "type": "question",
+   "chapter": "1. Real Numbers",
+   "level": 2,
+   "marks": 8,
+   "question": "Choose a non- perfect square number x, then prove that x cannot be written in the form p q (where p, q ∈Z, q ≠ 0)",
+   "options": null,
+   "page": 14,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0012"
+  },
+  {
+   "type": "question",
+   "chapter": "1. Real Numbers",
+   "level": 2,
+   "marks": 8,
+   "question": "Select an irrational number of type n then prove that 3 n + 2 is irrational",
+   "options": null,
+   "page": 14,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0013"
+  },
+  {
+   "type": "question",
+   "chapter": "1. Real Numbers",
+   "level": 2,
+   "marks": 1,
+   "question": "If p and q are two positive integers such that p = a b² and q = a²b, then HCF(p, q) =",
+   "options": [
+    "a",
+    "b",
+    "ab",
+    "a²b²"
+   ],
+   "page": 14,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0014"
+  },
+  {
+   "type": "question",
+   "chapter": "1. Real Numbers",
+   "level": 2,
+   "marks": 1,
+   "question": "If p and q are two positive integers such that p is a multiple of q, then find (i) HCF(p, q) (ii) LCM(p, q).",
+   "options": null,
+   "page": 14,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0015"
+  },
+  {
+   "type": "question",
+   "chapter": "1. Real Numbers",
+   "level": 2,
+   "marks": 1,
+   "question": "If a and b are two co-prime numbers, then find (i) HCF(a, b) (ii) LCM(a, b).",
+   "options": null,
+   "page": 14,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0016"
+  },
+  {
+   "type": "question",
+   "chapter": "1. Real Numbers",
+   "level": 2,
+   "marks": 1,
+   "question": "The prime factorisation of 120 is",
+   "options": [
+    "2² × 3² × 5",
+    "2³ × 3 × 5",
+    "2 × 3² × 5",
+    "2 × 3 × 5²"
+   ],
+   "page": 16,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0017"
+  },
+  {
+   "type": "question",
+   "chapter": "1. Real Numbers",
+   "level": 2,
+   "marks": 1,
+   "question": "If HCF(336, 54) = 6, then LCM(336, 54) =",
+   "options": [
+    "2024",
+    "3024",
+    "1012",
+    "1512"
+   ],
+   "page": 16,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0018"
+  },
+  {
+   "type": "question",
+   "chapter": "1. Real Numbers",
+   "level": 2,
+   "marks": 1,
+   "question": "If HCF(x, 18) = 2 and LCM(x, 18) = 36, then x =",
+   "options": [
+    "2",
+    "5",
+    "7",
+    "4"
+   ],
+   "page": 16,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0019"
+  },
+  {
+   "type": "question",
+   "chapter": "1. Real Numbers",
+   "level": 2,
+   "marks": 1,
+   "question": "If n ∈ , then 8n cannot end with the digit",
+   "options": [
+    "2",
+    "4",
+    "0",
+    "8"
+   ],
+   "page": 16,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0020"
+  },
+  {
+   "type": "question",
+   "chapter": "1. Real Numbers",
+   "level": 2,
+   "marks": 1,
+   "question": "For any two positive integers a and b, if LCM(a, b) = c, then LCM(a², b²) =",
+   "options": [
+    "c",
+    "c²",
+    "c³",
+    "None of these"
+   ],
+   "page": 16,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0021"
+  },
+  {
+   "type": "question",
+   "chapter": "1. Real Numbers",
+   "level": 2,
+   "marks": 1,
+   "question": "Which of the following is an irrational number?",
+   "options": [
+    "50 2×",
+    "1.2",
+    "()2 2 1+",
+    "()() 3 2 3 2+ −"
+   ],
+   "page": 16,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0022"
+  },
+  {
+   "type": "question",
+   "chapter": "1. Real Numbers",
+   "level": 2,
+   "marks": 1,
+   "question": "Which of the following is a composite number?",
+   "options": [
+    "6² + 1",
+    "2 × 3 × 4 – 1",
+    "4 × 5 + 6 × 7",
+    "101"
+   ],
+   "page": 16,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0023"
+  },
+  {
+   "type": "question",
+   "chapter": "1. Real Numbers",
+   "level": 2,
+   "marks": 1,
+   "question": "p is a prime number and if p divides a², then p also divides _______.",
+   "options": null,
+   "page": 16,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0024"
+  },
+  {
+   "type": "question",
+   "chapter": "2. Polynomials",
+   "level": 1,
+   "marks": 4,
+   "question": "By observing the given graph, answer the following questions: i) What is the shape of the graph given in the figure? ii) How many zeroes are there for that polynomial which represents the graph? iii)Write the zeroes of that polynomial. iv)Find the product of zeroes of that polynomial.",
+   "options": null,
+   "page": 16,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0025"
+  },
+  {
+   "type": "question",
+   "chapter": "2. Polynomials",
+   "level": 1,
+   "marks": 4,
+   "question": "The graph of y = p(x) for some polynomial p(x) is given below. By observing it, answer the following questions: i) What is the name of the graph of the given polynomial? ii) How many zeroes are there for the polynomial represented in the graph? iii)Where does the graph cut / touch the x-axis? iv)What is the sum of the zeroes of that polynomial?",
+   "options": null,
+   "page": 16,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0026"
+  },
+  {
+   "type": "question",
+   "chapter": "2. Polynomials",
+   "level": 1,
+   "marks": 2,
+   "question": "Create a quadratic polynomial whose sum and product of zeroes are 4 and 1 respectively.",
+   "options": null,
+   "page": 18,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0027"
+  },
+  {
+   "type": "question",
+   "chapter": "2. Polynomials",
+   "level": 1,
+   "marks": 2,
+   "question": "Create a quadratic polynomial whose zeroes are -3 and 2.",
+   "options": null,
+   "page": 18,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0028"
+  },
+  {
+   "type": "question",
+   "chapter": "2. Polynomials",
+   "level": 1,
+   "marks": 1,
+   "question": "Create a polynomial of degree 3 having 3 terms only.",
+   "options": null,
+   "page": 18,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0029"
+  },
+  {
+   "type": "question",
+   "chapter": "2. Polynomials",
+   "level": 1,
+   "marks": 1,
+   "question": "Create a quadratic polynomial in variable ‘x’ with coefficient of x² is -2 and having two terms only.",
+   "options": null,
+   "page": 18,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0030"
+  },
+  {
+   "type": "question",
+   "chapter": "2. Polynomials",
+   "level": 1,
+   "marks": 1,
+   "question": "Create a cubic polynomial with three terms in a variable ‘x’.",
+   "options": null,
+   "page": 18,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0031"
+  },
+  {
+   "type": "question",
+   "chapter": "2. Polynomials",
+   "level": 2,
+   "marks": 4,
+   "question": "By observing the graph of y = p(x), where p(x) = ax² + bx + c and α β (α < β) are the zeroes of p(x), answer the following questions: (i) What is the shape of the graph of the polynomial p(x)? (ii) What can you say about the coefficient ‘a’? (iii) What is the value of α − β? (iv) Find the value of (α + β)².",
+   "options": null,
+   "page": 18,
+   "flags": [
+    "needs-image",
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0032"
+  },
+  {
+   "type": "question",
+   "chapter": "2. Polynomials",
+   "level": 2,
+   "marks": 4,
+   "question": "Given the graph of y = p(x), where p(x) = ax² + bx + c and α β (α < β) are the zeroes of p(x), answer the following questions: (i) What is the shape of p(x)? (ii) How many real zeroes does p(x) have? (iii) What can you say about coefficient ‘a’? (iv) What is the name of the polynomial represented in this graph?",
+   "options": null,
+   "page": 18,
+   "flags": [
+    "needs-image",
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0033"
+  },
+  {
+   "type": "question",
+   "chapter": "2. Polynomials",
+   "level": 2,
+   "marks": 2,
+   "question": "Create a quadratic polynomial, whose sum and product of zeroes are equal.",
+   "options": null,
+   "page": 18,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0034"
+  },
+  {
+   "type": "question",
+   "chapter": "2. Polynomials",
+   "level": 2,
+   "marks": 2,
+   "question": "Create two different linear polynomials in variable ‘x’ whose zero is -2.",
+   "options": null,
+   "page": 18,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0035"
+  },
+  {
+   "type": "question",
+   "chapter": "2. Polynomials",
+   "level": 2,
+   "marks": 2,
+   "question": "Prepare a quadratic polynomial whose zeroes are α and β, if α + β = 3 and αβ = 2. 3 1",
+   "options": null,
+   "page": 18,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0036"
+  },
+  {
+   "type": "question",
+   "chapter": "2. Polynomials",
+   "level": 2,
+   "marks": 2,
+   "question": "Generate a quadratic polynomial whose sum and product of its zeroes are 4− and 2.",
+   "options": null,
+   "page": 18,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0037"
+  },
+  {
+   "type": "question",
+   "chapter": "2. Polynomials",
+   "level": 2,
+   "marks": 1,
+   "question": "Create a polynomial whose degree is 3.",
+   "options": null,
+   "page": 18,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0038"
+  },
+  {
+   "type": "question",
+   "chapter": "2. Polynomials",
+   "level": 2,
+   "marks": 1,
+   "question": "Write the general form of a quadratic polynomial.",
+   "options": null,
+   "page": 18,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0039"
+  },
+  {
+   "type": "question",
+   "chapter": "2. Polynomials",
+   "level": 2,
+   "marks": 1,
+   "question": "Generate a cubic polynomial in variable ‘y’.",
+   "options": null,
+   "page": 18,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0040"
+  },
+  {
+   "type": "question",
+   "chapter": "2. Polynomials",
+   "level": 2,
+   "marks": 1,
+   "question": "Generate a quadratic polynomial with constant term as 5.",
+   "options": null,
+   "page": 18,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0041"
+  },
+  {
+   "type": "question",
+   "chapter": "2. Polynomials",
+   "level": 2,
+   "marks": 1,
+   "question": "Draw a rough diagram for the graph of a linear polynomial.",
+   "options": null,
+   "page": 20,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0042"
+  },
+  {
+   "type": "question",
+   "chapter": "2. Polynomials",
+   "level": 2,
+   "marks": 1,
+   "question": "Draw a rough diagram for the graph of a quadratic polynomial which has no real zeroes.",
+   "options": null,
+   "page": 20,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0043"
+  },
+  {
+   "type": "question",
+   "chapter": "2. Polynomials",
+   "level": 2,
+   "marks": 1,
+   "question": "Generate a quadratic polynomial whose product of its zeroes is 0.",
+   "options": null,
+   "page": 20,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0044"
+  },
+  {
+   "type": "question",
+   "chapter": "2. Polynomials",
+   "level": 2,
+   "marks": 1,
+   "question": "Generate a quadratic polynomial whose sum of its zeroes is 0.",
+   "options": null,
+   "page": 20,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0045"
+  },
+  {
+   "type": "question",
+   "chapter": "3. Pair Of Linear Equations In Two Variables",
+   "level": 1,
+   "marks": 8,
+   "question": "Draw the graphs of the equations x – y + 1 = 0 and 3x + 2y – 12 = 0. Determine the coordinates of the vertices of the triangle formed by these lines and the x-axis, and shade the triangular region.",
+   "options": null,
+   "page": 20,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0046"
+  },
+  {
+   "type": "question",
+   "chapter": "3. Pair Of Linear Equations In Two Variables",
+   "level": 1,
+   "marks": 8,
+   "question": "Solve the following pairs of linear equations graphically:",
+   "options": [
+    "x + 3y = 6 and 2x - 3y = 12",
+    "2x + y - 6 = 0 and 4x - 2y - 4 = 0",
+    "2x - 2y - 2 = 0 and 3x - y - 9 = 0"
+   ],
+   "page": 20,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0047"
+  },
+  {
+   "type": "question",
+   "chapter": "3. Pair Of Linear Equations In Two Variables",
+   "level": 1,
+   "marks": 8,
+   "question": "5 pencils and 7 pens together cost 50, whereas 7 pencils and 5 pens together cost 46. Find the cost of one pencil and that of one pen using graphical method.",
+   "options": null,
+   "page": 20,
+   "flags": [
+    "needs-image",
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0048"
+  },
+  {
+   "type": "question",
+   "chapter": "3. Pair Of Linear Equations In Two Variables",
+   "level": 1,
+   "marks": 2,
+   "question": "For what value of k will the equations 2x + 3y = 4 and (k + 2)x + 6y = 3k + 2 represent coincident lines?",
+   "options": null,
+   "page": 20,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0049"
+  },
+  {
+   "type": "question",
+   "chapter": "3. Pair Of Linear Equations In Two Variables",
+   "level": 1,
+   "marks": 2,
+   "question": "Under what condition will 5x + 2y = k and 10x + 4y = 3 have infinitely many solutions? Hence, find the value of k. a b c",
+   "options": null,
+   "page": 20,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0050"
+  },
+  {
+   "type": "question",
+   "chapter": "3. Pair Of Linear Equations In Two Variables",
+   "level": 1,
+   "marks": 2,
+   "question": "On comparing the ratios 1 1,a b and 1 c, find out whether the lines representing the 2 2 2 following pair of linear equations intersect at a point, parallel, or coincident: 2x + 3y = 7 and 6x + 5y = 21",
+   "options": null,
+   "page": 20,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0051"
+  },
+  {
+   "type": "question",
+   "chapter": "3. Pair Of Linear Equations In Two Variables",
+   "level": 1,
+   "marks": 2,
+   "question": "For what value of k will the lines 5x + ky = 3 and 15x + 6y = 9 coincide?",
+   "options": null,
+   "page": 20,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0052"
+  },
+  {
+   "type": "question",
+   "chapter": "3. Pair Of Linear Equations In Two Variables",
+   "level": 1,
+   "marks": 2,
+   "question": "On comparing the ratios of coefficients find out whether the following pair of linear equations is consistent or inconsistent: 5x – 3y = 11 and –10x + 6y = 22",
+   "options": null,
+   "page": 20,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0053"
+  },
+  {
+   "type": "question",
+   "chapter": "3. Pair Of Linear Equations In Two Variables",
+   "level": 1,
+   "marks": 1,
+   "question": "Create an equation of a line parallel to the given line 2x + 3y – 6 = 0.",
+   "options": null,
+   "page": 20,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0054"
+  },
+  {
+   "type": "question",
+   "chapter": "3. Pair Of Linear Equations In Two Variables",
+   "level": 1,
+   "marks": 1,
+   "question": "Generate an equation of a line coincident with the given line 5x – 6y + 7 = 0.",
+   "options": null,
+   "page": 20,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0055"
+  },
+  {
+   "type": "question",
+   "chapter": "3. Pair Of Linear Equations In Two Variables",
+   "level": 1,
+   "marks": 1,
+   "question": "Generate an equation of a line which is intersecting to the given line 7x – 9y + 2 = 0.",
+   "options": null,
+   "page": 20,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0056"
+  },
+  {
+   "type": "question",
+   "chapter": "3. Pair Of Linear Equations In Two Variables",
+   "level": 1,
+   "marks": 1,
+   "question": "Generate a linear equation in two variables for the following situations: i) The cost of 5 pens and 12 pencils together is 110. ii) The cost of a fountain pen is 5 more than twice the cost of a ballpoint pen. iii) Two batsmen together scored 200 runs in a cricket match.",
+   "options": null,
+   "page": 22,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0057"
+  },
+  {
+   "type": "question",
+   "chapter": "3. Pair Of Linear Equations In Two Variables",
+   "level": 1,
+   "marks": 1,
+   "question": "Create an equation that which is coincide to 7x – 4y + 9 = 0 in which y is the subject.",
+   "options": null,
+   "page": 22,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0058"
+  },
+  {
+   "type": "question",
+   "chapter": "3. Pair Of Linear Equations In Two Variables",
+   "level": 1,
+   "marks": 1,
+   "question": "Generate a pair of linear equations which are consistent.",
+   "options": null,
+   "page": 22,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0059"
+  },
+  {
+   "type": "question",
+   "chapter": "3. Pair Of Linear Equations In Two Variables",
+   "level": 1,
+   "marks": 1,
+   "question": "Generate a pair of linear equations which are dependent.",
+   "options": null,
+   "page": 22,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0060"
+  },
+  {
+   "type": "question",
+   "chapter": "3. Pair Of Linear Equations In Two Variables",
+   "level": 2,
+   "marks": 8,
+   "question": "Solve the following equations graphically:",
+   "options": [
+    "2x + 3y = 13 and 4x + 5y = 23",
+    "x + y = 5 and 2x + 2y = 10",
+    "2x + 3y = 11 and 2x – 4y + 24 = 0",
+    "2x – y = 5 and 3x + 2y = 11"
+   ],
+   "page": 22,
+   "flags": [
+    "needs-image",
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0061"
+  },
+  {
+   "type": "question",
+   "chapter": "3. Pair Of Linear Equations In Two Variables",
+   "level": 2,
+   "marks": 8,
+   "question": "Half the perimeter of a rectangular garden, whose length is 4 m more than its width, is 36 m. Find the dimensions of the garden by graphical method.",
+   "options": null,
+   "page": 22,
+   "flags": [
+    "needs-image",
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0062"
+  },
+  {
+   "type": "question",
+   "chapter": "3. Pair Of Linear Equations In Two Variables",
+   "level": 2,
+   "marks": 8,
+   "question": "10 students of Class X took part in a Mathematics quiz. If the number of girls is 4 more than the number of boys, find the number of boys and girls who took part in the quiz. Solve graphically.",
+   "options": null,
+   "page": 22,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0063"
+  },
+  {
+   "type": "question",
+   "chapter": "3. Pair Of Linear Equations In Two Variables",
+   "level": 2,
+   "marks": 2,
+   "question": "Solve the pair of linear equations x + y = 14; x – y = 4 by the substitution method.",
+   "options": null,
+   "page": 22,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0064"
+  },
+  {
+   "type": "question",
+   "chapter": "3. Pair Of Linear Equations In Two Variables",
+   "level": 2,
+   "marks": 2,
+   "question": "The coach of a cricket team buys 7 bats and 6 balls for 3800. Later, she buys 3 bats and 5 balls for 1750. Write linear equations for the given information.",
+   "options": null,
+   "page": 22,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0065"
+  },
+  {
+   "type": "question",
+   "chapter": "3. Pair Of Linear Equations In Two Variables",
+   "level": 2,
+   "marks": 2,
+   "question": "The difference between two numbers is 26, and one number is three times the other. Find them.",
+   "options": null,
+   "page": 22,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0066"
+  },
+  {
+   "type": "question",
+   "chapter": "3. Pair Of Linear Equations In Two Variables",
+   "level": 2,
+   "marks": 2,
+   "question": "For what condition will 3x + ky = 7 and 6x + 4y = 14 have exactly one solution? Using the condition, find the range/value of k. 9",
+   "options": null,
+   "page": 22,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0067"
+  },
+  {
+   "type": "question",
+   "chapter": "3. Pair Of Linear Equations In Two Variables",
+   "level": 2,
+   "marks": 2,
+   "question": "A fraction becomes 11, if 2 is added to both the numerator and the denominator. If 3 is 5 added to both the numerator and the denominator it becomes 6. Write linear equations for the given information.",
+   "options": null,
+   "page": 22,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0068"
+  },
+  {
+   "type": "question",
+   "chapter": "3. Pair Of Linear Equations In Two Variables",
+   "level": 2,
+   "marks": 2,
+   "question": "Solve the pair of linear equations x + y = 5 and 2x – 3y = 4 by elimination method.",
+   "options": null,
+   "page": 22,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0069"
+  },
+  {
+   "type": "question",
+   "chapter": "3. Pair Of Linear Equations In Two Variables",
+   "level": 2,
+   "marks": 1,
+   "question": "x + y = 5 and 2x + 2y = 19 have no solution. Generate another pair of equations which are having no solution.",
+   "options": null,
+   "page": 22,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0070"
+  },
+  {
+   "type": "question",
+   "chapter": "3. Pair Of Linear Equations In Two Variables",
+   "level": 2,
+   "marks": 1,
+   "question": "Create a linear equation parallel to 5x + 6y – 8 = 0 and passing through the point (2,3).",
+   "options": null,
+   "page": 22,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0071"
+  },
+  {
+   "type": "question",
+   "chapter": "3. Pair Of Linear Equations In Two Variables",
+   "level": 2,
+   "marks": 1,
+   "question": "Create a linear equation parallel to x – 5y – 18 = 0 and passing through origin.",
+   "options": null,
+   "page": 22,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0072"
+  },
+  {
+   "type": "question",
+   "chapter": "4. Quadratic Equations",
+   "level": 1,
+   "marks": 4,
+   "question": "Find the value of k for the quadratic equation 2x² + kx + 3 = 0 so that it has two equal real roots. 1",
+   "options": null,
+   "page": 24,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0073"
+  },
+  {
+   "type": "question",
+   "chapter": "4. Quadratic Equations",
+   "level": 1,
+   "marks": 4,
+   "question": "Find the discriminant of the quadratic equation 3x² – 2x + 3 = 0, and hence find the nature of its roots. Find them if they are real.",
+   "options": null,
+   "page": 24,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0074"
+  },
+  {
+   "type": "question",
+   "chapter": "4. Quadratic Equations",
+   "level": 1,
+   "marks": 4,
+   "question": "Find the nature of the roots of 2x2 + x – 6 = 0. If the real roots exist, find them.",
+   "options": null,
+   "page": 24,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0075"
+  },
+  {
+   "type": "question",
+   "chapter": "4. Quadratic Equations",
+   "level": 1,
+   "marks": 4,
+   "question": "Find the nature of the roots of 3x2 – 4 3 x + 4 = 0. If the real roots exist, find them.",
+   "options": null,
+   "page": 24,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0076"
+  },
+  {
+   "type": "question",
+   "chapter": "4. Quadratic Equations",
+   "level": 1,
+   "marks": 4,
+   "question": "Find the value of k, in kx(x – 2) + 6 =0. If both the roots are equal.",
+   "options": null,
+   "page": 24,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0077"
+  },
+  {
+   "type": "question",
+   "chapter": "4. Quadratic Equations",
+   "level": 1,
+   "marks": 4,
+   "question": "Solve 2x2 – 5x +3 = 0",
+   "options": null,
+   "page": 24,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0078"
+  },
+  {
+   "type": "question",
+   "chapter": "4. Quadratic Equations",
+   "level": 1,
+   "marks": 2,
+   "question": "Kalyani claims that (x + 1)² = 2(x – 3) is a quadratic equation. Do you agree with her? Justify.",
+   "options": null,
+   "page": 24,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0079"
+  },
+  {
+   "type": "question",
+   "chapter": "4. Quadratic Equations",
+   "level": 1,
+   "marks": 2,
+   "question": "Kavitha claims that x² + 3x + 1 = (x – 2)² is not a quadratic equation. How would you appreciate her observation after verifying it?",
+   "options": null,
+   "page": 24,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0080"
+  },
+  {
+   "type": "question",
+   "chapter": "4. Quadratic Equations",
+   "level": 1,
+   "marks": 2,
+   "question": "A student checked the equation x(2x + 3) = x2 + 1 and said that it is a quadratic equation. Do you agree with him? Justify your answer.",
+   "options": null,
+   "page": 24,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0081"
+  },
+  {
+   "type": "question",
+   "chapter": "4. Quadratic Equations",
+   "level": 1,
+   "marks": 1,
+   "question": "Create a quadratic equation which has 2 as one of its roots.",
+   "options": null,
+   "page": 24,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0082"
+  },
+  {
+   "type": "question",
+   "chapter": "4. Quadratic Equations",
+   "level": 1,
+   "marks": 1,
+   "question": "Create a quadratic equation in which 1 is one of its roots. 3",
+   "options": null,
+   "page": 24,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0083"
+  },
+  {
+   "type": "question",
+   "chapter": "4. Quadratic Equations",
+   "level": 1,
+   "marks": 1,
+   "question": "Generate a quadratic equation with roots 1 and 2.",
+   "options": null,
+   "page": 24,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0084"
+  },
+  {
+   "type": "question",
+   "chapter": "4. Quadratic Equations",
+   "level": 1,
+   "marks": 1,
+   "question": "Create a quadratic equation whose discriminant is zero.",
+   "options": null,
+   "page": 24,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0085"
+  },
+  {
+   "type": "question",
+   "chapter": "4. Quadratic Equations",
+   "level": 1,
+   "marks": 1,
+   "question": "Create a quadratic equation in which the coefficients of each term is “1”.",
+   "options": null,
+   "page": 24,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0086"
+  },
+  {
+   "type": "question",
+   "chapter": "4. Quadratic Equations",
+   "level": 2,
+   "marks": 4,
+   "question": "Find two consecutive positive integers, the sum of whose squares is 365.",
+   "options": null,
+   "page": 24,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0087"
+  },
+  {
+   "type": "question",
+   "chapter": "4. Quadratic Equations",
+   "level": 2,
+   "marks": 4,
+   "question": "The altitude of a right-angled triangle is 7 cm less than its base. If the hypotenuse is 13 cm, find the other two sides.",
+   "options": null,
+   "page": 24,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0088"
+  },
+  {
+   "type": "question",
+   "chapter": "4. Quadratic Equations",
+   "level": 2,
+   "marks": 4,
+   "question": "Rohan’s mother is 26 years older than him. The product of their ages (in years) 3 years from now will be 360. Find Rohan’s present age.",
+   "options": null,
+   "page": 24,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0089"
+  },
+  {
+   "type": "question",
+   "chapter": "4. Quadratic Equations",
+   "level": 2,
+   "marks": 4,
+   "question": "Find two numbers whose sum is 27 and product is 182.",
+   "options": null,
+   "page": 24,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0090"
+  },
+  {
+   "type": "question",
+   "chapter": "4. Quadratic Equations",
+   "level": 2,
+   "marks": 4,
+   "question": "The area of a rectangular plot is 528 m². The length of the plot (in metres) is one more than twice its breadth. Find the length and breadth of the plot.",
+   "options": null,
+   "page": 24,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0091"
+  },
+  {
+   "type": "question",
+   "chapter": "4. Quadratic Equations",
+   "level": 2,
+   "marks": 2,
+   "question": "Two students obtained different roots for the equation x² – 3x – 10 = 0. Manju says the roots are 5 and –2, while Chandu says they are –5 and 2. Who is correct? Justify your answer.",
+   "options": null,
+   "page": 26,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0092"
+  },
+  {
+   "type": "question",
+   "chapter": "4. Quadratic Equations",
+   "level": 2,
+   "marks": 2,
+   "question": "By observing the equation x(x + 1) + 8 = (x + 2)(x – 2), Naresh expressed that it is not a quadratic equation. How would you appreciate his observation after verifying it?",
+   "options": null,
+   "page": 26,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0093"
+  },
+  {
+   "type": "question",
+   "chapter": "4. Quadratic Equations",
+   "level": 2,
+   "marks": 2,
+   "question": "To find the nature of the roots of 2x² – 3x + 5 = 0, Ravi thought that first the roots have to be found. How would you guide him by suggesting a more appropriate method? Justify.",
+   "options": null,
+   "page": 26,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0094"
+  },
+  {
+   "type": "question",
+   "chapter": "4. Quadratic Equations",
+   "level": 2,
+   "marks": 2,
+   "question": "A cottage industry produces a certain number of toys in a day. The cost of production of each toy (in) was found to be 55 minus the number of toys produced in a day. On a particular day, the total cost of production was 750. Formulate the quadratic equation to represent this situation (for supporting orphan children).",
+   "options": null,
+   "page": 26,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0095"
+  },
+  {
+   "type": "question",
+   "chapter": "4. Quadratic Equations",
+   "level": 2,
+   "marks": 1,
+   "question": "Design a quadratic equation such that its roots are not real numbers. −b c",
+   "options": null,
+   "page": 26,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0096"
+  },
+  {
+   "type": "question",
+   "chapter": "4. Quadratic Equations",
+   "level": 2,
+   "marks": 1,
+   "question": "Create a quadratic equation of the form ax² + bx + c = 0 in which = 5 and = 6. a a",
+   "options": null,
+   "page": 26,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0097"
+  },
+  {
+   "type": "question",
+   "chapter": "4. Quadratic Equations",
+   "level": 2,
+   "marks": 1,
+   "question": "Generate a quadratic equation having real and equal roots.",
+   "options": null,
+   "page": 26,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0098"
+  },
+  {
+   "type": "question",
+   "chapter": "4. Quadratic Equations",
+   "level": 2,
+   "marks": 1,
+   "question": "Create a quadratic equation whose roots are additive inverse to each other.",
+   "options": null,
+   "page": 26,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0099"
+  },
+  {
+   "type": "question",
+   "chapter": "4. Quadratic Equations",
+   "level": 2,
+   "marks": 1,
+   "question": "Create a quadratic equation of which one root is reciprocal of other. 1",
+   "options": null,
+   "page": 26,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0100"
+  },
+  {
+   "type": "question",
+   "chapter": "4. Quadratic Equations",
+   "level": 2,
+   "marks": 1,
+   "question": "Generate a quadratic equation whose one of its root is 2 and the other is reciprocal to 3.",
+   "options": null,
+   "page": 26,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0101"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Arithmetic Progressions",
+   "level": 1,
+   "marks": 8,
+   "question": "If the sum of the first n terms of an A.P. is 4n – n², what is the first term (that is S1)? What is the sum of first two terms? What is the second term? Similarly, find the 3rd, the 10th and the nth terms.",
+   "options": null,
+   "page": 26,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0102"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Arithmetic Progressions",
+   "level": 1,
+   "marks": 8,
+   "question": "200 logs are stacked in the following manner: 20 logs in the bottom row, 19 in the next row, 18 in the row next to it and so on. In how many rows are the 200 logs placed and how many logs are in the top row?",
+   "options": null,
+   "page": 26,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0103"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Arithmetic Progressions",
+   "level": 1,
+   "marks": 8,
+   "question": "A sum of 700 is to be used to give seven cash prizes to students of a school for their overall academic performance. If each prize is 20 less than its preceding prize, find the value of each of the prizes",
+   "options": null,
+   "page": 26,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0104"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Arithmetic Progressions",
+   "level": 1,
+   "marks": 8,
+   "question": "If the sum of first 7 terms of an A.P. is 49 and that of 17 terms is 289, then prove that the sum of first ‘n’ terms is n².",
+   "options": null,
+   "page": 26,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0105"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Arithmetic Progressions",
+   "level": 1,
+   "marks": 4,
+   "question": "Determine the A.P. whose 3rd term is 5 and 7th term is 9.",
+   "options": null,
+   "page": 28,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0106"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Arithmetic Progressions",
+   "level": 1,
+   "marks": 4,
+   "question": "Write the formula to find the sum of first ‘n’ terms of an A.P. and explain the terms in it. Find the sum of first 22 terms of the A.P. 8, 3, –2,...",
+   "options": null,
+   "page": 28,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0107"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Arithmetic Progressions",
+   "level": 1,
+   "marks": 4,
+   "question": "How many multiples of 4 lie between 10 and 250?",
+   "options": null,
+   "page": 28,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0108"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Arithmetic Progressions",
+   "level": 1,
+   "marks": 4,
+   "question": "How many three digit numbers are divisible by 7?",
+   "options": null,
+   "page": 28,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0109"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Arithmetic Progressions",
+   "level": 1,
+   "marks": 4,
+   "question": "In a flower bed, there are 23 rose plants in the first row, 21 in the second, 19 in the third, and so on. There are 5 rose plants in the last row. How many rows are there in the flower bed?",
+   "options": null,
+   "page": 28,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0110"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Arithmetic Progressions",
+   "level": 1,
+   "marks": 4,
+   "question": "Check whether –150 is a term of the A.P. 11, 8, 5, 2,...",
+   "options": null,
+   "page": 28,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0111"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Arithmetic Progressions",
+   "level": 1,
+   "marks": 4,
+   "question": "Find the sum of first 24 terms of the list of numbers whose nth term is given by an = 3+2n.",
+   "options": null,
+   "page": 28,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0112"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Arithmetic Progressions",
+   "level": 1,
+   "marks": 1,
+   "question": "A school distributes notebooks to students. On the first day, 50 notebooks are distributed. Each succeeding day, the number increases by 10. The teacher asks students to predict the number distributed on Day 10. One student says 140, while another says 150. Who is correct? Justify your answer.",
+   "options": null,
+   "page": 28,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0113"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Arithmetic Progressions",
+   "level": 1,
+   "marks": 1,
+   "question": "Student A reads 10 pages on Monday and increases the number of pages read by 1 each day. He writes 10, 11, 13, 14,... Another student B writes 10, 11, 12, 13,... Which student has correctly represented the situation? Explain why the other representation is incorrect.",
+   "options": null,
+   "page": 28,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0114"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Arithmetic Progressions",
+   "level": 1,
+   "marks": 1,
+   "question": "Student ‘A’ says if every term of an A.P. is increased by 5, its common difference will also increase by 5. Student ‘B’ disagrees with Student A. Whose reasoning is correct? Give a mathematical explanation",
+   "options": null,
+   "page": 28,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0115"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Arithmetic Progressions",
+   "level": 1,
+   "marks": 1,
+   "question": "For environmental purpose, a student plants 2 more trees every week than the previous week. He plants 5 trees on the first week. Which one represents A.P. according to the given statement among the following?",
+   "options": [
+    "5, 5+2, 5+2(2), 5+3(2),...",
+    "5, 5+2, 5+2+2, 5+2+2+2,...",
+    "Both A and B",
+    "5, 5+2, 5+2(2), 5+3(3),..."
+   ],
+   "page": 28,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0116"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Arithmetic Progressions",
+   "level": 2,
+   "marks": 8,
+   "question": "A manufacturer of TV sets produced 600 sets in the third year and 700 sets in the seventh year. Assuming that the production increases uniformly by a fixed number every year, find: (i) the production in the 1st year (ii) the production in the 10th year (iii) the total production in first 7 years",
+   "options": null,
+   "page": 28,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0117"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Arithmetic Progressions",
+   "level": 2,
+   "marks": 8,
+   "question": "A spiral is made up of successive semicircles, with centres alternately at A and B, starting with centre at A, of radii 0.5 cm, 1.0 cm, 1.5 cm,",
+   "options": null,
+   "page": 28,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0118"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Arithmetic Progressions",
+   "level": 2,
+   "marks": 8,
+   "question": "0 cm,... as shown in the figure. What is the total length of such a spiral made up of thirteen consecutive semicircles? (Take π = 22/7)",
+   "options": null,
+   "page": 28,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0119"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Arithmetic Progressions",
+   "level": 2,
+   "marks": 8,
+   "question": "A contract on construction job specifies a penalty for delay of completion beyond a certain date as follows: 200 for the first day, 250 for the second day, 300 for the third day, etc., the penalty for each succeeding day being 50 more than for the preceding day. How much money the contractor has to pay as penalty, if he has delayed the work by 30 days?",
+   "options": null,
+   "page": 30,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0120"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Arithmetic Progressions",
+   "level": 2,
+   "marks": 8,
+   "question": "The sum of the 4th and 8th terms of an A.P. is 24 and the sum of the 6th and 10th terms is",
+   "options": null,
+   "page": 30,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0121"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Arithmetic Progressions",
+   "level": 2,
+   "marks": 8,
+   "question": "Find the first three terms of the A.P.",
+   "options": null,
+   "page": 30,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0122"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Arithmetic Progressions",
+   "level": 2,
+   "marks": 8,
+   "question": "The first and the last terms of an A.P. are 17 and 350 respectively. If the common difference is 9, how many terms are there and what is their sum?",
+   "options": null,
+   "page": 30,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0123"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Arithmetic Progressions",
+   "level": 2,
+   "marks": 4,
+   "question": "Find the 20th term from the last term of the A.P. 3, 8, 13,..., 253.",
+   "options": null,
+   "page": 30,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0124"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Arithmetic Progressions",
+   "level": 2,
+   "marks": 4,
+   "question": "Subba Rao started work in 1995 at an annual salary of 5000 and received an increment of 200 each year. In which year did his income reach 7000?",
+   "options": null,
+   "page": 30,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0125"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Arithmetic Progressions",
+   "level": 2,
+   "marks": 4,
+   "question": "For what value of n, are the nth terms of two A.P.s 63, 65, 67,... and 3, 10, 17,... equal?",
+   "options": null,
+   "page": 30,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0126"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Arithmetic Progressions",
+   "level": 2,
+   "marks": 4,
+   "question": "How many terms of the A.P. 24, 21, 18,... must be taken so that their sum is 78?",
+   "options": null,
+   "page": 30,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0127"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Arithmetic Progressions",
+   "level": 2,
+   "marks": 1,
+   "question": "Assertion (A): If the first term of an A.P. is increased by 4, every term of the A.P. increases by 4. Reason (R): The common difference of the A.P. remains unchanged.",
+   "options": [
+    "Both A and R are true and R correctly explains A.",
+    "Both A and R are true, but R does not correctly explain A.",
+    "A is true but R is false.",
+    "A is false but R is true."
+   ],
+   "page": 30,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0128"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Arithmetic Progressions",
+   "level": 2,
+   "marks": 1,
+   "question": "Two students are planting trees. Student A plants 5 trees in the first week and increases the number by 2 every week. Student B plants 5 trees in the first week and increases the number by 1 every week. Without listing all the terms, determine in which week both students will plant the same number of trees. Explain your reasoning.",
+   "options": null,
+   "page": 30,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0129"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Arithmetic Progressions",
+   "level": 2,
+   "marks": 1,
+   "question": "A student saves 100 in the first week and increases the saving by 50 every week. Later, the student decides to start with 150 instead of 100, but continues increasing the weekly saving by 50. How will this decision affect the amount saved in the nth week?",
+   "options": [
+    "It decreases by 50",
+    "It increases by 50",
+    "It increases by 100",
+    "It remains unchanged"
+   ],
+   "page": 30,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0130"
+  },
+  {
+   "type": "question",
+   "chapter": "5. Arithmetic Progressions",
+   "level": 2,
+   "marks": 1,
+   "question": "If x, y, z are three consecutive terms which are in A.P., then which of the following is true?",
+   "options": [
+    "x + y = 2z",
+    "y = x + z",
+    "x + z = 2y",
+    "y + z = 2x"
+   ],
+   "page": 30,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0131"
+  },
+  {
+   "type": "question",
+   "chapter": "6. Triangles",
+   "level": 1,
+   "marks": 8,
+   "question": "State and prove Basic Proportionality Theorem (Thales Theorem).",
+   "options": null,
+   "page": 32,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0132"
+  },
+  {
+   "type": "question",
+   "chapter": "6. Triangles",
+   "level": 1,
+   "marks": 8,
+   "question": "State and prove the converse of Basic Proportionality Theorem.",
+   "options": null,
+   "page": 32,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0133"
+  },
+  {
+   "type": "question",
+   "chapter": "6. Triangles",
+   "level": 1,
+   "marks": 8,
+   "question": "A girl of height 90 cm is walking away from the base of a lamp-post at a speed of 1.2 m/s. If the lamp is 3.6 m above the ground, find the length of her shadow after 4 seconds.",
+   "options": null,
+   "page": 32,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0134"
+  },
+  {
+   "type": "question",
+   "chapter": "6. Triangles",
+   "level": 1,
+   "marks": 8,
+   "question": "If AD and PM are medians of ΔABC and ΔPQR respectively, where ΔABC ~ ΔPQR, AB AD prove that: = PQ PM",
+   "options": null,
+   "page": 32,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0135"
+  },
+  {
+   "type": "question",
+   "chapter": "6. Triangles",
+   "level": 1,
+   "marks": 2,
+   "question": "State Basic Proportionality Theorem.",
+   "options": null,
+   "page": 32,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0136"
+  },
+  {
+   "type": "question",
+   "chapter": "6. Triangles",
+   "level": 1,
+   "marks": 2,
+   "question": "State converse of Basic Proportionality Theorem.",
+   "options": null,
+   "page": 32,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0137"
+  },
+  {
+   "type": "question",
+   "chapter": "6. Triangles",
+   "level": 1,
+   "marks": 2,
+   "question": "State SAS criteria of similar triangles.",
+   "options": null,
+   "page": 32,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0138"
+  },
+  {
+   "type": "question",
+   "chapter": "6. Triangles",
+   "level": 1,
+   "marks": 2,
+   "question": "State SSS criteria of similar triangles.",
+   "options": null,
+   "page": 32,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0139"
+  },
+  {
+   "type": "question",
+   "chapter": "6. Triangles",
+   "level": 1,
+   "marks": 2,
+   "question": "State AAA criteria of similar triangles.",
+   "options": null,
+   "page": 32,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0140"
+  },
+  {
+   "type": "question",
+   "chapter": "6. Triangles",
+   "level": 1,
+   "marks": 2,
+   "question": "State AA criteria of similar triangles.",
+   "options": null,
+   "page": 32,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0141"
+  },
+  {
+   "type": "question",
+   "chapter": "6. Triangles",
+   "level": 1,
+   "marks": 2,
+   "question": "What are the conditions for the similarity of two triangles?",
+   "options": null,
+   "page": 32,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0142"
+  },
+  {
+   "type": "question",
+   "chapter": "6. Triangles",
+   "level": 1,
+   "marks": 2,
+   "question": "E and F are points on the sides PQ and PR respectively of ΔPQR. If PE = 4 cm, QE = 4.5 cm, PF = 8 cm, find RF and verify whether EF//QR.",
+   "options": null,
+   "page": 32,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0143"
+  },
+  {
+   "type": "question",
+   "chapter": "6. Triangles",
+   "level": 1,
+   "marks": 1,
+   "question": "All circles are______. (congruent/similar)",
+   "options": null,
+   "page": 32,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0144"
+  },
+  {
+   "type": "question",
+   "chapter": "6. Triangles",
+   "level": 1,
+   "marks": 1,
+   "question": "All squares are______(congruent/similar)",
+   "options": null,
+   "page": 32,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0145"
+  },
+  {
+   "type": "question",
+   "chapter": "6. Triangles",
+   "level": 1,
+   "marks": 1,
+   "question": "All Equilateral triangles are _______(congruent/similar)",
+   "options": null,
+   "page": 32,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0146"
+  },
+  {
+   "type": "question",
+   "chapter": "6. Triangles",
+   "level": 1,
+   "marks": 1,
+   "question": "Which triangles are always similar? (isosceles/equilateral)",
+   "options": null,
+   "page": 32,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0147"
+  },
+  {
+   "type": "question",
+   "chapter": "6. Triangles",
+   "level": 1,
+   "marks": 1,
+   "question": "Which of the following are always similar?",
+   "options": [
+    "Squares",
+    "Equilateral Triangles",
+    "Circles",
+    "Rhombus A. a and b only B. b and c only C. a, b and c only D. All a, b, c and d"
+   ],
+   "page": 32,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0148"
+  },
+  {
+   "type": "question",
+   "chapter": "6. Triangles",
+   "level": 1,
+   "marks": 1,
+   "question": "If ΔABC ~ ΔPQR and ∠A = 100°, then ∠Q + ∠R = ______.",
+   "options": null,
+   "page": 32,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0149"
+  },
+  {
+   "type": "question",
+   "chapter": "6. Triangles",
+   "level": 2,
+   "marks": 8,
+   "question": "In the adjacent figure, ΔODC ~ ΔOBA. ∠BOC = 125°, and ∠CDO = 70°. (i) Find ∠DOC, ∠DCO, and ∠OAB. (ii) Show that AB  DC",
+   "options": null,
+   "page": 34,
+   "flags": [
+    "needs-image",
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0150"
+  },
+  {
+   "type": "question",
+   "chapter": "6. Triangles",
+   "level": 2,
+   "marks": 8,
+   "question": "ABCD is a trapezium with AB  DC. E and F are points on non-parallel sides AD and BC respectively AE BF such that EF AB. Show that: ED FC=",
+   "options": null,
+   "page": 34,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0151"
+  },
+  {
+   "type": "question",
+   "chapter": "6. Triangles",
+   "level": 2,
+   "marks": 8,
+   "question": "ABCD is a trapezium in which AB  DC and its diagonals intersect each other at the point AO CO O. Show that: BO DO=",
+   "options": null,
+   "page": 34,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0152"
+  },
+  {
+   "type": "question",
+   "chapter": "6. Triangles",
+   "level": 2,
+   "marks": 2,
+   "question": "In the given figure, LM/ /CB and LN/ /CD. AM AN Prove that: AB AD=",
+   "options": null,
+   "page": 34,
+   "flags": [
+    "needs-image",
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0153"
+  },
+  {
+   "type": "question",
+   "chapter": "6. Triangles",
+   "level": 2,
+   "marks": 2,
+   "question": "Give different examples of a pair of: (i) Similar figures (ii) Non-similar figures",
+   "options": null,
+   "page": 34,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0154"
+  },
+  {
+   "type": "question",
+   "chapter": "6. Triangles",
+   "level": 2,
+   "marks": 2,
+   "question": "Give examples for: (i) Congruent figures",
+   "options": null,
+   "page": 34,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0155"
+  },
+  {
+   "type": "question",
+   "chapter": "6. Triangles",
+   "level": 2,
+   "marks": 2,
+   "question": "What are the conditions for the similarity of two polygons?",
+   "options": null,
+   "page": 34,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0156"
+  },
+  {
+   "type": "question",
+   "chapter": "6. Triangles",
+   "level": 2,
+   "marks": 1,
+   "question": "In ΔABC and ΔDEF, if DE FD=, then they are similar when:",
+   "options": [
+    "∠B = ∠E",
+    "∠A = ∠D",
+    "∠B = ∠D",
+    "∠A = ∠F AB BC AC"
+   ],
+   "page": 34,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0157"
+  },
+  {
+   "type": "question",
+   "chapter": "6. Triangles",
+   "level": 2,
+   "marks": 1,
+   "question": "In ΔABC and ΔPQR, PR PQ QR= = then:",
+   "options": [
+    "ΔCAB ~ ΔPQR",
+    "ΔCBA ~ ΔPQR",
+    "ΔPQR ~ ΔABC",
+    "ΔBCA ~ ΔPQR"
+   ],
+   "page": 34,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0158"
+  },
+  {
+   "type": "question",
+   "chapter": "6. Triangles",
+   "level": 2,
+   "marks": 1,
+   "question": "Which of the following is true for the given figures?",
+   "options": [
+    "ΔABC ~ ΔPQR",
+    "ΔABC ~ ΔQRP",
+    "ΔABC ~ ΔRPQ",
+    "All of these"
+   ],
+   "page": 34,
+   "flags": [
+    "needs-image",
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0159"
+  },
+  {
+   "type": "question",
+   "chapter": "6. Triangles",
+   "level": 2,
+   "marks": 1,
+   "question": "In the adjacent figure, if DP = 4 cm, PE = 2 cm, DQ = 10 cm, and EF/ /PQ, then length of QF.",
+   "options": null,
+   "page": 34,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0160"
+  },
+  {
+   "type": "question",
+   "chapter": "6. Triangles",
+   "level": 2,
+   "marks": 1,
+   "question": "In ΔABC, DE/ /BC. If AD = 1.5 cm, BD = 3 cm, and AE = 1 cm, then the length of EC is:",
+   "options": [
+    "2 cm",
+    "3 cm",
+    "4 cm",
+    "2.5 cm"
+   ],
+   "page": 36,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0161"
+  },
+  {
+   "type": "question",
+   "chapter": "6. Triangles",
+   "level": 2,
+   "marks": 1,
+   "question": "Two polygons of the same number of sides are similar, if",
+   "options": [
+    "their corresponding angles are_____________ (Equal/Proportional) and",
+    "their corresponding sides are______________ (Equal/Proportional)"
+   ],
+   "page": 36,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0162"
+  },
+  {
+   "type": "question",
+   "chapter": "7. Coordinate Geometry",
+   "level": 1,
+   "marks": 8,
+   "question": "Anant wanted to locate a point P on a line segment joining the points A(– 2, – 2) and B(2, 3 – 4) in such a way that AP = 7 AB. Rupa suggested Anant to use the section formula to locate the coordinates of the point ‘p’. Is she correct? If so find the coordinates of the point.",
+   "options": null,
+   "page": 36,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0163"
+  },
+  {
+   "type": "question",
+   "chapter": "7. Coordinate Geometry",
+   "level": 1,
+   "marks": 8,
+   "question": "Two students Vidhijna and Bhaavajna found the points of trisection of the line segment   5 joining P(4,-1) and Q(-2,-3) as follows. Vidhijna found that the points are −   and 2, 3   7  − 0, 3  Bhaavajna found that the points are (2, –2) and (0, –3). Evaluate and decide who is correct?",
+   "options": null,
+   "page": 36,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0164"
+  },
+  {
+   "type": "question",
+   "chapter": "7. Coordinate Geometry",
+   "level": 1,
+   "marks": 8,
+   "question": "Jenny claims that the points (5, –2), (6, 4), (7, –2) form a triangle. Parag denies the claim of Jenny. Is Jenny’s claim correct? Justify your answer.",
+   "options": null,
+   "page": 36,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0165"
+  },
+  {
+   "type": "question",
+   "chapter": "7. Coordinate Geometry",
+   "level": 1,
+   "marks": 8,
+   "question": "Srikanth claims that (3, 0), (4, 5), (–1, 4) and (–2, –1) are vertices of a rhombus, whereas Neetu says that those coordinates don’t form a rhombus but form a rectangle. Who is correct? Find the area of the quadrilateral formed.",
+   "options": null,
+   "page": 36,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0166"
+  },
+  {
+   "type": "question",
+   "chapter": "7. Coordinate Geometry",
+   "level": 1,
+   "marks": 8,
+   "question": "Zubeda wants to divide the line segment formed by the points A(2, –2) and B(–7, 4) into three equal parts. Can you suggest a simple way to find the points of that trisection?",
+   "options": null,
+   "page": 36,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0167"
+  },
+  {
+   "type": "question",
+   "chapter": "7. Coordinate Geometry",
+   "level": 1,
+   "marks": 8,
+   "question": "Pavan and Abdul both argued about the way of finding the area of a Quadrilateral whose vertices are (–2, 1), (1, 1), (1, –2) and (–2, –2)  Pavan claims that the area can be found as half the product of the diagonals because the quadrilateral is a rhombus.  Abdul says that the given vertices even form a square also and through that one can find the area of that quadrilateral by simply squaring the length of one side. Whose argument is correct Specify with reasons? find the area also.",
+   "options": null,
+   "page": 36,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0168"
+  },
+  {
+   "type": "question",
+   "chapter": "7. Coordinate Geometry",
+   "level": 1,
+   "marks": 8,
+   "question": "Four points A(6, 1), B(8, 2), C(9, 4), and D(p, 3) represent the corners of a public garden. The value of p is either 5 or 7. To ensure that the garden is laid out correctly without wasting public land, determine the value of p for which ABCD forms a parallelogram. Justify your answer using the midpoint formula.",
+   "options": null,
+   "page": 38,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0169"
+  },
+  {
+   "type": "question",
+   "chapter": "7. Coordinate Geometry",
+   "level": 1,
+   "marks": 2,
+   "question": "Satwik wanted to locate a point P(x, y) on the line segment joining the points A(x1, y1) and B(x2, y2) in such a way that it divides the line segment in the ratio m:n. Sameera suggested Satwik to use the section formula to solve this. Is the given data sufficient to write the section formula? If so write the formula and explain the terms in it.",
+   "options": null,
+   "page": 38,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0170"
+  },
+  {
+   "type": "question",
+   "chapter": "7. Coordinate Geometry",
+   "level": 1,
+   "marks": 2,
+   "question": "Nivedita found the distance between the two points (1, –3) and (–1, 2) using a formula () ()2 2 2 1 2 1 2x x y y− + − whereas Sruti used the formula () ()2 2 1 2 1x x y y− + − whose version is correct and justify your answer by finding the distance between the given points.",
+   "options": null,
+   "page": 38,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0171"
+  },
+  {
+   "type": "question",
+   "chapter": "7. Coordinate Geometry",
+   "level": 1,
+   "marks": 2,
+   "question": "Thomas is curious to find the coordinates of the End point P of the diameter PQ of a circle whose centre is (4, –3) and Q (6, –1). Can you suggest a way to find it easily? And find the point.",
+   "options": null,
+   "page": 38,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0172"
+  },
+  {
+   "type": "question",
+   "chapter": "7. Coordinate Geometry",
+   "level": 1,
+   "marks": 2,
+   "question": "A student says that a point on the y-axis can be written as (–4, 3), while another says that its x-coordinate must be zero. Resolve their disagreement and write the correct general form of a point on the y-axis.",
+   "options": null,
+   "page": 38,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0173"
+  },
+  {
+   "type": "question",
+   "chapter": "7. Coordinate Geometry",
+   "level": 1,
+   "marks": 2,
+   "question": "Two students discuss the midpoint of A(x1, y1) and B(x2, y2). One suggests subtracting the corresponding coordinates, while the other suggests averaging them. Consider both viewpoints and justify the correct midpoint formula.",
+   "options": null,
+   "page": 38,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0174"
+  },
+  {
+   "type": "question",
+   "chapter": "7. Coordinate Geometry",
+   "level": 1,
+   "marks": 2,
+   "question": "Two students obtain different coordinates for the end point A(x, y) of a diameter AB, where B is (1, 4) and the centre is (2, –3). Resolve their disagreement using the midpoint property and find the correct coordinates of A.",
+   "options": null,
+   "page": 38,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0175"
+  },
+  {
+   "type": "question",
+   "chapter": "7. Coordinate Geometry",
+   "level": 2,
+   "marks": 8,
+   "question": "Bhuvan was preparing for his SSC mathematics examination. In that he was asked to check which value of ‘p’ either p = 7 or p = – 7 best suits in the set of vertices A(6, 1) B(8, 2), C(9, 4), D(p, 3) to form a parallelogram. If you were Bhuvan, how would you solve this question and find the value of ‘p’?",
+   "options": null,
+   "page": 38,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0176"
+  },
+  {
+   "type": "question",
+   "chapter": "7. Coordinate Geometry",
+   "level": 2,
+   "marks": 8,
+   "question": "Neetu finds the coordinates of the points which divide the line segment joining A(–2, 2), B(2, 8) into four equal parts using section formula by using the ratios 1:3, 2:2, and 3:1. Did she follow the simplest way to find them out or can you suggest any better and easier way to find the coordinates. Justify your answer.",
+   "options": null,
+   "page": 38,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0177"
+  },
+  {
+   "type": "question",
+   "chapter": "7. Coordinate Geometry",
+   "level": 2,
+   "marks": 8,
+   "question": "Nainika claims that the points (4, 5), (7, 6), (4, 3) and (1, 2) are taken in order form a parallelogram whereas Kalam claims that those are the vertices of a rectangle. Who is correct and why? Justify your answer.",
+   "options": null,
+   "page": 38,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0178"
+  },
+  {
+   "type": "question",
+   "chapter": "7. Coordinate Geometry",
+   "level": 2,
+   "marks": 8,
+   "question": "A local community wants to develop a small park whose corner points are A(1, 7), B(4, 2), C(–1, –1), and D(–4, 4). Pavan suggests finding its area using the diagonals, while Abdul suggests using the length of a side. To help the community use the available land correctly, examine both suggestions using coordinate geometry and decide which methods are mathematically valid. Find the area of the park.",
+   "options": null,
+   "page": 40,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0179"
+  },
+  {
+   "type": "question",
+   "chapter": "7. Coordinate Geometry",
+   "level": 2,
+   "marks": 8,
+   "question": "Two neighbouring villages are located at points A(–6, 10) and B(3, –8) on a region’s map. A drinking water facility needs to be constructed at point P(x, y) along the connecting line segment such that AP: PB = 2: 7. Calculate the exact coordinates of P using the section formula. Briefly explain why finding precise mathematical coordinates is important for ensuring fair and convenient access to essential resources for both communities.",
+   "options": null,
+   "page": 40,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0180"
+  },
+  {
+   "type": "question",
+   "chapter": "7. Coordinate Geometry",
+   "level": 2,
+   "marks": 8,
+   "question": "A road connecting two rural towns is represented by the line segment joining A(–2, –2) and B(4, 4). The local environmental club plans to establish two tree-plantation sites that divide the road into three equal parts (trisection). Find the coordinates of these two plantation points. Explain how equal spacing supports fair environmental planning and balanced greenery along the corridor.",
+   "options": null,
+   "page": 40,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0181"
+  },
+  {
+   "type": "question",
+   "chapter": "7. Coordinate Geometry",
+   "level": 2,
+   "marks": 2,
+   "question": "A school is designing a new ramp for wheelchair accessibility from the main gate A(2, 3) to the entrance of the primary block B(8, 11), where coordinates are measured in meters. The school management needs to calculate the straight-line distance to determine if the slope gradient is gentle enough for children with special needs (CWSN). Guide a proper method and find distance.",
+   "options": null,
+   "page": 40,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0182"
+  },
+  {
+   "type": "question",
+   "chapter": "7. Coordinate Geometry",
+   "level": 2,
+   "marks": 2,
+   "question": "Two friends, Aarav and Kabir, are standing at points A(2, 4) and B(8, 10) on a school playground (measured in meters). Kabir uses a wheelchair. They want to set up a board game table at a point P along the straight line between them. To make it easier for Kabir to reach, the table needs to be placed closer to Kabir, dividing the distance from Aarav to Kabir internally in the ratio 2: 1. Find the coordinates of point P.",
+   "options": null,
+   "page": 40,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0183"
+  },
+  {
+   "type": "question",
+   "chapter": "7. Coordinate Geometry",
+   "level": 2,
+   "marks": 2,
+   "question": "Two students P and Q arrived at two different answers to find the point dividing the line segment joining (–1, 7) and (4, –3) in the ratio 2: 3. P got (1,3) as answer and Q got (3,1) as answer. Who is correct? Justify.",
+   "options": null,
+   "page": 40,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0184"
+  },
+  {
+   "type": "question",
+   "chapter": "7. Coordinate Geometry",
+   "level": 2,
+   "marks": 2,
+   "question": "A point P(–1,6) divides the line segment joining A(–3,10) and B(6, –8). One student claims the ratio in which P divides line segment AB in order as 2:7 while the other claims it as 4:5. Resolve the conflict with proper justification.",
+   "options": null,
+   "page": 40,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0185"
+  },
+  {
+   "type": "question",
+   "chapter": "8. Introduction To Trigonometry",
+   "level": 1,
+   "marks": 4,
+   "question": "Prove that sec A (1 – sin A) (sec A + tan A) = 1 + θ",
+   "options": null,
+   "page": 42,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0186"
+  },
+  {
+   "type": "question",
+   "chapter": "8. Introduction To Trigonometry",
+   "level": 1,
+   "marks": 4,
+   "question": "Prove that 1 cos − θ = cosec θ + cot θ. 1 cos + 2 1 tan A",
+   "options": null,
+   "page": 42,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0187"
+  },
+  {
+   "type": "question",
+   "chapter": "8. Introduction To Trigonometry",
+   "level": 1,
+   "marks": 4,
+   "question": "Prove that: = tan²A 1 cot A + 2",
+   "options": null,
+   "page": 42,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0188"
+  },
+  {
+   "type": "question",
+   "chapter": "8. Introduction To Trigonometry",
+   "level": 1,
+   "marks": 4,
+   "question": "Prove that: (1 + tan θ + sec θ)(1 + cot θ – cosec θ) = 2",
+   "options": null,
+   "page": 42,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0189"
+  },
+  {
+   "type": "question",
+   "chapter": "8. Introduction To Trigonometry",
+   "level": 1,
+   "marks": 2,
+   "question": "Write sin θ in terms of cos θ.",
+   "options": null,
+   "page": 42,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0190"
+  },
+  {
+   "type": "question",
+   "chapter": "8. Introduction To Trigonometry",
+   "level": 1,
+   "marks": 2,
+   "question": "Write cos θ in terms of sin θ. 3",
+   "options": null,
+   "page": 42,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0191"
+  },
+  {
+   "type": "question",
+   "chapter": "8. Introduction To Trigonometry",
+   "level": 1,
+   "marks": 2,
+   "question": "If sin θ = 5, then find the value of tan θ + cot θ.",
+   "options": null,
+   "page": 42,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0192"
+  },
+  {
+   "type": "question",
+   "chapter": "8. Introduction To Trigonometry",
+   "level": 1,
+   "marks": 2,
+   "question": "Evaluate: sin 30° · cos 60° · tan 45°",
+   "options": null,
+   "page": 42,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0193"
+  },
+  {
+   "type": "question",
+   "chapter": "8. Introduction To Trigonometry",
+   "level": 1,
+   "marks": 2,
+   "question": "Prove that: tan θ + cot θ = sec θ · cosec θ",
+   "options": null,
+   "page": 42,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0194"
+  },
+  {
+   "type": "question",
+   "chapter": "8. Introduction To Trigonometry",
+   "level": 1,
+   "marks": 1,
+   "question": "On simplifying “sin 60° × cos 30°”, Gita gets ‘0’ and Sita gets 3 1. Who is correct? 2",
+   "options": null,
+   "page": 42,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0195"
+  },
+  {
+   "type": "question",
+   "chapter": "8. Introduction To Trigonometry",
+   "level": 1,
+   "marks": 1,
+   "question": "On stating trigonometric identities, Ramu said sin² θ = 1 – cos²θ but Somu said cos²θ = 1 – sin²θ. Who said it correctly?",
+   "options": null,
+   "page": 42,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0196"
+  },
+  {
+   "type": "question",
+   "chapter": "8. Introduction To Trigonometry",
+   "level": 1,
+   "marks": 1,
+   "question": "On stating trigonometric identities, Student A said sec²θ A = 1 + tan²θ and Student B said cosec²θ = 1 + cot²θ. Who said it correctly?",
+   "options": null,
+   "page": 42,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0197"
+  },
+  {
+   "type": "question",
+   "chapter": "8. Introduction To Trigonometry",
+   "level": 2,
+   "marks": 4,
+   "question": "Prove that: 1 sin − θ = sec θ + tan θ 1 sin 1",
+   "options": null,
+   "page": 42,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0198"
+  },
+  {
+   "type": "question",
+   "chapter": "8. Introduction To Trigonometry",
+   "level": 2,
+   "marks": 4,
+   "question": "If tan(A + B) = 3 and tan(A – B) = 3, where 0° < A + B ≤ 90° and A > B, find the values of A and B. 1 1",
+   "options": null,
+   "page": 42,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0199"
+  },
+  {
+   "type": "question",
+   "chapter": "8. Introduction To Trigonometry",
+   "level": 2,
+   "marks": 4,
+   "question": "If sin(A – B) = 2 and cos(A + B) = 2, where 0° < A + B ≤ 90° and A > B, find the values of A and B.",
+   "options": null,
+   "page": 42,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0200"
+  },
+  {
+   "type": "question",
+   "chapter": "8. Introduction To Trigonometry",
+   "level": 2,
+   "marks": 4,
+   "question": "Prove that (sin A + cosec A)² + (cos A + sec A)² = 7 + tan²A + cot²A 21 secA sin A +",
+   "options": null,
+   "page": 44,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0201"
+  },
+  {
+   "type": "question",
+   "chapter": "8. Introduction To Trigonometry",
+   "level": 2,
+   "marks": 4,
+   "question": "Prove that =. secA 1 cosA − +",
+   "options": null,
+   "page": 44,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0202"
+  },
+  {
+   "type": "question",
+   "chapter": "8. Introduction To Trigonometry",
+   "level": 2,
+   "marks": 4,
+   "question": "Prove that cos A 1 sin A + = 2 sec AA 1 sin A cos A + sin A 2 sin A − 3",
+   "options": null,
+   "page": 44,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0203"
+  },
+  {
+   "type": "question",
+   "chapter": "8. Introduction To Trigonometry",
+   "level": 2,
+   "marks": 4,
+   "question": "Prove that = tan AA 2 cos A cos A 3 − 1 cos − θ",
+   "options": null,
+   "page": 44,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0204"
+  },
+  {
+   "type": "question",
+   "chapter": "8. Introduction To Trigonometry",
+   "level": 2,
+   "marks": 4,
+   "question": "Prove that (cosec θ – cot θ)2 = 1 cos + θ − −",
+   "options": null,
+   "page": 44,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0205"
+  },
+  {
+   "type": "question",
+   "chapter": "8. Introduction To Trigonometry",
+   "level": 2,
+   "marks": 4,
+   "question": "Prove that cot A cos A cos ecA 1 = cot A cos A cos ecA 1 + +",
+   "options": null,
+   "page": 44,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0206"
+  },
+  {
+   "type": "question",
+   "chapter": "8. Introduction To Trigonometry",
+   "level": 2,
+   "marks": 4,
+   "question": "Express cos A, tan A, and sec A in terms of sin A. 2",
+   "options": null,
+   "page": 44,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0207"
+  },
+  {
+   "type": "question",
+   "chapter": "8. Introduction To Trigonometry",
+   "level": 2,
+   "marks": 4,
+   "question": "If sec A + tan A = P, then prove that sin  = − P 1 P 1 2 +",
+   "options": null,
+   "page": 44,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0208"
+  },
+  {
+   "type": "question",
+   "chapter": "8. Introduction To Trigonometry",
+   "level": 2,
+   "marks": 2,
+   "question": "Express tan θ in terms of sin θ.",
+   "options": null,
+   "page": 44,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0209"
+  },
+  {
+   "type": "question",
+   "chapter": "8. Introduction To Trigonometry",
+   "level": 2,
+   "marks": 2,
+   "question": "Express cos θ in terms of cot θ.",
+   "options": null,
+   "page": 44,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0210"
+  },
+  {
+   "type": "question",
+   "chapter": "8. Introduction To Trigonometry",
+   "level": 2,
+   "marks": 2,
+   "question": "Evaluate: (i) sin 30° cos 60° + cos 30° sin 60° (ii) 2 tan²45° + cos²30° – sin²60°",
+   "options": null,
+   "page": 44,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0211"
+  },
+  {
+   "type": "question",
+   "chapter": "8. Introduction To Trigonometry",
+   "level": 2,
+   "marks": 2,
+   "question": "Show that cot θ + tan θ = sec θ · cosec θ",
+   "options": null,
+   "page": 44,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0212"
+  },
+  {
+   "type": "question",
+   "chapter": "8. Introduction To Trigonometry",
+   "level": 2,
+   "marks": 2,
+   "question": "Show that tan θ (sec θ – cos θ) = tan²θ · sin θ",
+   "options": null,
+   "page": 44,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0213"
+  },
+  {
+   "type": "question",
+   "chapter": "8. Introduction To Trigonometry",
+   "level": 2,
+   "marks": 2,
+   "question": "In ΔABC, right-angled at B (∠B = 90°), AB = 5 cm and ∠ACB = 30°. Determine the lengths of the sides BC and AC.",
+   "options": null,
+   "page": 44,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0214"
+  },
+  {
+   "type": "question",
+   "chapter": "8. Introduction To Trigonometry",
+   "level": 2,
+   "marks": 2,
+   "question": "Find the value of (sin θ + cos θ)² + (sin θ – cos θ)²",
+   "options": null,
+   "page": 44,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0215"
+  },
+  {
+   "type": "question",
+   "chapter": "8. Introduction To Trigonometry",
+   "level": 2,
+   "marks": 2,
+   "question": "Simplify: (cosec θ – sin θ)(sec θ – cos θ)(tan θ + cot θ)",
+   "options": null,
+   "page": 44,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0216"
+  },
+  {
+   "type": "question",
+   "chapter": "8. Introduction To Trigonometry",
+   "level": 2,
+   "marks": 1,
+   "question": "If sec θ = 2 cos θ (where 0° < θ < 90°), to calculate θ, Rama gets θ = 60° but Krishna gets θ = 45°. Who is correct? a b",
+   "options": null,
+   "page": 44,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0217"
+  },
+  {
+   "type": "question",
+   "chapter": "8. Introduction To Trigonometry",
+   "level": 2,
+   "marks": 1,
+   "question": "If tan θ = b, using this to find cos θ, Lahari gets cos θ = a b+ but Gayatri gets cos θ 2 2 a = 2 2. Who is correct? a b+",
+   "options": null,
+   "page": 44,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0218"
+  },
+  {
+   "type": "question",
+   "chapter": "8. Introduction To Trigonometry",
+   "level": 2,
+   "marks": 1,
+   "question": "A kite is flying at an altitude of 20 m with an angle of elevation of 30°. Which trigonometric ratio is used to find the length of the string? 1",
+   "options": null,
+   "page": 44,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0219"
+  },
+  {
+   "type": "question",
+   "chapter": "8. Introduction To Trigonometry",
+   "level": 2,
+   "marks": 1,
+   "question": "Given that sec θ – tan θ = 3 With this information, Raju said sec θ + tan θ = 3. Do you agree? Justify. α + β  1",
+   "options": null,
+   "page": 44,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0220"
+  },
+  {
+   "type": "question",
+   "chapter": "8. Introduction To Trigonometry",
+   "level": 2,
+   "marks": 1,
+   "question": "Given that cos(α + β) = 0. With this, a student calculated cos =   . Do you 2 2 agree?",
+   "options": null,
+   "page": 46,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0221"
+  },
+  {
+   "type": "question",
+   "chapter": "8. Introduction To Trigonometry",
+   "level": 2,
+   "marks": 1,
+   "question": "Given that 4 tan θ = 3. With this information, Raghav said 5 sin θ is also equal to 3. Do you agree?",
+   "options": null,
+   "page": 46,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0222"
+  },
+  {
+   "type": "question",
+   "chapter": "8. Introduction To Trigonometry",
+   "level": 2,
+   "marks": 1,
+   "question": "On simplifying cot θ + tan θ, Student A gets sin θ · cos θ, but Student B gets sec θ · cosec θ. Who is correct?",
+   "options": null,
+   "page": 46,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0223"
+  },
+  {
+   "type": "question",
+   "chapter": "8. Introduction To Trigonometry",
+   "level": 2,
+   "marks": 1,
+   "question": "On simplifying cosec²θ + sec²θ, Student A gets cosec²θ · sec²θ, and Student B gets sin²θ · cos²θ. Who is correct? 2 θ tan",
+   "options": null,
+   "page": 46,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0224"
+  },
+  {
+   "type": "question",
+   "chapter": "8. Introduction To Trigonometry",
+   "level": 2,
+   "marks": 1,
+   "question": "On simplifying θ −, Gopi gets 1 and Srinu gets 2. Who is correct? sec 1 2",
+   "options": null,
+   "page": 46,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0225"
+  },
+  {
+   "type": "question",
+   "chapter": "8. Introduction To Trigonometry",
+   "level": 2,
+   "marks": 1,
+   "question": "Given that sin θ + cos θ = 1, to find the value of sin θ · cos θ, Ravi gets the value 0. Do you agree?",
+   "options": null,
+   "page": 46,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0226"
+  },
+  {
+   "type": "question",
+   "chapter": "9. Some Applications Of Trigonometry",
+   "level": 1,
+   "marks": 8,
+   "question": "A tree breaks due to a storm and the broken part bends so that the top of the tree touches the ground making an angle of 30° with it. The distance between the foot of the tree to the point where the top touches the ground is 8 m. Find the height of the tree.",
+   "options": null,
+   "page": 46,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0227"
+  },
+  {
+   "type": "question",
+   "chapter": "9. Some Applications Of Trigonometry",
+   "level": 1,
+   "marks": 8,
+   "question": "Two poles of equal heights are standing opposite to each other on either side of the road, which is 80 m wide. From a point between them on the road, the angles of elevation of the top of the poles are 60° and 30° respectively. Find the height of the poles and the distance of the point from the poles.",
+   "options": null,
+   "page": 46,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0228"
+  },
+  {
+   "type": "question",
+   "chapter": "9. Some Applications Of Trigonometry",
+   "level": 1,
+   "marks": 8,
+   "question": "The angles of depression of the top and the bottom of an 8 m tall building from the top of a multistoried building are 30° and 45°, respectively. Find the height of the multistoried building and the distance between the two buildings",
+   "options": null,
+   "page": 46,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0229"
+  },
+  {
+   "type": "question",
+   "chapter": "9. Some Applications Of Trigonometry",
+   "level": 1,
+   "marks": 8,
+   "question": "The shadow of a tower standing on a level ground is found to be 40 m longer when the Sun’s altitude is 30° than when it is 60°. Find the height of the tower.",
+   "options": null,
+   "page": 46,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0230"
+  },
+  {
+   "type": "question",
+   "chapter": "9. Some Applications Of Trigonometry",
+   "level": 1,
+   "marks": 2,
+   "question": "From the top of a building, two cars travelling in the same direction are observed at angles of depression 30° and 60°. Draw a suitable diagram for the given situation.",
+   "options": null,
+   "page": 46,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0231"
+  },
+  {
+   "type": "question",
+   "chapter": "9. Some Applications Of Trigonometry",
+   "level": 1,
+   "marks": 2,
+   "question": "Draw the diagram for the situation: A person is flying a kite at an angle of elevation θ and the length of thread from his hand to the kite is l.",
+   "options": null,
+   "page": 46,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0232"
+  },
+  {
+   "type": "question",
+   "chapter": "9. Some Applications Of Trigonometry",
+   "level": 1,
+   "marks": 2,
+   "question": "A drone is flying vertically above a point on the ground. From a point 50 m away from that point, the angle of elevation of the drone is 30°. Draw a rough diagram for this situation.",
+   "options": null,
+   "page": 48,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0233"
+  },
+  {
+   "type": "question",
+   "chapter": "9. Some Applications Of Trigonometry",
+   "level": 1,
+   "marks": 2,
+   "question": "From the top of a lighthouse, the angle of depression of a boat is 30°. The boat is 60 m away from the foot of the lighthouse. Draw the diagram for this data.",
+   "options": null,
+   "page": 48,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0234"
+  },
+  {
+   "type": "question",
+   "chapter": "9. Some Applications Of Trigonometry",
+   "level": 1,
+   "marks": 2,
+   "question": "Rinky observes a car on the ground from the balcony of the first floor of a building at an angle of depression. The height of the first floor of the building is ‘x’ meters. Draw the diagram for the given situation",
+   "options": null,
+   "page": 48,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0235"
+  },
+  {
+   "type": "question",
+   "chapter": "9. Some Applications Of Trigonometry",
+   "level": 1,
+   "marks": 1,
+   "question": "A ramp for a wheelchair makes an angle of 10° with the ground and reaches a height of 1 m. To find the length of the ramp, which trigonometric ratio is to be used?",
+   "options": [
+    "sin θ",
+    "cos θ",
+    "cot θ",
+    "sec θ"
+   ],
+   "page": 48,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0236"
+  },
+  {
+   "type": "question",
+   "chapter": "9. Some Applications Of Trigonometry",
+   "level": 1,
+   "marks": 1,
+   "question": "To plan a lift for an old age home, the angle of elevation from a point 50 m away from the building to the top of the building is 30°. Which trigonometric ratio is to be used to find the height of the building?",
+   "options": [
+    "sin θ",
+    "cos θ",
+    "tan θ",
+    "sec θ"
+   ],
+   "page": 48,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0237"
+  },
+  {
+   "type": "question",
+   "chapter": "9. Some Applications Of Trigonometry",
+   "level": 1,
+   "marks": 1,
+   "question": "During a flood rescue operation, a helicopter pilot spots a stranded person on a rooftop. If the pilot directly looks down at the person, the angle formed between the pilot’s horizontal line of sight and the line joining the helicopter to the person is called the:",
+   "options": [
+    "Angle of Elevation",
+    "Angle of Depression",
+    "Line of Sight",
+    "None"
+   ],
+   "page": 48,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0238"
+  },
+  {
+   "type": "question",
+   "chapter": "9. Some Applications Of Trigonometry",
+   "level": 1,
+   "marks": 1,
+   "question": "Raju says, cos θ > 1 for any acute angle θ, but Ravi disagrees. Who is correct?",
+   "options": null,
+   "page": 48,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0239"
+  },
+  {
+   "type": "question",
+   "chapter": "9. Some Applications Of Trigonometry",
+   "level": 2,
+   "marks": 8,
+   "question": "From a point on a bridge across a river, the angles of depression of the banks on opposite sides of the river are 30° and 45°, respectively. If the bridge is at a height of 3 m from the banks, find the width of the river.",
+   "options": null,
+   "page": 48,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0240"
+  },
+  {
+   "type": "question",
+   "chapter": "9. Some Applications Of Trigonometry",
+   "level": 2,
+   "marks": 8,
+   "question": "From a point on the ground, the angles of elevation of the bottom and the top of a transmission tower fixed at the top of a 20 m high building are 45° and 60° respectively. Find the height of the tower.",
+   "options": null,
+   "page": 48,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0241"
+  },
+  {
+   "type": "question",
+   "chapter": "9. Some Applications Of Trigonometry",
+   "level": 2,
+   "marks": 8,
+   "question": "From the top of a 7 m high building, the angle of elevation of the top of a cable tower is 60° and the angle of depression of its foot is 45°. Determine the height of the tower.",
+   "options": null,
+   "page": 48,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0242"
+  },
+  {
+   "type": "question",
+   "chapter": "9. Some Applications Of Trigonometry",
+   "level": 2,
+   "marks": 8,
+   "question": "The angle of elevation of the top of a building from the foot of the tower is 30° and the angle of elevation of the top of the tower from the foot of the building is 60°. If the tower is 50 m high, find the height of the building.",
+   "options": null,
+   "page": 48,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0243"
+  },
+  {
+   "type": "question",
+   "chapter": "9. Some Applications Of Trigonometry",
+   "level": 2,
+   "marks": 8,
+   "question": "A 1.5 m tall boy is standing at some distance from a 30 m tall building. The angle of elevation from his eyes to the top of the building increases from 30° to 60° as he walks towards the building. Find the distance he walked towards the building..",
+   "options": null,
+   "page": 50,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0244"
+  },
+  {
+   "type": "question",
+   "chapter": "9. Some Applications Of Trigonometry",
+   "level": 2,
+   "marks": 2,
+   "question": "The angle of elevation of the top of a tower from a point on the ground, which is 30 m away from the foot of the tower, is 30°. Draw the diagram for this data and also find the height of the tower.",
+   "options": null,
+   "page": 50,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0245"
+  },
+  {
+   "type": "question",
+   "chapter": "9. Some Applications Of Trigonometry",
+   "level": 2,
+   "marks": 2,
+   "question": "From a point on the ground, the angles of elevation of the bottom and the top of a transmission tower fixed at the top of a 20 m high building are 45° and 60° respectively. Draw the diagram for this data.",
+   "options": null,
+   "page": 50,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0246"
+  },
+  {
+   "type": "question",
+   "chapter": "9. Some Applications Of Trigonometry",
+   "level": 2,
+   "marks": 2,
+   "question": "As observed from the top of a 75 m high lighthouse from the sea-level, the angles of depression of two ships are 30° and 45°. If one ship is exactly behind the other on the same side of the lighthouse, draw the diagram for the given data.",
+   "options": null,
+   "page": 50,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0247"
+  },
+  {
+   "type": "question",
+   "chapter": "9. Some Applications Of Trigonometry",
+   "level": 2,
+   "marks": 2,
+   "question": "Draw a rough diagram for the following situation: A circus artist is climbing a 20 m long rope, which is tightly stretched and tied from the top of a vertical pole to the ground. The angle made by the rope with the ground level is 30°",
+   "options": null,
+   "page": 50,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0248"
+  },
+  {
+   "type": "question",
+   "chapter": "9. Some Applications Of Trigonometry",
+   "level": 2,
+   "marks": 1,
+   "question": "A vertical pole of height ‘h’ casts a shadow of length ‘x’ on the ground. If the sun’s angle of elevation is 45°, what is the correct relationship between the height of the pole and the length of its shadow?",
+   "options": [
+    "h > x",
+    "h < x",
+    "h = x",
+    "h = 2x"
+   ],
+   "page": 50,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0249"
+  },
+  {
+   "type": "question",
+   "chapter": "9. Some Applications Of Trigonometry",
+   "level": 2,
+   "marks": 1,
+   "question": "Design a slide for children at a playground with a height of 3 m and an angle of inclination of 30° with the ground to ensure safety. Find the length of the slide.",
+   "options": [
+    "4 m",
+    "6 m",
+    "5 m",
+    "3 m"
+   ],
+   "page": 50,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0250"
+  },
+  {
+   "type": "question",
+   "chapter": "9. Some Applications Of Trigonometry",
+   "level": 2,
+   "marks": 1,
+   "question": "Kavitha says, sin θ = 4/3 for an acute angle θ, but Savitha argues with Kavitha. Who is correct?",
+   "options": null,
+   "page": 50,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0251"
+  },
+  {
+   "type": "question",
+   "chapter": "9. Some Applications Of Trigonometry",
+   "level": 2,
+   "marks": 1,
+   "question": "Farmers are measuring the height of a tree to ensure adequate shade for crops. If the angle of elevation from a point 15 m away from the base of the tree is 45°, then the height of the tree is:",
+   "options": [
+    "45 m",
+    "15 m",
+    "30 m",
+    "25 m"
+   ],
+   "page": 50,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0252"
+  },
+  {
+   "type": "question",
+   "chapter": "10. Circles",
+   "level": 1,
+   "marks": 4,
+   "question": "A student measures two tangents PA and PB drawn from the same external point P and finds PA = 48 m and PB = 50 m. What would you observe about these measurements? Give a mathematical reason for your observation.",
+   "options": null,
+   "page": 52,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0253"
+  },
+  {
+   "type": "question",
+   "chapter": "10. Circles",
+   "level": 1,
+   "marks": 4,
+   "question": "A student claims that in a quadrilateral circumscribing a circle, the sums of the lengths of opposite sides are not equal. How would you verify whether the claim is correct? Justify using the tangent property.",
+   "options": null,
+   "page": 52,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0254"
+  },
+  {
+   "type": "question",
+   "chapter": "10. Circles",
+   "level": 1,
+   "marks": 4,
+   "question": "As a part of their project work four friends Naresh, Narendra, Dileep and Lokesh collaboratively worked together to form a mathematical shape which looks like a circle inscribed in a parallelogram as shown in the figure. Upon looking at the model, Naresh identified that the parallelogram looks like a rhombus. The other three agreed to Naresh but wanted to know how it happened. If you were one among them, can you justify with valid proof showing how a parallelogram circumscribing a circle is a Rhombus.",
+   "options": null,
+   "page": 52,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0255"
+  },
+  {
+   "type": "question",
+   "chapter": "10. Circles",
+   "level": 1,
+   "marks": 2,
+   "question": "Prove that the tangent at any point of a circle is perpendicular to the radius through the point of a contact.",
+   "options": null,
+   "page": 52,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0256"
+  },
+  {
+   "type": "question",
+   "chapter": "10. Circles",
+   "level": 1,
+   "marks": 2,
+   "question": "Define a tangent and a secanto to a cirlce.",
+   "options": null,
+   "page": 52,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0257"
+  },
+  {
+   "type": "question",
+   "chapter": "10. Circles",
+   "level": 1,
+   "marks": 2,
+   "question": "A tangent PQ at a point P of a circle of radius 5 cm meets a line through the centre O at a point Q so that OQ = 12 cm. Find the length of PQ?",
+   "options": null,
+   "page": 52,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0258"
+  },
+  {
+   "type": "question",
+   "chapter": "10. Circles",
+   "level": 1,
+   "marks": 2,
+   "question": "From a point Q, the length of the tangent to a circle is 24 cm and the distance of Q from the centre is 25 cm. Find the radius of the circle",
+   "options": null,
+   "page": 52,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0259"
+  },
+  {
+   "type": "question",
+   "chapter": "10. Circles",
+   "level": 1,
+   "marks": 2,
+   "question": "Prove that the tangents drawn at the ends of a diameter of a circle are parallel.",
+   "options": null,
+   "page": 52,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0260"
+  },
+  {
+   "type": "question",
+   "chapter": "10. Circles",
+   "level": 1,
+   "marks": 1,
+   "question": "Draw two tangents to a circle from a point outside the circle (external point).",
+   "options": null,
+   "page": 52,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0261"
+  },
+  {
+   "type": "question",
+   "chapter": "10. Circles",
+   "level": 1,
+   "marks": 1,
+   "question": "Draw two parallel tangents to a circle.",
+   "options": null,
+   "page": 52,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0262"
+  },
+  {
+   "type": "question",
+   "chapter": "10. Circles",
+   "level": 1,
+   "marks": 1,
+   "question": "Draw tangents at the end points of a diameter of a circle.",
+   "options": null,
+   "page": 52,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0263"
+  },
+  {
+   "type": "question",
+   "chapter": "10. Circles",
+   "level": 1,
+   "marks": 1,
+   "question": "Draw a secant to a circle.",
+   "options": null,
+   "page": 52,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0264"
+  },
+  {
+   "type": "question",
+   "chapter": "10. Circles",
+   "level": 1,
+   "marks": 1,
+   "question": "Draw a circle and two lines parallel to a given line such that one line is a tangent and the other is a secant to the circle.",
+   "options": null,
+   "page": 52,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0265"
+  },
+  {
+   "type": "question",
+   "chapter": "10. Circles",
+   "level": 1,
+   "marks": 1,
+   "question": "Draw a rough sketch of two concentric circles and draw a chord of the larger circle which touches the smaller circle.",
+   "options": null,
+   "page": 54,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0266"
+  },
+  {
+   "type": "question",
+   "chapter": "10. Circles",
+   "level": 1,
+   "marks": 1,
+   "question": "Draw a circle. Draw a tangent and a secant to the circle from an external point A.",
+   "options": null,
+   "page": 54,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0267"
+  },
+  {
+   "type": "question",
+   "chapter": "10. Circles",
+   "level": 1,
+   "marks": 1,
+   "question": "Draw a circle and a line in such a way that they have no common points",
+   "options": null,
+   "page": 54,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0268"
+  },
+  {
+   "type": "question",
+   "chapter": "10. Circles",
+   "level": 2,
+   "marks": 8,
+   "question": "Vasu measures two tangents PA and PB from the same external point and obtains different lengths. What inconsistency do you notice? How would you verify the measurements mathematically? Provide the complete proof that lengths of tangents drawn from an external point to a circle are equal.",
+   "options": null,
+   "page": 54,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0269"
+  },
+  {
+   "type": "question",
+   "chapter": "10. Circles",
+   "level": 2,
+   "marks": 8,
+   "question": "A circular garden is arranged such that a path inside resembles two concentric circles with ‘O’ as centre with different radii. AB is a path along a chord of the bigger circle which touches the smaller circle at point P. Ravi and Raju are two friends standing at points A and B respectively. Ravi claims that AP = PB, whereas Raju denies it. Whom do you agree with? Support your answer with valid mathematical proof.",
+   "options": null,
+   "page": 54,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0270"
+  },
+  {
+   "type": "question",
+   "chapter": "10. Circles",
+   "level": 2,
+   "marks": 8,
+   "question": "In a play material box, two friends Vasu and Vahini found a shape which looks like a circle inscribed in a quadrilateral ABCD. Measuring the lengths of the sides, Vasu claims that AB + CD = AD + BC, while Vahini says that it is not possible. Whom do you agree with? Justify your answer with a valid mathematical proof.",
+   "options": null,
+   "page": 54,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0271"
+  },
+  {
+   "type": "question",
+   "chapter": "10. Circles",
+   "level": 2,
+   "marks": 8,
+   "question": "Lata observes that a parallelogram circumscribing a circle must have all four sides equal i.e., it must be a rhombus. Another student doubts her observation. How would you check whether Lata’s observation is valid? Justify mathematically with a step-by-step proof.",
+   "options": null,
+   "page": 54,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0272"
+  },
+  {
+   "type": "question",
+   "chapter": "10. Circles",
+   "level": 2,
+   "marks": 8,
+   "question": "Two concentric circles are of radii 5 cm and 3 cm. Vasavi says that the length of the chord of the larger circle which touches the smaller circle is 4 cm. But Manasa says it is 8 cm. Who is correct? Justify mathematically by calculating the exact chord length.",
+   "options": null,
+   "page": 54,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0273"
+  },
+  {
+   "type": "question",
+   "chapter": "10. Circles",
+   "level": 2,
+   "marks": 8,
+   "question": "Akash says that the angle between the two tangents drawn from an external point to a circle is supplementary to the angle subtended by the line segment joining the points of contact at the centre. But Ajay says that they are complementary. Who is correct? Justify your answer with complete mathematical reasoning and proof.",
+   "options": null,
+   "page": 54,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0274"
+  },
+  {
+   "type": "question",
+   "chapter": "10. Circles",
+   "level": 2,
+   "marks": 2,
+   "question": "A parallelogram ABCD is drawn to circumscribe a circle then write the relation between its sides.",
+   "options": null,
+   "page": 56,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0275"
+  },
+  {
+   "type": "question",
+   "chapter": "10. Circles",
+   "level": 2,
+   "marks": 2,
+   "question": "If TP and TQ are the two tangents to a circle with centre O so that ∠POQ = 110°, then what is the value of ∠PTQ",
+   "options": null,
+   "page": 56,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0276"
+  },
+  {
+   "type": "question",
+   "chapter": "10. Circles",
+   "level": 2,
+   "marks": 2,
+   "question": "Two concentric circles are of radii 5 cm and 3 cm. Find the length of the chord of the larger circle which touches the smaller circle.",
+   "options": null,
+   "page": 56,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0277"
+  },
+  {
+   "type": "question",
+   "chapter": "11. Areas Related To Circles",
+   "level": 1,
+   "marks": 8,
+   "question": "The students of a school noticed that a horse is tied at one corner of a square-shaped grass field of side 15 m. The horse is initially provided with a 5 m long rope for grazing. The students feel that the animal should have adequate grazing space and therefore increased the rope length to 10 m. Find the increase in grazing area gained by increasing the rope length to 10 m. What value is demonstrated by the students in advocating for adequate grazing space?",
+   "options": null,
+   "page": 56,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0278"
+  },
+  {
+   "type": "question",
+   "chapter": "11. Areas Related To Circles",
+   "level": 1,
+   "marks": 8,
+   "question": "A village panchayat is designing a circular public park with a radius of 10 m. To create an inclusive space, they decide to dedicate the minor segment formed by a chord subtending a 90° central angle as a ‘Sensory Herbal Garden’ for visually impaired visitors and senior citizens. The remaining major sector will be kept as open green space for public. Calculate the area allocated for:",
+   "options": [
+    "The Sensory Herbal Garden (minor segment)",
+    "The Open Green Space (major segment) 3 Artisans create circular brooches diameter is 35 mm using recycled silver wire to form the outer rim and 5 internal diameters, dividing it into 10 equal sectors. i. Discuss why precision calculation is essential for artisans? ii. Calculate the exact wire length needed per brooch and the enamel filling surface area 22 for a single sector. (Use π =) 7"
+   ],
+   "page": 56,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0279"
+  },
+  {
+   "type": "question",
+   "chapter": "11. Areas Related To Circles",
+   "level": 1,
+   "marks": 1,
+   "question": "Find the area of a circular garden if its radius is 7 meters(m²). ()",
+   "options": [
+    "154",
+    "288",
+    "22",
+    "44"
+   ],
+   "page": 56,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0280"
+  },
+  {
+   "type": "question",
+   "chapter": "11. Areas Related To Circles",
+   "level": 1,
+   "marks": 1,
+   "question": "Area of a sector of angle θ (in degrees) of a circle with radius r is given by: () θ × π θ × π θ × π θ × π",
+   "options": [
+    "2 r  ° ",
+    "2 r  °  (B) 2 r  °  (D) 2 r  °  360 360 180 180"
+   ],
+   "page": 58,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0281"
+  },
+  {
+   "type": "question",
+   "chapter": "11. Areas Related To Circles",
+   "level": 1,
+   "marks": 1,
+   "question": "If the sector angle is 90°, then it occupies ________ of the total area of the circle.()",
+   "options": [
+    "1/2",
+    "1/4",
+    "3/4",
+    "2/3"
+   ],
+   "page": 58,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0282"
+  },
+  {
+   "type": "question",
+   "chapter": "11. Areas Related To Circles",
+   "level": 1,
+   "marks": 1,
+   "question": "The area of a sector of a circle with radius 14 cm and of angle 90° is (cm²) ()",
+   "options": [
+    "616",
+    "154",
+    "308",
+    "288"
+   ],
+   "page": 58,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0283"
+  },
+  {
+   "type": "question",
+   "chapter": "11. Areas Related To Circles",
+   "level": 2,
+   "marks": 8,
+   "question": "Nivedita’s car has two 24 cm wipers sweeping 90° each, but one is exactly half-broken; her daughter Bhavani insists on replacing it immediately as reduced visibility compromises road safety. But Nivedita not agreed to replace immediately. (i) Whom do you agree with? Justify with a practical or safety-based reason. (ii) Calculate the total area cleaned by the wipers: (a) before and (b) after the wiper was broken.",
+   "options": null,
+   "page": 58,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0284"
+  },
+  {
+   "type": "question",
+   "chapter": "11. Areas Related To Circles",
+   "level": 2,
+   "marks": 8,
+   "question": "To safely divert ships at least 14 km away from a shallow coral reef, a lighthouse beam design is required. Technician Nidhi Proposes a Sector angle of 120° with a radius of 12 km. While technician Madhi proposed 100° sector angle with 14 km radius ensure safety. Evaluate which technician’s proposal best meets the safety requirements with proper justification and calculate the area of sector coverage in both cases.",
+   "options": null,
+   "page": 58,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0285"
+  },
+  {
+   "type": "question",
+   "chapter": "11. Areas Related To Circles",
+   "level": 2,
+   "marks": 8,
+   "question": "An NGO donates circular umbrellas with radius is 70cm and8 ribs to roadside vendors. Increasing the number of ribs makes the umbrella stronger and more conical and protects more in the rainy season. i) Calculate the area of each sector in both the cases of 8 ribs and 12 ribs. ii) Justify with valid reason which design do you suggest between 8 ribs and 12 ribs.",
+   "options": null,
+   "page": 58,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0286"
+  },
+  {
+   "type": "question",
+   "chapter": "11. Areas Related To Circles",
+   "level": 2,
+   "marks": 8,
+   "question": "A circular town layout with radius is 14 km is divided by a highway chord subtending 600 at the centre into a commercial minor segment and an eco-forest major segment. i. Explain how mathematical area planning helps in preserving continuous urban green cover in this present case. ii. Calculate the area allocated for the commercial hub (minor segment) and the eco-forest 22 zone (major segment). [Use π = and 3 = 1.73] 7",
+   "options": null,
+   "page": 58,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0287"
+  },
+  {
+   "type": "question",
+   "chapter": "11. Areas Related To Circles",
+   "level": 2,
+   "marks": 8,
+   "question": "Meena’s women-led Self-Help Group crafts round table covers with radius is 28 cm featuring 6 equal sector shaped border designs costing 0.35/cm2. i. How does accurate cost estimation using geometry help micro- enterprises ensure fair wages for artisans? ii. Calculate the total area of the 6 segment designs and the total cost of 22 making them. [Use π = and 3 = 1.7] 7",
+   "options": null,
+   "page": 58,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0288"
+  },
+  {
+   "type": "question",
+   "chapter": "11. Areas Related To Circles",
+   "level": 2,
+   "marks": 1,
+   "question": "If r is the radius of a circle and θ is the sector angle in degrees, match the following: θ × π p) Area of a circle () i) 2 r  °  360 θ × π q) Area of a sector () ii) 2 r  °  360 r) Length of an arc () iii) πr²",
+   "options": [
+    "p - iii, q - i, r – ii",
+    "p - i, q - ii, r – iii",
+    "p - i, q - iii, r – ii",
+    "p - ii, q - iii, r – i."
+   ],
+   "page": 60,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0289"
+  },
+  {
+   "type": "question",
+   "chapter": "11. Areas Related To Circles",
+   "level": 2,
+   "marks": 1,
+   "question": "The area of a sector of a circle with radius r and central angle 90° is r 2 r 2 π r 2",
+   "options": [
+    "π",
+    "πr2",
+    "π 4 2 8"
+   ],
+   "page": 60,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0290"
+  },
+  {
+   "type": "question",
+   "chapter": "11. Areas Related To Circles",
+   "level": 2,
+   "marks": 1,
+   "question": "The area of a circle inscribed in square of side 14 cm is",
+   "options": [
+    "154 cm²",
+    "288 cm²",
+    "22 cm²",
+    "44 cm²"
+   ],
+   "page": 60,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0291"
+  },
+  {
+   "type": "question",
+   "chapter": "12. Surface Areas And Volumes",
+   "level": 1,
+   "marks": 8,
+   "question": "A medicine capsule is in the shape of cylinder with two hemispheres stuck to each of its ends. The length of the entire capsule is 14 mm and the diameter of the capsule is 5 mm. Find its surface area. [Use π = 22/7]",
+   "options": null,
+   "page": 60,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0292"
+  },
+  {
+   "type": "question",
+   "chapter": "12. Surface Areas And Volumes",
+   "level": 1,
+   "marks": 8,
+   "question": "A vessel is in the form of a hollow hemisphere mounted by a hollow cylinder. The diameter of the hemisphere is 14 cm and the total height of the vessel is 13 cm. Find the inner surface area of the vessel.",
+   "options": null,
+   "page": 60,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0293"
+  },
+  {
+   "type": "question",
+   "chapter": "12. Surface Areas And Volumes",
+   "level": 1,
+   "marks": 8,
+   "question": "A toy is in the form of a cone of base radius 3.5 cm mounted on a hemisphere of base diameter 7 cm. If the total height of the toy is 15.5 cm, find the total surface area of the toy. [Use π = 22/7]",
+   "options": null,
+   "page": 60,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0294"
+  },
+  {
+   "type": "question",
+   "chapter": "12. Surface Areas And Volumes",
+   "level": 1,
+   "marks": 8,
+   "question": "The largest possible sphere is carved out of a wooden solid cube of side 7 cm. Find the volume of the wood left.",
+   "options": null,
+   "page": 60,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0295"
+  },
+  {
+   "type": "question",
+   "chapter": "12. Surface Areas And Volumes",
+   "level": 1,
+   "marks": 4,
+   "question": "A solid is in the shape of a cone standing on a hemisphere with both their radii being equal to 1 cm and the height of the cone is equal to its radius. Find the volume of the solid in terms of r.",
+   "options": null,
+   "page": 60,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0296"
+  },
+  {
+   "type": "question",
+   "chapter": "12. Surface Areas And Volumes",
+   "level": 1,
+   "marks": 4,
+   "question": "Two identical cubes each of volume 64 cm³ are joined together end to end. What is the surface area of the resulting cuboid?",
+   "options": null,
+   "page": 60,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0297"
+  },
+  {
+   "type": "question",
+   "chapter": "12. Surface Areas And Volumes",
+   "level": 1,
+   "marks": 4,
+   "question": "Volumes of two spheres are in the ratio 64: 27. Find the ratio of their surface areas. Consider r1 and r2 as the radius of two spheres.",
+   "options": null,
+   "page": 62,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0298"
+  },
+  {
+   "type": "question",
+   "chapter": "12. Surface Areas And Volumes",
+   "level": 1,
+   "marks": 4,
+   "question": "The height of a cylinder is 15 cm. Its curved surface area is 660 cm². Find it’s diameter.",
+   "options": null,
+   "page": 62,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0299"
+  },
+  {
+   "type": "question",
+   "chapter": "12. Surface Areas And Volumes",
+   "level": 1,
+   "marks": 4,
+   "question": "A heap of rice is in the form of a cone of diameter 9 m and height 3.5 m. Find the volume of the rice. How much canvas cloth is required to just cover the heap?",
+   "options": null,
+   "page": 62,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0300"
+  },
+  {
+   "type": "question",
+   "chapter": "12. Surface Areas And Volumes",
+   "level": 1,
+   "marks": 1,
+   "question": "A toy lattu has the shape of the combination of",
+   "options": [
+    "a cone and a sphere",
+    "a cone and a hemisphere",
+    "a cylinder and a sphere",
+    "a cylinder and a hemisphere"
+   ],
+   "page": 62,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0301"
+  },
+  {
+   "type": "question",
+   "chapter": "12. Surface Areas And Volumes",
+   "level": 1,
+   "marks": 1,
+   "question": "A cylindrical pencil sharpened at one edge is the combination of",
+   "options": [
+    "a cone and a cylinder",
+    "frustum of a cone and a cylinder",
+    "a hemisphere and a cylinder",
+    "two cylinders."
+   ],
+   "page": 62,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0302"
+  },
+  {
+   "type": "question",
+   "chapter": "12. Surface Areas And Volumes",
+   "level": 1,
+   "marks": 1,
+   "question": "The shape of a gilli, in the gilli-danda game is a combination of",
+   "options": [
+    "two cylinders",
+    "a cone and a cylinder",
+    "two cones and a cylinder",
+    "two cylinders and a cone"
+   ],
+   "page": 62,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0303"
+  },
+  {
+   "type": "question",
+   "chapter": "12. Surface Areas And Volumes",
+   "level": 1,
+   "marks": 1,
+   "question": "Volume of the cube is 125 m3, then its side is ………………… m.",
+   "options": [
+    "12",
+    "6",
+    "5",
+    "10"
+   ],
+   "page": 62,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0304"
+  },
+  {
+   "type": "question",
+   "chapter": "12. Surface Areas And Volumes",
+   "level": 1,
+   "marks": 1,
+   "question": "The Total Surface Area of a cylinder of radius r and height h is:",
+   "options": [
+    "πr (r + h)",
+    "2πr(r + h)",
+    "2πr(2r + h)",
+    "πr(2r + h)"
+   ],
+   "page": 62,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0305"
+  },
+  {
+   "type": "question",
+   "chapter": "12. Surface Areas And Volumes",
+   "level": 1,
+   "marks": 1,
+   "question": "The formula to find the volume of a sphere of radius r cm is: 4 4 3 4",
+   "options": [
+    "3 πr2",
+    "3 πr3",
+    "4 πr3",
+    "3 πr"
+   ],
+   "page": 62,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0306"
+  },
+  {
+   "type": "question",
+   "chapter": "12. Surface Areas And Volumes",
+   "level": 1,
+   "marks": 1,
+   "question": "During conversion of a solid from one shape to another, the volume of the new shape will",
+   "options": [
+    "increase",
+    "decrease",
+    "remain unaltered",
+    "be doubled"
+   ],
+   "page": 62,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0307"
+  },
+  {
+   "type": "question",
+   "chapter": "12. Surface Areas And Volumes",
+   "level": 1,
+   "marks": 1,
+   "question": "If two solid hemispheres of same base radius r are joined together along their bases, then curved surface area of this new solid is ______________________",
+   "options": null,
+   "page": 62,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0308"
+  },
+  {
+   "type": "question",
+   "chapter": "12. Surface Areas And Volumes",
+   "level": 1,
+   "marks": 1,
+   "question": "The radius of a sphere whose volume is 12π cm³ is ________.",
+   "options": null,
+   "page": 62,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0309"
+  },
+  {
+   "type": "question",
+   "chapter": "12. Surface Areas And Volumes",
+   "level": 1,
+   "marks": 1,
+   "question": "Write the formulae for: i. Total surface area of a cuboid ii. CSA of a cylinder iii.Volume of a cone. iv. TSA of Hemisphere",
+   "options": null,
+   "page": 62,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0310"
+  },
+  {
+   "type": "question",
+   "chapter": "12. Surface Areas And Volumes",
+   "level": 2,
+   "marks": 8,
+   "question": "A solid cylinder has a height of 24 cm and a radius of 7 cm. A conical cavity of the same height and radius is hollowed out. Find the total surface area of the remaining solid (nearest cm²).",
+   "options": null,
+   "page": 64,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0311"
+  },
+  {
+   "type": "question",
+   "chapter": "12. Surface Areas And Volumes",
+   "level": 2,
+   "marks": 8,
+   "question": "A toy is in the form of a cone of base radius 3.5 cm mounted on a hemisphere of base diameter 7 cm. If the total height of the toy is 15.5 cm, find the total surface area of the toy. (Use π = 22/7).",
+   "options": null,
+   "page": 64,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0312"
+  },
+  {
+   "type": "question",
+   "chapter": "12. Surface Areas And Volumes",
+   "level": 2,
+   "marks": 8,
+   "question": "A gulab jamun contains sugar syrup up to about 30% of its volume. Find approximately how much syrup would be found in 45 gulab jamuns, each shaped like a cylinder with two hemispherical ends, with length 5 cm and diameter 2.8 cm. (Use π = 22/7).",
+   "options": null,
+   "page": 64,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0313"
+  },
+  {
+   "type": "question",
+   "chapter": "12. Surface Areas And Volumes",
+   "level": 2,
+   "marks": 8,
+   "question": "A pen stand made of wood is in the shape of a cuboid with four conical depressions to hold pens. The dimensions of the cuboid are 15 cm by 10 cm by 3.5 cm. The radius of each of the depressions is 0.5 cm and the depth is 1.4 cm. Find the volume of wood in the entire stand",
+   "options": null,
+   "page": 64,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0314"
+  },
+  {
+   "type": "question",
+   "chapter": "12. Surface Areas And Volumes",
+   "level": 2,
+   "marks": 8,
+   "question": "A circus tent is cylindrical to a height of 8 m and is surmounted by a conical part. If the total height is 13 m and the diameter of the tent is 24 m, calculate: (i) Total surface area of the tent (ii) Volume of the air contained in it.",
+   "options": null,
+   "page": 64,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0315"
+  },
+  {
+   "type": "question",
+   "chapter": "12. Surface Areas And Volumes",
+   "level": 2,
+   "marks": 8,
+   "question": "A solid consisting of a right circular cone of height 120 cm and radius 60 cm standing on a hemisphere of radius 60 cm is placed upright in a right circular cylinder full of water such that it touches the bottom. Find the volume of water left in the cylinder, if the radius of the cylinder is 60 cm and its height is 180 cm.",
+   "options": null,
+   "page": 64,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0316"
+  },
+  {
+   "type": "question",
+   "chapter": "12. Surface Areas And Volumes",
+   "level": 2,
+   "marks": 4,
+   "question": "From a solid cube of side 7 cm, a conical cavity of height 7 cm and radius 3 cm is hollowed out. Find the volume of the remaining solid.",
+   "options": null,
+   "page": 64,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0317"
+  },
+  {
+   "type": "question",
+   "chapter": "12. Surface Areas And Volumes",
+   "level": 2,
+   "marks": 4,
+   "question": "Two cones with same base radius 8 cm and height 15 cm are joined together along their bases. Find the surface area of the shape so formed.",
+   "options": null,
+   "page": 64,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0318"
+  },
+  {
+   "type": "question",
+   "chapter": "12. Surface Areas And Volumes",
+   "level": 2,
+   "marks": 4,
+   "question": "A wooden article was made by scooping out a hemisphere from each end of a solid cylinder, as shown in the figure. If the height of the cylinder is 10 cm and its base radius is 3.5 cm, find the total surface area of the article",
+   "options": null,
+   "page": 64,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0319"
+  },
+  {
+   "type": "question",
+   "chapter": "12. Surface Areas And Volumes",
+   "level": 2,
+   "marks": 4,
+   "question": "A cubical block of side 7 cm is surmounted by a hemisphere. (i) What is the greatest diameter the hemisphere can have? (ii) Find the surface area of the solid",
+   "options": null,
+   "page": 64,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0320"
+  },
+  {
+   "type": "question",
+   "chapter": "12. Surface Areas And Volumes",
+   "level": 2,
+   "marks": 1,
+   "question": "A right circular cylinder of radius r cm and height h cm (h>2r) just encloses a sphere of diameter",
+   "options": [
+    "r cm",
+    "2r cm",
+    "h cm",
+    "2h cm"
+   ],
+   "page": 66,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0321"
+  },
+  {
+   "type": "question",
+   "chapter": "12. Surface Areas And Volumes",
+   "level": 2,
+   "marks": 1,
+   "question": "The Total Surface Area of a cone of radius r and height h is:",
+   "options": [
+    "πr(r + l)",
+    "πr(2r + l)",
+    "πr(r + l)",
+    "πr(r + 2l)"
+   ],
+   "page": 66,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0322"
+  },
+  {
+   "type": "question",
+   "chapter": "12. Surface Areas And Volumes",
+   "level": 2,
+   "marks": 1,
+   "question": "The formula to find the volume of a hemi sphere of radius r cm is:   3 4",
+   "options": [
+    "2 π",
+    "3 r π",
+    "3 r π",
+    "3 r π r 3 3 4 3"
+   ],
+   "page": 66,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0323"
+  },
+  {
+   "type": "question",
+   "chapter": "12. Surface Areas And Volumes",
+   "level": 2,
+   "marks": 1,
+   "question": "The volume of a cuboid is 440 cm3 and the area of its base is 88 cm2, then its height is",
+   "options": [
+    "4 cm",
+    "5 cm",
+    "6 cm",
+    "7 cm"
+   ],
+   "page": 66,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0324"
+  },
+  {
+   "type": "question",
+   "chapter": "12. Surface Areas And Volumes",
+   "level": 2,
+   "marks": 1,
+   "question": "The sides of a cube are increased by 100%. Find the percentage increase in its volume— ——",
+   "options": null,
+   "page": 66,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0325"
+  },
+  {
+   "type": "question",
+   "chapter": "12. Surface Areas And Volumes",
+   "level": 2,
+   "marks": 1,
+   "question": "The volume of two spheres are in the ratio 27: 64. The ratio of their surface areas is _________.",
+   "options": null,
+   "page": 66,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0326"
+  },
+  {
+   "type": "question",
+   "chapter": "12. Surface Areas And Volumes",
+   "level": 2,
+   "marks": 1,
+   "question": "A rectangular sheet paper 40 cm × 22 cm is rolled to form a hollow cylinder of height 40 cm. The radius of the cylinder is _________.",
+   "options": null,
+   "page": 66,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0327"
+  },
+  {
+   "type": "question",
+   "chapter": "12. Surface Areas And Volumes",
+   "level": 2,
+   "marks": 1,
+   "question": "Ratio of lateral surface areas of two cylinders with equal height is _________.",
+   "options": [
+    "r1: r2",
+    "r1 2: r2 2",
+    "r1 3: r2 3",
+    "1 2r: r"
+   ],
+   "page": 66,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0328"
+  },
+  {
+   "type": "question",
+   "chapter": "12. Surface Areas And Volumes",
+   "level": 2,
+   "marks": 1,
+   "question": "If the radius of the base of a right circular cylinder is halved, keeping the height the same, then the ratio of the volume of the cylinder thus obtained to the volume of original cylinder is ……………..",
+   "options": null,
+   "page": 66,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0329"
+  },
+  {
+   "type": "question",
+   "chapter": "12. Surface Areas And Volumes",
+   "level": 2,
+   "marks": 1,
+   "question": "Match the 3D object with its volume & area Column-I Column-II 4",
+   "options": [
+    "Total surface area of Hemisphere (p) 3 π r 3",
+    "Volume of Hemi sphere (q) 4πr2 2",
+    "Total surface area Sphere (r) 3 π r 3",
+    "Volume of the Sphere (s) 3πr2",
+    "A-s, B-p, C-q, D-r",
+    "A-s, B-p, C-r, D-q",
+    "A-s, B-r, C-q, D-p",
+    "A-p, B-s, C-r, D-q"
+   ],
+   "page": 66,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0330"
+  },
+  {
+   "type": "question",
+   "chapter": "12. Surface Areas And Volumes",
+   "level": 2,
+   "marks": 1,
+   "question": "The radii of two cylinders are in the ratio 2: 3 and their heights are in the ratio 5: 3 then the ratio of their volumes =____________.",
+   "options": null,
+   "page": 66,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0331"
+  },
+  {
+   "type": "question",
+   "chapter": "12. Surface Areas And Volumes",
+   "level": 2,
+   "marks": 1,
+   "question": "The volume of a cylinder is 448π cm3 and height is 7 cm. its radius is ——————",
+   "options": null,
+   "page": 66,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0332"
+  },
+  {
+   "type": "question",
+   "chapter": "12. Surface Areas And Volumes",
+   "level": 2,
+   "marks": 1,
+   "question": "A cylinder, a cone and a hemisphere have same base and same height, then the ratio of their volumes = ____________.",
+   "options": null,
+   "page": 66,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0333"
+  },
+  {
+   "type": "question",
+   "chapter": "12. Surface Areas And Volumes",
+   "level": 2,
+   "marks": 1,
+   "question": "Statement-I: If radii of two spheres are in the ratio 2:3, then surface areas are in the ratio 4: 9. 2 Statement-II: Volume of sphere is 3 π r 3",
+   "options": [
+    "Statement -I is true, Statement -II is true",
+    "Statement -I is true, Statement -II is false.",
+    "Statement -I is false, and Statement -II is true.",
+    "Statement -I is false, and Statement -II is false."
+   ],
+   "page": 68,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0334"
+  },
+  {
+   "type": "question",
+   "chapter": "12. Surface Areas And Volumes",
+   "level": 2,
+   "marks": 1,
+   "question": "Assertion: If a right circular cylinder of radius r and height h (h > 2r) just encloses a sphere, then the diameter of sphere is 2r. Reason: The surface area of the sphere is 2πr (h + r).",
+   "options": [
+    "Both Assertion",
+    "and Reason (R) are true and Reason (R) is the correct explanation of Assertion (A).",
+    "Both Assertion",
+    "and Reason (R) are true but Reason (R) is not the correct explanation of Assertion (A).",
+    "Assertion",
+    "is true but Reason (R) is false.",
+    "Assertion",
+    "is false but Reason (R) is true."
+   ],
+   "page": 68,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0335"
+  },
+  {
+   "type": "question",
+   "chapter": "13. Statistics",
+   "level": 1,
+   "marks": 8,
+   "question": "30 women were examined in a hospital by a doctor and the number of heart beats per minute were recorded and summarised as follows. Find the mean heartbeats per minute for these women, choosing a suitable method No. of heart 65-68 68-71 71-74 74-77 77-80 80-83 83-86 beats/minute No. of workers 2 4 3 8 7 4 2 Answer the following Questions:",
+   "options": [
+    "Find the mid values of the data",
+    "Write the formula to find the mean of the data",
+    "Substitute the values in formula",
+    "Calculate the mean heartbeat per minute for the data"
+   ],
+   "page": 68,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0336"
+  },
+  {
+   "type": "question",
+   "chapter": "13. Statistics",
+   "level": 1,
+   "marks": 8,
+   "question": "Consider the following distribution of daily wages of 50 workers of a factory. Daily wages () 500 - 520 520 - 540 540 -560 560 -580 580 –600 No. of workers 12 14 8 6 10 Answer the following Questions:",
+   "options": [
+    "Find the mid values of the data",
+    "Find deviations of the data.",
+    "Write the formula to find mean of the data.",
+    "Calculate the mean daily wage of the data. “"
+   ],
+   "page": 68,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0337"
+  },
+  {
+   "type": "question",
+   "chapter": "13. Statistics",
+   "level": 1,
+   "marks": 8,
+   "question": "The table below shows the daily expenditure on food of 25 households in a locality.. Daily expenditure 100-150 150-200 200-250 250-300 300-350 No.of households 4 5 12 2 2 Answer the following Questions:",
+   "options": [
+    "Find the mid values of the data",
+    "Find deviations of the data.",
+    "Write the formula to find mean of the data by step deviation method",
+    "Calculate the mean daily expenditure on food."
+   ],
+   "page": 70,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0338"
+  },
+  {
+   "type": "question",
+   "chapter": "13. Statistics",
+   "level": 1,
+   "marks": 8,
+   "question": "The distribution below gives the weights of 30 students of a class. Weight (in kg) 40-45 45-50 50-55 55-60 60-65 65-70 70-75 Number of 2 3 8 6 6 3 2 students Answer the following Questions:",
+   "options": [
+    "Write cumulative frequencies of the data",
+    "Identify median class and frequency of that class",
+    "Substitute the values in the formula",
+    "Calculate the median of the data."
+   ],
+   "page": 70,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0339"
+  },
+  {
+   "type": "question",
+   "chapter": "13. Statistics",
+   "level": 1,
+   "marks": 8,
+   "question": "The following data gives the information on the observed lifetimes (in hours) of 225 elec- trical components. Life times 0-20 20-40 40-60 60-80 80-100 100-120 (in hrs) Frequency 10 35 52 61 38 29 Answer the following Questions:",
+   "options": [
+    "Find f1, f0, f2 of the model data",
+    "Write the formula to find the mode of the data",
+    "Substitute the values in the formula",
+    "Calculate the mode of the data."
+   ],
+   "page": 70,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0340"
+  },
+  {
+   "type": "question",
+   "chapter": "13. Statistics",
+   "level": 1,
+   "marks": 8,
+   "question": "A student noted the number of cars passing through a spot on a road for 100 periods each of 3 minutes and summarised it in the table given below. No. of cars 0 – 10 10 – 20 20 – 30 30 – 40 40 – 50 50 – 60 60 – 70 70 – 80 Frequency 7 14 13 12 20 11 15 8 Answer the following Questions:",
+   "options": [
+    "Find f1, f0, f2 of the model data",
+    "Write the formula to find the mode of the data",
+    "Substitute the values in the formula",
+    "Calculate the mode of the data."
+   ],
+   "page": 72,
+   "flags": [
+    "needs-image",
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0341"
+  },
+  {
+   "type": "question",
+   "chapter": "13. Statistics",
+   "level": 1,
+   "marks": 8,
+   "question": "The following frequency distribution gives the monthly consumption of electricity of 68 consumers of a locality. Monthly 65 – 85 85 – 105 105 – 125 125 – 145 145 – 165 165 – 185 185 – 205 consumption Number of 4 5 13 20 14 8 4 consumers Answer the following Questions:",
+   "options": [
+    "Write cumulative frequencies of the data",
+    "Identify median class and frequency of that class",
+    "Substitute the values in the formula",
+    "Calculate the median of the data."
+   ],
+   "page": 72,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0342"
+  },
+  {
+   "type": "question",
+   "chapter": "13. Statistics",
+   "level": 1,
+   "marks": 4,
+   "question": "Write the formula to find median of a grouped data and explain the terms in it.",
+   "options": null,
+   "page": 72,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0343"
+  },
+  {
+   "type": "question",
+   "chapter": "13. Statistics",
+   "level": 1,
+   "marks": 4,
+   "question": "Write the formula to find mean by assumed mean method of a grouped data and explain the terms in it.",
+   "options": null,
+   "page": 72,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0344"
+  },
+  {
+   "type": "question",
+   "chapter": "13. Statistics",
+   "level": 1,
+   "marks": 4,
+   "question": "Write the formula to find mode of a grouped data and explain the terms in it.",
+   "options": null,
+   "page": 72,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0345"
+  },
+  {
+   "type": "question",
+   "chapter": "13. Statistics",
+   "level": 1,
+   "marks": 4,
+   "question": "Write the formula to find mean by step deviation method of a grouped data and explain the terms in it.",
+   "options": null,
+   "page": 72,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0346"
+  },
+  {
+   "type": "question",
+   "chapter": "13. Statistics",
+   "level": 1,
+   "marks": 4,
+   "question": "Write the formula to find mean by direct method and explain the terms in it.",
+   "options": null,
+   "page": 72,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0347"
+  },
+  {
+   "type": "question",
+   "chapter": "13. Statistics",
+   "level": 2,
+   "marks": 4,
+   "question": "The following distribution shows the daily pocket allowance of children of a locality. The mean pocket allowance is 18. Find the missing frequency f. Daily pocket 11-13 13-15 15-17 17-19 19-21 21-23 23-25 allowance (in) Number of 7 6 9 13 f 5 4 childrens",
+   "options": null,
+   "page": 74,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0348"
+  },
+  {
+   "type": "question",
+   "chapter": "13. Statistics",
+   "level": 2,
+   "marks": 4,
+   "question": "If the median of the distribution given below is 28.5. Find the value of x and y. C.I 0-10 10-20 20-30 30-40 40-50 50-60 Total frequency 5 x 20 15 y 5 60",
+   "options": null,
+   "page": 74,
+   "flags": [
+    "needs-image",
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0349"
+  },
+  {
+   "type": "question",
+   "chapter": "13. Statistics",
+   "level": 2,
+   "marks": 4,
+   "question": "A survey regarding the heights (in cm) of 51 girls of Class X of a school was conducted and the following data was obtained. Height in Less than Less than Less than Less than Less than Less than cm 140 145 150 155 160 165 No. of girls 4 11 29 40 46 51 Answer the following Questions:",
+   "options": [
+    "Write the frequency distribution table along with cumulative frequencies of the data",
+    "Identify median class and frequency of that class and ‘cf’ value",
+    "Substitute the values in the formula",
+    "Calculate the median of the data."
+   ],
+   "page": 74,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0350"
+  },
+  {
+   "type": "question",
+   "chapter": "13. Statistics",
+   "level": 2,
+   "marks": 4,
+   "question": "The following table gives the distribution of the life time of 400 neon lamps. Life time 1500-2000 2000-2500 2500-3000 3000-3500 3500-4000 4000-4500 4500-5000 (in hours) Number 86 56 60 62 74 14 48 of lamps Answer the following Questions.",
+   "options": [
+    "Find f1, f0, f2 of the model data.",
+    "Write the formula to find the mode of the data.",
+    "Substitute the values in the formula.",
+    "Calculate the mode of the data."
+   ],
+   "page": 74,
+   "flags": [
+    "needs-image",
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0351"
+  },
+  {
+   "type": "question",
+   "chapter": "14. Probability",
+   "level": 1,
+   "marks": 8,
+   "question": "A box contains 3 blue, 2 white, and 4 red marbles. If a marble is drawn at random from the box, what is the probability that it will be: i) white? ii) blue? iii) red? iv) not white?",
+   "options": null,
+   "page": 76,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0352"
+  },
+  {
+   "type": "question",
+   "chapter": "14. Probability",
+   "level": 1,
+   "marks": 8,
+   "question": "Harpreet tosses two different coins simultaneously. What is the probability that she gets: i) at least one head? ii) at least one tail? iii) at least two heads? iv) at most two heads?",
+   "options": null,
+   "page": 76,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0353"
+  },
+  {
+   "type": "question",
+   "chapter": "14. Probability",
+   "level": 1,
+   "marks": 8,
+   "question": "One card is drawn from a well-shuffled deck of 52 cards. Find the probability of getting: i) a King of red colour ii) a face card iii) a Black face card iv) the Jack of Diamonds v) a Spade vi) the Queen of Hearts vii) an Ace of red colour viii) not a Black Jack",
+   "options": null,
+   "page": 76,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0354"
+  },
+  {
+   "type": "question",
+   "chapter": "14. Probability",
+   "level": 1,
+   "marks": 8,
+   "question": "A game of chance consists of spinning an arrow which comes to rest pointing at one of the numbers 1, 2, 3, 4, 5, 6, 7, 8 (see figure below). These are equally likely outcomes. What is the probability that it will point at: i) ‘7’? ii) An even number? iii) A number greater than ‘3’? iv) A number less than 9?",
+   "options": null,
+   "page": 76,
+   "flags": [
+    "needs-image"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0355"
+  },
+  {
+   "type": "question",
+   "chapter": "14. Probability",
+   "level": 1,
+   "marks": 8,
+   "question": "A box contains 90 discs which are numbered from 1 to 90. If one disc is drawn at random from the box, find the probability that it bears: i) a two-digit number ii) a perfect square number iii) a number divisible by ‘5’ iv) a perfect cube number",
+   "options": null,
+   "page": 76,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0356"
+  },
+  {
+   "type": "question",
+   "chapter": "14. Probability",
+   "level": 1,
+   "marks": 8,
+   "question": "A die is thrown once. Find the probability of getting: i) a prime number ii) a number greater than 4 iii) an odd number iv) factors of ‘2’",
+   "options": null,
+   "page": 76,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0357"
+  },
+  {
+   "type": "question",
+   "chapter": "14. Probability",
+   "level": 1,
+   "marks": 8,
+   "question": "Two dice are thrown at the same time. i)Write all possible outcomes. ii) What is the probability that the sum of the two numbers appearing on top of the dice is:",
+   "options": [
+    "7",
+    "16 iii) Find the probability of getting the same number on both dice (a doublet)."
+   ],
+   "page": 76,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0358"
+  },
+  {
+   "type": "question",
+   "chapter": "14. Probability",
+   "level": 1,
+   "marks": 8,
+   "question": "A game consists of tossing a one-rupee coin 3 times and noting its outcome each time. Hanif wins if all the tosses give the same result (i.e., three heads or three tails) and loses otherwise. Calculate the probability that Hanif will lose the game. 9 A bag contains cards with numbers from 1 to 36 written on them. After mixing the cards well, a card is chosen at random from them and the probability that it satisfies the following conditions is calculated: i) An odd number ii) A prime number iii) A perfect square iv) Multiples of 3 v) Only an even composite number vi) The number is neither a prime number nor a composite number vii) Factors of 24 viii) Only an odd prime number",
+   "options": null,
+   "page": 76,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0359"
+  },
+  {
+   "type": "question",
+   "chapter": "14. Probability",
+   "level": 1,
+   "marks": 8,
+   "question": "Five cards — the ten, Jack, queen, king, and ace of diamonds — are well-shuffled with their faces downwards. One card is then picked up at random. i)What is the probability that the card is the queen? ii) If the queen is drawn and put aside, what is the probability that the second card picked up is: (a) an ace? (b) a queen?",
+   "options": null,
+   "page": 78,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0360"
+  },
+  {
+   "type": "question",
+   "chapter": "14. Probability",
+   "level": 1,
+   "marks": 4,
+   "question": "When a die is rolled once, find the probability of getting a number between 3 and 6. Now create 4 such types of questions.",
+   "options": null,
+   "page": 78,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0361"
+  },
+  {
+   "type": "question",
+   "chapter": "14. Probability",
+   "level": 1,
+   "marks": 4,
+   "question": "One card is drawn from a well-shuffled deck of 52 cards. Calculate the probability that the drawn card will be “the king”. Now create 4 such types of questions.",
+   "options": null,
+   "page": 78,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0362"
+  },
+  {
+   "type": "question",
+   "chapter": "14. Probability",
+   "level": 1,
+   "marks": 4,
+   "question": "A box contains 5 red marbles, 8 white marbles, and 4 green marbles. One marble is taken out of the box at random. What is the probability that the marble taken out will be green? Now create 4 such type of questions.",
+   "options": null,
+   "page": 78,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0363"
+  },
+  {
+   "type": "question",
+   "chapter": "14. Probability",
+   "level": 1,
+   "marks": 4,
+   "question": "Two dice are thrown at the same time. What is the probability that the sum of two numbers appearing on the top of the dice is ‘7’? Now create 4 such types of questions.",
+   "options": null,
+   "page": 78,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0364"
+  },
+  {
+   "type": "question",
+   "chapter": "14. Probability",
+   "level": 1,
+   "marks": 4,
+   "question": "A coin is tossed 4 times. Find the probability of getting all tails. Now create 4 such types of questions.",
+   "options": null,
+   "page": 78,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0365"
+  },
+  {
+   "type": "question",
+   "chapter": "14. Probability",
+   "level": 1,
+   "marks": 4,
+   "question": "A bag contains 3 yellow balls, 6 green balls, 4 red balls, and 2 white balls. One ball is taken out of the bag at random. What is the probability that the ball taken out will be a red ball? Now create 4 such types of questions.",
+   "options": null,
+   "page": 78,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0366"
+  },
+  {
+   "type": "question",
+   "chapter": "14. Probability",
+   "level": 2,
+   "marks": 1,
+   "question": "A traffic safety club surveyed 200 two-wheeler riders in a city and found that 160 were wearing helmets. What is the probability that a randomly chosen rider is NOT wearing a helmet?",
+   "options": [
+    "4/5",
+    "1/5",
+    "1/4",
+    "3/5"
+   ],
+   "page": 80,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0367"
+  },
+  {
+   "type": "question",
+   "chapter": "14. Probability",
+   "level": 2,
+   "marks": 1,
+   "question": "A fair price medical shop inspects a carton of 100 medicine bottles and finds 8 defective sealings. What is the probability that a senior citizen purchasing a bottle gets a non- defective, perfectly sealed bottle?",
+   "options": [
+    "0.08",
+    "0.92",
+    "0.80",
+    "0.12"
+   ],
+   "page": 80,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0368"
+  },
+  {
+   "type": "question",
+   "chapter": "14. Probability",
+   "level": 2,
+   "marks": 1,
+   "question": "In a green drive for environmental conservation, students planted 50 saplings. Namely 20 Neem, 18 Banyan, and 12 Peepal. If a sapling is selected at random for inspection, what is the probability that it is NOT a Neem tree?",
+   "options": [
+    "2/5",
+    "3/5",
+    "9/25",
+    "6/25"
+   ],
+   "page": 80,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0369"
+  },
+  {
+   "type": "question",
+   "chapter": "14. Probability",
+   "level": 2,
+   "marks": 1,
+   "question": "If P(E) represents the probability that a community voter turns up to vote in a civic election, which of the following can NEVER be the value of P(E)?",
+   "options": [
+    "0.85",
+    "3/4",
+    "-0.5",
+    "0"
+   ],
+   "page": 80,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0370"
+  },
+  {
+   "type": "question",
+   "chapter": "14. Probability",
+   "level": 2,
+   "marks": 1,
+   "question": "A school blood donation camp collects 80 units of blood. 30 of Group A, 25 of Group B, 15 of Group AB, and 10 of Group O. What is the probability that a donor chosen at random has the universal donor blood group (Group O)?",
+   "options": [
+    "3/8",
+    "1/8",
+    "5/16",
+    "3/16"
+   ],
+   "page": 80,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0371"
+  },
+  {
+   "type": "question",
+   "chapter": "14. Probability",
+   "level": 2,
+   "marks": 1,
+   "question": "In a local library, a box contains cards numbered 1 to 30 for assigning study desks. What is the probability that a student draws a desk card bearing a prime number?",
+   "options": [
+    "1/3",
+    "2/5",
+    "1/2",
+    "3/10"
+   ],
+   "page": 80,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0372"
+  },
+  {
+   "type": "question",
+   "chapter": "14. Probability",
+   "level": 2,
+   "marks": 1,
+   "question": "During a Swachh Bharat cleanliness initiative, a school randomly selects a team leader from a group of 15 boys and 10 girls. What is the probability that the chosen leader is a girl?",
+   "options": [
+    "3/5",
+    "2/5",
+    "2/3",
+    "1/2"
+   ],
+   "page": 80,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0373"
+  },
+  {
+   "type": "question",
+   "chapter": "14. Probability",
+   "level": 2,
+   "marks": 1,
+   "question": "If the probability of a rain harvesting system successfully functioning during a monsoon season is P(E) = 0.87, what is the probability of P(E) that it fails to function?",
+   "options": [
+    "0.13",
+    "0.23",
+    "0.87",
+    "1.87"
+   ],
+   "page": 80,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0374"
+  },
+  {
+   "type": "question",
+   "chapter": "14. Probability",
+   "level": 2,
+   "marks": 1,
+   "question": "A box contains 90 discs numbered 1 to 90 used in a vocational workshop. If one disc is drawn at random, what is the probability that it bears a perfect square number? 1",
+   "options": [
+    "1/10",
+    "90",
+    "1/9",
+    "3/10"
+   ],
+   "page": 80,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0375"
+  },
+  {
+   "type": "question",
+   "chapter": "14. Probability",
+   "level": 2,
+   "marks": 1,
+   "question": "A game of chance at a charity fair consists of spinning an arrow pointing at numbers 1, 2, 3, 4, 5, 6, 7, 8 with equally likely. What is the probability that the arrow points at a number greater than 5?",
+   "options": [
+    "3/8",
+    "5/8",
+    "1/2",
+    "1/4"
+   ],
+   "page": 80,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0376"
+  },
+  {
+   "type": "question",
+   "chapter": "14. Probability",
+   "level": 2,
+   "marks": 1,
+   "question": "Two eco-club members toss two unbiased coins simultaneously to decide who manages the morning assembly. What is the probability of getting at least one Head?",
+   "options": [
+    "1/4",
+    "1/2",
+    "3/4",
+    "1"
+   ],
+   "page": 82,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0377"
+  },
+  {
+   "type": "question",
+   "chapter": "14. Probability",
+   "level": 2,
+   "marks": 1,
+   "question": "A deck of 52 cards is used in a cognitive skill development exercise. What is the probability of drawing a red face card?",
+   "options": [
+    "3/26",
+    "3/13",
+    "1/13",
+    "1/26"
+   ],
+   "page": 82,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0378"
+  },
+  {
+   "type": "question",
+   "chapter": "14. Probability",
+   "level": 2,
+   "marks": 1,
+   "question": "In an agricultural survey, a bag contains 5 red, 8 white, and 4 green seeds. If one seed is taken out at random for testing, what is the probability that it is green?",
+   "options": [
+    "4/17",
+    "5/17",
+    "8/17",
+    "13/17"
+   ],
+   "page": 82,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0379"
+  },
+  {
+   "type": "question",
+   "chapter": "14. Probability",
+   "level": 2,
+   "marks": 1,
+   "question": "If a non-leap year (365 days) is selected at random for a social development study, what is the probability that it contains 53 Sundays?",
+   "options": [
+    "1/7",
+    "2/7",
+    "53/365",
+    "7/365"
+   ],
+   "page": 82,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0380"
+  },
+  {
+   "type": "question",
+   "chapter": "14. Probability",
+   "level": 2,
+   "marks": 1,
+   "question": "A student throws a fair die once while playing an educational board game on road safety. What is the probability of getting a number less than or equal to 4?",
+   "options": [
+    "1/2",
+    "2/3",
+    "1/3",
+    "5/6"
+   ],
+   "page": 82,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0381"
+  },
+  {
+   "type": "question",
+   "chapter": "14. Probability",
+   "level": 2,
+   "marks": 1,
+   "question": "The weather department forecasts a 70% chance of rain tomorrow. Student A says, “It will definitely rain,” while Student B says, “There is still a 30% chance it will not rain.” Whose analysis is impartial?",
+   "options": [
+    "Student A, because 70% is a high majority.",
+    "Student B, because an event is sure only if it is 100%; at 70%, the complementary event of not raining holds a 30% chance.",
+    "Both analyses are flawed.",
+    "Weather cannot be predicted using probability."
+   ],
+   "page": 82,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0382"
+  },
+  {
+   "type": "question",
+   "chapter": "14. Probability",
+   "level": 2,
+   "marks": 1,
+   "question": "A coin is tossed 10 times and shows Head 8 times. Based on this, a student believes “this coin always favours Heads.” However, when tossed 1000 times, Heads and Tails appear almost equally (50%). Based on this new evidence, how should the student revise their belief?",
+   "options": [
+    "Stick to the 10-toss result; the 1000-toss experiment is faulty.",
+    "Accept that as the number of trials increases, the experimental probability approaches the theoretical probability (1/2).",
+    "Assume that the inherent property of the coin has changed over time.",
+    "Attribute it to the change of person tossing the coin."
+   ],
+   "page": 82,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0383"
+  },
+  {
+   "type": "question",
+   "chapter": "14. Probability",
+   "level": 2,
+   "marks": 1,
+   "question": "A bag contains only lemon-flavored candies. Srinu initially assumes that the probability of drawing an orange-flavored candy is 0.5. After looking inside the bag, how should he revise his assumption?",
+   "options": [
+    "Believe that the orange candies disappeared.",
+    "Recognize that since there are only lemon candies, drawing an orange candy is an ‘impossible event’ and revise the probability to 0.",
+    "Change the probability to 1.",
+    "Maintain his initial assumption without change."
+   ],
+   "page": 82,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0384"
+  },
+  {
+   "type": "question",
+   "chapter": "14. Probability",
+   "level": 2,
+   "marks": 1,
+   "question": "Someone believes that rolling an ‘even number’ has a higher chance than rolling a ‘prime number’ on a die. After examining the outcomes impartially (Evens: 2, 4, 6; Primes: 2, 3, 5), how should they adjust their belief?",
+   "options": [
+    "Keep insisting that even numbers have a better chance.",
+    "Accept that both have exactly 3 favourable outcomes, hence both events are equally likely with a probability of 3/6 = 1/2.",
+    "Conclude that the experiment is invalid.",
+    "Consider 1 as a prime number to change the count."
+   ],
+   "page": 84,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0385"
+  },
+  {
+   "type": "question",
+   "chapter": "14. Probability",
+   "level": 2,
+   "marks": 1,
+   "question": "A team of four students calculated the probability of drawing marbles from a bag during a project. Upon completion, each presented a value to the group. As a shared responsibility, which value must the group collectively reject as incorrect?",
+   "options": [
+    "Kavitha: P(E) = 2/3",
+    "John: P(E) = 0.15",
+    "Asif: P(E) = –1/2",
+    "Mary: P(E) = 85%"
+   ],
+   "page": 84,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0386"
+  },
+  {
+   "type": "question",
+   "chapter": "14. Probability",
+   "level": 2,
+   "marks": 1,
+   "question": "In a group task, students discuss the probability of drawing a card that is “both a Red card and a Spade” from a deck. According to productive teamwork, which conclusion is correct?",
+   "options": [
+    "Spades are always black, so a red spade is an impossible event with a probability of 0.",
+    "The probability is 1/4.",
+    "The probability is 1/2.",
+    "It is a sure event."
+   ],
+   "page": 84,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0387"
+  },
+  {
+   "type": "question",
+   "chapter": "14. Probability",
+   "level": 2,
+   "marks": 1,
+   "question": "A friend says the probability of an event can be 5/3. How would you respond?",
+   "options": [
+    "Agree, because probability can be any positive value.",
+    "Politely explain that the probability of an event always lies between 0 ≤ P(E) ≤ 1. So, it cannot be 5/3.",
+    "Ignore the friend’s opinion.",
+    "Say the answer is wrong without giving any reason."
+   ],
+   "page": 84,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0388"
+  },
+  {
+   "type": "question",
+   "chapter": "14. Probability",
+   "level": 2,
+   "marks": 1,
+   "question": "When a die is thrown once to find the probability of getting an even number P(E), which of the following statements is true?",
+   "options": [
+    "Getting Even and Odd numbers are equally likely, therefore P(E) = 0.5",
+    "P(E) = () n E 3 1 n S 6 2= = () C) Both A and B D) Neither A nor B"
+   ],
+   "page": 84,
+   "flags": [
+    "symbols-lost"
+   ],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0389"
+  },
+  {
+   "type": "question",
+   "chapter": "14. Probability",
+   "level": 2,
+   "marks": 1,
+   "question": "A student gave the probability of a particular event as P(E). Which of the following cannot be the probability of his event?",
+   "options": [
+    "1",
+    "–1.5",
+    "15%",
+    "0.7"
+   ],
+   "page": 84,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0390"
+  },
+  {
+   "type": "question",
+   "chapter": "14. Probability",
+   "level": 2,
+   "marks": 1,
+   "question": "It is given that in a group of 3 students, the probability of two students is not having the same birthday is 0.992. What is the probability that the two students will have the same birthday?",
+   "options": [
+    "0.008",
+    "0.992",
+    "0.08",
+    "0.118"
+   ],
+   "page": 84,
+   "flags": [],
+   "lang": "en",
+   "answer": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "id": "maths-0391"
+  }
+ ]
+}
