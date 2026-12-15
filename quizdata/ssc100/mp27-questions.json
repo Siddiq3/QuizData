@@ -1,0 +1,1306 @@
+{
+ "title": "SSC 2027 model paper questions (English medium)",
+ "source": "BSE AP model papers 2026-27 (bse.ap.gov.in)",
+ "subjects": {
+  "social": [
+   {
+    "paper": 1,
+    "q": "1",
+    "marks": 1,
+    "chapter": "Resources and Development",
+    "question": "The soils that develop on crystalline igneous rocks are:",
+    "options": [
+     "Black soils",
+     "Red soils",
+     "Alluvial soils",
+     "Laterite soils"
+    ],
+    "id": "mp27-social-1-1"
+   },
+   {
+    "paper": 1,
+    "q": "2",
+    "marks": 1,
+    "chapter": "Resources and Development",
+    "question": "The cause of land degradation in Gujarat and Rajasthan is:",
+    "options": [
+     "Over grazing",
+     "Mining",
+     "Over irrigation",
+     "Deforestation"
+    ],
+    "id": "mp27-social-1-2"
+   },
+   {
+    "paper": 1,
+    "q": "3",
+    "marks": 1,
+    "chapter": "Manufacturing Industries",
+    "question": "Cotton : Agro based industry :: Cement : ?",
+    "id": "mp27-social-1-3"
+   },
+   {
+    "paper": 1,
+    "q": "4",
+    "marks": 1,
+    "chapter": "The Rise of Nationalism in Europe",
+    "question": "Who did Metternich describe as 'the most dangerous enemy of our social order'?",
+    "options": [
+     "Cavour",
+     "Mazzini",
+     "Garibaldi",
+     "Napoleon"
+    ],
+    "id": "mp27-social-1-4"
+   },
+   {
+    "paper": 1,
+    "q": "5",
+    "marks": 1,
+    "chapter": "The Making of a Global World",
+    "question": "The Great Depression began in the year ______.",
+    "id": "mp27-social-1-5"
+   },
+   {
+    "paper": 1,
+    "q": "6",
+    "marks": 1,
+    "chapter": "The Making of a Global World",
+    "question": "Which disease helped the European conquest of the American continent?",
+    "id": "mp27-social-1-6"
+   },
+   {
+    "paper": 1,
+    "q": "7",
+    "marks": 1,
+    "chapter": "Federalism",
+    "question": "Who is the head of a Municipal Corporation?",
+    "id": "mp27-social-1-7"
+   },
+   {
+    "paper": 1,
+    "q": "8",
+    "marks": 1,
+    "chapter": "Federalism",
+    "question": "Assertion (A): The Union Government can make laws on computer software.\nReason (R): Computer software is a residuary subject.\nChoose the correct option:",
+    "options": [
+     "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+     "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+     "(A) is true, but (R) is false.",
+     "(A) is false, but (R) is true."
+    ],
+    "id": "mp27-social-1-8"
+   },
+   {
+    "paper": 1,
+    "q": "9",
+    "marks": 1,
+    "chapter": "Political Parties",
+    "question": "One party system exists in which of the following countries?",
+    "options": [
+     "U.S.A",
+     "U.K.",
+     "China",
+     "Germany"
+    ],
+    "id": "mp27-social-1-9"
+   },
+   {
+    "paper": 1,
+    "q": "10",
+    "marks": 1,
+    "chapter": "Development",
+    "question": "\"The Earth has enough resources to meet the needs of all but not enough to satisfy the greed of even one person.\" Who said these words?",
+    "id": "mp27-social-1-10"
+   },
+   {
+    "paper": 1,
+    "q": "11",
+    "marks": 1,
+    "chapter": "Globalisation and the Indian Economy",
+    "question": "Which of the following actions best shows a balanced and cooperative approach towards globalisation?",
+    "options": [
+     "The government should completely ban all foreign goods.",
+     "All the Indian producers should associate with foreign companies.",
+     "The government should support Indian producers while also allowing fair foreign trade.",
+     "Consumers should buy only foreign goods because they are cheaper."
+    ],
+    "id": "mp27-social-1-11"
+   },
+   {
+    "paper": 1,
+    "q": "12",
+    "marks": 1,
+    "chapter": "Globalisation and the Indian Economy",
+    "question": "Arrange the following countries from west to east: South Korea, USA, Britain, China.",
+    "id": "mp27-social-1-12"
+   },
+   {
+    "paper": 1,
+    "q": "13",
+    "marks": 2,
+    "chapter": "Manufacturing Industries",
+    "question": "How do industries pollute the environment?",
+    "id": "mp27-social-1-13"
+   },
+   {
+    "paper": 1,
+    "q": "14",
+    "marks": 2,
+    "chapter": "Resources and Development",
+    "question": "Differentiate between Bangar and Khadar.",
+    "id": "mp27-social-1-14"
+   },
+   {
+    "paper": 1,
+    "q": "15",
+    "marks": 2,
+    "chapter": "The Making of a Global World",
+    "question": "How did rinderpest affect the people and economy of Africa?",
+    "id": "mp27-social-1-15"
+   },
+   {
+    "paper": 1,
+    "q": "16",
+    "marks": 2,
+    "chapter": "Print Culture and the Modern World",
+    "question": "Write a short note on the Gutenberg press.",
+    "id": "mp27-social-1-16"
+   },
+   {
+    "paper": 1,
+    "q": "17",
+    "marks": 2,
+    "chapter": "Federalism",
+    "question": "Write any two important features of federalism.",
+    "id": "mp27-social-1-17"
+   },
+   {
+    "paper": 1,
+    "q": "18",
+    "marks": 2,
+    "chapter": "Gender, Religion and Caste",
+    "question": "Mention any two different aspects of life in which women are disadvantaged in India.",
+    "id": "mp27-social-1-18"
+   },
+   {
+    "paper": 1,
+    "q": "19",
+    "marks": 2,
+    "chapter": "Globalisation and the Indian Economy",
+    "question": "How would flexibility in labour laws help companies?",
+    "id": "mp27-social-1-19"
+   },
+   {
+    "paper": 1,
+    "q": "20",
+    "marks": 2,
+    "chapter": "Globalisation and the Indian Economy",
+    "question": "Globalisation will continue in the future. Imagine what the world would be like 20 years from now.",
+    "id": "mp27-social-1-20"
+   },
+   {
+    "paper": 1,
+    "q": "21",
+    "marks": 4,
+    "chapter": "Forest and Wildlife",
+    "question": "Distinguish between Reserved forests and Protected forests.",
+    "id": "mp27-social-1-21"
+   },
+   {
+    "paper": 1,
+    "q": "22",
+    "marks": 4,
+    "chapter": "Minerals and Energy",
+    "question": "Minerals are an indispensable part of our lives. Analyse the statement with suitable examples.",
+    "id": "mp27-social-1-22"
+   },
+   {
+    "paper": 1,
+    "q": "23",
+    "marks": 4,
+    "chapter": "The Rise of Nationalism in Europe",
+    "question": "Write a diary entry on the contribution of culture to the growth of nationalism in Europe.",
+    "id": "mp27-social-1-23"
+   },
+   {
+    "paper": 1,
+    "q": "24",
+    "marks": 4,
+    "chapter": "The Rise of Nationalism in Europe",
+    "question": "Analyse the process of German unification.",
+    "id": "mp27-social-1-24"
+   },
+   {
+    "paper": 1,
+    "q": "25",
+    "marks": 4,
+    "chapter": "Gender, Religion and Caste",
+    "question": "Demonstrate with two examples how household work shows gender inequality.",
+    "id": "mp27-social-1-25"
+   },
+   {
+    "paper": 1,
+    "q": "26",
+    "marks": 4,
+    "chapter": "Outcomes of Democracy",
+    "question": "Democracy is much superior to any other form of government. How? Explain.",
+    "id": "mp27-social-1-26"
+   },
+   {
+    "paper": 1,
+    "q": "27",
+    "marks": 4,
+    "chapter": "Development",
+    "question": "If you were a journalist, what key points would you include in an essay on the importance of sustainable development?",
+    "id": "mp27-social-1-27"
+   },
+   {
+    "paper": 1,
+    "q": "28",
+    "marks": 4,
+    "chapter": "Development",
+    "question": "Give any two examples of environmental degradation you have observed around you.",
+    "id": "mp27-social-1-28"
+   },
+   {
+    "paper": 1,
+    "q": "29A",
+    "marks": 8,
+    "chapter": "Water Resources",
+    "question": "Compare the advantages and disadvantages of multi-purpose river projects.",
+    "id": "mp27-social-1-29A"
+   },
+   {
+    "paper": 1,
+    "q": "29B",
+    "marks": 8,
+    "chapter": "Agriculture",
+    "question": "Explain various institutional reform programmes introduced by the government in the interest of farmers.",
+    "id": "mp27-social-1-29B"
+   },
+   {
+    "paper": 1,
+    "q": "30A",
+    "marks": 8,
+    "chapter": "Nationalism in India",
+    "question": "Imagine that you attended the Jallianwala Bagh meeting in 1919. Write a news report based on your experience.",
+    "id": "mp27-social-1-30A"
+   },
+   {
+    "paper": 1,
+    "q": "30B",
+    "marks": 8,
+    "chapter": "Print Culture and the Modern World",
+    "question": "\"Not everyone welcomed the printed book.\" Do you agree with this statement? Justify your answer with suitable examples.",
+    "id": "mp27-social-1-30B"
+   },
+   {
+    "paper": 1,
+    "q": "31A",
+    "marks": 8,
+    "chapter": "Sectors of the Indian Economy",
+    "question": "Analyse how the tertiary sector is different from other sectors in terms of production and employment.",
+    "id": "mp27-social-1-31A"
+   },
+   {
+    "paper": 1,
+    "q": "32A",
+    "marks": 8,
+    "chapter": "Power-sharing",
+    "question": "How did majoritarianism in Sri Lanka create conflict? Explain.",
+    "id": "mp27-social-1-32A"
+   },
+   {
+    "paper": 1,
+    "q": "32B",
+    "marks": 8,
+    "chapter": "Political Parties",
+    "question": "Explain why people criticise political parties.",
+    "id": "mp27-social-1-32B"
+   },
+   {
+    "paper": 2,
+    "q": "1",
+    "marks": 1,
+    "chapter": "Resources and Development",
+    "question": "Which soil is made up of lava flows?",
+    "id": "mp27-social-2-1"
+   },
+   {
+    "paper": 2,
+    "q": "2",
+    "marks": 1,
+    "chapter": "Resources and Development",
+    "question": "How are resources classified on the basis of exhaustibility?",
+    "id": "mp27-social-2-2"
+   },
+   {
+    "paper": 2,
+    "q": "3",
+    "marks": 1,
+    "chapter": "Agriculture",
+    "question": "Which crop is known as the 'golden fibre'?",
+    "id": "mp27-social-2-3"
+   },
+   {
+    "paper": 2,
+    "q": "4",
+    "marks": 1,
+    "chapter": "The Rise of Nationalism in Europe",
+    "question": "The female allegory used by artists to represent France was:",
+    "options": [
+     "Germania",
+     "Marianne",
+     "Britannia",
+     "La Talia"
+    ],
+    "id": "mp27-social-2-4"
+   },
+   {
+    "paper": 2,
+    "q": "5",
+    "marks": 1,
+    "chapter": "The Making of a Global World",
+    "question": "Which food crop introduced from the Americas became very important in Ireland?",
+    "id": "mp27-social-2-5"
+   },
+   {
+    "paper": 2,
+    "q": "6",
+    "marks": 1,
+    "chapter": "The Making of a Global World",
+    "question": "Name the cattle disease that devastated Africa in the 1890s.",
+    "id": "mp27-social-2-6"
+   },
+   {
+    "paper": 2,
+    "q": "7",
+    "marks": 1,
+    "chapter": "Federalism",
+    "question": "The division of powers between the Central Government and the State Governments is called ______.",
+    "id": "mp27-social-2-7"
+   },
+   {
+    "paper": 2,
+    "q": "8",
+    "marks": 1,
+    "chapter": "Federalism",
+    "question": "Which independent institution conducts panchayat and municipal elections in a state?",
+    "id": "mp27-social-2-8"
+   },
+   {
+    "paper": 2,
+    "q": "9",
+    "marks": 1,
+    "chapter": "Political Parties",
+    "question": "What is the election symbol of the Bahujan Samaj Party?",
+    "id": "mp27-social-2-9"
+   },
+   {
+    "paper": 2,
+    "q": "10",
+    "marks": 1,
+    "chapter": "Development",
+    "question": "Name the state with the highest literacy rate.",
+    "id": "mp27-social-2-10"
+   },
+   {
+    "paper": 2,
+    "q": "11",
+    "marks": 1,
+    "chapter": "Globalisation and the Indian Economy",
+    "question": "The main aim of MNCs is to:",
+    "options": [
+     "provide more employment",
+     "help the developing nations",
+     "earn greater profits",
+     "work for the welfare of employees"
+    ],
+    "id": "mp27-social-2-11"
+   },
+   {
+    "paper": 2,
+    "q": "12",
+    "marks": 1,
+    "chapter": "Globalisation and the Indian Economy",
+    "question": "Arrange the following countries from west to east: China, USA, Iran, India.",
+    "id": "mp27-social-2-12"
+   },
+   {
+    "paper": 2,
+    "q": "13",
+    "marks": 2,
+    "chapter": "Manufacturing Industries",
+    "question": "Give two examples each for mineral based and consumer industries.",
+    "id": "mp27-social-2-13"
+   },
+   {
+    "paper": 2,
+    "q": "14",
+    "marks": 2,
+    "chapter": "Resources and Development",
+    "question": "What steps can be taken to control soil erosion in the hilly areas?",
+    "id": "mp27-social-2-14"
+   },
+   {
+    "paper": 2,
+    "q": "15",
+    "marks": 2,
+    "chapter": "The Making of a Global World",
+    "question": "Mention the consequences of the scrapping of the Corn Laws in Britain.",
+    "id": "mp27-social-2-15"
+   },
+   {
+    "paper": 2,
+    "q": "16",
+    "marks": 2,
+    "chapter": "Print Culture and the Modern World",
+    "question": "What did the spread of print culture in nineteenth century India mean to women?",
+    "id": "mp27-social-2-16"
+   },
+   {
+    "paper": 2,
+    "q": "17",
+    "marks": 2,
+    "chapter": "Federalism",
+    "question": "Mention any two subjects each from the State List and the Union List.",
+    "id": "mp27-social-2-17"
+   },
+   {
+    "paper": 2,
+    "q": "18",
+    "marks": 2,
+    "chapter": "Gender, Religion and Caste",
+    "question": "How far is India secular today, in your opinion?",
+    "id": "mp27-social-2-18"
+   },
+   {
+    "paper": 2,
+    "q": "19",
+    "marks": 2,
+    "chapter": "Globalisation and the Indian Economy",
+    "question": "Analyse the statement: 'Globalisation has created both opportunities and problems in India.'",
+    "id": "mp27-social-2-19"
+   },
+   {
+    "paper": 2,
+    "q": "20",
+    "marks": 2,
+    "chapter": "Globalisation and the Indian Economy",
+    "question": "Design two slogans to encourage Indian producers to compete in the global market.",
+    "id": "mp27-social-2-20"
+   },
+   {
+    "paper": 2,
+    "q": "21",
+    "marks": 4,
+    "chapter": "Forest and Wildlife",
+    "question": "How have human activities affected the depletion of flora and fauna? Explain.",
+    "id": "mp27-social-2-21"
+   },
+   {
+    "paper": 2,
+    "q": "22",
+    "marks": 4,
+    "chapter": "Minerals and Energy",
+    "question": "Should we gradually shift to non-conventional energy resources? Give two reasons.",
+    "id": "mp27-social-2-22"
+   },
+   {
+    "paper": 2,
+    "q": "23",
+    "marks": 4,
+    "chapter": "The Rise of Nationalism in Europe",
+    "question": "Write a news report on the role of women in nationalist struggles.",
+    "id": "mp27-social-2-23"
+   },
+   {
+    "paper": 2,
+    "q": "24",
+    "marks": 4,
+    "chapter": "The Rise of Nationalism in Europe",
+    "question": "Analyse how the French revolutionaries created a sense of collective identity among the French people.",
+    "id": "mp27-social-2-24"
+   },
+   {
+    "paper": 2,
+    "q": "25",
+    "marks": 4,
+    "chapter": "Gender, Religion and Caste",
+    "question": "Give examples to show that caste alone cannot decide elections.",
+    "id": "mp27-social-2-25"
+   },
+   {
+    "paper": 2,
+    "q": "26",
+    "marks": 4,
+    "chapter": "Outcomes of Democracy",
+    "question": "Democracy alone cannot solve all socio-economic and political problems. Explain with examples from daily life.",
+    "id": "mp27-social-2-26"
+   },
+   {
+    "paper": 2,
+    "q": "27",
+    "marks": 4,
+    "chapter": "Development",
+    "question": "Write a paragraph on your notion of what India should do to become a developed country.",
+    "id": "mp27-social-2-27"
+   },
+   {
+    "paper": 2,
+    "q": "28",
+    "marks": 4,
+    "chapter": "Development",
+    "question": "Why do we use averages? Are there any limitations to their use?",
+    "id": "mp27-social-2-28"
+   },
+   {
+    "paper": 2,
+    "q": "29A",
+    "marks": 8,
+    "chapter": "Water Resources",
+    "question": "Describe how rainwater harvesting in semi-arid regions of Rajasthan is carried out.",
+    "id": "mp27-social-2-29A"
+   },
+   {
+    "paper": 2,
+    "q": "29B",
+    "marks": 8,
+    "chapter": "Agriculture",
+    "question": "Explain about one important beverage crop and the geographical conditions required for its growth.",
+    "id": "mp27-social-2-29B"
+   },
+   {
+    "paper": 2,
+    "q": "30A",
+    "marks": 8,
+    "chapter": "Nationalism in India",
+    "question": "Gandhiji withdrew the Non-Cooperation Movement in 1922 after the Chauri Chaura incident. How far do you think this decision was justified?",
+    "id": "mp27-social-2-30A"
+   },
+   {
+    "paper": 2,
+    "q": "30B",
+    "marks": 8,
+    "chapter": "Print Culture and the Modern World",
+    "question": "Imagine that you were a citizen of India during British rule. Write a letter to your friend explaining how print culture assisted the growth of nationalism.",
+    "id": "mp27-social-2-30B"
+   },
+   {
+    "paper": 2,
+    "q": "31B",
+    "marks": 8,
+    "chapter": "Money and Credit",
+    "question": "Cheap and affordable credit is crucial for the country's development. Analyse with examples.",
+    "id": "mp27-social-2-31B"
+   },
+   {
+    "paper": 2,
+    "q": "32A",
+    "marks": 8,
+    "chapter": "Power-sharing",
+    "question": "Compare Belgium and Sri Lanka on power sharing.",
+    "id": "mp27-social-2-32A"
+   },
+   {
+    "paper": 2,
+    "q": "32B",
+    "marks": 8,
+    "chapter": "Political Parties",
+    "question": "Explain the functions of political parties in today's democracy.",
+    "id": "mp27-social-2-32B"
+   }
+  ],
+  "biology": [
+   {
+    "paper": 1,
+    "q": "1",
+    "marks": 1,
+    "chapter": "Life Processes",
+    "question": "Expand ATP.",
+    "id": "mp27-biology-1-1"
+   },
+   {
+    "paper": 1,
+    "q": "2",
+    "marks": 1,
+    "chapter": "Control and Coordination",
+    "question": "Which of the following is a growth inhibitor hormone?",
+    "options": [
+     "Auxin",
+     "Gibberellin",
+     "Abscisic acid",
+     "Cytokinin"
+    ],
+    "id": "mp27-biology-1-2"
+   },
+   {
+    "paper": 1,
+    "q": "4",
+    "marks": 1,
+    "chapter": "Control and Coordination",
+    "question": "The peripheral nervous system consists of ______ and ______.",
+    "id": "mp27-biology-1-4"
+   },
+   {
+    "paper": 1,
+    "q": "5",
+    "marks": 1,
+    "chapter": "Life Processes",
+    "question": "Due to a large number of plants, forests experience heavy rainfall. Usually, excess water is removed from the plants through the stomata in the form of vapour. How do you relate the phenomenon of transpiration to the heavy rainfall?",
+    "id": "mp27-biology-1-5"
+   },
+   {
+    "paper": 1,
+    "q": "6",
+    "marks": 1,
+    "chapter": "Our Environment",
+    "question": "A farmer named Ramaiah is continuously cultivating a paddy crop in his field. Gradually, his crop yield decreased, production cost increased and he is facing repeated losses. What should Ramaiah do to make his farm profitable again?",
+    "options": [
+     "Use more fertilizers.",
+     "Follow new irrigation techniques.",
+     "Change the crop.",
+     "Use effective chemical pesticides."
+    ],
+    "id": "mp27-biology-1-6"
+   },
+   {
+    "paper": 1,
+    "q": "7",
+    "marks": 2,
+    "chapter": "How do Organisms Reproduce?",
+    "question": "Write two slogans to raise awareness about AIDS.",
+    "id": "mp27-biology-1-7"
+   },
+   {
+    "paper": 1,
+    "q": "8",
+    "marks": 2,
+    "chapter": "Control and Coordination",
+    "question": "What would happen if all body functions were controlled only by the brain?",
+    "id": "mp27-biology-1-8"
+   },
+   {
+    "paper": 1,
+    "q": "9",
+    "marks": 2,
+    "chapter": "Control and Coordination",
+    "question": "While visiting a village, you and your friends observed goitre in many of the villagers. After discussing the issue, what suggestions would you give them to help improve their quality of life?",
+    "id": "mp27-biology-1-9"
+   },
+   {
+    "paper": 1,
+    "q": "10",
+    "marks": 2,
+    "chapter": "Heredity",
+    "question": "What are the contrasting visible characters observed in the pea plant by Mendel?",
+    "id": "mp27-biology-1-10"
+   },
+   {
+    "paper": 1,
+    "q": "11",
+    "marks": 4,
+    "chapter": "Life Processes",
+    "question": "Write the differences between arteries and veins.",
+    "id": "mp27-biology-1-11"
+   },
+   {
+    "paper": 1,
+    "q": "12A",
+    "marks": 4,
+    "chapter": "Life Processes",
+    "question": "Draw a neat labelled diagram of stomata.",
+    "id": "mp27-biology-1-12A"
+   },
+   {
+    "paper": 1,
+    "q": "12B",
+    "marks": 4,
+    "chapter": "How do Organisms Reproduce?",
+    "question": "Draw a neat labelled diagram of the female reproductive system.",
+    "id": "mp27-biology-1-12B"
+   },
+   {
+    "paper": 1,
+    "q": "13",
+    "marks": 4,
+    "chapter": "Our Environment",
+    "question": "Most human activities cause ozone depletion. List these activities and provide some suggestions to protect the ozone layer.",
+    "id": "mp27-biology-1-13"
+   },
+   {
+    "paper": 1,
+    "q": "14",
+    "marks": 4,
+    "chapter": "Life Processes",
+    "question": "Ravi and Raju are close friends preparing for the SSC exams. Ravi thinks smoking relaxes him, but Raju says Yoga is better. Who is incorrect and how can you make him aware of the truth?",
+    "id": "mp27-biology-1-14"
+   },
+   {
+    "paper": 1,
+    "q": "15",
+    "marks": 4,
+    "chapter": "Our Environment",
+    "question": "Ramu believes that single use plastic makes our lives easy and is a boon for the 21st century. Do you support him or not? Why?",
+    "id": "mp27-biology-1-15"
+   },
+   {
+    "paper": 1,
+    "q": "16A",
+    "marks": 8,
+    "chapter": "Life Processes",
+    "question": "Write the experimental procedure that you follow in your lab to prove the action of saliva on starch.",
+    "id": "mp27-biology-1-16A"
+   },
+   {
+    "paper": 1,
+    "q": "16B",
+    "marks": 8,
+    "chapter": "How do Organisms Reproduce?",
+    "question": "Write an activity to observe asexual reproduction in yeast.",
+    "id": "mp27-biology-1-16B"
+   },
+   {
+    "paper": 1,
+    "q": "17A",
+    "marks": 8,
+    "chapter": "Heredity",
+    "question": "How is the sex of the child determined in human beings?",
+    "id": "mp27-biology-1-17A"
+   },
+   {
+    "paper": 1,
+    "q": "17B",
+    "marks": 8,
+    "chapter": "Control and Coordination",
+    "question": "Compare and contrast nervous and hormonal mechanisms for control and coordination in animals.",
+    "id": "mp27-biology-1-17B"
+   },
+   {
+    "paper": 2,
+    "q": "1",
+    "marks": 1,
+    "chapter": "How do Organisms Reproduce?",
+    "question": "Expand HIV.",
+    "id": "mp27-biology-2-1"
+   },
+   {
+    "paper": 2,
+    "q": "2",
+    "marks": 1,
+    "chapter": "Heredity",
+    "question": "A round and yellow seeded (RRYY) plant is crossed with a wrinkled and green seeded (rryy) plant. The type of plants that appear in the F1 generation are:",
+    "options": [
+     "RRyy",
+     "RRYY",
+     "RrYy",
+     "rrYY"
+    ],
+    "id": "mp27-biology-2-2"
+   },
+   {
+    "paper": 2,
+    "q": "4",
+    "marks": 1,
+    "chapter": "Heredity",
+    "question": "Who proposed the rules of inheritance?",
+    "id": "mp27-biology-2-4"
+   },
+   {
+    "paper": 2,
+    "q": "5",
+    "marks": 1,
+    "chapter": "Life Processes",
+    "question": "Catalysts are chemical substances that help in completing chemical reactions. Digestive enzymes help in the breakdown of complex food molecules and complete the digestion process. How do you describe digestive enzymes chemically?",
+    "id": "mp27-biology-2-5"
+   },
+   {
+    "paper": 2,
+    "q": "6",
+    "marks": 1,
+    "chapter": "How do Organisms Reproduce?",
+    "question": "Radha wanted to observe budding in yeast. She added a pinch of yeast granules to sugar solution, closed the container with a glass plate and kept it in a refrigerator. She could not see reproduction of yeast after a few hours. What experimental condition does she have to alter to get the result?",
+    "options": [
+     "Heat the sugar solution before observing the sample.",
+     "Heat the sugar solution and keep it in a refrigerator.",
+     "Keep the container in a warm place.",
+     "Keep the container open, not closed."
+    ],
+    "id": "mp27-biology-2-6"
+   },
+   {
+    "paper": 2,
+    "q": "7",
+    "marks": 2,
+    "chapter": "Our Environment",
+    "question": "Design two slogans on \"Prevention of food wastage\".",
+    "id": "mp27-biology-2-7"
+   },
+   {
+    "paper": 2,
+    "q": "8",
+    "marks": 2,
+    "chapter": "Life Processes",
+    "question": "Write two questions you want to ask a physician to know more about haemoglobin.",
+    "id": "mp27-biology-2-8"
+   },
+   {
+    "paper": 2,
+    "q": "9",
+    "marks": 2,
+    "chapter": "Control and Coordination",
+    "question": "Though plants have no specialised tissue for the conduction of information as in animals, they can pass information from cell to cell. How do you support the statement?",
+    "id": "mp27-biology-2-9"
+   },
+   {
+    "paper": 2,
+    "q": "10",
+    "marks": 2,
+    "chapter": "Life Processes",
+    "question": "What is fermentation? Where do we use the process?",
+    "id": "mp27-biology-2-10"
+   },
+   {
+    "paper": 2,
+    "q": "11",
+    "marks": 4,
+    "chapter": "Control and Coordination",
+    "question": "Differentiate voluntary and involuntary reactions.",
+    "id": "mp27-biology-2-11"
+   },
+   {
+    "paper": 2,
+    "q": "12A",
+    "marks": 4,
+    "chapter": "Life Processes",
+    "question": "Draw a well labelled diagram of the human digestive system.",
+    "id": "mp27-biology-2-12A"
+   },
+   {
+    "paper": 2,
+    "q": "12B",
+    "marks": 4,
+    "chapter": "How do Organisms Reproduce?",
+    "question": "Draw a diagram of a flower and label the parts.",
+    "id": "mp27-biology-2-12B"
+   },
+   {
+    "paper": 2,
+    "q": "13",
+    "marks": 4,
+    "chapter": "Our Environment",
+    "question": "Most of the waste substances we generate every day are non-biodegradable and cause both health and environmental issues. Suggest some solutions to get rid of these wastes.",
+    "id": "mp27-biology-2-13"
+   },
+   {
+    "paper": 2,
+    "q": "14",
+    "marks": 4,
+    "chapter": "Life Processes",
+    "question": "Latha said that plants don't excrete wastes. Raghu had a different opinion: plants can manage most of their excretory substances in addition to excreting them. How do you resolve the conflict of opinions if you are their group leader?",
+    "id": "mp27-biology-2-14"
+   },
+   {
+    "paper": 2,
+    "q": "15",
+    "marks": 4,
+    "chapter": "Our Environment",
+    "question": "A group of four students want to make farmers aware with \"Say no to pesticides\" and are planning awareness campaigns. How would you help them in their campaign?",
+    "id": "mp27-biology-2-15"
+   },
+   {
+    "paper": 2,
+    "q": "16A",
+    "marks": 8,
+    "chapter": "Life Processes",
+    "question": "Describe the procedure you followed to prove the importance of chlorophyll in photosynthesis. Mention the material used in the experiment.",
+    "id": "mp27-biology-2-16A"
+   },
+   {
+    "paper": 2,
+    "q": "16B",
+    "marks": 8,
+    "chapter": "How do Organisms Reproduce?",
+    "question": "Describe the procedure followed in your school laboratory to observe spores in Rhizopus. Mention the precautions taken while handling the mould.",
+    "id": "mp27-biology-2-16B"
+   },
+   {
+    "paper": 2,
+    "q": "17A",
+    "marks": 8,
+    "chapter": "Control and Coordination",
+    "question": "Reflex reactions play a significant role in escaping dangerous situations. Analyse how the components of the reflex arc work in such a situation with an example.",
+    "id": "mp27-biology-2-17A"
+   },
+   {
+    "paper": 2,
+    "q": "17B",
+    "marks": 8,
+    "chapter": "Heredity",
+    "question": "\"Traits may be dominant or recessive.\" How would you analyse this statement as per Mendel's experiments?",
+    "id": "mp27-biology-2-17B"
+   }
+  ],
+  "physics": [
+   {
+    "paper": 1,
+    "q": "1",
+    "marks": 1,
+    "chapter": "Chemical Reactions and Equations",
+    "question": "A group of students is preparing fried snacks for a school exhibition. Different suggestions are given to prevent rancidity of the fried snacks. Which suggestion should the group agree upon after discussion?",
+    "options": [
+     "Keep the snacks under sunlight.",
+     "Pack the snacks in airtight packets.",
+     "Store the snacks in an open container.",
+     "Sprinkle water on the snacks before packing."
+    ],
+    "id": "mp27-physics-1-1"
+   },
+   {
+    "paper": 1,
+    "q": "2",
+    "marks": 1,
+    "chapter": "Acids, Bases and Salts",
+    "question": "A student finds that the pH of a solution is 3. Suggest one way to neutralise it.",
+    "id": "mp27-physics-1-2"
+   },
+   {
+    "paper": 1,
+    "q": "3",
+    "marks": 1,
+    "chapter": "Acids, Bases and Salts",
+    "question": "While preparing a dilute sulphuric acid solution, a group of students decides to follow the correct laboratory procedure. Which action should they perform?",
+    "options": [
+     "Add water slowly to concentrated acid.",
+     "Add concentrated acid slowly to water.",
+     "Mix acid and water at the same time.",
+     "Heat the acid before dilution."
+    ],
+    "id": "mp27-physics-1-3"
+   },
+   {
+    "paper": 1,
+    "q": "4",
+    "marks": 1,
+    "chapter": "Metals and Non-metals",
+    "question": "Ramesh said that all metals are solids at room temperature. How would you gently guide him to reconsider his belief by asking a question?",
+    "id": "mp27-physics-1-4"
+   },
+   {
+    "paper": 1,
+    "q": "5",
+    "marks": 1,
+    "chapter": "Carbon and its Compounds",
+    "question": "A 5–8% solution of acetic acid is called ______.",
+    "id": "mp27-physics-1-5"
+   },
+   {
+    "paper": 1,
+    "q": "6",
+    "marks": 1,
+    "chapter": "Light – Reflection and Refraction",
+    "question": "Pavan: A concave mirror is used as a rear-view mirror.\nKiran: A convex mirror is used as a rear-view mirror.\nWho is correct?",
+    "id": "mp27-physics-1-6"
+   },
+   {
+    "paper": 1,
+    "q": "7",
+    "marks": 1,
+    "chapter": "The Human Eye and the Colourful World",
+    "question": "Which constituent colour of white light undergoes the maximum deviation when passing through a glass prism?",
+    "options": [
+     "Violet",
+     "Red",
+     "Green",
+     "Yellow"
+    ],
+    "id": "mp27-physics-1-7"
+   },
+   {
+    "paper": 1,
+    "q": "8",
+    "marks": 1,
+    "chapter": "Electricity",
+    "question": "Why are alloys commonly used in electrical heating devices?",
+    "id": "mp27-physics-1-8"
+   },
+   {
+    "paper": 1,
+    "q": "9",
+    "marks": 2,
+    "chapter": "Carbon and its Compounds",
+    "question": "Name all possible structural isomers of C₄H₁₀.",
+    "id": "mp27-physics-1-9"
+   },
+   {
+    "paper": 1,
+    "q": "10",
+    "marks": 2,
+    "chapter": "Light – Reflection and Refraction",
+    "question": "Meenu stated that a convex lens always forms real images. How would you guide her to correct the misconception by asking two simple questions?",
+    "id": "mp27-physics-1-10"
+   },
+   {
+    "paper": 1,
+    "q": "11",
+    "marks": 2,
+    "chapter": "Electricity",
+    "question": "Design a circuit consisting of a battery, two resistors, a plug key and an ammeter, all connected in series.",
+    "id": "mp27-physics-1-11"
+   },
+   {
+    "paper": 1,
+    "q": "12A",
+    "marks": 4,
+    "chapter": "Light – Reflection and Refraction",
+    "question": "Draw a neat ray diagram for the formation of the image when the object is placed in front of a concave mirror: (i) at C (ii) between F and C.",
+    "id": "mp27-physics-1-12A"
+   },
+   {
+    "paper": 1,
+    "q": "12B",
+    "marks": 4,
+    "chapter": "Acids, Bases and Salts",
+    "question": "Draw a neat diagram to show the chlor-alkali process.",
+    "id": "mp27-physics-1-12B"
+   },
+   {
+    "paper": 1,
+    "q": "13",
+    "marks": 4,
+    "chapter": "Acids, Bases and Salts",
+    "question": "Rohan said washing soda is used to bake a cake and baking soda to soften hard tap water. His sister Sowmya disagrees with him.\n1. In this context, who is correct?\n2. Write the formula of baking soda.\n3. Write any two uses of the substance Rohan chose to bake the cake.",
+    "id": "mp27-physics-1-13"
+   },
+   {
+    "paper": 1,
+    "q": "14",
+    "marks": 4,
+    "chapter": "Light – Reflection and Refraction",
+    "question": "An object is placed beyond 2F of a convex lens. Where should the object be moved to get the following images?\n(i) real and enlarged (ii) real and same size (iii) virtual and enlarged (iv) highly diminished and point sized",
+    "id": "mp27-physics-1-14"
+   },
+   {
+    "paper": 1,
+    "q": "15A",
+    "marks": 8,
+    "chapter": "The Human Eye and the Colourful World",
+    "question": "What is myopia? How can you rectify it? Explain with suitable diagrams.",
+    "id": "mp27-physics-1-15A"
+   },
+   {
+    "paper": 1,
+    "q": "15B",
+    "marks": 8,
+    "chapter": "Electricity",
+    "question": "Define the following: 1) Electric current 2) Potential difference 3) Ohm's law 4) Electric power",
+    "id": "mp27-physics-1-15B"
+   },
+   {
+    "paper": 1,
+    "q": "16A",
+    "marks": 8,
+    "chapter": "Chemical Reactions and Equations",
+    "question": "Balance the following chemical equations:\n1. Mg + O₂ → MgO\n2. Fe + H₂O → Fe₃O₄ + H₂\n3. CH₄ + O₂ → CO₂ + H₂O\n4. NaOH + H₂SO₄ → Na₂SO₄ + H₂O",
+    "id": "mp27-physics-1-16A"
+   },
+   {
+    "paper": 1,
+    "q": "17A",
+    "marks": 8,
+    "chapter": "Magnetic Effects of Electric Current",
+    "question": "Explain the procedure to show that a compass needle is deflected on passing electric current through a metallic conductor (Oersted's experiment).",
+    "id": "mp27-physics-1-17A"
+   },
+   {
+    "paper": 1,
+    "q": "17B",
+    "marks": 8,
+    "chapter": "Metals and Non-metals",
+    "question": "Explain an activity to show that highly reactive metals displace less reactive metals from their compounds.",
+    "id": "mp27-physics-1-17B"
+   },
+   {
+    "paper": 2,
+    "q": "1",
+    "marks": 1,
+    "chapter": "Chemical Reactions and Equations",
+    "question": "Ramu and Latha prepared papads together. Latha chose a normal container, while Ramu preferred an airtight container to store the papads. Keeping rancidity in mind, whose choice should they accept?",
+    "id": "mp27-physics-2-1"
+   },
+   {
+    "paper": 2,
+    "q": "2",
+    "marks": 1,
+    "chapter": "Acids, Bases and Salts",
+    "question": "A student wants to test whether a given solution is acidic or not. Suggest one safe and simple test.",
+    "id": "mp27-physics-2-2"
+   },
+   {
+    "paper": 2,
+    "q": "3",
+    "marks": 1,
+    "chapter": "Acids, Bases and Salts",
+    "question": "During a Swachh Seva Camp, a group of students is asked to make the school drinking water safe. Which action best demonstrates sensitivity towards the health of others?",
+    "options": [
+     "Mixing bleaching powder to disinfect the drinking water.",
+     "Adding washing soda to the drinking water.",
+     "Storing bleaching powder packets near the tank.",
+     "Decorating the water tank with posters."
+    ],
+    "id": "mp27-physics-2-3"
+   },
+   {
+    "paper": 2,
+    "q": "4",
+    "marks": 1,
+    "chapter": "Metals and Non-metals",
+    "question": "A student believes that all metal oxides are basic in nature. He then observes that aluminium oxide reacts with both acids and bases. What conclusion must he draw about the nature of metal oxides?",
+    "id": "mp27-physics-2-4"
+   },
+   {
+    "paper": 2,
+    "q": "5",
+    "marks": 1,
+    "chapter": "Carbon and its Compounds",
+    "question": "Ethane, with the molecular formula C₂H₆, has ______ covalent bonds.",
+    "options": [
+     "6",
+     "7",
+     "8",
+     "9"
+    ],
+    "id": "mp27-physics-2-5"
+   },
+   {
+    "paper": 2,
+    "q": "6",
+    "marks": 1,
+    "chapter": "Light – Reflection and Refraction",
+    "question": "Vani: The speed of light in diamond is more than in air.\nRani: The speed of light in air is more than in diamond.\nWhose statement is correct?",
+    "id": "mp27-physics-2-6"
+   },
+   {
+    "paper": 2,
+    "q": "7",
+    "marks": 1,
+    "chapter": "The Human Eye and the Colourful World",
+    "question": "Name the atmospheric phenomenon which explains advanced sunrise and delayed sunset.",
+    "id": "mp27-physics-2-7"
+   },
+   {
+    "paper": 2,
+    "q": "8",
+    "marks": 1,
+    "chapter": "Electricity",
+    "question": "Why are electric bulbs filled with nitrogen and argon gases?",
+    "id": "mp27-physics-2-8"
+   },
+   {
+    "paper": 2,
+    "q": "9",
+    "marks": 2,
+    "chapter": "Carbon and its Compounds",
+    "question": "Name any two allotropes of carbon.",
+    "id": "mp27-physics-2-9"
+   },
+   {
+    "paper": 2,
+    "q": "10",
+    "marks": 2,
+    "chapter": "Light – Reflection and Refraction",
+    "question": "\"Light travels with the same speed in any medium.\" Ramana made this statement during a discussion. Formulate two probing questions that would guide him to realise his misconception.",
+    "id": "mp27-physics-2-10"
+   },
+   {
+    "paper": 2,
+    "q": "11",
+    "marks": 2,
+    "chapter": "Electricity",
+    "question": "A student performing an experiment needs to regulate the current in a circuit without changing the battery. Suggest a suitable method and justify your answer.",
+    "id": "mp27-physics-2-11"
+   },
+   {
+    "paper": 2,
+    "q": "12A",
+    "marks": 4,
+    "chapter": "Light – Reflection and Refraction",
+    "question": "Draw a neat ray diagram for the formation of the image when the object is kept in front of a convex lens: (i) at 2F₁ (ii) between F₁ and 2F₁.",
+    "id": "mp27-physics-2-12A"
+   },
+   {
+    "paper": 2,
+    "q": "12B",
+    "marks": 4,
+    "chapter": "Acids, Bases and Salts",
+    "question": "Draw a neat diagram to show the reaction of zinc granules with dilute sulphuric acid.",
+    "id": "mp27-physics-2-12B"
+   },
+   {
+    "paper": 2,
+    "q": "13",
+    "marks": 4,
+    "chapter": "Acids, Bases and Salts",
+    "question": "A) In a school laboratory, Group A argues for adding water to acid to dilute concentrated acid, while Group B argues that adding acid to water is the correct method. Whose argument is correct? Why?\nB) Arun said that hydrochloric acid changes the colour of blue litmus. Is this statement correct under all conditions? Justify your answer.",
+    "id": "mp27-physics-2-13"
+   },
+   {
+    "paper": 2,
+    "q": "14",
+    "marks": 4,
+    "chapter": "Light – Reflection and Refraction",
+    "question": "Vivek wants to get a virtual and erect image. Where should the object be placed for each of these: concave mirror, convex mirror, concave lens, convex lens?",
+    "id": "mp27-physics-2-14"
+   },
+   {
+    "paper": 2,
+    "q": "15A",
+    "marks": 8,
+    "chapter": "The Human Eye and the Colourful World",
+    "question": "Suma can see distant objects clearly but cannot see nearby objects distinctly. Which vision defect is she suffering from? How can this defect be rectified? Explain with the help of suitable diagrams.",
+    "id": "mp27-physics-2-15A"
+   },
+   {
+    "paper": 2,
+    "q": "15B",
+    "marks": 8,
+    "chapter": "Electricity",
+    "question": "Derive the equation Rs = R₁ + R₂ + R₃.",
+    "id": "mp27-physics-2-15B"
+   },
+   {
+    "paper": 2,
+    "q": "16A",
+    "marks": 8,
+    "chapter": "Chemical Reactions and Equations",
+    "question": "Explain four types of chemical reactions with an example each.",
+    "id": "mp27-physics-2-16A"
+   },
+   {
+    "paper": 2,
+    "q": "16B",
+    "marks": 8,
+    "chapter": "Carbon and its Compounds",
+    "question": "Explain the mechanism of the cleaning action of soap.",
+    "id": "mp27-physics-2-16B"
+   },
+   {
+    "paper": 2,
+    "q": "17A",
+    "marks": 8,
+    "chapter": "Magnetic Effects of Electric Current",
+    "question": "Write an activity to show that a current carrying conductor experiences a force when it is placed in a magnetic field.",
+    "id": "mp27-physics-2-17A"
+   },
+   {
+    "paper": 2,
+    "q": "17B",
+    "marks": 8,
+    "chapter": "Metals and Non-metals",
+    "question": "Write an activity to show that metals are good conductors of heat.",
+    "id": "mp27-physics-2-17B"
+   }
+  ]
+ }
+}
