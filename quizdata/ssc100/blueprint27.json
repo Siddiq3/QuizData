@@ -1,0 +1,563 @@
+{
+ "title": "SSC 2027 Blueprint",
+ "updated": "2026-12-15",
+ "source": "BSE AP model papers 2026-27 (bse.ap.gov.in)",
+ "subjects": [
+  {
+   "id": "maths",
+   "name": "Maths",
+   "marks": 100,
+   "time": "3 hrs 15 min",
+   "questions": 33,
+   "pattern": [
+    {
+     "label": "1 mark (objective)",
+     "count": 12,
+     "marks": 12
+    },
+    {
+     "label": "2 marks (very short)",
+     "count": 8,
+     "marks": 16
+    },
+    {
+     "label": "4 marks (short)",
+     "count": 8,
+     "marks": 32
+    },
+    {
+     "label": "8 marks (essay, internal choice)",
+     "count": 5,
+     "marks": 40
+    }
+   ],
+   "note": "Section IV (8-mark questions) has internal choice. Marks in brackets are choice questions.",
+   "groups": [
+    {
+     "name": "Chapters",
+     "chapters": [
+      {
+       "name": "Real Numbers",
+       "marks": 9
+      },
+      {
+       "name": "Polynomials",
+       "marks": 7
+      },
+      {
+       "name": "Pair of Linear Equations in Two Variables",
+       "marks": 11
+      },
+      {
+       "name": "Quadratic Equations",
+       "marks": 7
+      },
+      {
+       "name": "Arithmetic Progressions",
+       "marks": 5,
+       "choice": 8
+      },
+      {
+       "name": "Triangles",
+       "marks": 3,
+       "choice": 8
+      },
+      {
+       "name": "Coordinate Geometry",
+       "marks": 10
+      },
+      {
+       "name": "Introduction to Trigonometry",
+       "marks": 7
+      },
+      {
+       "name": "Applications of Trigonometry",
+       "marks": 3,
+       "choice": 8
+      },
+      {
+       "name": "Circles",
+       "marks": 7
+      },
+      {
+       "name": "Areas Related to Circles",
+       "marks": 1,
+       "choice": 8
+      },
+      {
+       "name": "Surface Areas and Volumes",
+       "marks": 5,
+       "choice": 8
+      },
+      {
+       "name": "Statistics",
+       "marks": 12
+      },
+      {
+       "name": "Probability",
+       "marks": 13
+      }
+     ]
+    }
+   ],
+   "papers": [
+    {
+     "label": "Model Paper 1 (English Medium)",
+     "url": "https://siddiq3.github.io/Api/mqp27/maths-mp1-em.pdf"
+    },
+    {
+     "label": "Model Paper 2 (English Medium)",
+     "url": "https://siddiq3.github.io/Api/mqp27/maths-mp2-em.pdf"
+    },
+    {
+     "label": "Model Paper 1 (Telugu Medium)",
+     "url": "https://siddiq3.github.io/Api/mqp27/maths-mp1-tm.pdf"
+    },
+    {
+     "label": "Model Paper 2 (Telugu Medium)",
+     "url": "https://siddiq3.github.io/Api/mqp27/maths-mp2-tm.pdf"
+    }
+   ]
+  },
+  {
+   "id": "physics",
+   "name": "Physical Science",
+   "marks": 50,
+   "time": "2 hrs",
+   "questions": 17,
+   "pattern": [
+    {
+     "label": "1 mark (objective)",
+     "count": 8,
+     "marks": 8
+    },
+    {
+     "label": "2 marks (very short)",
+     "count": 3,
+     "marks": 6
+    },
+    {
+     "label": "4 marks (short)",
+     "count": 3,
+     "marks": 12
+    },
+    {
+     "label": "8 marks (essay)",
+     "count": 3,
+     "marks": 24
+    }
+   ],
+   "note": "Chapter marks include choice questions: the paper has 50 marks + 28 marks of choice.",
+   "groups": [
+    {
+     "name": "Chapters",
+     "chapters": [
+      {
+       "name": "Chemical Reactions and Equations",
+       "marks": 9
+      },
+      {
+       "name": "Acids, Bases and Salts",
+       "marks": 10
+      },
+      {
+       "name": "Metals and Non-metals",
+       "marks": 9
+      },
+      {
+       "name": "Carbon and its Compounds",
+       "marks": 11
+      },
+      {
+       "name": "Light – Reflection and Refraction",
+       "marks": 11
+      },
+      {
+       "name": "The Human Eye and the Colourful World",
+       "marks": 9
+      },
+      {
+       "name": "Electricity",
+       "marks": 11
+      },
+      {
+       "name": "Magnetic Effects of Electric Current",
+       "marks": 8
+      }
+     ]
+    }
+   ],
+   "papers": [
+    {
+     "label": "Model Paper 1 (English Medium)",
+     "url": "https://siddiq3.github.io/Api/mqp27/physics-mp1-em.pdf"
+    },
+    {
+     "label": "Model Paper 2 (English Medium)",
+     "url": "https://siddiq3.github.io/Api/mqp27/physics-mp2-em.pdf"
+    },
+    {
+     "label": "Model Paper 1 (Telugu Medium)",
+     "url": "https://siddiq3.github.io/Api/mqp27/physics-mp1-tm.pdf"
+    },
+    {
+     "label": "Model Paper 2 (Telugu Medium)",
+     "url": "https://siddiq3.github.io/Api/mqp27/physics-mp2-tm.pdf"
+    }
+   ]
+  },
+  {
+   "id": "biology",
+   "name": "Biology",
+   "marks": 50,
+   "time": "2 hrs",
+   "questions": 17,
+   "pattern": [
+    {
+     "label": "1 mark (objective)",
+     "count": 6,
+     "marks": 6
+    },
+    {
+     "label": "2 marks (very short)",
+     "count": 4,
+     "marks": 8
+    },
+    {
+     "label": "4 marks (short)",
+     "count": 5,
+     "marks": 20
+    },
+    {
+     "label": "8 marks (essay)",
+     "count": 2,
+     "marks": 16
+    }
+   ],
+   "note": "Q12, Q16 and Q17 have internal choice. Marks in brackets are choice questions.",
+   "groups": [
+    {
+     "name": "Chapters",
+     "chapters": [
+      {
+       "name": "Life Processes",
+       "marks": 14,
+       "choice": 8
+      },
+      {
+       "name": "Control and Coordination",
+       "marks": 6,
+       "choice": 8
+      },
+      {
+       "name": "How do Organisms Reproduce?",
+       "marks": 10,
+       "choice": 4
+      },
+      {
+       "name": "Heredity",
+       "marks": 10
+      },
+      {
+       "name": "Our Environment",
+       "marks": 10
+      }
+     ]
+    }
+   ],
+   "papers": [
+    {
+     "label": "Model Paper 1 (English Medium)",
+     "url": "https://siddiq3.github.io/Api/mqp27/biology-mp1-em.pdf"
+    },
+    {
+     "label": "Model Paper 2 (English Medium)",
+     "url": "https://siddiq3.github.io/Api/mqp27/biology-mp2-em.pdf"
+    },
+    {
+     "label": "Model Paper 1 (Telugu Medium)",
+     "url": "https://siddiq3.github.io/Api/mqp27/biology-mp1-tm.pdf"
+    }
+   ]
+  },
+  {
+   "id": "social",
+   "name": "Social Studies",
+   "marks": 100,
+   "time": "3 hrs 15 min",
+   "questions": 33,
+   "pattern": [
+    {
+     "label": "1 mark (objective)",
+     "count": 12,
+     "marks": 12
+    },
+    {
+     "label": "2 marks (very short)",
+     "count": 8,
+     "marks": 16
+    },
+    {
+     "label": "4 marks (short)",
+     "count": 8,
+     "marks": 32
+    },
+    {
+     "label": "8 marks (essay, internal choice)",
+     "count": 4,
+     "marks": 32
+    },
+    {
+     "label": "Map pointing (1 mark each)",
+     "count": 8,
+     "marks": 8
+    }
+   ],
+   "note": "25 marks each from Geography, History, Civics and Economics. Marks in brackets are choice questions.",
+   "groups": [
+    {
+     "name": "Geography",
+     "chapters": [
+      {
+       "name": "Resources and Development",
+       "marks": 5
+      },
+      {
+       "name": "Forest and Wildlife",
+       "marks": 4
+      },
+      {
+       "name": "Water Resources",
+       "marks": 8
+      },
+      {
+       "name": "Agriculture",
+       "marks": 0,
+       "choice": 8
+      },
+      {
+       "name": "Minerals and Energy",
+       "marks": 4
+      },
+      {
+       "name": "Manufacturing Industries",
+       "marks": 4
+      },
+      {
+       "name": "Lifelines of National Economy",
+       "marks": 0,
+       "choice": 2,
+       "note": "Map pointing only"
+      }
+     ]
+    },
+    {
+     "name": "History",
+     "chapters": [
+      {
+       "name": "The Rise of Nationalism in Europe",
+       "marks": 9
+      },
+      {
+       "name": "Nationalism in India",
+       "marks": 8
+      },
+      {
+       "name": "The Making of a Global World",
+       "marks": 4,
+       "choice": 2
+      },
+      {
+       "name": "The Age of Industrialisation",
+       "skip": true
+      },
+      {
+       "name": "Print Culture and the Modern World",
+       "marks": 4,
+       "choice": 8
+      }
+     ]
+    },
+    {
+     "name": "Civics",
+     "chapters": [
+      {
+       "name": "Power-sharing",
+       "marks": 8
+      },
+      {
+       "name": "Federalism",
+       "marks": 4
+      },
+      {
+       "name": "Gender, Religion and Caste",
+       "marks": 6
+      },
+      {
+       "name": "Political Parties",
+       "marks": 3,
+       "choice": 9
+      },
+      {
+       "name": "Outcomes of Democracy",
+       "marks": 4
+      }
+     ]
+    },
+    {
+     "name": "Economics",
+     "chapters": [
+      {
+       "name": "Development",
+       "marks": 9
+      },
+      {
+       "name": "Sectors of the Indian Economy",
+       "marks": 8
+      },
+      {
+       "name": "Money and Credit",
+       "marks": 0,
+       "choice": 8
+      },
+      {
+       "name": "Globalisation and the Indian Economy",
+       "marks": 8,
+       "choice": 2
+      },
+      {
+       "name": "Consumer Rights",
+       "skip": true
+      }
+     ]
+    }
+   ],
+   "papers": [
+    {
+     "label": "Model Paper 1 (English Medium)",
+     "url": "https://siddiq3.github.io/Api/mqp27/social-mp1-em.pdf"
+    },
+    {
+     "label": "Model Paper 2 (English Medium)",
+     "url": "https://siddiq3.github.io/Api/mqp27/social-mp2-em.pdf"
+    },
+    {
+     "label": "Model Paper 1 (Telugu Medium)",
+     "url": "https://siddiq3.github.io/Api/mqp27/social-mp1-tm.pdf"
+    },
+    {
+     "label": "Model Paper 2 (Telugu Medium)",
+     "url": "https://siddiq3.github.io/Api/mqp27/social-mp2-tm.pdf"
+    }
+   ]
+  },
+  {
+   "id": "english",
+   "name": "English",
+   "marks": 100,
+   "time": "3 hrs 15 min",
+   "questions": 37,
+   "pattern": [
+    {
+     "label": "Objective (MCQ)",
+     "count": 16,
+     "marks": 24
+    },
+    {
+     "label": "Very short answer",
+     "count": 14,
+     "marks": 32
+    },
+    {
+     "label": "Short answer",
+     "count": 4,
+     "marks": 14
+    },
+    {
+     "label": "Essay / long answer (internal choice)",
+     "count": 3,
+     "marks": 30
+    }
+   ],
+   "note": "Q35, Q36 and Q37 have internal choice.",
+   "groups": [
+    {
+     "name": "Sections",
+     "chapters": [
+      {
+       "name": "Reading Comprehension",
+       "marks": 30
+      },
+      {
+       "name": "Grammar",
+       "marks": 20
+      },
+      {
+       "name": "Vocabulary",
+       "marks": 20
+      },
+      {
+       "name": "Creative Expression",
+       "marks": 30
+      }
+     ]
+    },
+    {
+     "name": "Where questions come from",
+     "chapters": [
+      {
+       "name": "Q1–5 · Reading",
+       "note": "All prose lessons (First Flight)"
+      },
+      {
+       "name": "Q6–10 · Reading",
+       "note": "All poems (First Flight)"
+      },
+      {
+       "name": "Q11–15 · Reading",
+       "note": "Supplementary reader (Footprints without Feet)"
+      },
+      {
+       "name": "Q16 · Study skills",
+       "note": "Data, pie chart, bar chart or tree diagram (unseen)"
+      },
+      {
+       "name": "Q17 · Jumbled sentences",
+       "note": "Unseen passage"
+      },
+      {
+       "name": "Grammar",
+       "note": "All grammar topics in the textbook and workbook"
+      },
+      {
+       "name": "Vocabulary",
+       "note": "From the prose lessons"
+      },
+      {
+       "name": "Q35 · Conversation or diary entry",
+       "note": "From all prose lessons"
+      },
+      {
+       "name": "Q36 · Letter or speech script",
+       "note": "Formal/informal letter, or a speech on a textbook or current topic"
+      },
+      {
+       "name": "Q37 · Description or information transfer",
+       "note": "Supplementary reader, or data from a table, tree, bar or pie chart"
+      }
+     ]
+    }
+   ],
+   "papers": [
+    {
+     "label": "Model Paper 1",
+     "url": "https://siddiq3.github.io/Api/mqp27/english-mp1.pdf"
+    },
+    {
+     "label": "Model Paper 2",
+     "url": "https://siddiq3.github.io/Api/mqp27/english-mp2.pdf"
+    }
+   ]
+  }
+ ]
+}
