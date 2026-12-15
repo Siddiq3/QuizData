@@ -38,64 +38,78 @@
      "chapters": [
       {
        "name": "Real Numbers",
-       "marks": 9
+       "marks": 9,
+       "te": "వాస్తవ సంఖ్యలు"
       },
       {
        "name": "Polynomials",
-       "marks": 7
+       "marks": 7,
+       "te": "బహుపదులు"
       },
       {
        "name": "Pair of Linear Equations in Two Variables",
-       "marks": 11
+       "marks": 11,
+       "te": "రెండు చరరాశులలో రేఖీయ సమీకరణాల జత"
       },
       {
        "name": "Quadratic Equations",
-       "marks": 7
+       "marks": 7,
+       "te": "వర్గ సమీకరణాలు"
       },
       {
        "name": "Arithmetic Progressions",
        "marks": 5,
-       "choice": 8
+       "choice": 8,
+       "te": "అంకశ్రేఢులు"
       },
       {
        "name": "Triangles",
        "marks": 3,
-       "choice": 8
+       "choice": 8,
+       "te": "త్రిభుజాలు"
       },
       {
        "name": "Coordinate Geometry",
-       "marks": 10
+       "marks": 10,
+       "te": "నిరూపక జ్యామితి"
       },
       {
        "name": "Introduction to Trigonometry",
-       "marks": 7
+       "marks": 7,
+       "te": "త్రికోణమితి పరిచయం"
       },
       {
        "name": "Applications of Trigonometry",
        "marks": 3,
-       "choice": 8
+       "choice": 8,
+       "te": "త్రికోణమితి యొక్క అనువర్తనాలు"
       },
       {
        "name": "Circles",
-       "marks": 7
+       "marks": 7,
+       "te": "వృత్తాలు"
       },
       {
        "name": "Areas Related to Circles",
        "marks": 1,
-       "choice": 8
+       "choice": 8,
+       "te": "వృత్తాలకు సంబంధించిన వైశాల్యాలు"
       },
       {
        "name": "Surface Areas and Volumes",
        "marks": 5,
-       "choice": 8
+       "choice": 8,
+       "te": "ఉపరితల వైశాల్యాలు మరియు ఘనపరిమాణాలు"
       },
       {
        "name": "Statistics",
-       "marks": 12
+       "marks": 12,
+       "te": "సాంఖ్యక శాస్త్రం"
       },
       {
        "name": "Probability",
-       "marks": 13
+       "marks": 13,
+       "te": "సంభావ్యత"
       }
      ]
     }
@@ -154,35 +168,43 @@
      "chapters": [
       {
        "name": "Chemical Reactions and Equations",
-       "marks": 9
+       "marks": 9,
+       "te": "రసాయన చర్యలు మరియు సమీకరణాలు"
       },
       {
        "name": "Acids, Bases and Salts",
-       "marks": 10
+       "marks": 10,
+       "te": "ఆమ్లాలు, క్షారాలు మరియు లవణాలు"
       },
       {
        "name": "Metals and Non-metals",
-       "marks": 9
+       "marks": 9,
+       "te": "లోహాలు మరియు అలోహాలు"
       },
       {
        "name": "Carbon and its Compounds",
-       "marks": 11
+       "marks": 11,
+       "te": "కార్బన్ మరియు దాని సమ్మేళనాలు"
       },
       {
        "name": "Light – Reflection and Refraction",
-       "marks": 11
+       "marks": 11,
+       "te": "కాంతి పరావర్తనం మరియు వక్రీభవనము"
       },
       {
        "name": "The Human Eye and the Colourful World",
-       "marks": 9
+       "marks": 9,
+       "te": "మానవుని కన్ను మరియు రంగుల ప్రపంచం"
       },
       {
        "name": "Electricity",
-       "marks": 11
+       "marks": 11,
+       "te": "విద్యుత్"
       },
       {
        "name": "Magnetic Effects of Electric Current",
-       "marks": 8
+       "marks": 8,
+       "te": "విద్యుత్ ప్రవాహం యొక్క అయస్కాంత ప్రభావాలు"
       }
      ]
     }
@@ -242,25 +264,30 @@
       {
        "name": "Life Processes",
        "marks": 14,
-       "choice": 8
+       "choice": 8,
+       "te": "జీవక్రియలు"
       },
       {
        "name": "Control and Coordination",
        "marks": 6,
-       "choice": 8
+       "choice": 8,
+       "te": "నియంత్రణ మరియు సమన్వయం"
       },
       {
        "name": "How do Organisms Reproduce?",
        "marks": 10,
-       "choice": 4
+       "choice": 4,
+       "te": "జీవులు ప్రత్యుత్పత్తి ఎలా జరుపుతాయి?"
       },
       {
        "name": "Heredity",
-       "marks": 10
+       "marks": 10,
+       "te": "అనువంశికత"
       },
       {
        "name": "Our Environment",
-       "marks": 10
+       "marks": 10,
+       "te": "మన పర్యావరణం"
       }
      ]
     }
@@ -320,34 +347,41 @@
      "chapters": [
       {
        "name": "Resources and Development",
-       "marks": 5
+       "marks": 5,
+       "te": "వనరులు మరియు అభివృద్ధి"
       },
       {
        "name": "Forest and Wildlife",
-       "marks": 4
+       "marks": 4,
+       "te": "అటవీ మరియు వన్యప్రాణుల వనరులు"
       },
       {
        "name": "Water Resources",
-       "marks": 8
+       "marks": 8,
+       "te": "జలవనరులు"
       },
       {
        "name": "Agriculture",
        "marks": 0,
-       "choice": 8
+       "choice": 8,
+       "te": "వ్యవసాయం"
       },
       {
        "name": "Minerals and Energy",
-       "marks": 4
+       "marks": 4,
+       "te": "ఖనిజాలు మరియు శక్తివనరులు"
       },
       {
        "name": "Manufacturing Industries",
-       "marks": 4
+       "marks": 4,
+       "te": "ఉత్పాదక పరిశ్రమలు"
       },
       {
        "name": "Lifelines of National Economy",
        "marks": 0,
        "choice": 2,
-       "note": "Map pointing only"
+       "note": "Map pointing only",
+       "te": "జాతీయ ఆర్థిక వ్యవస్థ జీవనాడులు"
       }
      ]
     },
@@ -356,25 +390,30 @@
      "chapters": [
       {
        "name": "The Rise of Nationalism in Europe",
-       "marks": 9
+       "marks": 9,
+       "te": "ఐరోపాలో జాతీయవాదం - పురోగతి"
       },
       {
        "name": "Nationalism in India",
-       "marks": 8
+       "marks": 8,
+       "te": "భారతదేశంలో జాతీయవాదం"
       },
       {
        "name": "The Making of a Global World",
        "marks": 4,
-       "choice": 2
+       "choice": 2,
+       "te": "విశ్వవ్యాప్తం ప్రపంచం రూపుదిద్దుకోవడం"
       },
       {
        "name": "The Age of Industrialisation",
-       "skip": true
+       "skip": true,
+       "te": "పారిశ్రామిక యుగం"
       },
       {
        "name": "Print Culture and the Modern World",
        "marks": 4,
-       "choice": 8
+       "choice": 8,
+       "te": "ముద్రణా సంస్కృతి ఆధునిక ప్రపంచం"
       }
      ]
     },
@@ -383,24 +422,29 @@
      "chapters": [
       {
        "name": "Power-sharing",
-       "marks": 8
+       "marks": 8,
+       "te": "అధికార విభజన"
       },
       {
        "name": "Federalism",
-       "marks": 4
+       "marks": 4,
+       "te": "సమాఖ్యవాదం"
       },
       {
        "name": "Gender, Religion and Caste",
-       "marks": 6
+       "marks": 6,
+       "te": "లింగం, మతం మరియు కులం"
       },
       {
        "name": "Political Parties",
        "marks": 3,
-       "choice": 9
+       "choice": 9,
+       "te": "రాజకీయ పార్టీలు"
       },
       {
        "name": "Outcomes of Democracy",
-       "marks": 4
+       "marks": 4,
+       "te": "ప్రజాస్వామ్య ఫలితాలు"
       }
      ]
     },
@@ -409,25 +453,30 @@
      "chapters": [
       {
        "name": "Development",
-       "marks": 9
+       "marks": 9,
+       "te": "అభివృద్ధి"
       },
       {
        "name": "Sectors of the Indian Economy",
-       "marks": 8
+       "marks": 8,
+       "te": "భారతదేశ ఆర్థిక వ్యవస్థ రంగాలు"
       },
       {
        "name": "Money and Credit",
        "marks": 0,
-       "choice": 8
+       "choice": 8,
+       "te": "ద్రవ్యం మరియు పరపతి"
       },
       {
        "name": "Globalisation and the Indian Economy",
        "marks": 8,
-       "choice": 2
+       "choice": 2,
+       "te": "ప్రపంచీకరణ మరియు భారతదేశ ఆర్థిక వ్యవస్థ"
       },
       {
        "name": "Consumer Rights",
-       "skip": true
+       "skip": true,
+       "te": "వినియోగదారుని హక్కులు"
       }
      ]
     }
