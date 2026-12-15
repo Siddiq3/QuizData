@@ -558,6 +558,398 @@
      "url": "https://siddiq3.github.io/Api/mqp27/english-mp2.pdf"
     }
    ]
+  },
+  {
+   "id": "telugu-fl",
+   "name": "Telugu (First Language)",
+   "marks": 100,
+   "time": "3 hrs 15 min",
+   "questions": 33,
+   "pattern": [
+    {
+     "label": "Essay (8 marks each)",
+     "count": 7,
+     "marks": 56
+    },
+    {
+     "label": "Short answer (4 marks each)",
+     "count": 3,
+     "marks": 12
+    },
+    {
+     "label": "Very short answer (2 marks each)",
+     "count": 9,
+     "marks": 18
+    },
+    {
+     "label": "Objective (1 mark each)",
+     "count": 14,
+     "marks": 14
+    }
+   ],
+   "note": "Q1, Q26, Q27, Q30 and Q31 offer internal choice.",
+   "groups": [
+    {
+     "name": "Sections",
+     "chapters": [
+      {
+       "name": "Poetry (పద్యభాగం)",
+       "marks": 20
+      },
+      {
+       "name": "Prose (గద్యభాగం)",
+       "marks": 20
+      },
+      {
+       "name": "Supplementary reader (ఉపవాచకం)",
+       "marks": 20
+      },
+      {
+       "name": "Creative writing from poetry and prose (సృజనాత్మక ప్రశ్న)",
+       "marks": 8
+      },
+      {
+       "name": "Language elements (భాషాంశాలు)",
+       "marks": 32
+      }
+     ]
+    },
+    {
+     "name": "Where questions come from",
+     "chapters": [
+      {
+       "name": "Q1 · Word-by-word meaning (ప్రతిపదార్థం)",
+       "note": "Give word-by-word meanings for a flower-marked poem. The choices must include one poem from Shataka Madhuryam."
+      },
+      {
+       "name": "Q2 · Familiar prose (పరిచిత గద్యం)",
+       "note": "Read key lines from a prose lesson and answer the questions in complete sentences."
+      },
+      {
+       "name": "Q3 · Supplementary reader (ఉపవాచకం)",
+       "note": "Name the kanda for each event in a complete sentence. Each event comes from a different kanda."
+      },
+      {
+       "name": "Q4 · Poet introduction (కవిపరిచయం)",
+       "note": "Introduce a poet from the poetry section, excluding Shataka Madhuryam."
+      },
+      {
+       "name": "Q5 · Genre or background (ప్రక్రియ/నేపథ్యం)",
+       "note": "Explain the genre or background of a prose lesson."
+      },
+      {
+       "name": "Q6 · Character traits (పాత్ర స్వభావం)",
+       "note": "Describe a character from the supplementary reader."
+      },
+      {
+       "name": "Q7 · Word meanings (అర్థాలు)",
+       "note": "Identify two word meanings from the vocabulary section."
+      },
+      {
+       "name": "Q8 · Synonyms (పర్యాయపదాలు)",
+       "note": "Identify synonyms in two items from the end-of-lesson vocabulary."
+      },
+      {
+       "name": "Q9 · Original and altered word forms (ప్రకృతి, వికృతి)",
+       "note": "Identify the original form of an altered word, then the altered form of an original word, using end-of-lesson vocabulary."
+      },
+      {
+       "name": "Q10 · Multiple meanings (నానార్థాలు)",
+       "note": "Identify multiple meanings in two items from the end-of-lesson vocabulary."
+      },
+      {
+       "name": "Q11 · Derivational meanings (వ్యుత్పత్త్యర్థాలు)",
+       "note": "Identify derivational meanings in two items from the end-of-lesson vocabulary."
+      },
+      {
+       "name": "Q12 · Splitting a sandhi word (సంధి పదం)",
+       "note": "Identify how the sandhi word in the sentence splits into its parts, using an end-of-lesson example."
+      },
+      {
+       "name": "Q13 · Identifying a sandhi word (సంధి పదం)",
+       "note": "Identify the word that illustrates the specified sandhi, using an end-of-lesson example."
+      },
+      {
+       "name": "Q14 · Sandhi type (సంధి)",
+       "note": "Identify the type of sandhi in the given word, using an end-of-lesson example."
+      },
+      {
+       "name": "Q15 · Compound expansion (విగ్రహ వాక్యం)",
+       "note": "Identify the phrase that expands the given compound word, using an end-of-lesson example."
+      },
+      {
+       "name": "Q16 · Compound type (సమాసం)",
+       "note": "Identify the type of the given compound word, using an end-of-lesson example."
+      },
+      {
+       "name": "Q17 · Modern prose form (ఆధునిక వచనరూపం)",
+       "note": "Identify the modern prose equivalent of classical wording from prose or verse."
+      },
+      {
+       "name": "Q18 · Negative sentence (వ్యతిరేకార్థక వాక్యం)",
+       "note": "Write the sentence in its negative form."
+      },
+      {
+       "name": "Q19 · Compound sentence (సంయుక్త వాక్యం)",
+       "note": "Combine the given simple sentences into a compound sentence."
+      },
+      {
+       "name": "Q20 · Complex sentence (సంశ్లిష్ట వాక్యం)",
+       "note": "Rewrite the given simple sentences as a complex sentence."
+      },
+      {
+       "name": "Q21 · Active and passive voice (కర్తరి, కర్మణి)",
+       "note": "Identify the correct passive form of the given active sentence."
+      },
+      {
+       "name": "Q22 · Direct and indirect speech (ప్రత్యక్ష, పరోక్ష వాక్యం)",
+       "note": "Rewrite the given direct speech as indirect speech."
+      },
+      {
+       "name": "Q23–24 · Simple sentence types (సామాన్య వాక్యం)",
+       "note": "Identify the type of simple sentence in each question."
+      },
+      {
+       "name": "Q25 · Sentence example (ఉదాహరణ)",
+       "note": "Write an example of the specified kind of sentence."
+      },
+      {
+       "name": "Q26 · Poetry essay (పద్యభాగం)",
+       "note": "Answer a content-based essay question from the poetry section."
+      },
+      {
+       "name": "Q27 · Prose essay (గద్య భాగం)",
+       "note": "Answer a content-based essay question from the prose section."
+      },
+      {
+       "name": "Q28 · Figure of speech (అలంకారం)",
+       "note": "Identify a figure of speech covered in the lessons' grammar sections and state its defining feature."
+      },
+      {
+       "name": "Q29 · Verse metre (గురులఘువులు, గణ విభజన)",
+       "note": "Mark heavy and light syllables, divide a starred verse line into metrical groups and name its metre (Utpalamala, Champakamala, Mattebham or Shardulam)."
+      },
+      {
+       "name": "Q30 · Creative writing (సృజనాత్మక ప్రశ్న)",
+       "note": "Choose a poetry or prose prompt. Formats include letters, dialogues, announcements, interviews, congratulatory messages, leaflets, descriptions and slogans."
+      },
+      {
+       "name": "Q31 · Supplementary reader essay (ఉపవాచకం)",
+       "note": "Choose one of two content-based essay questions drawn from different kandas of the supplementary reader."
+      },
+      {
+       "name": "Q32 · Identifying an idiom (జాతీయం)",
+       "note": "Identify the idiom in a sentence from a lesson and write it separately."
+      },
+      {
+       "name": "Q33 · Idiom meaning or context (అర్థం/సందర్భం)",
+       "note": "Give the meaning or context of an idiom from the supplementary reader."
+      }
+     ]
+    }
+   ],
+   "papers": [
+    {
+     "label": "Model Paper 1",
+     "url": "https://siddiq3.github.io/Api/mqp27/telugu-fl-mp1.pdf"
+    },
+    {
+     "label": "Model Paper 2",
+     "url": "https://siddiq3.github.io/Api/mqp27/telugu-fl-mp2.pdf"
+    }
+   ]
+  },
+  {
+   "id": "hindi-sl",
+   "name": "Hindi (Second Language)",
+   "marks": 100,
+   "time": "3 hrs 15 min",
+   "questions": 31,
+   "pattern": [
+    {
+     "label": "Essay (2 × 8 marks, 3 × 6 marks)",
+     "count": 5,
+     "marks": 34
+    },
+    {
+     "label": "Short answer (4 marks each)",
+     "count": 4,
+     "marks": 16
+    },
+    {
+     "label": "Very short answer (5 marks each)",
+     "count": 7,
+     "marks": 35
+    },
+    {
+     "label": "Objective (1 mark each)",
+     "count": 15,
+     "marks": 15
+    }
+   ],
+   "note": "Q4 and Q8–15 offer two alternatives each. For Q16, choose one of four specified writers or poets.",
+   "groups": [
+    {
+     "name": "Sections",
+     "chapters": [
+      {
+       "name": "Poetry (पद्य भाग)",
+       "marks": 32
+      },
+      {
+       "name": "Prose (गद्य भाग)",
+       "marks": 39
+      },
+      {
+       "name": "Supplementary reader (उपवाचक)",
+       "marks": 9
+      },
+      {
+       "name": "Other (अन्य)",
+       "marks": 20
+      }
+     ]
+    },
+    {
+     "name": "Where questions come from",
+     "chapters": [
+      {
+       "name": "Q1 · Familiar prose (पठित गद्य भाग)",
+       "note": "Read the passage. Give one single-sentence answer worth two marks and answer three one-mark multiple-choice questions."
+      },
+      {
+       "name": "Q2 · Familiar poetry (पठित पद्य भाग)",
+       "note": "Read the verse. Give one single-sentence answer worth two marks and answer three one-mark multiple-choice questions."
+      },
+      {
+       "name": "Q3 · Supplementary reader (उपवाचक · दो कलाकार, अनोखा उपाय)",
+       "note": "Read a passage from either lesson. Give one two-mark sentence answer and answer three one-mark multiple-choice questions."
+      },
+      {
+       "name": "Q4 · Poet biography (कवि के जीवन परिचय)",
+       "note": "Use clues to introduce one poet. Focus on Sumitranandan Pant, Dinkar, R. P. Nishank, Rahim and Bihari."
+      },
+      {
+       "name": "Q5 · Author biography (लेखक के जीवन परिचय)",
+       "note": "Read a textbook author's biography and fill five blanks, worth one mark each."
+      },
+      {
+       "name": "Q6 · Unseen poetry (अपठित पद्य भाग)",
+       "note": "Read an unseen verse. Give one single-sentence answer worth two marks and answer three one-mark multiple-choice questions."
+      },
+      {
+       "name": "Q7 · Unseen prose (अपठित गद्यांश)",
+       "note": "Give one two-mark sentence answer. Choose sentence order, interrogative form and punctuation name for one mark each."
+      },
+      {
+       "name": "Q8 · Poetry (पद्य भाग)",
+       "note": "Answer one of two questions in four sentences. The annual examination must include a doha."
+      },
+      {
+       "name": "Q9 · Prose, first six lessons (प्रथम छह पाठों)",
+       "note": "Choose one of two questions from the first six prose lessons and answer in four sentences."
+      },
+      {
+       "name": "Q10 · Prose, last six lessons (अंतिम छह पाठों)",
+       "note": "Choose one of two questions from the last six prose lessons and answer in four sentences."
+      },
+      {
+       "name": "Q11 · Supplementary reader (शांति की राह में, अपने स्कूल को एक उपहार)",
+       "note": "Choose one of two questions from these lessons and answer in four sentences."
+      },
+      {
+       "name": "Q12 · Poetry summary (बरसते बादल, हम भारतवासी, भक्ति पद)",
+       "note": "Choose one of two summary questions. Give a complete eight-sentence answer. Give these lessons special attention."
+      },
+      {
+       "name": "Q13 · Prose summary (ईदगाह, लोकगीत, स्वराज्य की नींव, धरती के सवाल अंतरिक्ष के जवाब)",
+       "note": "Choose one of two summary questions. Give an accurate eight-sentence answer. Give these lessons special attention."
+      },
+      {
+       "name": "Q14 · Letter writing (औपचारिक और अनौपचारिक पत्र)",
+       "note": "Write either a formal or an informal letter. Use the supplied facts for the formal letter."
+      },
+      {
+       "name": "Q15 · Essay (निबंध)",
+       "note": "Choose one of two topics on the environment or science and write exactly six sentences."
+      },
+      {
+       "name": "Q16 · Favourite Hindi writer or poet (मेरे प्रिय हिंदी लेखक/कवि)",
+       "note": "Follow the prescribed format. Choose one of Meera, Raidas, Kaka Kalelkar or Vishnu Prabhakar."
+      },
+      {
+       "name": "Q17 · Tatsam and tadbhav (तत्सम, तद्भव)",
+       "note": "Choose and write the corresponding tatsam or tadbhav form of the underlined word."
+      },
+      {
+       "name": "Q18 · Verb (क्रिया)",
+       "note": "Identify and write the verb from the options."
+      },
+      {
+       "name": "Q19 · Numeral (संख्या)",
+       "note": "Choose and write the correct numeral."
+      },
+      {
+       "name": "Q20 · Case marker (कारक)",
+       "note": "Choose and write the correct case marker."
+      },
+      {
+       "name": "Q21 · Synonym (पर्याय शब्द)",
+       "note": "Choose and write a synonym for the underlined word in the sentence."
+      },
+      {
+       "name": "Q22 · Antonym (विलोम शब्द)",
+       "note": "Choose and write the antonym of the underlined word in the sentence."
+      },
+      {
+       "name": "Q23 · Compound (समास)",
+       "note": "Choose and write the correct compound as directed."
+      },
+      {
+       "name": "Q24 · Sandhi splitting (संधि विच्छेद)",
+       "note": "Choose and write the correct split as directed."
+      },
+      {
+       "name": "Q25 · Prefix (उपसर्ग)",
+       "note": "Choose and write the prefix of the underlined word."
+      },
+      {
+       "name": "Q26 · Suffix (प्रत्यय)",
+       "note": "Choose and write the suffix of the underlined word."
+      },
+      {
+       "name": "Q27 · Idiom (मुहावरा)",
+       "note": "Choose and write the idiom used in the given sentence."
+      },
+      {
+       "name": "Q28 · Gender (लिंग)",
+       "note": "Choose and write the sentence with its grammatical gender changed as directed."
+      },
+      {
+       "name": "Q29 · Number (वचन)",
+       "note": "Choose and write the sentence with its grammatical number changed as directed."
+      },
+      {
+       "name": "Q30 · Tense (काल)",
+       "note": "Choose and write the sentence with its tense changed as directed."
+      },
+      {
+       "name": "Q31 · Correct sentence form (शुद्ध रूप)",
+       "note": "Choose and write the correct form of the sentence."
+      }
+     ]
+    }
+   ],
+   "papers": [
+    {
+     "label": "Model Paper 1",
+     "url": "https://siddiq3.github.io/Api/mqp27/hindi-sl-mp1.pdf"
+    },
+    {
+     "label": "Model Paper 2",
+     "url": "https://siddiq3.github.io/Api/mqp27/hindi-sl-mp2.pdf"
+    }
+   ]
   }
  ]
 }
