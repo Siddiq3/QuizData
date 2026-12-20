@@ -1,0 +1,32 @@
+{
+ "results": [
+  {
+   "subject": "General Studies",
+   "chapter": "Society, culture and heritage of Telangana",
+   "slug": "society-culture-and-heritage-of-telangana",
+   "file": "society-culture-and-heritage-of-telangana.json",
+   "count": 6
+  },
+  {
+   "subject": "Socio-Cultural History of Telangana",
+   "chapter": "Ancient and medieval Telangana",
+   "slug": "ancient-and-medieval-telangana",
+   "file": "ancient-and-medieval-telangana.json",
+   "count": 8
+  },
+  {
+   "subject": "Socio-Cultural History of Telangana",
+   "chapter": "Asaf Jahi period",
+   "slug": "asaf-jahi-period",
+   "file": "asaf-jahi-period.json",
+   "count": 4
+  },
+  {
+   "subject": "Telangana Movement and State Formation",
+   "chapter": "Telangana Movement and State Formation",
+   "slug": "telangana-movement-and-state-formation",
+   "file": "telangana-movement-and-state-formation.json",
+   "count": 9
+  }
+ ]
+}

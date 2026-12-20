@@ -1,0 +1,39 @@
+{
+ "results": [
+  {
+   "subject": "Data Analysis and Interpretation",
+   "chapter": "Data Analysis and Interpretation",
+   "slug": "data-analysis-and-interpretation",
+   "file": "data-analysis-and-interpretation.json",
+   "count": 5
+  },
+  {
+   "subject": "English Language",
+   "chapter": "English Language",
+   "slug": "english-language",
+   "file": "english-language.json",
+   "count": 16
+  },
+  {
+   "subject": "General, Economy and Banking Awareness",
+   "chapter": "General, Economy and Banking Awareness",
+   "slug": "general-economy-and-banking-awareness",
+   "file": "general-economy-and-banking-awareness.json",
+   "count": 7
+  },
+  {
+   "subject": "Quantitative Aptitude",
+   "chapter": "Quantitative Aptitude",
+   "slug": "quantitative-aptitude",
+   "file": "quantitative-aptitude.json",
+   "count": 7
+  },
+  {
+   "subject": "Reasoning Ability",
+   "chapter": "Reasoning Ability",
+   "slug": "reasoning-ability",
+   "file": "reasoning-ability.json",
+   "count": 32
+  }
+ ]
+}
