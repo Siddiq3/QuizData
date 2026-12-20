@@ -999,6 +999,1346 @@
     }
    ],
    "tip": "Companies look at projects as much as marks. Put your project on GitHub."
+  },
+  {
+   "jobId": "appsc-group1",
+   "name": "APPSC Group 1",
+   "level": "Any degree",
+   "states": [
+    "Andhra Pradesh"
+   ],
+   "intro": "Top Andhra Pradesh posts such as Deputy Collector and DSP.",
+   "pattern": [
+    {
+     "stage": "Preliminary (screening)",
+     "rows": [
+      "Paper I, General Studies: 120 questions, 120 marks, 120 minutes",
+      "Paper II, General Aptitude: 120 questions, 120 marks, 120 minutes"
+     ],
+     "negative": "One third of a question's marks for each wrong answer"
+    },
+    {
+     "stage": "Main (descriptive)",
+     "rows": [
+      "Telugu and English: qualifying, 150 marks each",
+      "Paper I, General Essay: 150 marks",
+      "Paper II, History, Culture and Geography of India and AP: 150 marks",
+      "Paper III, Polity, Constitution, Governance, Law and Ethics: 150 marks",
+      "Paper IV, Economy and Development of India and AP: 150 marks",
+      "Paper V, Science, Technology and Environment: 150 marks"
+     ],
+     "time": "3 hours each"
+    },
+    {
+     "stage": "Interview",
+     "rows": [
+      "75 marks"
+     ]
+    }
+   ],
+   "source": {
+    "url": "https://portal-psc.ap.gov.in/HomePages/GroupsSyllabus",
+    "label": "APPSC Notification 12/2023 (read from a copy)",
+    "official": false,
+    "note": "Read from a copy of Notification 12/2023 on a coaching site, because the APPSC page with the PDF could not be opened from here. Check the next notification."
+   },
+   "firstSteps": [
+    "Prelims has two papers, and Mains has five writing papers plus two language papers.",
+    "Start with Polity and AP history, which come up in both stages.",
+    "Practise writing answers early: Mains is descriptive."
+   ],
+   "weeks": [
+    {
+     "week": 1,
+     "focus": "Polity and the Constitution",
+     "daily": [
+      "45 min: Indian Constitution",
+      "30 min: number system and percentage",
+      "15 min: AP news"
+     ],
+     "quiz": [
+      "Indian polity",
+      "Number system",
+      "Percentage"
+     ]
+    },
+    {
+     "week": 2,
+     "focus": "History and AP history",
+     "daily": [
+      "45 min: Indian history",
+      "30 min: AP history and culture",
+      "15 min: reasoning"
+     ],
+     "quiz": [
+      "Indian history",
+      "Analogies",
+      "Series"
+     ]
+    },
+    {
+     "week": 3,
+     "focus": "Economy and geography",
+     "daily": [
+      "40 min: Indian and AP economy",
+      "30 min: geography",
+      "20 min: averages and ratio"
+     ],
+     "quiz": [
+      "Economy and banking basics",
+      "Indian geography",
+      "Averages"
+     ]
+    },
+    {
+     "week": 4,
+     "focus": "Science, current affairs and old papers",
+     "daily": [
+      "30 min: general science",
+      "30 min: current affairs from PIB",
+      "30 min: one old paper"
+     ],
+     "quiz": [
+      "General science",
+      "Coding and decoding"
+     ]
+    }
+   ],
+   "resources": [
+    {
+     "name": "APPSC syllabus page",
+     "url": "https://portal-psc.ap.gov.in/HomePages/GroupsSyllabus",
+     "what": "Official Group 2 syllabus PDFs."
+    },
+    {
+     "name": "NCERT textbooks (free PDFs)",
+     "url": "https://ncert.nic.in/textbook.php",
+     "what": "Class 6 to 10 Maths for basics, and History, Geography and Polity books for general awareness."
+    },
+    {
+     "name": "Press Information Bureau",
+     "url": "https://pib.gov.in",
+     "what": "Official government news, for current affairs."
+    }
+   ],
+   "previousPapers": [
+    {
+     "name": "APPSC question papers",
+     "url": "https://portal-psc.ap.gov.in/HomePages/QuestionPapersofVariousNotifications.aspx",
+     "what": "Official APPSC papers from earlier notifications."
+    }
+   ],
+   "tip": "Prelims is only a screening test. Mains and the interview decide the rank."
+  },
+  {
+   "jobId": "ap-secretariat",
+   "name": "AP Grama and Ward Sachivalayam",
+   "level": "Any degree (some posts need a specific degree)",
+   "states": [
+    "Andhra Pradesh"
+   ],
+   "intro": "Village and ward secretariat posts in Andhra Pradesh.",
+   "pattern": [
+    {
+     "stage": "What the exam covers",
+     "rows": [
+      "General studies and mental ability",
+      "A post-specific part for technical posts",
+      "Check the latest notification for the exact papers and marks"
+     ]
+    }
+   ],
+   "source": {
+    "url": "https://portal-psc.ap.gov.in/",
+    "label": "Latest Sachivalayam notification",
+    "official": true,
+    "note": "I could not open the official scheme from here. Check the paper list in the latest notification before you rely on it."
+   },
+   "firstSteps": [
+    "Find your post in the notification: each post has its own qualification.",
+    "Prepare general studies and mental ability first, which every post shares.",
+    "Read about AP government schemes in official press releases."
+   ],
+   "weeks": [
+    {
+     "week": 1,
+     "focus": "Polity and the Constitution",
+     "daily": [
+      "45 min: Indian Constitution",
+      "30 min: number system and percentage",
+      "15 min: AP news"
+     ],
+     "quiz": [
+      "Indian polity",
+      "Number system",
+      "Percentage"
+     ]
+    },
+    {
+     "week": 2,
+     "focus": "History and AP history",
+     "daily": [
+      "45 min: Indian history",
+      "30 min: AP history and culture",
+      "15 min: reasoning"
+     ],
+     "quiz": [
+      "Indian history",
+      "Analogies",
+      "Series"
+     ]
+    },
+    {
+     "week": 3,
+     "focus": "Economy and geography",
+     "daily": [
+      "40 min: Indian and AP economy",
+      "30 min: geography",
+      "20 min: averages and ratio"
+     ],
+     "quiz": [
+      "Economy and banking basics",
+      "Indian geography",
+      "Averages"
+     ]
+    },
+    {
+     "week": 4,
+     "focus": "Science, current affairs and old papers",
+     "daily": [
+      "30 min: general science",
+      "30 min: current affairs from PIB",
+      "30 min: one old paper"
+     ],
+     "quiz": [
+      "General science",
+      "Coding and decoding"
+     ]
+    }
+   ],
+   "resources": [
+    {
+     "name": "NCERT textbooks (free PDFs)",
+     "url": "https://ncert.nic.in/textbook.php",
+     "what": "Class 6 to 10 Maths for basics, and History, Geography and Polity books for general awareness."
+    },
+    {
+     "name": "Press Information Bureau",
+     "url": "https://pib.gov.in",
+     "what": "Official government news, for current affairs."
+    }
+   ],
+   "previousPapers": [
+    {
+     "name": "APPSC question papers",
+     "url": "https://portal-psc.ap.gov.in/HomePages/QuestionPapersofVariousNotifications.aspx",
+     "what": "Official APPSC papers from earlier notifications."
+    }
+   ],
+   "tip": "Posts like engineering assistant need a related degree. Check yours before you apply."
+  },
+  {
+   "jobId": "ap-police",
+   "name": "AP Police SI and Constable",
+   "level": "SI: any degree. Constable: 12th pass",
+   "states": [
+    "Andhra Pradesh"
+   ],
+   "intro": "Andhra Pradesh police recruitment through SLPRB.",
+   "pattern": [
+    {
+     "stage": "What the exam covers",
+     "rows": [
+      "Arithmetic and reasoning",
+      "General studies",
+      "Physical tests (run, long jump, shot put) and body measurements",
+      "Check the latest notification for the exact papers and marks"
+     ]
+    }
+   ],
+   "source": {
+    "url": "https://slprb.ap.gov.in",
+    "label": "AP SLPRB",
+    "official": true,
+    "note": "I could not open the official scheme from here. Check the paper list in the latest notification before you rely on it."
+   },
+   "firstSteps": [
+    "Start running now: physical tests come after the first written test.",
+    "Arithmetic and reasoning carry big marks, so practise them every day.",
+    "Read the height rules in the notification before you apply."
+   ],
+   "weeks": [
+    {
+     "week": 1,
+     "focus": "Arithmetic basics",
+     "daily": [
+      "45 min: percentage, ratio, averages",
+      "30 min: reasoning",
+      "Run 2 km every morning"
+     ],
+     "quiz": [
+      "Percentage",
+      "Ratio and proportion",
+      "Averages",
+      "Analogies"
+     ]
+    },
+    {
+     "week": 2,
+     "focus": "More arithmetic and reasoning",
+     "daily": [
+      "45 min: time and work, time and distance",
+      "30 min: series, coding, blood relations",
+      "Run and long-jump practice"
+     ],
+     "quiz": [
+      "Time and work",
+      "Time, speed and distance",
+      "Series",
+      "Blood relations"
+     ]
+    },
+    {
+     "week": 3,
+     "focus": "General studies",
+     "daily": [
+      "40 min: Indian history and national movement",
+      "30 min: polity and geography",
+      "Run and shot-put practice"
+     ],
+     "quiz": [
+      "Indian history",
+      "Indian polity",
+      "Indian geography"
+     ]
+    },
+    {
+     "week": 4,
+     "focus": "Science and state topics",
+     "daily": [
+      "30 min: general science",
+      "30 min: state history and current events",
+      "30 min: one old paper"
+     ],
+     "quiz": [
+      "General science",
+      "Direction sense",
+      "Syllogism"
+     ]
+    }
+   ],
+   "resources": [
+    {
+     "name": "AP SLPRB official site",
+     "url": "https://slprb.ap.gov.in",
+     "what": "AP police recruitment notices, syllabus and results."
+    },
+    {
+     "name": "NCERT textbooks (free PDFs)",
+     "url": "https://ncert.nic.in/textbook.php",
+     "what": "Class 6 to 10 Maths for basics, and History, Geography and Polity books for general awareness."
+    },
+    {
+     "name": "Press Information Bureau",
+     "url": "https://pib.gov.in",
+     "what": "Official government news, for current affairs."
+    }
+   ],
+   "previousPapers": [
+    {
+     "name": "AP SLPRB official site",
+     "url": "https://slprb.ap.gov.in",
+     "what": "SLPRB posts preliminary keys after each test. Check its notices for papers."
+    }
+   ],
+   "tip": "Physical fitness takes weeks to build. Train alongside your study."
+  },
+  {
+   "jobId": "ap-power-aee",
+   "name": "AP Power AEE",
+   "level": "B.Tech in Electrical, EEE, Electronics or Civil",
+   "states": [
+    "Andhra Pradesh"
+   ],
+   "intro": "Assistant Executive Engineer in AP's power companies.",
+   "pattern": [
+    {
+     "stage": "What the exam covers",
+     "rows": [
+      "Your engineering branch",
+      "General awareness and aptitude",
+      "Check the latest notification for the exact papers and marks"
+     ]
+    }
+   ],
+   "source": {
+    "url": "https://apspdcl.in/files/pdf/FINAL%20WEBSITE%20NOTIFICATION%20OF%20AEEs%20RECRUITMENT%2024.06.2026.pdf",
+    "label": "APSPDCL AEE notification, June 2026",
+    "official": true,
+    "note": "The app's eligibility rules come from this notice. I could not open it from here to read the exam scheme, so check it before you rely on the pattern."
+   },
+   "firstSteps": [
+    "Most marks come from your branch, so start with core subjects.",
+    "Use NPTEL or SWAYAM for subjects you found hard in college.",
+    "Keep 30 minutes a day for aptitude and general awareness."
+   ],
+   "weeks": [
+    {
+     "week": 1,
+     "focus": "Core subjects, part 1",
+     "daily": [
+      "60 min: two core electrical subjects",
+      "30 min: aptitude"
+     ],
+     "quiz": [
+      "Number system",
+      "Percentage"
+     ]
+    },
+    {
+     "week": 2,
+     "focus": "Core subjects, part 2",
+     "daily": [
+      "60 min: next two core subjects",
+      "30 min: reasoning"
+     ],
+     "quiz": [
+      "Analogies",
+      "Series"
+     ]
+    },
+    {
+     "week": 3,
+     "focus": "Formulas and standards",
+     "daily": [
+      "60 min: formula sheet and codes for your branch",
+      "30 min: general awareness"
+     ],
+     "quiz": [
+      "General science",
+      "Indian polity"
+     ]
+    },
+    {
+     "week": 4,
+     "focus": "Practice",
+     "daily": [
+      "60 min: past questions from the notice's syllabus",
+      "30 min: revise weak topics"
+     ],
+     "quiz": [
+      "Time and work",
+      "Coding and decoding"
+     ]
+    }
+   ],
+   "resources": [
+    {
+     "name": "SWAYAM (free courses)",
+     "url": "https://swayam.gov.in",
+     "what": "Free government courses, including DBMS, OS and networks."
+    },
+    {
+     "name": "APSPDCL careers",
+     "url": "https://www.apspdcl.in/careers.php",
+     "what": "AP power company recruitment notices."
+    }
+   ],
+   "previousPapers": [],
+   "tip": "Branch questions are not in the topic quiz yet. Aptitude and awareness are."
+  },
+  {
+   "jobId": "ap-power-other",
+   "name": "AP Power other posts",
+   "level": "ITI, diploma, 12th or degree, by post",
+   "states": [
+    "Andhra Pradesh"
+   ],
+   "intro": "Sub Engineer, Junior Assistant and Lineman posts in AP power companies.",
+   "pattern": [
+    {
+     "stage": "What the exam covers",
+     "rows": [
+      "Your trade or diploma subject for technical posts",
+      "Aptitude, reasoning and general awareness",
+      "Check the latest notification for the exact papers and marks"
+     ]
+    }
+   ],
+   "source": {
+    "url": "https://www.apspdcl.in/careers.php",
+    "label": "APSPDCL careers",
+    "official": true,
+    "note": "I could not open the official scheme from here. Check the paper list in the latest notification before you rely on it."
+   },
+   "firstSteps": [
+    "Find your post and its qualification in the notification.",
+    "Technical posts test your trade or diploma subject.",
+    "Practise arithmetic and reasoning daily."
+   ],
+   "weeks": [
+    {
+     "week": 1,
+     "focus": "Core subjects, part 1",
+     "daily": [
+      "60 min: two core trade or diploma subjects",
+      "30 min: aptitude"
+     ],
+     "quiz": [
+      "Number system",
+      "Percentage"
+     ]
+    },
+    {
+     "week": 2,
+     "focus": "Core subjects, part 2",
+     "daily": [
+      "60 min: next two core subjects",
+      "30 min: reasoning"
+     ],
+     "quiz": [
+      "Analogies",
+      "Series"
+     ]
+    },
+    {
+     "week": 3,
+     "focus": "Formulas and standards",
+     "daily": [
+      "60 min: formula sheet and codes for your branch",
+      "30 min: general awareness"
+     ],
+     "quiz": [
+      "General science",
+      "Indian polity"
+     ]
+    },
+    {
+     "week": 4,
+     "focus": "Practice",
+     "daily": [
+      "60 min: past questions from the notice's syllabus",
+      "30 min: revise weak topics"
+     ],
+     "quiz": [
+      "Time and work",
+      "Coding and decoding"
+     ]
+    }
+   ],
+   "resources": [
+    {
+     "name": "APSPDCL careers",
+     "url": "https://www.apspdcl.in/careers.php",
+     "what": "AP power company recruitment notices."
+    },
+    {
+     "name": "NCERT textbooks (free PDFs)",
+     "url": "https://ncert.nic.in/textbook.php",
+     "what": "Class 6 to 10 Maths for basics, and History, Geography and Polity books for general awareness."
+    }
+   ],
+   "previousPapers": [],
+   "tip": "Lineman posts also have a pole-climbing test. Read the notice."
+  },
+  {
+   "jobId": "ap-dsc",
+   "name": "AP DSC teacher",
+   "level": "Degree with D.El.Ed or B.Ed, and TET",
+   "states": [
+    "Andhra Pradesh"
+   ],
+   "intro": "Government school teacher posts in Andhra Pradesh.",
+   "pattern": [
+    {
+     "stage": "What the exam covers",
+     "rows": [
+      "Your teaching subject",
+      "Child development and teaching methods",
+      "General knowledge and current affairs",
+      "Check the latest notification for the exact papers and marks"
+     ]
+    }
+   ],
+   "source": {
+    "url": "https://cse.ap.gov.in",
+    "label": "AP School Education",
+    "official": true,
+    "note": "I could not open the official scheme from here. Check the paper list in the latest notification before you rely on it."
+   },
+   "firstSteps": [
+    "You need a teaching course and a TET pass first. Check both.",
+    "Revise your subject from the state textbooks you will teach.",
+    "Study child development and teaching methods daily."
+   ],
+   "weeks": [
+    {
+     "week": 1,
+     "focus": "Polity and the Constitution",
+     "daily": [
+      "45 min: Indian Constitution",
+      "30 min: number system and percentage",
+      "15 min: AP news"
+     ],
+     "quiz": [
+      "Indian polity",
+      "Number system",
+      "Percentage"
+     ]
+    },
+    {
+     "week": 2,
+     "focus": "History and AP history",
+     "daily": [
+      "45 min: Indian history",
+      "30 min: AP history and culture",
+      "15 min: reasoning"
+     ],
+     "quiz": [
+      "Indian history",
+      "Analogies",
+      "Series"
+     ]
+    },
+    {
+     "week": 3,
+     "focus": "Economy and geography",
+     "daily": [
+      "40 min: Indian and AP economy",
+      "30 min: geography",
+      "20 min: averages and ratio"
+     ],
+     "quiz": [
+      "Economy and banking basics",
+      "Indian geography",
+      "Averages"
+     ]
+    },
+    {
+     "week": 4,
+     "focus": "Science, current affairs and old papers",
+     "daily": [
+      "30 min: general science",
+      "30 min: current affairs from PIB",
+      "30 min: one old paper"
+     ],
+     "quiz": [
+      "General science",
+      "Coding and decoding"
+     ]
+    }
+   ],
+   "resources": [
+    {
+     "name": "AP School Education",
+     "url": "https://cse.ap.gov.in",
+     "what": "AP DSC and TET notices."
+    },
+    {
+     "name": "NCERT textbooks (free PDFs)",
+     "url": "https://ncert.nic.in/textbook.php",
+     "what": "Class 6 to 10 Maths for basics, and History, Geography and Polity books for general awareness."
+    }
+   ],
+   "previousPapers": [
+    {
+     "name": "AP School Education",
+     "url": "https://cse.ap.gov.in",
+     "what": "Official DSC and TET notices. Check for papers and keys after each exam."
+    }
+   ],
+   "tip": "State textbooks are the best guide to subject questions."
+  },
+  {
+   "jobId": "tgpsc-group1",
+   "name": "TGPSC Group 1",
+   "level": "Any degree",
+   "states": [
+    "Telangana"
+   ],
+   "intro": "Top Telangana state posts.",
+   "pattern": [
+    {
+     "stage": "What the exam covers",
+     "rows": [
+      "Preliminary: general studies and mental ability",
+      "Mains: descriptive papers on history, polity, economy, science and the Telangana movement",
+      "General English (qualifying)",
+      "Check the latest notification for the exact papers and marks"
+     ]
+    }
+   ],
+   "source": {
+    "url": "https://websitenew.tgpsc.gov.in",
+    "label": "TGPSC",
+    "official": true,
+    "note": "I could not open the official scheme from here. Check the paper list in the latest notification before you rely on it."
+   },
+   "firstSteps": [
+    "Group 1 Mains is descriptive, so practise writing from the start.",
+    "Begin with polity and the Telangana movement.",
+    "Read old papers on the TGPSC site."
+   ],
+   "weeks": [
+    {
+     "week": 1,
+     "focus": "Polity and the Constitution",
+     "daily": [
+      "45 min: Indian Constitution",
+      "30 min: number system and percentage",
+      "15 min: Telangana news"
+     ],
+     "quiz": [
+      "Indian polity",
+      "Number system",
+      "Percentage"
+     ]
+    },
+    {
+     "week": 2,
+     "focus": "History and Telangana history",
+     "daily": [
+      "45 min: Indian history",
+      "30 min: Telangana history and culture",
+      "15 min: reasoning"
+     ],
+     "quiz": [
+      "Indian history",
+      "Analogies",
+      "Series"
+     ]
+    },
+    {
+     "week": 3,
+     "focus": "Economy and geography",
+     "daily": [
+      "40 min: Indian and Telangana economy",
+      "30 min: geography",
+      "20 min: averages and ratio"
+     ],
+     "quiz": [
+      "Economy and banking basics",
+      "Indian geography",
+      "Averages"
+     ]
+    },
+    {
+     "week": 4,
+     "focus": "Science, current affairs and old papers",
+     "daily": [
+      "30 min: general science",
+      "30 min: current affairs from PIB",
+      "30 min: one old paper"
+     ],
+     "quiz": [
+      "General science",
+      "Coding and decoding"
+     ]
+    }
+   ],
+   "resources": [
+    {
+     "name": "TGPSC official site",
+     "url": "https://websitenew.tgpsc.gov.in",
+     "what": "Notifications, syllabus and old papers."
+    },
+    {
+     "name": "NCERT textbooks (free PDFs)",
+     "url": "https://ncert.nic.in/textbook.php",
+     "what": "Class 6 to 10 Maths for basics, and History, Geography and Polity books for general awareness."
+    },
+    {
+     "name": "Press Information Bureau",
+     "url": "https://pib.gov.in",
+     "what": "Official government news, for current affairs."
+    }
+   ],
+   "previousPapers": [
+    {
+     "name": "TGPSC official site",
+     "url": "https://websitenew.tgpsc.gov.in",
+     "what": "TGPSC posts question papers with keys after each exam. Look in its keys and question papers section."
+    }
+   ],
+   "tip": "Write one answer a day, even in the first month."
+  },
+  {
+   "jobId": "tgpsc-group4",
+   "name": "TGPSC Group 4",
+   "level": "Degree for most posts",
+   "states": [
+    "Telangana"
+   ],
+   "intro": "Junior Assistant and similar Telangana posts.",
+   "pattern": [
+    {
+     "stage": "Written test",
+     "rows": [
+      "One objective written test. Selection is by its marks.",
+      "Check the notification's Annexure III for the papers and marks"
+     ]
+    }
+   ],
+   "source": {
+    "url": "https://websitenew.tgpsc.gov.in",
+    "label": "TGPSC Notification 19/2022 (read from a copy)",
+    "official": false,
+    "note": "From a copy of Notification 19/2022: an objective test, by OMR or computer. Its scheme annexure was not in the copy, so the paper list is not confirmed."
+   },
+   "firstSteps": [
+    "It is one written test, so every mark counts.",
+    "Practise general studies and the secretarial abilities in the syllabus.",
+    "Solve old Group 4 papers from the TGPSC site."
+   ],
+   "weeks": [
+    {
+     "week": 1,
+     "focus": "Polity and the Constitution",
+     "daily": [
+      "45 min: Indian Constitution",
+      "30 min: number system and percentage",
+      "15 min: Telangana news"
+     ],
+     "quiz": [
+      "Indian polity",
+      "Number system",
+      "Percentage"
+     ]
+    },
+    {
+     "week": 2,
+     "focus": "History and Telangana history",
+     "daily": [
+      "45 min: Indian history",
+      "30 min: Telangana history and culture",
+      "15 min: reasoning"
+     ],
+     "quiz": [
+      "Indian history",
+      "Analogies",
+      "Series"
+     ]
+    },
+    {
+     "week": 3,
+     "focus": "Economy and geography",
+     "daily": [
+      "40 min: Indian and Telangana economy",
+      "30 min: geography",
+      "20 min: averages and ratio"
+     ],
+     "quiz": [
+      "Economy and banking basics",
+      "Indian geography",
+      "Averages"
+     ]
+    },
+    {
+     "week": 4,
+     "focus": "Science, current affairs and old papers",
+     "daily": [
+      "30 min: general science",
+      "30 min: current affairs from PIB",
+      "30 min: one old paper"
+     ],
+     "quiz": [
+      "General science",
+      "Coding and decoding"
+     ]
+    }
+   ],
+   "resources": [
+    {
+     "name": "TGPSC official site",
+     "url": "https://websitenew.tgpsc.gov.in",
+     "what": "Notifications, syllabus and old papers."
+    },
+    {
+     "name": "NCERT textbooks (free PDFs)",
+     "url": "https://ncert.nic.in/textbook.php",
+     "what": "Class 6 to 10 Maths for basics, and History, Geography and Polity books for general awareness."
+    },
+    {
+     "name": "Press Information Bureau",
+     "url": "https://pib.gov.in",
+     "what": "Official government news, for current affairs."
+    }
+   ],
+   "previousPapers": [
+    {
+     "name": "TGPSC official site",
+     "url": "https://websitenew.tgpsc.gov.in",
+     "what": "TGPSC posts question papers with keys after each exam. Look in its keys and question papers section."
+    }
+   ],
+   "tip": "Speed matters in a single objective test. Time yourself."
+  },
+  {
+   "jobId": "tg-police-si",
+   "name": "Telangana Police SI",
+   "level": "Any degree",
+   "states": [
+    "Telangana"
+   ],
+   "intro": "Sub Inspector posts through the Telangana Police Recruitment Board.",
+   "pattern": [
+    {
+     "stage": "Preliminary written test",
+     "rows": [
+      "One objective paper: Arithmetic and Reasoning, 100 questions; General Studies, 100 questions",
+      "200 marks, 3 hours",
+      "Qualifying: 30% (OC), 25% (BC), 20% (SC, ST, ex-servicemen)"
+     ],
+     "negative": "20% of a question's marks for each wrong answer"
+    },
+    {
+     "stage": "Physical tests",
+     "rows": [
+      "Men: 1600 m in 7 min 15 s, height at least 167.6 cm",
+      "Women: 800 m in 5 min 20 s, height at least 152.5 cm",
+      "Long jump and shot put, qualifying only"
+     ]
+    },
+    {
+     "stage": "Final written exam",
+     "rows": [
+      "Paper I English and Paper II Telugu or Urdu: 100 marks each, qualifying",
+      "Paper III Arithmetic and Reasoning: 200 marks",
+      "Paper IV General Studies: 200 marks",
+      "Rank is by Papers III and IV"
+     ],
+     "time": "3 hours each"
+    }
+   ],
+   "source": {
+    "url": "https://www.tgprb.in/SI_PC_2026/SI%20(Civil%20et%20al)%202026%20Notification%20dated%2029-07-2026.pdf",
+    "label": "TGPRB SI notification, 29 Jul 2026",
+    "official": true,
+    "note": "Read on 20 Dec 2026."
+   },
+   "firstSteps": [
+    "Arithmetic and reasoning are half the marks at both stages.",
+    "Start running now: physical tests come right after the preliminary test.",
+    "Prepare Telangana-specific general studies too."
+   ],
+   "weeks": [
+    {
+     "week": 1,
+     "focus": "Arithmetic basics",
+     "daily": [
+      "45 min: percentage, ratio, averages",
+      "30 min: reasoning",
+      "Run 2 km every morning"
+     ],
+     "quiz": [
+      "Percentage",
+      "Ratio and proportion",
+      "Averages",
+      "Analogies"
+     ]
+    },
+    {
+     "week": 2,
+     "focus": "More arithmetic and reasoning",
+     "daily": [
+      "45 min: time and work, time and distance",
+      "30 min: series, coding, blood relations",
+      "Run and long-jump practice"
+     ],
+     "quiz": [
+      "Time and work",
+      "Time, speed and distance",
+      "Series",
+      "Blood relations"
+     ]
+    },
+    {
+     "week": 3,
+     "focus": "General studies",
+     "daily": [
+      "40 min: Indian history and national movement",
+      "30 min: polity and geography",
+      "Run and shot-put practice"
+     ],
+     "quiz": [
+      "Indian history",
+      "Indian polity",
+      "Indian geography"
+     ]
+    },
+    {
+     "week": 4,
+     "focus": "Science and state topics",
+     "daily": [
+      "30 min: general science",
+      "30 min: state history and current events",
+      "30 min: one old paper"
+     ],
+     "quiz": [
+      "General science",
+      "Direction sense",
+      "Syllogism"
+     ]
+    }
+   ],
+   "resources": [
+    {
+     "name": "TGPRB official site",
+     "url": "https://www.tgprb.in/",
+     "what": "Telangana police recruitment notices, syllabus and results."
+    },
+    {
+     "name": "NCERT textbooks (free PDFs)",
+     "url": "https://ncert.nic.in/textbook.php",
+     "what": "Class 6 to 10 Maths for basics, and History, Geography and Polity books for general awareness."
+    },
+    {
+     "name": "Press Information Bureau",
+     "url": "https://pib.gov.in",
+     "what": "Official government news, for current affairs."
+    }
+   ],
+   "previousPapers": [
+    {
+     "name": "TGPRB official site",
+     "url": "https://www.tgprb.in/",
+     "what": "TGPRB posts preliminary keys after each test. Check its notices for papers."
+    }
+   ],
+   "tip": "A wrong answer costs a fifth of a mark, so guess only when you can rule out an option."
+  },
+  {
+   "jobId": "tg-police-pc",
+   "name": "Telangana Police Constable",
+   "level": "12th pass",
+   "states": [
+    "Telangana"
+   ],
+   "intro": "Police Constable posts through the Telangana Police Recruitment Board.",
+   "pattern": [
+    {
+     "stage": "Preliminary written test",
+     "rows": [
+      "One objective paper: 200 questions, 200 marks, 3 hours",
+      "Qualifying: 30% (OC), 25% (BC), 20% (SC, ST, ex-servicemen)"
+     ],
+     "negative": "20% of a question's marks for each wrong answer"
+    },
+    {
+     "stage": "Physical tests",
+     "rows": [
+      "Men: 1600 m in 7 min 15 s, height at least 167.6 cm",
+      "Women: 800 m in 5 min 20 s, height at least 152.5 cm",
+      "Long jump and shot put, qualifying only"
+     ]
+    },
+    {
+     "stage": "Final written exam",
+     "rows": [
+      "One objective paper: 200 marks, 3 hours",
+      "English, arithmetic, science, history, geography, polity, economy, reasoning, current events and Telangana topics",
+      "Rank is by this exam's marks"
+     ]
+    }
+   ],
+   "source": {
+    "url": "https://doc.tgprb.in/PC+(Civil+et+al)+2026+Notification+dated+29-07-2026.pdf",
+    "label": "TGPRB Constable notification, 29 Jul 2026",
+    "official": true,
+    "note": "Read on 20 Dec 2026."
+   },
+   "firstSteps": [
+    "The final exam covers many subjects, so build a daily routine.",
+    "Start running now: physical tests come after the first test.",
+    "Include Telangana topics in your general studies."
+   ],
+   "weeks": [
+    {
+     "week": 1,
+     "focus": "Arithmetic basics",
+     "daily": [
+      "45 min: percentage, ratio, averages",
+      "30 min: reasoning",
+      "Run 2 km every morning"
+     ],
+     "quiz": [
+      "Percentage",
+      "Ratio and proportion",
+      "Averages",
+      "Analogies"
+     ]
+    },
+    {
+     "week": 2,
+     "focus": "More arithmetic and reasoning",
+     "daily": [
+      "45 min: time and work, time and distance",
+      "30 min: series, coding, blood relations",
+      "Run and long-jump practice"
+     ],
+     "quiz": [
+      "Time and work",
+      "Time, speed and distance",
+      "Series",
+      "Blood relations"
+     ]
+    },
+    {
+     "week": 3,
+     "focus": "General studies",
+     "daily": [
+      "40 min: Indian history and national movement",
+      "30 min: polity and geography",
+      "Run and shot-put practice"
+     ],
+     "quiz": [
+      "Indian history",
+      "Indian polity",
+      "Indian geography"
+     ]
+    },
+    {
+     "week": 4,
+     "focus": "Science and state topics",
+     "daily": [
+      "30 min: general science",
+      "30 min: state history and current events",
+      "30 min: one old paper"
+     ],
+     "quiz": [
+      "General science",
+      "Direction sense",
+      "Syllogism"
+     ]
+    }
+   ],
+   "resources": [
+    {
+     "name": "TGPRB official site",
+     "url": "https://www.tgprb.in/",
+     "what": "Telangana police recruitment notices, syllabus and results."
+    },
+    {
+     "name": "NCERT textbooks (free PDFs)",
+     "url": "https://ncert.nic.in/textbook.php",
+     "what": "Class 6 to 10 Maths for basics, and History, Geography and Polity books for general awareness."
+    },
+    {
+     "name": "Press Information Bureau",
+     "url": "https://pib.gov.in",
+     "what": "Official government news, for current affairs."
+    }
+   ],
+   "previousPapers": [
+    {
+     "name": "TGPRB official site",
+     "url": "https://www.tgprb.in/",
+     "what": "TGPRB posts preliminary keys after each test. Check its notices for papers."
+    }
+   ],
+   "tip": "A wrong answer costs a fifth of a mark, so guess only when you can rule out an option."
+  },
+  {
+   "jobId": "tg-power",
+   "name": "Telangana Power jobs",
+   "level": "ITI, diploma, B.Tech or degree, by post",
+   "states": [
+    "Telangana"
+   ],
+   "intro": "Assistant Engineer, Sub Engineer and Junior Lineman posts in Telangana power companies.",
+   "pattern": [
+    {
+     "stage": "What the exam covers",
+     "rows": [
+      "Your engineering branch or trade",
+      "Aptitude and general awareness",
+      "Check the latest notification for the exact papers and marks"
+     ]
+    }
+   ],
+   "source": {
+    "url": "https://tgsouthernpower.org",
+    "label": "TGSPDCL",
+    "official": true,
+    "note": "I could not open the official scheme from here. Check the paper list in the latest notification before you rely on it."
+   },
+   "firstSteps": [
+    "Find your post and its qualification in the notification.",
+    "Most marks are usually from your branch or trade.",
+    "Practise aptitude daily."
+   ],
+   "weeks": [
+    {
+     "week": 1,
+     "focus": "Core subjects, part 1",
+     "daily": [
+      "60 min: two core electrical subjects",
+      "30 min: aptitude"
+     ],
+     "quiz": [
+      "Number system",
+      "Percentage"
+     ]
+    },
+    {
+     "week": 2,
+     "focus": "Core subjects, part 2",
+     "daily": [
+      "60 min: next two core subjects",
+      "30 min: reasoning"
+     ],
+     "quiz": [
+      "Analogies",
+      "Series"
+     ]
+    },
+    {
+     "week": 3,
+     "focus": "Formulas and standards",
+     "daily": [
+      "60 min: formula sheet and codes for your branch",
+      "30 min: general awareness"
+     ],
+     "quiz": [
+      "General science",
+      "Indian polity"
+     ]
+    },
+    {
+     "week": 4,
+     "focus": "Practice",
+     "daily": [
+      "60 min: past questions from the notice's syllabus",
+      "30 min: revise weak topics"
+     ],
+     "quiz": [
+      "Time and work",
+      "Coding and decoding"
+     ]
+    }
+   ],
+   "resources": [
+    {
+     "name": "TGSPDCL official site",
+     "url": "https://tgsouthernpower.org",
+     "what": "Telangana power company notices."
+    },
+    {
+     "name": "SWAYAM (free courses)",
+     "url": "https://swayam.gov.in",
+     "what": "Free government courses, including DBMS, OS and networks."
+    }
+   ],
+   "previousPapers": [],
+   "tip": "Branch questions are not in the topic quiz yet. Aptitude and awareness are."
+  },
+  {
+   "jobId": "tg-dsc",
+   "name": "Telangana DSC teacher",
+   "level": "Degree with D.El.Ed or B.Ed, and TET",
+   "states": [
+    "Telangana"
+   ],
+   "intro": "Government school teacher posts in Telangana.",
+   "pattern": [
+    {
+     "stage": "What the exam covers",
+     "rows": [
+      "Your teaching subject",
+      "Child development and teaching methods",
+      "General knowledge and current affairs",
+      "Check the latest notification for the exact papers and marks"
+     ]
+    }
+   ],
+   "source": {
+    "url": "https://tgdsc.aptonline.in",
+    "label": "Telangana DSC site",
+    "official": true,
+    "note": "I could not open the official scheme from here. Check the paper list in the latest notification before you rely on it."
+   },
+   "firstSteps": [
+    "You need a teaching course and a TET pass first. Check both.",
+    "Revise your subject from the state textbooks you will teach.",
+    "Study child development and teaching methods daily."
+   ],
+   "weeks": [
+    {
+     "week": 1,
+     "focus": "Polity and the Constitution",
+     "daily": [
+      "45 min: Indian Constitution",
+      "30 min: number system and percentage",
+      "15 min: Telangana news"
+     ],
+     "quiz": [
+      "Indian polity",
+      "Number system",
+      "Percentage"
+     ]
+    },
+    {
+     "week": 2,
+     "focus": "History and Telangana history",
+     "daily": [
+      "45 min: Indian history",
+      "30 min: Telangana history and culture",
+      "15 min: reasoning"
+     ],
+     "quiz": [
+      "Indian history",
+      "Analogies",
+      "Series"
+     ]
+    },
+    {
+     "week": 3,
+     "focus": "Economy and geography",
+     "daily": [
+      "40 min: Indian and Telangana economy",
+      "30 min: geography",
+      "20 min: averages and ratio"
+     ],
+     "quiz": [
+      "Economy and banking basics",
+      "Indian geography",
+      "Averages"
+     ]
+    },
+    {
+     "week": 4,
+     "focus": "Science, current affairs and old papers",
+     "daily": [
+      "30 min: general science",
+      "30 min: current affairs from PIB",
+      "30 min: one old paper"
+     ],
+     "quiz": [
+      "General science",
+      "Coding and decoding"
+     ]
+    }
+   ],
+   "resources": [
+    {
+     "name": "Telangana DSC site",
+     "url": "https://tgdsc.aptonline.in",
+     "what": "Telangana DSC notices."
+    },
+    {
+     "name": "NCERT textbooks (free PDFs)",
+     "url": "https://ncert.nic.in/textbook.php",
+     "what": "Class 6 to 10 Maths for basics, and History, Geography and Polity books for general awareness."
+    }
+   ],
+   "previousPapers": [
+    {
+     "name": "Telangana DSC site",
+     "url": "https://tgdsc.aptonline.in",
+     "what": "Official DSC notices. Check for papers and keys after each exam."
+    }
+   ],
+   "tip": "State textbooks are the best guide to subject questions."
   }
  ]
 }
