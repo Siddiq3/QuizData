@@ -1,0 +1,46 @@
+{
+ "results": [
+  {
+   "subject": "Geography",
+   "chapter": "Geography of Andhra Pradesh",
+   "slug": "geography-of-andhra-pradesh",
+   "file": "geography-of-andhra-pradesh.json",
+   "count": 5
+  },
+  {
+   "subject": "Social and Cultural History of Andhra Pradesh",
+   "chapter": "Ancient Andhra",
+   "slug": "ancient-andhra",
+   "file": "ancient-andhra.json",
+   "count": 4
+  },
+  {
+   "subject": "Social and Cultural History of Andhra Pradesh",
+   "chapter": "Andhradesa, 11th to 16th century",
+   "slug": "andhradesa-11th-to-16th-century",
+   "file": "andhradesa-11th-to-16th-century.json",
+   "count": 5
+  },
+  {
+   "subject": "Social and Cultural History of Andhra Pradesh",
+   "chapter": "Art and culture of Andhra Pradesh",
+   "slug": "art-and-culture-of-andhra-pradesh",
+   "file": "art-and-culture-of-andhra-pradesh.json",
+   "count": 4
+  },
+  {
+   "subject": "Social and Cultural History of Andhra Pradesh",
+   "chapter": "Formation of Andhra Pradesh",
+   "slug": "formation-of-andhra-pradesh",
+   "file": "formation-of-andhra-pradesh.json",
+   "count": 3
+  },
+  {
+   "subject": "Social and Cultural History of Andhra Pradesh",
+   "chapter": "Freedom movement in Andhra",
+   "slug": "freedom-movement-in-andhra",
+   "file": "freedom-movement-in-andhra.json",
+   "count": 3
+  }
+ ]
+}

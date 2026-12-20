@@ -1,0 +1,102 @@
+{
+ "results": [
+  {
+   "subject": "Civil Engineering",
+   "chapter": "Engineering Mechanics",
+   "slug": "engineering-mechanics",
+   "file": "engineering-mechanics.json",
+   "count": 5
+  },
+  {
+   "subject": "Civil Engineering",
+   "chapter": "Soil Mechanics",
+   "slug": "soil-mechanics",
+   "file": "soil-mechanics.json",
+   "count": 5
+  },
+  {
+   "subject": "Civil Engineering",
+   "chapter": "Solid Mechanics",
+   "slug": "solid-mechanics",
+   "file": "solid-mechanics.json",
+   "count": 5
+  },
+  {
+   "subject": "Civil Engineering",
+   "chapter": "Structural Analysis",
+   "slug": "structural-analysis",
+   "file": "structural-analysis.json",
+   "count": 5
+  },
+  {
+   "subject": "Civil Engineering",
+   "chapter": "Surveying",
+   "slug": "surveying",
+   "file": "surveying.json",
+   "count": 5
+  },
+  {
+   "subject": "Electrical Engineering",
+   "chapter": "A.C. Fundamentals",
+   "slug": "ac-fundamentals",
+   "file": "ac-fundamentals.json",
+   "count": 5
+  },
+  {
+   "subject": "Electrical Engineering",
+   "chapter": "Electrical Machines",
+   "slug": "electrical-machines",
+   "file": "electrical-machines.json",
+   "count": 5
+  },
+  {
+   "subject": "Electrical Engineering",
+   "chapter": "Fundamentals of Electrical Engineering",
+   "slug": "fundamentals-of-electrical-engineering",
+   "file": "fundamentals-of-electrical-engineering.json",
+   "count": 5
+  },
+  {
+   "subject": "Electrical Engineering",
+   "chapter": "Magnetic Circuits",
+   "slug": "magnetic-circuits",
+   "file": "magnetic-circuits.json",
+   "count": 5
+  },
+  {
+   "subject": "General Awareness",
+   "chapter": "General polity",
+   "slug": "general-polity",
+   "file": "general-polity.json",
+   "count": 8
+  },
+  {
+   "subject": "Mechanical Engineering",
+   "chapter": "Engineering Mechanics",
+   "slug": "engineering-mechanics",
+   "file": "engineering-mechanics.json",
+   "count": 5
+  },
+  {
+   "subject": "Mechanical Engineering",
+   "chapter": "Strength of Materials",
+   "slug": "strength-of-materials",
+   "file": "strength-of-materials.json",
+   "count": 5
+  },
+  {
+   "subject": "Mechanical Engineering",
+   "chapter": "Theory of Machines",
+   "slug": "theory-of-machines",
+   "file": "theory-of-machines.json",
+   "count": 5
+  },
+  {
+   "subject": "Mechanical Engineering",
+   "chapter": "Thermal Engineering",
+   "slug": "thermal-engineering",
+   "file": "thermal-engineering.json",
+   "count": 5
+  }
+ ]
+}
