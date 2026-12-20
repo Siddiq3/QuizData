@@ -126,7 +126,19 @@
      "what": "Notices, exam calendar and answer keys."
     }
    ],
-   "tip": "A right answer gives 2 marks and a wrong one takes away 0.5, so answer when you can rule out at least one option."
+   "tip": "A right answer gives 2 marks and a wrong one takes away 0.5, so answer when you can rule out at least one option.",
+   "previousPapers": [
+    {
+     "name": "SSC CGL previous papers on SATHEE (free)",
+     "url": "https://satheessc.iitk.ac.in/sathee-ssc/ssc-exams/ssc-cgl/ssc-details/previous-year-papers",
+     "what": "Year-wise papers with answer keys, on the Ministry of Education's SATHEE platform with IIT Kanpur."
+    },
+    {
+     "name": "SSC official site",
+     "url": "https://ssc.gov.in",
+     "what": "SSC posts each paper with its answer key here for a short time after the exam. Save it while it is up."
+    }
+   ]
   },
   {
    "jobId": "ibps-po",
@@ -254,7 +266,14 @@
      "what": "Official government news, for current affairs."
     }
    ],
-   "tip": "SBI PO has a similar three-section Prelims, so this plan also helps there. Check SBI's own notice."
+   "tip": "SBI PO has a similar three-section Prelims, so this plan also helps there. Check SBI's own notice.",
+   "previousPapers": [
+    {
+     "name": "IBPS official site",
+     "url": "https://www.ibps.in",
+     "what": "IBPS does not publish past papers. The information handout for each exam has sample questions."
+    }
+   ]
   },
   {
    "jobId": "ibps-clerk",
@@ -384,7 +403,14 @@
      "what": "Official government news, for current affairs."
     }
    ],
-   "tip": "SBI Clerk is a separate exam with its own notice. Most of the same topics apply."
+   "tip": "SBI Clerk is a separate exam with its own notice. Most of the same topics apply.",
+   "previousPapers": [
+    {
+     "name": "IBPS official site",
+     "url": "https://www.ibps.in",
+     "what": "IBPS does not publish past papers. The information handout for each exam has sample questions."
+    }
+   ]
   },
   {
    "jobId": "rrb-ntpc-graduate",
@@ -519,7 +545,14 @@
      "what": "Links to every regional RRB and their notices."
     }
    ],
-   "tip": "A wrong answer takes away a third of a mark, so a blind guess gains nothing on average. Guess only when you can rule out an option."
+   "tip": "A wrong answer takes away a third of a mark, so a blind guess gains nothing on average. Guess only when you can rule out an option.",
+   "previousPapers": [
+    {
+     "name": "RRB NTPC past questions on SATHEE (free)",
+     "url": "https://sathee.iitk.ac.in/sathee-railway-exams/student-corner/practice-set/rrb-ntpc",
+     "what": "Previous year questions and practice sets for RRB NTPC."
+    }
+   ]
   },
   {
    "jobId": "ssc-je",
@@ -634,7 +667,14 @@
      "what": "Notices, exam calendar and answer keys."
     }
    ],
-   "tip": "Branch questions are not in the topic quiz yet. Reasoning and General Awareness are."
+   "tip": "Branch questions are not in the topic quiz yet. Reasoning and General Awareness are.",
+   "previousPapers": [
+    {
+     "name": "SSC official site",
+     "url": "https://ssc.gov.in",
+     "what": "SSC posts each paper with its answer key here for a short time after the exam. Save it while it is up."
+    }
+   ]
   },
   {
    "jobId": "appsc-group2",
@@ -743,7 +783,14 @@
      "what": "Official government news, for current affairs."
     }
    ],
-   "tip": "Study in the language you will write the exam in, and check the language options in the notification."
+   "tip": "Study in the language you will write the exam in, and check the language options in the notification.",
+   "previousPapers": [
+    {
+     "name": "APPSC question papers",
+     "url": "https://portal-psc.ap.gov.in/HomePages/QuestionPapersofVariousNotifications.aspx",
+     "what": "Official papers, including the Group II Screening Test of Notification 18/2016."
+    }
+   ]
   },
   {
    "jobId": "tgpsc-group2",
@@ -848,7 +895,14 @@
      "what": "Official government news, for current affairs."
     }
    ],
-   "tip": "The exam is held in English, Telugu and Urdu."
+   "tip": "The exam is held in English, Telugu and Urdu.",
+   "previousPapers": [
+    {
+     "name": "TGPSC official site",
+     "url": "https://websitenew.tgpsc.gov.in",
+     "what": "TGPSC posts question papers with keys after each exam. Look in its keys and question papers section."
+    }
+   ]
   },
   {
    "jobId": "software-dev",
