@@ -232,6 +232,21 @@
   "Both papers are on the same day, with a break between them. Eat light and carry water if it is allowed.": "రెండు పేపర్లు ఒకే రోజు, మధ్యలో విరామంతో ఉంటాయి. తేలికగా తినండి, అనుమతి ఉంటే నీళ్లు తీసుకెళ్ళండి.",
   "You have about 1 minute 48 seconds for each question. Answer your strongest section first and come back to hard questions.": "ఒక్కో ప్రశ్నకు సుమారు 1 నిమిషం 48 సెకన్లు ఉంటాయి. మీకు బాగా వచ్చిన భాగం ముందు రాసి, కష్టమైన ప్రశ్నలకు తర్వాత రండి.",
   "Match each answer to the right question number on the answer sheet.": "ప్రతి సమాధానాన్ని ఆన్సర్ షీట్‌లో సరైన ప్రశ్న నంబర్‌కే గుర్తించండి.",
-  "If there is no negative marking, answer every question. If there is, guess only when you can rule out an option.": "నెగటివ్ మార్కింగ్ లేకపోతే అన్ని ప్రశ్నలకూ సమాధానం రాయండి. ఉంటే, కనీసం ఒక ఆప్షన్ తీసేయగలిగినప్పుడే ఊహించి రాయండి."
+  "If there is no negative marking, answer every question. If there is, guess only when you can rule out an option.": "నెగటివ్ మార్కింగ్ లేకపోతే అన్ని ప్రశ్నలకూ సమాధానం రాయండి. ఉంటే, కనీసం ఒక ఆప్షన్ తీసేయగలిగినప్పుడే ఊహించి రాయండి.",
+  "Assertion and reason: is each statement true, and does the reason explain the assertion? Solve 20 questions": "నిశ్చితం, కారణం (Assertion and reason): ప్రతి వాక్యం నిజమేనా, కారణం నిశ్చితాన్ని వివరిస్తుందా? 20 ప్రశ్నలు చేయండి",
+  "Data sufficiency, round 2: is statement I, statement II or both needed? Solve 20 questions": "డేటా సరిపోవడం (Data sufficiency), రెండో రౌండ్: వాక్యం I, వాక్యం II లేదా రెండూ అవసరమా? 20 ప్రశ్నలు చేయండి",
+  "Current affairs: reports, indexes and rankings of the last year, and where India and the states stand. Make a one-page note": "కరెంట్ అఫైర్స్: గత ఏడాది నివేదికలు, సూచీలు, ర్యాంకులు; భారత్, రాష్ట్రాలు ఎక్కడ ఉన్నాయి. ఒక పేజీ నోట్ రాయండి",
+  "Current affairs: summits, agreements, defence and space missions of the last year. Make a one-page note": "కరెంట్ అఫైర్స్: గత ఏడాది శిఖరాగ్ర సమావేశాలు, ఒప్పందాలు, రక్షణ, అంతరిక్ష మిషన్లు. ఒక పేజీ నోట్ రాయండి",
+  "AP extra (lower priority): Andhra history, the formation of the state, and AP geography and schemes. Make a one-page note": "AP అదనం (తక్కువ ప్రాధాన్యం): ఆంధ్ర చరిత్ర, రాష్ట్ర అవతరణ, AP భౌగోళికం, పథకాలు. ఒక పేజీ నోట్ రాయండి",
+  "Paper I is arithmetic and reasoning (SSC standard), Paper II is general studies (degree standard): 100 questions, 100 marks and 3 hours each": "పేపర్ I అంకగణితం, రీజనింగ్ (SSC స్థాయి), పేపర్ II జనరల్ స్టడీస్ (డిగ్రీ స్థాయి): ఒక్కోటి 100 ప్రశ్నలు, 100 మార్కులు, 3 గంటలు",
+  "Pass each paper with at least 40% (OC and EWS), 35% (BC) or 30% (SC and ST). Prelims marks do not count in the final selection": "ప్రతి పేపర్‌లో కనీసం 40% (OC, EWS), 35% (BC) లేదా 30% (SC, ST) రావాలి. ప్రిలిమ్స్ మార్కులు తుది ఎంపికలో లెక్కలోకి రావు",
+  "Questions are in English, Telugu and Urdu. Answer on the OMR sheet with a blue or black ball point pen": "ప్రశ్నలు ఇంగ్లీష్, తెలుగు, ఉర్దూలో ఉంటాయి. నీలం లేదా నలుపు బాల్ పాయింట్ పెన్‌తో OMR షీట్‌పై జవాబు రాయండి",
+  "The notification does not mention negative marking, and the 2023 paper said there were no negative marks": "నోటిఫికేషన్‌లో నెగటివ్ మార్కింగ్ గురించి లేదు. 2023 పేపర్‌లో నెగటివ్ మార్కులు లేవని ఉంది",
+  "The syllabus has no Andhra Pradesh section. Past papers asked only a few AP questions, inside history and current affairs": "సిలబస్‌లో ఆంధ్రప్రదేశ్ విభాగం లేదు. పాత పేపర్లలో చరిత్ర, కరెంట్ అఫైర్స్‌లో కొన్ని AP ప్రశ్నలు మాత్రమే వచ్చాయి",
+  "SLPRB notification, 16 Sep 2026, and press note, 26 Nov 2026": "SLPRB నోటిఫికేషన్, 16 సెప్టెంబర్ 2026, ప్రెస్ నోట్, 26 నవంబర్ 2026",
+  "Pattern, pass marks and physical tests are from the notification (Rc.No.81/SLPRB/Rect.1/2026). Posts and exam dates are from the press note.": "పరీక్ష విధానం, పాస్ మార్కులు, ఫిజికల్ టెస్టులు నోటిఫికేషన్ (Rc.No.81/SLPRB/Rect.1/2026) నుండి. పోస్టులు, పరీక్ష తేదీలు ప్రెస్ నోట్ నుండి.",
+  "SI (Civil): run 1600 m (men 8 min, women 10 min 30 s) and pass one of 100 m (men 15 s, women 18 s) or long jump (men 3.80 m, women 2.75 m).": "SI (సివిల్): 1600 మీ పరుగు (పురుషులు 8 ని, మహిళలు 10 ని 30 సె), ఇంకా 100 మీ (పురుషులు 15 సె, మహిళలు 18 సె) లేదా లాంగ్ జంప్ (పురుషులు 3.80 మీ, మహిళలు 2.75 మీ)లో ఒకటి పాస్ కావాలి.",
+  "Reserve SI must pass all three events. Ex-servicemen have their own limits: see the notification.": "రిజర్వ్ SI మూడు ఈవెంట్లూ పాస్ కావాలి. మాజీ సైనికులకు వేరే పరిమితులు ఉన్నాయి: నోటిఫికేషన్ చూడండి.",
+  "The 2023 paper had no negative marks. Unless your question paper says otherwise, answer every question.": "2023 పేపర్‌లో నెగటివ్ మార్కులు లేవు. మీ ప్రశ్నాపత్రంలో వేరేగా చెప్పకపోతే, ప్రతి ప్రశ్నకు జవాబు రాయండి."
  }
 }

@@ -1247,20 +1247,36 @@
    "intro": "Andhra Pradesh police recruitment through SLPRB.",
    "pattern": [
     {
-     "stage": "What the exam covers",
+     "stage": "SI preliminary written test",
      "rows": [
-      "Arithmetic and reasoning",
-      "General studies",
-      "Physical tests (run, long jump, shot put) and body measurements",
-      "Check the latest notification for the exact papers and marks"
+      "Paper I: Arithmetic and reasoning, 100 questions, 100 marks, 3 hours (SSC standard)",
+      "Paper II: General studies, 100 questions, 100 marks, 3 hours (degree standard)",
+      "Pass each paper: 40% (OC, EWS), 35% (BC), 30% (SC, ST). Marks do not count in the final selection",
+      "Questions in English, Telugu and Urdu. The 2023 paper had no negative marks"
+     ]
+    },
+    {
+     "stage": "SI physical tests",
+     "rows": [
+      "SI (Civil): 1600 m run (men 8 min, women 10 min 30 s), plus 100 m run or long jump",
+      "Height at least 167.6 cm for men and 152.5 cm for women, lower for Agency-area ST candidates"
+     ]
+    },
+    {
+     "stage": "SI final written exam",
+     "rows": [
+      "Paper I English and Paper II Telugu or Urdu: descriptive, 100 marks each, qualifying",
+      "Paper III Arithmetic and reasoning: 200 questions, 200 marks",
+      "Paper IV General studies: 200 questions, 200 marks",
+      "Constable has its own pattern: check its notification"
      ]
     }
    ],
    "source": {
-    "url": "https://slprb.ap.gov.in",
-    "label": "AP SLPRB",
+    "url": "https://siddiq3.github.io/Api/apsi/notification-2026.pdf",
+    "label": "SLPRB SI notification, 16 Sep 2026",
     "official": true,
-    "note": "I could not open the official scheme from here. Check the paper list in the latest notification before you rely on it."
+    "note": "Rc.No.81/SLPRB/Rect.1/2026. Read on 21 Dec 2026."
    },
    "firstSteps": [
     "Start running now: physical tests come after the first written test.",
@@ -1345,6 +1361,16 @@
     }
    ],
    "previousPapers": [
+    {
+     "name": "SI final exam 2023, Paper III (Arithmetic and reasoning)",
+     "url": "https://siddiq3.github.io/Api/apsi/mains2023-paper3-arithmetic-reasoning.pdf",
+     "what": "Held 15 Oct 2023. 200 questions, no key."
+    },
+    {
+     "name": "SI final exam 2023, Paper IV (General studies)",
+     "url": "https://siddiq3.github.io/Api/apsi/mains2023-paper4-gs.pdf",
+     "what": "Held 15 Oct 2023. 200 questions, no key."
+    },
     {
      "name": "AP SLPRB official site",
      "url": "https://slprb.ap.gov.in",
