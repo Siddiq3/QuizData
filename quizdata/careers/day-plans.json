@@ -323,7 +323,11 @@
             },
             {
               "slot": "reasoning",
-              "text": "Blood relations. Solve 20 questions"
+              "text": "Blood relations. Solve 20 questions",
+              "quiz": {
+                "group": "Reasoning",
+                "chapter": "Blood relations"
+              }
             },
             {
               "slot": "gs",
@@ -383,7 +387,11 @@
             },
             {
               "slot": "reasoning",
-              "text": "Direction sense. Solve 20 questions"
+              "text": "Direction sense. Solve 20 questions",
+              "quiz": {
+                "group": "Reasoning",
+                "chapter": "Direction sense"
+              }
             },
             {
               "slot": "gs",
@@ -421,7 +429,11 @@
             },
             {
               "slot": "reasoning",
-              "text": "Order and ranking. Solve 20 questions"
+              "text": "Order and ranking. Solve 20 questions",
+              "quiz": {
+                "group": "Reasoning",
+                "chapter": "Order and ranking"
+              }
             },
             {
               "slot": "gs",
@@ -460,7 +472,11 @@
             },
             {
               "slot": "reasoning",
-              "text": "Seating arrangement in a row and around a table. Solve 20 questions"
+              "text": "Seating arrangement in a row and around a table. Solve 20 questions",
+              "quiz": {
+                "group": "Reasoning",
+                "chapter": "Seating arrangement"
+              }
             },
             {
               "slot": "gs",
@@ -779,7 +795,11 @@
             },
             {
               "slot": "reasoning",
-              "text": "Data sufficiency. Solve 20 questions"
+              "text": "Data sufficiency. Solve 20 questions",
+              "quiz": {
+                "group": "Reasoning",
+                "chapter": "Data sufficiency"
+              }
             },
             {
               "slot": "gs",
@@ -863,7 +883,11 @@
             },
             {
               "slot": "reasoning",
-              "text": "Symbols and mathematical operations. Solve 20 questions"
+              "text": "Symbols and mathematical operations. Solve 20 questions",
+              "quiz": {
+                "group": "Reasoning",
+                "chapter": "Symbols and mathematical operations"
+              }
             },
             {
               "slot": "gs",
@@ -1043,7 +1067,11 @@
           "tasks": [
             {
               "slot": "maths",
-              "text": "Clocks: angles between the hands, gaining and losing time. Solve 25 questions"
+              "text": "Clocks: angles between the hands, gaining and losing time. Solve 25 questions",
+              "quiz": {
+                "group": "Maths",
+                "chapter": "Clocks"
+              }
             },
             {
               "slot": "reasoning",
@@ -1079,7 +1107,11 @@
           "tasks": [
             {
               "slot": "maths",
-              "text": "Calendars: odd days and finding the day of a date. Solve 25 questions"
+              "text": "Calendars: odd days and finding the day of a date. Solve 25 questions",
+              "quiz": {
+                "group": "Maths",
+                "chapter": "Calendars"
+              }
             },
             {
               "slot": "reasoning",
