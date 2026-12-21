@@ -394,9 +394,54 @@ def build_ap_police_si():
     }
 
 
+def plan_texts(plan):
+    """Every text a student reads in a plan, in order, once each."""
+    out = []
+    def add(x):
+        if isinstance(x, str) and x not in out:
+            out.append(x)
+    for key in ("name", "short", "examName", "intro"):
+        add(plan[key])
+    for x in plan["howTo"]:
+        add(x)
+    for x in plan["slots"]:
+        add(x["name"])
+    for x in plan["phases"]:
+        add(x["name"])
+    for d in plan["days"]:
+        add(d.get("title"))
+        add(d.get("note"))
+        for t in d["tasks"]:
+            add(t["text"])
+    for f in plan["facts"]:
+        add(f["text"])
+    add(plan["source"]["label"])
+    add(plan["source"]["note"])
+    for e in plan.get("extras", []):
+        add(e["title"])
+        for r in e["rows"]:
+            add(r)
+    return out
+
+
 def main():
     out = sys.argv[1]
-    data = {"schema": 1, "checked": "21 Dec 2026", "plans": [build_ap_police_si()]}
+    plans = [build_ap_police_si()]
+    # Translations: tools/day_plans_i18n.json maps each English text to its translation, per language.
+    # The app shows the translation when the student's language has one, and English otherwise.
+    import os
+    i18n_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "day_plans_i18n.json")
+    with open(i18n_path, encoding="utf-8") as f:
+        i18n = json.load(f)
+    for plan in plans:
+        texts = plan_texts(plan)
+        plan["i18n"] = {}
+        for lang, table in i18n.items():
+            missing = [t for t in texts if t not in table]
+            if missing:
+                print(f"{plan['id']} {lang}: {len(missing)} texts not translated, e.g. {missing[0]!r}")
+            plan["i18n"][lang] = {t: table[t] for t in texts if t in table}
+    data = {"schema": 1, "checked": "21 Dec 2026", "plans": plans}
     with open(out, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=2)
         f.write("\n")
