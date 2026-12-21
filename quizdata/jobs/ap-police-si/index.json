@@ -1,0 +1,60 @@
+{
+ "results": [
+  {
+   "subject": "Arithmetic",
+   "chapter": "Calendars",
+   "slug": "calendars",
+   "file": "calendars.json",
+   "count": 21
+  },
+  {
+   "subject": "Arithmetic",
+   "chapter": "Clocks",
+   "slug": "clocks",
+   "file": "clocks.json",
+   "count": 21
+  },
+  {
+   "subject": "Reasoning and Mental Ability",
+   "chapter": "Blood relations",
+   "slug": "blood-relations",
+   "file": "blood-relations.json",
+   "count": 16
+  },
+  {
+   "subject": "Reasoning and Mental Ability",
+   "chapter": "Data sufficiency",
+   "slug": "data-sufficiency",
+   "file": "data-sufficiency.json",
+   "count": 16
+  },
+  {
+   "subject": "Reasoning and Mental Ability",
+   "chapter": "Direction sense",
+   "slug": "direction-sense",
+   "file": "direction-sense.json",
+   "count": 16
+  },
+  {
+   "subject": "Reasoning and Mental Ability",
+   "chapter": "Order and ranking",
+   "slug": "order-and-ranking",
+   "file": "order-and-ranking.json",
+   "count": 18
+  },
+  {
+   "subject": "Reasoning and Mental Ability",
+   "chapter": "Seating arrangement",
+   "slug": "seating-arrangement",
+   "file": "seating-arrangement.json",
+   "count": 11
+  },
+  {
+   "subject": "Reasoning and Mental Ability",
+   "chapter": "Symbols and mathematical operations",
+   "slug": "symbols-and-mathematical-operations",
+   "file": "symbols-and-mathematical-operations.json",
+   "count": 14
+  }
+ ]
+}
