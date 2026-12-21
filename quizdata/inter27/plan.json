@@ -1,0 +1,5286 @@
+{
+ "name": "65 Days Plan – Jr Inter 2027",
+ "start": "2026-12-21",
+ "end": "2027-02-23",
+ "examStart": "2027-02-24",
+ "coins": false,
+ "levels": [
+  [
+   "mpc",
+   "mpc",
+   "mpcBody"
+  ],
+  [
+   "bipc",
+   "bipc",
+   "bipcBody"
+  ]
+ ],
+ "subjects": {
+  "maths": {
+   "en": "Maths",
+   "te": "గణితం"
+  },
+  "physics": {
+   "en": "Physics",
+   "te": "భౌతిక శాస్త్రం"
+  },
+  "chemistry": {
+   "en": "Chemistry",
+   "te": "రసాయన శాస్త్రం"
+  },
+  "biology": {
+   "en": "Biology",
+   "te": "జీవ శాస్త్రం"
+  },
+  "english": {
+   "en": "English",
+   "te": "ఇంగ్లీష్"
+  },
+  "lang2": {
+   "en": "2nd Language",
+   "te": "రెండవ భాష"
+  }
+ },
+ "text": {
+  "en": {
+   "cardEyebrow": "JR INTER 2027 · REVISION",
+   "cardTitle": "65 Days Plan – Jr Inter 2027",
+   "dayLine": "Day {day} · {left} days to exam",
+   "beforeLine": "Starts 21 Dec · {left} days to exam",
+   "chooseLevel": "Choose your group",
+   "chooseLevelBody": "You can change it any time.",
+   "mpc": "📐 MPC",
+   "mpcBody": "Maths, Physics, Chemistry + English",
+   "bipc": "🧬 BiPC",
+   "bipcBody": "Biology, Physics, Chemistry + English",
+   "calendar": "All 65 days",
+   "answersSoon": "Write your answer, then check it with your textbook.",
+   "needInternet": "Connect to the internet so today counts in your streak.",
+   "timeWrong": "Your phone's date does not match today's date. Set it to automatic so today counts in your streak.",
+   "pastNote": "Streaks count only on the day itself. You can still study this day.",
+   "selfStudy": "Weekly revision",
+   "grandTest": "Full syllabus practice",
+   "study": "Study day",
+   "footer": "StudyGarage plan for AP Inter 1st year, NCERT Class 11 chapters. Exam dates: bie.ap.gov.in"
+  },
+  "te": {
+   "cardEyebrow": "జూనియర్ ఇంటర్ 2027 · రివిజన్",
+   "cardTitle": "65 రోజుల ప్రణాళిక – జూనియర్ ఇంటర్ 2027",
+   "dayLine": "{day}వ రోజు · పరీక్షకు {left} రోజులు",
+   "beforeLine": "డిసెంబర్ 21న మొదలు · పరీక్షకు {left} రోజులు",
+   "chooseLevel": "మీ గ్రూప్ ఎంచుకోండి",
+   "chooseLevelBody": "ఎప్పుడైనా మార్చుకోవచ్చు.",
+   "mpc": "📐 MPC",
+   "mpcBody": "గణితం, భౌతిక, రసాయన శాస్త్రం + ఇంగ్లీష్",
+   "bipc": "🧬 BiPC",
+   "bipcBody": "జీవ, భౌతిక, రసాయన శాస్త్రం + ఇంగ్లీష్",
+   "calendar": "మొత్తం 65 రోజులు",
+   "answersSoon": "జవాబు రాసి, పాఠ్యపుస్తకంతో సరిచూసుకోండి.",
+   "needInternet": "ఈరోజు స్ట్రీక్‌లో లెక్కకు రావడానికి ఇంటర్నెట్ ఆన్ చేయండి.",
+   "timeWrong": "మీ ఫోన్ తేదీ సరిగా లేదు. స్ట్రీక్ కోసం తేదీని ఆటోమేటిక్‌గా పెట్టండి.",
+   "pastNote": "స్ట్రీక్ ఆ రోజే లెక్కలోకి వస్తుంది. ఈ రోజును ఇప్పుడూ చదవవచ్చు.",
+   "selfStudy": "వారపు రివిజన్",
+   "grandTest": "పూర్తి సిలబస్ ప్రాక్టీస్",
+   "study": "చదువు రోజు",
+   "footer": "AP ఇంటర్ ప్రథమ సంవత్సరం కోసం StudyGarage ప్రణాళిక, NCERT Class 11 పాఠాలు. పరీక్ష తేదీలు: bie.ap.gov.in"
+  }
+ },
+ "days": [
+  {
+   "date": "2026-12-21",
+   "type": "study",
+   "sessions": [],
+   "events": [],
+   "note": "Round 1 (21 Dec – 31 Jan): one careful round of every chapter. Sundays: revise the week and your 2nd language.",
+   "topics": {
+    "mpc": [
+     {
+      "s": "maths",
+      "t": "Sets",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "1. Sets"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Units and Measurement",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "1. Units and Measurement"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Some Basic Concepts of Chemistry",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "1. Some Basic Concepts of Chemistry"
+      ]
+     }
+    ],
+    "bipc": [
+     {
+      "s": "biology",
+      "t": "The Living World",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "1. The Living World"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Units and Measurement",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "1. Units and Measurement"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Some Basic Concepts of Chemistry",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "1. Some Basic Concepts of Chemistry"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "type": "study",
+   "sessions": [],
+   "events": [],
+   "note": "",
+   "topics": {
+    "mpc": [
+     {
+      "s": "maths",
+      "t": "Sets",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "1. Sets"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Units and Measurement",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "1. Units and Measurement"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Some Basic Concepts of Chemistry",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "1. Some Basic Concepts of Chemistry"
+      ]
+     },
+     {
+      "s": "english",
+      "t": "Abraham Lincoln's Letter to his Son's Teacher",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "Prose 1. Abraham Lincoln's Letter to his Son's Teacher"
+      ]
+     }
+    ],
+    "bipc": [
+     {
+      "s": "biology",
+      "t": "The Living World",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "1. The Living World"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Units and Measurement",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "1. Units and Measurement"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Some Basic Concepts of Chemistry",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "1. Some Basic Concepts of Chemistry"
+      ]
+     },
+     {
+      "s": "english",
+      "t": "Abraham Lincoln's Letter to his Son's Teacher",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "Prose 1. Abraham Lincoln's Letter to his Son's Teacher"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "type": "study",
+   "sessions": [],
+   "events": [],
+   "note": "",
+   "topics": {
+    "mpc": [
+     {
+      "s": "maths",
+      "t": "Relations and Functions",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "2. Relations and Functions"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Motion in a Straight Line",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "2. Motion in a Straight Line"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Some Basic Concepts of Chemistry",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "1. Some Basic Concepts of Chemistry"
+      ]
+     }
+    ],
+    "bipc": [
+     {
+      "s": "biology",
+      "t": "Biological Classification",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "2. Biological Classification"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Motion in a Straight Line",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "2. Motion in a Straight Line"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Some Basic Concepts of Chemistry",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "1. Some Basic Concepts of Chemistry"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "date": "2026-12-24",
+   "type": "study",
+   "sessions": [],
+   "events": [],
+   "note": "",
+   "topics": {
+    "mpc": [
+     {
+      "s": "maths",
+      "t": "Relations and Functions",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "2. Relations and Functions"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Motion in a Straight Line",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "2. Motion in a Straight Line"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Some Basic Concepts of Chemistry",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "1. Some Basic Concepts of Chemistry"
+      ]
+     },
+     {
+      "s": "english",
+      "t": "She Conquered the Everest",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "Prose 2. She Conquered the Everest"
+      ]
+     }
+    ],
+    "bipc": [
+     {
+      "s": "biology",
+      "t": "Biological Classification",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "2. Biological Classification"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Motion in a Straight Line",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "2. Motion in a Straight Line"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Some Basic Concepts of Chemistry",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "1. Some Basic Concepts of Chemistry"
+      ]
+     },
+     {
+      "s": "english",
+      "t": "She Conquered the Everest",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "Prose 2. She Conquered the Everest"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "date": "2026-12-25",
+   "type": "study",
+   "sessions": [],
+   "events": [],
+   "note": "",
+   "topics": {
+    "mpc": [
+     {
+      "s": "maths",
+      "t": "Relations and Functions",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "2. Relations and Functions"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Motion in a Plane",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "3. Motion in a Plane"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Structure of Atom",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "2. Structure of Atom"
+      ]
+     }
+    ],
+    "bipc": [
+     {
+      "s": "biology",
+      "t": "Plant Kingdom",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "3. Plant Kingdom"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Motion in a Plane",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "3. Motion in a Plane"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Structure of Atom",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "2. Structure of Atom"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "date": "2026-12-26",
+   "type": "study",
+   "sessions": [],
+   "events": [],
+   "note": "",
+   "topics": {
+    "mpc": [
+     {
+      "s": "maths",
+      "t": "Trigonometric Functions",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "3. Trigonometric Functions"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Motion in a Plane",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "3. Motion in a Plane"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Structure of Atom",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "2. Structure of Atom"
+      ]
+     },
+     {
+      "s": "english",
+      "t": "Digital Technologies",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "Prose 3. Digital Technologies"
+      ]
+     }
+    ],
+    "bipc": [
+     {
+      "s": "biology",
+      "t": "Plant Kingdom",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "3. Plant Kingdom"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Motion in a Plane",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "3. Motion in a Plane"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Structure of Atom",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "2. Structure of Atom"
+      ]
+     },
+     {
+      "s": "english",
+      "t": "Digital Technologies",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "Prose 3. Digital Technologies"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "date": "2026-12-27",
+   "type": "selfStudy",
+   "sessions": [],
+   "events": [],
+   "note": "",
+   "topics": {
+    "mpc": [
+     {
+      "s": "maths",
+      "t": "Revise this week: Sets · Relations and Functions · Trigonometric Functions",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "1. Sets",
+       "2. Relations and Functions",
+       "3. Trigonometric Functions"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Revise this week: Units and Measurement · Motion in a Straight Line · Motion in a Plane",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "1. Units and Measurement",
+       "2. Motion in a Straight Line",
+       "3. Motion in a Plane"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Revise this week: Some Basic Concepts of Chemistry · Structure of Atom",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "1. Some Basic Concepts of Chemistry",
+       "2. Structure of Atom"
+      ]
+     },
+     {
+      "s": "english",
+      "t": "Revise this week: Abraham Lincoln's Letter to his Son's Teacher · She Conquered the Everest · Digital Technologies",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "Prose 1. Abraham Lincoln's Letter to his Son's Teacher",
+       "Prose 2. She Conquered the Everest",
+       "Prose 3. Digital Technologies"
+      ]
+     },
+     {
+      "s": "lang2",
+      "t": "Revise your 2nd language: poems, prose lessons and grammar",
+      "session": "",
+      "slip": "",
+      "ch": []
+     }
+    ],
+    "bipc": [
+     {
+      "s": "biology",
+      "t": "Revise this week: The Living World · Biological Classification · Plant Kingdom",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "1. The Living World",
+       "2. Biological Classification",
+       "3. Plant Kingdom"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Revise this week: Units and Measurement · Motion in a Straight Line · Motion in a Plane",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "1. Units and Measurement",
+       "2. Motion in a Straight Line",
+       "3. Motion in a Plane"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Revise this week: Some Basic Concepts of Chemistry · Structure of Atom",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "1. Some Basic Concepts of Chemistry",
+       "2. Structure of Atom"
+      ]
+     },
+     {
+      "s": "english",
+      "t": "Revise this week: Abraham Lincoln's Letter to his Son's Teacher · She Conquered the Everest · Digital Technologies",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "Prose 1. Abraham Lincoln's Letter to his Son's Teacher",
+       "Prose 2. She Conquered the Everest",
+       "Prose 3. Digital Technologies"
+      ]
+     },
+     {
+      "s": "lang2",
+      "t": "Revise your 2nd language: poems, prose lessons and grammar",
+      "session": "",
+      "slip": "",
+      "ch": []
+     }
+    ]
+   }
+  },
+  {
+   "date": "2026-12-28",
+   "type": "study",
+   "sessions": [],
+   "events": [],
+   "note": "",
+   "topics": {
+    "mpc": [
+     {
+      "s": "maths",
+      "t": "Trigonometric Functions",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "3. Trigonometric Functions"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Motion in a Plane",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "3. Motion in a Plane"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Structure of Atom",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "2. Structure of Atom"
+      ]
+     }
+    ],
+    "bipc": [
+     {
+      "s": "biology",
+      "t": "Animal Kingdom",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "4. Animal Kingdom"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Motion in a Plane",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "3. Motion in a Plane"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Structure of Atom",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "2. Structure of Atom"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "date": "2026-12-29",
+   "type": "study",
+   "sessions": [],
+   "events": [],
+   "note": "",
+   "topics": {
+    "mpc": [
+     {
+      "s": "maths",
+      "t": "Trigonometric Functions",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "3. Trigonometric Functions"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Laws of Motion",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "4. Laws of Motion"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Structure of Atom",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "2. Structure of Atom"
+      ]
+     },
+     {
+      "s": "english",
+      "t": "Disaster Management",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "Prose 4. Disaster Management"
+      ]
+     }
+    ],
+    "bipc": [
+     {
+      "s": "biology",
+      "t": "Animal Kingdom",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "4. Animal Kingdom"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Laws of Motion",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "4. Laws of Motion"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Structure of Atom",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "2. Structure of Atom"
+      ]
+     },
+     {
+      "s": "english",
+      "t": "Disaster Management",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "Prose 4. Disaster Management"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "date": "2026-12-30",
+   "type": "study",
+   "sessions": [],
+   "events": [],
+   "note": "",
+   "topics": {
+    "mpc": [
+     {
+      "s": "maths",
+      "t": "Trigonometric Functions",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "3. Trigonometric Functions"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Laws of Motion",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "4. Laws of Motion"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Structure of Atom",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "2. Structure of Atom"
+      ]
+     }
+    ],
+    "bipc": [
+     {
+      "s": "biology",
+      "t": "Morphology of Flowering Plants",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "5. Morphology of Flowering Plants"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Laws of Motion",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "4. Laws of Motion"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Structure of Atom",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "2. Structure of Atom"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "date": "2026-12-31",
+   "type": "study",
+   "sessions": [],
+   "events": [],
+   "note": "",
+   "topics": {
+    "mpc": [
+     {
+      "s": "maths",
+      "t": "Complex Numbers and Quadratic Equations",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "4. Complex Numbers and Quadratic Equations"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Laws of Motion",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "4. Laws of Motion"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Classification of Elements and Periodicity in Properties",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "3. Classification of Elements and Periodicity in Properties"
+      ]
+     },
+     {
+      "s": "english",
+      "t": "Commonwealth of Bees",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "Poetry 1. Commonwealth of Bees"
+      ]
+     }
+    ],
+    "bipc": [
+     {
+      "s": "biology",
+      "t": "Morphology of Flowering Plants",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "5. Morphology of Flowering Plants"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Laws of Motion",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "4. Laws of Motion"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Classification of Elements and Periodicity in Properties",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "3. Classification of Elements and Periodicity in Properties"
+      ]
+     },
+     {
+      "s": "english",
+      "t": "Commonwealth of Bees",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "Poetry 1. Commonwealth of Bees"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "date": "2027-01-01",
+   "type": "study",
+   "sessions": [],
+   "events": [],
+   "note": "",
+   "topics": {
+    "mpc": [
+     {
+      "s": "maths",
+      "t": "Complex Numbers and Quadratic Equations",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "4. Complex Numbers and Quadratic Equations"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Work, Energy and Power",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "5. Work, Energy and Power"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Classification of Elements and Periodicity in Properties",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "3. Classification of Elements and Periodicity in Properties"
+      ]
+     }
+    ],
+    "bipc": [
+     {
+      "s": "biology",
+      "t": "Anatomy of Flowering Plants",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "6. Anatomy of Flowering Plants"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Work, Energy and Power",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "5. Work, Energy and Power"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Classification of Elements and Periodicity in Properties",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "3. Classification of Elements and Periodicity in Properties"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "date": "2027-01-02",
+   "type": "study",
+   "sessions": [],
+   "events": [],
+   "note": "",
+   "topics": {
+    "mpc": [
+     {
+      "s": "maths",
+      "t": "Complex Numbers and Quadratic Equations",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "4. Complex Numbers and Quadratic Equations"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Work, Energy and Power",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "5. Work, Energy and Power"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Classification of Elements and Periodicity in Properties",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "3. Classification of Elements and Periodicity in Properties"
+      ]
+     },
+     {
+      "s": "english",
+      "t": "This is My Prayer to Thee, My Lord",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "Poetry 2. This is My Prayer to Thee, My Lord"
+      ]
+     }
+    ],
+    "bipc": [
+     {
+      "s": "biology",
+      "t": "Anatomy of Flowering Plants",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "6. Anatomy of Flowering Plants"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Work, Energy and Power",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "5. Work, Energy and Power"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Classification of Elements and Periodicity in Properties",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "3. Classification of Elements and Periodicity in Properties"
+      ]
+     },
+     {
+      "s": "english",
+      "t": "This is My Prayer to Thee, My Lord",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "Poetry 2. This is My Prayer to Thee, My Lord"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "date": "2027-01-03",
+   "type": "selfStudy",
+   "sessions": [],
+   "events": [],
+   "note": "",
+   "topics": {
+    "mpc": [
+     {
+      "s": "maths",
+      "t": "Revise this week: Trigonometric Functions · Complex Numbers and Quadratic Equations",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "3. Trigonometric Functions",
+       "4. Complex Numbers and Quadratic Equations"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Revise this week: Motion in a Plane · Laws of Motion · Work, Energy and Power",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "3. Motion in a Plane",
+       "4. Laws of Motion",
+       "5. Work, Energy and Power"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Revise this week: Structure of Atom · Classification of Elements and Periodicity in Properties",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "2. Structure of Atom",
+       "3. Classification of Elements and Periodicity in Properties"
+      ]
+     },
+     {
+      "s": "english",
+      "t": "Revise this week: Disaster Management · Commonwealth of Bees · This is My Prayer to Thee, My Lord",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "Prose 4. Disaster Management",
+       "Poetry 1. Commonwealth of Bees",
+       "Poetry 2. This is My Prayer to Thee, My Lord"
+      ]
+     },
+     {
+      "s": "lang2",
+      "t": "Revise your 2nd language: poems, prose lessons and grammar",
+      "session": "",
+      "slip": "",
+      "ch": []
+     }
+    ],
+    "bipc": [
+     {
+      "s": "biology",
+      "t": "Revise this week: Animal Kingdom · Morphology of Flowering Plants · Anatomy of Flowering Plants",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "4. Animal Kingdom",
+       "5. Morphology of Flowering Plants",
+       "6. Anatomy of Flowering Plants"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Revise this week: Motion in a Plane · Laws of Motion · Work, Energy and Power",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "3. Motion in a Plane",
+       "4. Laws of Motion",
+       "5. Work, Energy and Power"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Revise this week: Structure of Atom · Classification of Elements and Periodicity in Properties",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "2. Structure of Atom",
+       "3. Classification of Elements and Periodicity in Properties"
+      ]
+     },
+     {
+      "s": "english",
+      "t": "Revise this week: Disaster Management · Commonwealth of Bees · This is My Prayer to Thee, My Lord",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "Prose 4. Disaster Management",
+       "Poetry 1. Commonwealth of Bees",
+       "Poetry 2. This is My Prayer to Thee, My Lord"
+      ]
+     },
+     {
+      "s": "lang2",
+      "t": "Revise your 2nd language: poems, prose lessons and grammar",
+      "session": "",
+      "slip": "",
+      "ch": []
+     }
+    ]
+   }
+  },
+  {
+   "date": "2027-01-04",
+   "type": "study",
+   "sessions": [],
+   "events": [],
+   "note": "",
+   "topics": {
+    "mpc": [
+     {
+      "s": "maths",
+      "t": "Linear Inequalities",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "5. Linear Inequalities"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Work, Energy and Power",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "5. Work, Energy and Power"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Classification of Elements and Periodicity in Properties",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "3. Classification of Elements and Periodicity in Properties"
+      ]
+     }
+    ],
+    "bipc": [
+     {
+      "s": "biology",
+      "t": "Structural Organisation in Animals",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "7. Structural Organisation in Animals"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Work, Energy and Power",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "5. Work, Energy and Power"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Classification of Elements and Periodicity in Properties",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "3. Classification of Elements and Periodicity in Properties"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "date": "2027-01-05",
+   "type": "study",
+   "sessions": [],
+   "events": [],
+   "note": "",
+   "topics": {
+    "mpc": [
+     {
+      "s": "maths",
+      "t": "Permutations and Combinations",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "6. Permutations and Combinations"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "System of Particles and Rotational Motion",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "6. System of Particles and Rotational Motion"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Chemical Bonding and Molecular Structure",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "4. Chemical Bonding and Molecular Structure"
+      ]
+     },
+     {
+      "s": "english",
+      "t": "As I Grew Older",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "Poetry 3. As I Grew Older"
+      ]
+     }
+    ],
+    "bipc": [
+     {
+      "s": "biology",
+      "t": "Cell: The Unit of Life",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "8. Cell: The Unit of Life"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "System of Particles and Rotational Motion",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "6. System of Particles and Rotational Motion"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Chemical Bonding and Molecular Structure",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "4. Chemical Bonding and Molecular Structure"
+      ]
+     },
+     {
+      "s": "english",
+      "t": "As I Grew Older",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "Poetry 3. As I Grew Older"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "date": "2027-01-06",
+   "type": "study",
+   "sessions": [],
+   "events": [],
+   "note": "",
+   "topics": {
+    "mpc": [
+     {
+      "s": "maths",
+      "t": "Permutations and Combinations",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "6. Permutations and Combinations"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "System of Particles and Rotational Motion",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "6. System of Particles and Rotational Motion"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Chemical Bonding and Molecular Structure",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "4. Chemical Bonding and Molecular Structure"
+      ]
+     }
+    ],
+    "bipc": [
+     {
+      "s": "biology",
+      "t": "Cell: The Unit of Life",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "8. Cell: The Unit of Life"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "System of Particles and Rotational Motion",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "6. System of Particles and Rotational Motion"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Chemical Bonding and Molecular Structure",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "4. Chemical Bonding and Molecular Structure"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "date": "2027-01-07",
+   "type": "study",
+   "sessions": [],
+   "events": [],
+   "note": "",
+   "topics": {
+    "mpc": [
+     {
+      "s": "maths",
+      "t": "Permutations and Combinations",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "6. Permutations and Combinations"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "System of Particles and Rotational Motion",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "6. System of Particles and Rotational Motion"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Chemical Bonding and Molecular Structure",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "4. Chemical Bonding and Molecular Structure"
+      ]
+     },
+     {
+      "s": "english",
+      "t": "Engine Trouble",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "Non-detailed 1. Engine Trouble"
+      ]
+     }
+    ],
+    "bipc": [
+     {
+      "s": "biology",
+      "t": "Biomolecules",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "9. Biomolecules"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "System of Particles and Rotational Motion",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "6. System of Particles and Rotational Motion"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Chemical Bonding and Molecular Structure",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "4. Chemical Bonding and Molecular Structure"
+      ]
+     },
+     {
+      "s": "english",
+      "t": "Engine Trouble",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "Non-detailed 1. Engine Trouble"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "date": "2027-01-08",
+   "type": "study",
+   "sessions": [],
+   "events": [],
+   "note": "",
+   "topics": {
+    "mpc": [
+     {
+      "s": "maths",
+      "t": "Binomial Theorem",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "7. Binomial Theorem"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Gravitation",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "7. Gravitation"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Chemical Bonding and Molecular Structure",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "4. Chemical Bonding and Molecular Structure"
+      ]
+     }
+    ],
+    "bipc": [
+     {
+      "s": "biology",
+      "t": "Biomolecules",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "9. Biomolecules"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Gravitation",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "7. Gravitation"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Chemical Bonding and Molecular Structure",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "4. Chemical Bonding and Molecular Structure"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "date": "2027-01-09",
+   "type": "study",
+   "sessions": [],
+   "events": [],
+   "note": "",
+   "topics": {
+    "mpc": [
+     {
+      "s": "maths",
+      "t": "Binomial Theorem",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "7. Binomial Theorem"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Gravitation",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "7. Gravitation"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Chemical Bonding and Molecular Structure",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "4. Chemical Bonding and Molecular Structure"
+      ]
+     },
+     {
+      "s": "english",
+      "t": "The Last Leaf",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "Non-detailed 2. The Last Leaf"
+      ]
+     }
+    ],
+    "bipc": [
+     {
+      "s": "biology",
+      "t": "Cell Cycle and Cell Division",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "10. Cell Cycle and Cell Division"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Gravitation",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "7. Gravitation"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Chemical Bonding and Molecular Structure",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "4. Chemical Bonding and Molecular Structure"
+      ]
+     },
+     {
+      "s": "english",
+      "t": "The Last Leaf",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "Non-detailed 2. The Last Leaf"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "date": "2027-01-10",
+   "type": "selfStudy",
+   "sessions": [],
+   "events": [],
+   "note": "",
+   "topics": {
+    "mpc": [
+     {
+      "s": "maths",
+      "t": "Revise this week: Linear Inequalities · Permutations and Combinations · Binomial Theorem",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "5. Linear Inequalities",
+       "6. Permutations and Combinations",
+       "7. Binomial Theorem"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Revise this week: Work, Energy and Power · System of Particles and Rotational Motion · Gravitation",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "5. Work, Energy and Power",
+       "6. System of Particles and Rotational Motion",
+       "7. Gravitation"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Revise this week: Classification of Elements and Periodicity in Properties · Chemical Bonding and Molecular Structure",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "3. Classification of Elements and Periodicity in Properties",
+       "4. Chemical Bonding and Molecular Structure"
+      ]
+     },
+     {
+      "s": "english",
+      "t": "Revise this week: As I Grew Older · Engine Trouble · The Last Leaf",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "Poetry 3. As I Grew Older",
+       "Non-detailed 1. Engine Trouble",
+       "Non-detailed 2. The Last Leaf"
+      ]
+     },
+     {
+      "s": "lang2",
+      "t": "Revise your 2nd language: poems, prose lessons and grammar",
+      "session": "",
+      "slip": "",
+      "ch": []
+     }
+    ],
+    "bipc": [
+     {
+      "s": "biology",
+      "t": "Revise this week: Structural Organisation in Animals · Cell: The Unit of Life · Biomolecules · Cell Cycle and Cell Division",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "7. Structural Organisation in Animals",
+       "8. Cell: The Unit of Life",
+       "9. Biomolecules",
+       "10. Cell Cycle and Cell Division"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Revise this week: Work, Energy and Power · System of Particles and Rotational Motion · Gravitation",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "5. Work, Energy and Power",
+       "6. System of Particles and Rotational Motion",
+       "7. Gravitation"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Revise this week: Classification of Elements and Periodicity in Properties · Chemical Bonding and Molecular Structure",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "3. Classification of Elements and Periodicity in Properties",
+       "4. Chemical Bonding and Molecular Structure"
+      ]
+     },
+     {
+      "s": "english",
+      "t": "Revise this week: As I Grew Older · Engine Trouble · The Last Leaf",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "Poetry 3. As I Grew Older",
+       "Non-detailed 1. Engine Trouble",
+       "Non-detailed 2. The Last Leaf"
+      ]
+     },
+     {
+      "s": "lang2",
+      "t": "Revise your 2nd language: poems, prose lessons and grammar",
+      "session": "",
+      "slip": "",
+      "ch": []
+     }
+    ]
+   }
+  },
+  {
+   "date": "2027-01-11",
+   "type": "study",
+   "sessions": [],
+   "events": [],
+   "note": "",
+   "topics": {
+    "mpc": [
+     {
+      "s": "maths",
+      "t": "Sequences and Series",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "8. Sequences and Series"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Gravitation",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "7. Gravitation"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Thermodynamics",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "5. Thermodynamics"
+      ]
+     }
+    ],
+    "bipc": [
+     {
+      "s": "biology",
+      "t": "Cell Cycle and Cell Division",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "10. Cell Cycle and Cell Division"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Gravitation",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "7. Gravitation"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Thermodynamics",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "5. Thermodynamics"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "date": "2027-01-12",
+   "type": "study",
+   "sessions": [],
+   "events": [],
+   "note": "",
+   "topics": {
+    "mpc": [
+     {
+      "s": "maths",
+      "t": "Sequences and Series",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "8. Sequences and Series"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Mechanical Properties of Solids",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "8. Mechanical Properties of Solids"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Thermodynamics",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "5. Thermodynamics"
+      ]
+     },
+     {
+      "s": "english",
+      "t": "Reading Comprehension",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "Grammar 1. Reading Comprehension"
+      ]
+     }
+    ],
+    "bipc": [
+     {
+      "s": "biology",
+      "t": "Photosynthesis in Higher Plants",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "11. Photosynthesis in Higher Plants"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Mechanical Properties of Solids",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "8. Mechanical Properties of Solids"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Thermodynamics",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "5. Thermodynamics"
+      ]
+     },
+     {
+      "s": "english",
+      "t": "Reading Comprehension",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "Grammar 1. Reading Comprehension"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "date": "2027-01-13",
+   "type": "study",
+   "sessions": [],
+   "events": [],
+   "note": "",
+   "topics": {
+    "mpc": [
+     {
+      "s": "maths",
+      "t": "Sequences and Series",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "8. Sequences and Series"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Mechanical Properties of Solids",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "8. Mechanical Properties of Solids"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Thermodynamics",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "5. Thermodynamics"
+      ]
+     }
+    ],
+    "bipc": [
+     {
+      "s": "biology",
+      "t": "Photosynthesis in Higher Plants",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "11. Photosynthesis in Higher Plants"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Mechanical Properties of Solids",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "8. Mechanical Properties of Solids"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Thermodynamics",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "5. Thermodynamics"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "date": "2027-01-14",
+   "type": "study",
+   "sessions": [],
+   "events": [],
+   "note": "",
+   "topics": {
+    "mpc": [
+     {
+      "s": "maths",
+      "t": "Straight Lines",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "9. Straight Lines"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Mechanical Properties of Fluids",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "9. Mechanical Properties of Fluids"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Thermodynamics",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "5. Thermodynamics"
+      ]
+     },
+     {
+      "s": "english",
+      "t": "Reading Comprehension",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "Grammar 1. Reading Comprehension"
+      ]
+     }
+    ],
+    "bipc": [
+     {
+      "s": "biology",
+      "t": "Respiration in Plants",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "12. Respiration in Plants"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Mechanical Properties of Fluids",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "9. Mechanical Properties of Fluids"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Thermodynamics",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "5. Thermodynamics"
+      ]
+     },
+     {
+      "s": "english",
+      "t": "Reading Comprehension",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "Grammar 1. Reading Comprehension"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "date": "2027-01-15",
+   "type": "study",
+   "sessions": [],
+   "events": [],
+   "note": "",
+   "topics": {
+    "mpc": [
+     {
+      "s": "maths",
+      "t": "Straight Lines",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "9. Straight Lines"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Mechanical Properties of Fluids",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "9. Mechanical Properties of Fluids"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Equilibrium",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "6. Equilibrium"
+      ]
+     }
+    ],
+    "bipc": [
+     {
+      "s": "biology",
+      "t": "Respiration in Plants",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "12. Respiration in Plants"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Mechanical Properties of Fluids",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "9. Mechanical Properties of Fluids"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Equilibrium",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "6. Equilibrium"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "date": "2027-01-16",
+   "type": "study",
+   "sessions": [],
+   "events": [],
+   "note": "",
+   "topics": {
+    "mpc": [
+     {
+      "s": "maths",
+      "t": "Straight Lines",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "9. Straight Lines"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Mechanical Properties of Fluids",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "9. Mechanical Properties of Fluids"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Equilibrium",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "6. Equilibrium"
+      ]
+     },
+     {
+      "s": "english",
+      "t": "Correction of Sentences",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "Grammar 2. Correction of Sentences"
+      ]
+     }
+    ],
+    "bipc": [
+     {
+      "s": "biology",
+      "t": "Plant Growth and Development",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "13. Plant Growth and Development"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Mechanical Properties of Fluids",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "9. Mechanical Properties of Fluids"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Equilibrium",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "6. Equilibrium"
+      ]
+     },
+     {
+      "s": "english",
+      "t": "Correction of Sentences",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "Grammar 2. Correction of Sentences"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "date": "2027-01-17",
+   "type": "selfStudy",
+   "sessions": [],
+   "events": [],
+   "note": "",
+   "topics": {
+    "mpc": [
+     {
+      "s": "maths",
+      "t": "Revise this week: Sequences and Series · Straight Lines",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "8. Sequences and Series",
+       "9. Straight Lines"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Revise this week: Gravitation · Mechanical Properties of Solids · Mechanical Properties of Fluids",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "7. Gravitation",
+       "8. Mechanical Properties of Solids",
+       "9. Mechanical Properties of Fluids"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Revise this week: Thermodynamics · Equilibrium",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "5. Thermodynamics",
+       "6. Equilibrium"
+      ]
+     },
+     {
+      "s": "english",
+      "t": "Revise this week: Reading Comprehension · Correction of Sentences",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "Grammar 1. Reading Comprehension",
+       "Grammar 2. Correction of Sentences"
+      ]
+     },
+     {
+      "s": "lang2",
+      "t": "Revise your 2nd language: poems, prose lessons and grammar",
+      "session": "",
+      "slip": "",
+      "ch": []
+     }
+    ],
+    "bipc": [
+     {
+      "s": "biology",
+      "t": "Revise this week: Cell Cycle and Cell Division · Photosynthesis in Higher Plants · Respiration in Plants · Plant Growth and Development",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "10. Cell Cycle and Cell Division",
+       "11. Photosynthesis in Higher Plants",
+       "12. Respiration in Plants",
+       "13. Plant Growth and Development"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Revise this week: Gravitation · Mechanical Properties of Solids · Mechanical Properties of Fluids",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "7. Gravitation",
+       "8. Mechanical Properties of Solids",
+       "9. Mechanical Properties of Fluids"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Revise this week: Thermodynamics · Equilibrium",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "5. Thermodynamics",
+       "6. Equilibrium"
+      ]
+     },
+     {
+      "s": "english",
+      "t": "Revise this week: Reading Comprehension · Correction of Sentences",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "Grammar 1. Reading Comprehension",
+       "Grammar 2. Correction of Sentences"
+      ]
+     },
+     {
+      "s": "lang2",
+      "t": "Revise your 2nd language: poems, prose lessons and grammar",
+      "session": "",
+      "slip": "",
+      "ch": []
+     }
+    ]
+   }
+  },
+  {
+   "date": "2027-01-18",
+   "type": "study",
+   "sessions": [],
+   "events": [],
+   "note": "",
+   "topics": {
+    "mpc": [
+     {
+      "s": "maths",
+      "t": "Conic Sections",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "10. Conic Sections"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Thermal Properties of Matter",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "10. Thermal Properties of Matter"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Equilibrium",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "6. Equilibrium"
+      ]
+     }
+    ],
+    "bipc": [
+     {
+      "s": "biology",
+      "t": "Breathing and Exchange of Gases",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "14. Breathing and Exchange of Gases"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Thermal Properties of Matter",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "10. Thermal Properties of Matter"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Equilibrium",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "6. Equilibrium"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "date": "2027-01-19",
+   "type": "study",
+   "sessions": [],
+   "events": [],
+   "note": "",
+   "topics": {
+    "mpc": [
+     {
+      "s": "maths",
+      "t": "Conic Sections",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "10. Conic Sections"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Thermal Properties of Matter",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "10. Thermal Properties of Matter"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Equilibrium",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "6. Equilibrium"
+      ]
+     },
+     {
+      "s": "english",
+      "t": "Correction of Sentences",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "Grammar 2. Correction of Sentences"
+      ]
+     }
+    ],
+    "bipc": [
+     {
+      "s": "biology",
+      "t": "Breathing and Exchange of Gases",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "14. Breathing and Exchange of Gases"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Thermal Properties of Matter",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "10. Thermal Properties of Matter"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Equilibrium",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "6. Equilibrium"
+      ]
+     },
+     {
+      "s": "english",
+      "t": "Correction of Sentences",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "Grammar 2. Correction of Sentences"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "date": "2027-01-20",
+   "type": "study",
+   "sessions": [],
+   "events": [],
+   "note": "",
+   "topics": {
+    "mpc": [
+     {
+      "s": "maths",
+      "t": "Conic Sections",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "10. Conic Sections"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Thermodynamics",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "11. Thermodynamics"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Redox Reactions",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "7. Redox Reactions"
+      ]
+     }
+    ],
+    "bipc": [
+     {
+      "s": "biology",
+      "t": "Body Fluids and Circulation",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "15. Body Fluids and Circulation"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Thermodynamics",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "11. Thermodynamics"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Redox Reactions",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "7. Redox Reactions"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "date": "2027-01-21",
+   "type": "study",
+   "sessions": [],
+   "events": [],
+   "note": "",
+   "topics": {
+    "mpc": [
+     {
+      "s": "maths",
+      "t": "Introduction to Three Dimensional Geometry",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "11. Introduction to Three Dimensional Geometry"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Thermodynamics",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "11. Thermodynamics"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Redox Reactions",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "7. Redox Reactions"
+      ]
+     },
+     {
+      "s": "english",
+      "t": "Articles and Prepositions",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "Grammar 3. Articles and Prepositions"
+      ]
+     }
+    ],
+    "bipc": [
+     {
+      "s": "biology",
+      "t": "Body Fluids and Circulation",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "15. Body Fluids and Circulation"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Thermodynamics",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "11. Thermodynamics"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Redox Reactions",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "7. Redox Reactions"
+      ]
+     },
+     {
+      "s": "english",
+      "t": "Articles and Prepositions",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "Grammar 3. Articles and Prepositions"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "date": "2027-01-22",
+   "type": "study",
+   "sessions": [],
+   "events": [],
+   "note": "",
+   "topics": {
+    "mpc": [
+     {
+      "s": "maths",
+      "t": "Limits and Derivatives",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "12. Limits and Derivatives"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Thermodynamics",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "11. Thermodynamics"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Redox Reactions",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "7. Redox Reactions"
+      ]
+     }
+    ],
+    "bipc": [
+     {
+      "s": "biology",
+      "t": "Excretory Products and their Elimination",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "16. Excretory Products and their Elimination"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Thermodynamics",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "11. Thermodynamics"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Redox Reactions",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "7. Redox Reactions"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "date": "2027-01-23",
+   "type": "study",
+   "sessions": [],
+   "events": [],
+   "note": "",
+   "topics": {
+    "mpc": [
+     {
+      "s": "maths",
+      "t": "Limits and Derivatives",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "12. Limits and Derivatives"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Kinetic Theory",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "12. Kinetic Theory"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Organic Chemistry – Some Basic Principles and Techniques",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "8. Organic Chemistry – Some Basic Principles and Techniques"
+      ]
+     },
+     {
+      "s": "english",
+      "t": "Articles and Prepositions",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "Grammar 3. Articles and Prepositions"
+      ]
+     }
+    ],
+    "bipc": [
+     {
+      "s": "biology",
+      "t": "Excretory Products and their Elimination",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "16. Excretory Products and their Elimination"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Kinetic Theory",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "12. Kinetic Theory"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Organic Chemistry – Some Basic Principles and Techniques",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "8. Organic Chemistry – Some Basic Principles and Techniques"
+      ]
+     },
+     {
+      "s": "english",
+      "t": "Articles and Prepositions",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "Grammar 3. Articles and Prepositions"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "date": "2027-01-24",
+   "type": "selfStudy",
+   "sessions": [],
+   "events": [],
+   "note": "",
+   "topics": {
+    "mpc": [
+     {
+      "s": "maths",
+      "t": "Revise this week: Conic Sections · Introduction to Three Dimensional Geometry · Limits and Derivatives",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "10. Conic Sections",
+       "11. Introduction to Three Dimensional Geometry",
+       "12. Limits and Derivatives"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Revise this week: Thermal Properties of Matter · Thermodynamics · Kinetic Theory",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "10. Thermal Properties of Matter",
+       "11. Thermodynamics",
+       "12. Kinetic Theory"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Revise this week: Equilibrium · Redox Reactions · Organic Chemistry – Some Basic Principles and Techniques",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "6. Equilibrium",
+       "7. Redox Reactions",
+       "8. Organic Chemistry – Some Basic Principles and Techniques"
+      ]
+     },
+     {
+      "s": "english",
+      "t": "Revise this week: Correction of Sentences · Articles and Prepositions",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "Grammar 2. Correction of Sentences",
+       "Grammar 3. Articles and Prepositions"
+      ]
+     },
+     {
+      "s": "lang2",
+      "t": "Revise your 2nd language: poems, prose lessons and grammar",
+      "session": "",
+      "slip": "",
+      "ch": []
+     }
+    ],
+    "bipc": [
+     {
+      "s": "biology",
+      "t": "Revise this week: Breathing and Exchange of Gases · Body Fluids and Circulation · Excretory Products and their Elimination",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "14. Breathing and Exchange of Gases",
+       "15. Body Fluids and Circulation",
+       "16. Excretory Products and their Elimination"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Revise this week: Thermal Properties of Matter · Thermodynamics · Kinetic Theory",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "10. Thermal Properties of Matter",
+       "11. Thermodynamics",
+       "12. Kinetic Theory"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Revise this week: Equilibrium · Redox Reactions · Organic Chemistry – Some Basic Principles and Techniques",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "6. Equilibrium",
+       "7. Redox Reactions",
+       "8. Organic Chemistry – Some Basic Principles and Techniques"
+      ]
+     },
+     {
+      "s": "english",
+      "t": "Revise this week: Correction of Sentences · Articles and Prepositions",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "Grammar 2. Correction of Sentences",
+       "Grammar 3. Articles and Prepositions"
+      ]
+     },
+     {
+      "s": "lang2",
+      "t": "Revise your 2nd language: poems, prose lessons and grammar",
+      "session": "",
+      "slip": "",
+      "ch": []
+     }
+    ]
+   }
+  },
+  {
+   "date": "2027-01-25",
+   "type": "study",
+   "sessions": [],
+   "events": [],
+   "note": "",
+   "topics": {
+    "mpc": [
+     {
+      "s": "maths",
+      "t": "Limits and Derivatives",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "12. Limits and Derivatives"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Kinetic Theory",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "12. Kinetic Theory"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Organic Chemistry – Some Basic Principles and Techniques",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "8. Organic Chemistry – Some Basic Principles and Techniques"
+      ]
+     }
+    ],
+    "bipc": [
+     {
+      "s": "biology",
+      "t": "Locomotion and Movement",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "17. Locomotion and Movement"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Kinetic Theory",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "12. Kinetic Theory"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Organic Chemistry – Some Basic Principles and Techniques",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "8. Organic Chemistry – Some Basic Principles and Techniques"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "date": "2027-01-26",
+   "type": "study",
+   "sessions": [],
+   "events": [],
+   "note": "",
+   "topics": {
+    "mpc": [
+     {
+      "s": "maths",
+      "t": "Statistics",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "13. Statistics"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Oscillations",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "13. Oscillations"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Organic Chemistry – Some Basic Principles and Techniques",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "8. Organic Chemistry – Some Basic Principles and Techniques"
+      ]
+     },
+     {
+      "s": "english",
+      "t": "Tenses",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "Grammar 4. Tenses"
+      ]
+     }
+    ],
+    "bipc": [
+     {
+      "s": "biology",
+      "t": "Locomotion and Movement",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "17. Locomotion and Movement"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Oscillations",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "13. Oscillations"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Organic Chemistry – Some Basic Principles and Techniques",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "8. Organic Chemistry – Some Basic Principles and Techniques"
+      ]
+     },
+     {
+      "s": "english",
+      "t": "Tenses",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "Grammar 4. Tenses"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "date": "2027-01-27",
+   "type": "study",
+   "sessions": [],
+   "events": [],
+   "note": "",
+   "topics": {
+    "mpc": [
+     {
+      "s": "maths",
+      "t": "Statistics",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "13. Statistics"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Oscillations",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "13. Oscillations"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Organic Chemistry – Some Basic Principles and Techniques",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "8. Organic Chemistry – Some Basic Principles and Techniques"
+      ]
+     }
+    ],
+    "bipc": [
+     {
+      "s": "biology",
+      "t": "Neural Control and Coordination",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "18. Neural Control and Coordination"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Oscillations",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "13. Oscillations"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Organic Chemistry – Some Basic Principles and Techniques",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "8. Organic Chemistry – Some Basic Principles and Techniques"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "date": "2027-01-28",
+   "type": "study",
+   "sessions": [],
+   "events": [],
+   "note": "",
+   "topics": {
+    "mpc": [
+     {
+      "s": "maths",
+      "t": "Probability",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "14. Probability"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Oscillations",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "13. Oscillations"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Hydrocarbons",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "9. Hydrocarbons"
+      ]
+     },
+     {
+      "s": "english",
+      "t": "Vocabulary and Silent Letters",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "Grammar 5. Vocabulary and Silent Letters"
+      ]
+     }
+    ],
+    "bipc": [
+     {
+      "s": "biology",
+      "t": "Neural Control and Coordination",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "18. Neural Control and Coordination"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Oscillations",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "13. Oscillations"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Hydrocarbons",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "9. Hydrocarbons"
+      ]
+     },
+     {
+      "s": "english",
+      "t": "Vocabulary and Silent Letters",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "Grammar 5. Vocabulary and Silent Letters"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "date": "2027-01-29",
+   "type": "study",
+   "sessions": [],
+   "events": [],
+   "note": "",
+   "topics": {
+    "mpc": [
+     {
+      "s": "maths",
+      "t": "Probability",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "14. Probability"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Waves",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "14. Waves"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Hydrocarbons",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "9. Hydrocarbons"
+      ]
+     }
+    ],
+    "bipc": [
+     {
+      "s": "biology",
+      "t": "Chemical Coordination and Integration",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "19. Chemical Coordination and Integration"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Waves",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "14. Waves"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Hydrocarbons",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "9. Hydrocarbons"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "date": "2027-01-30",
+   "type": "study",
+   "sessions": [],
+   "events": [],
+   "note": "",
+   "topics": {
+    "mpc": [
+     {
+      "s": "maths",
+      "t": "Probability",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "14. Probability"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Waves",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "14. Waves"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Hydrocarbons",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "9. Hydrocarbons"
+      ]
+     },
+     {
+      "s": "english",
+      "t": "Vocabulary and Silent Letters",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "Grammar 5. Vocabulary and Silent Letters"
+      ]
+     }
+    ],
+    "bipc": [
+     {
+      "s": "biology",
+      "t": "Chemical Coordination and Integration",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "19. Chemical Coordination and Integration"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Waves",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "14. Waves"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Hydrocarbons",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "9. Hydrocarbons"
+      ]
+     },
+     {
+      "s": "english",
+      "t": "Vocabulary and Silent Letters",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "Grammar 5. Vocabulary and Silent Letters"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "date": "2027-01-31",
+   "type": "selfStudy",
+   "sessions": [],
+   "events": [],
+   "note": "",
+   "topics": {
+    "mpc": [
+     {
+      "s": "maths",
+      "t": "Revise this week: Limits and Derivatives · Statistics · Probability",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "12. Limits and Derivatives",
+       "13. Statistics",
+       "14. Probability"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Revise this week: Kinetic Theory · Oscillations · Waves",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "12. Kinetic Theory",
+       "13. Oscillations",
+       "14. Waves"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Revise this week: Organic Chemistry – Some Basic Principles and Techniques · Hydrocarbons",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "8. Organic Chemistry – Some Basic Principles and Techniques",
+       "9. Hydrocarbons"
+      ]
+     },
+     {
+      "s": "english",
+      "t": "Revise this week: Tenses · Vocabulary and Silent Letters",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "Grammar 4. Tenses",
+       "Grammar 5. Vocabulary and Silent Letters"
+      ]
+     },
+     {
+      "s": "lang2",
+      "t": "Revise your 2nd language: poems, prose lessons and grammar",
+      "session": "",
+      "slip": "",
+      "ch": []
+     }
+    ],
+    "bipc": [
+     {
+      "s": "biology",
+      "t": "Revise this week: Locomotion and Movement · Neural Control and Coordination · Chemical Coordination and Integration",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "17. Locomotion and Movement",
+       "18. Neural Control and Coordination",
+       "19. Chemical Coordination and Integration"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Revise this week: Kinetic Theory · Oscillations · Waves",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "12. Kinetic Theory",
+       "13. Oscillations",
+       "14. Waves"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Revise this week: Organic Chemistry – Some Basic Principles and Techniques · Hydrocarbons",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "8. Organic Chemistry – Some Basic Principles and Techniques",
+       "9. Hydrocarbons"
+      ]
+     },
+     {
+      "s": "english",
+      "t": "Revise this week: Tenses · Vocabulary and Silent Letters",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "Grammar 4. Tenses",
+       "Grammar 5. Vocabulary and Silent Letters"
+      ]
+     },
+     {
+      "s": "lang2",
+      "t": "Revise your 2nd language: poems, prose lessons and grammar",
+      "session": "",
+      "slip": "",
+      "ch": []
+     }
+    ]
+   }
+  },
+  {
+   "date": "2027-02-01",
+   "type": "study",
+   "sessions": [],
+   "events": [],
+   "note": "Round 2 (1 – 16 Feb): a faster second revision of every chapter.",
+   "topics": {
+    "mpc": [
+     {
+      "s": "maths",
+      "t": "Sets",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "1. Sets"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Units and Measurement",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "1. Units and Measurement"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Some Basic Concepts of Chemistry",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "1. Some Basic Concepts of Chemistry"
+      ]
+     },
+     {
+      "s": "english",
+      "t": "Abraham Lincoln's Letter to his Son's Teacher · She Conquered the Everest",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "Prose 1. Abraham Lincoln's Letter to his Son's Teacher",
+       "Prose 2. She Conquered the Everest"
+      ]
+     }
+    ],
+    "bipc": [
+     {
+      "s": "biology",
+      "t": "The Living World · Biological Classification",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "1. The Living World",
+       "2. Biological Classification"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Units and Measurement",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "1. Units and Measurement"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Some Basic Concepts of Chemistry",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "1. Some Basic Concepts of Chemistry"
+      ]
+     },
+     {
+      "s": "english",
+      "t": "Abraham Lincoln's Letter to his Son's Teacher · She Conquered the Everest",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "Prose 1. Abraham Lincoln's Letter to his Son's Teacher",
+       "Prose 2. She Conquered the Everest"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "date": "2027-02-02",
+   "type": "study",
+   "sessions": [],
+   "events": [],
+   "note": "",
+   "topics": {
+    "mpc": [
+     {
+      "s": "maths",
+      "t": "Relations and Functions",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "2. Relations and Functions"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Motion in a Straight Line",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "2. Motion in a Straight Line"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Some Basic Concepts of Chemistry",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "1. Some Basic Concepts of Chemistry"
+      ]
+     }
+    ],
+    "bipc": [
+     {
+      "s": "biology",
+      "t": "Plant Kingdom · Animal Kingdom",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "3. Plant Kingdom",
+       "4. Animal Kingdom"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Motion in a Straight Line",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "2. Motion in a Straight Line"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Some Basic Concepts of Chemistry",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "1. Some Basic Concepts of Chemistry"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "date": "2027-02-03",
+   "type": "study",
+   "sessions": [],
+   "events": [],
+   "note": "",
+   "topics": {
+    "mpc": [
+     {
+      "s": "maths",
+      "t": "Trigonometric Functions",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "3. Trigonometric Functions"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Motion in a Plane",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "3. Motion in a Plane"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Structure of Atom",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "2. Structure of Atom"
+      ]
+     },
+     {
+      "s": "english",
+      "t": "Digital Technologies · Disaster Management",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "Prose 3. Digital Technologies",
+       "Prose 4. Disaster Management"
+      ]
+     }
+    ],
+    "bipc": [
+     {
+      "s": "biology",
+      "t": "Morphology of Flowering Plants · Anatomy of Flowering Plants",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "5. Morphology of Flowering Plants",
+       "6. Anatomy of Flowering Plants"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Motion in a Plane",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "3. Motion in a Plane"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Structure of Atom",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "2. Structure of Atom"
+      ]
+     },
+     {
+      "s": "english",
+      "t": "Digital Technologies · Disaster Management",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "Prose 3. Digital Technologies",
+       "Prose 4. Disaster Management"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "date": "2027-02-04",
+   "type": "study",
+   "sessions": [],
+   "events": [],
+   "note": "",
+   "topics": {
+    "mpc": [
+     {
+      "s": "maths",
+      "t": "Complex Numbers and Quadratic Equations",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "4. Complex Numbers and Quadratic Equations"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Laws of Motion",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "4. Laws of Motion"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Structure of Atom",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "2. Structure of Atom"
+      ]
+     }
+    ],
+    "bipc": [
+     {
+      "s": "biology",
+      "t": "Structural Organisation in Animals · Cell: The Unit of Life",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "7. Structural Organisation in Animals",
+       "8. Cell: The Unit of Life"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Laws of Motion",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "4. Laws of Motion"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Structure of Atom",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "2. Structure of Atom"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "date": "2027-02-05",
+   "type": "study",
+   "sessions": [],
+   "events": [],
+   "note": "",
+   "topics": {
+    "mpc": [
+     {
+      "s": "maths",
+      "t": "Linear Inequalities",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "5. Linear Inequalities"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Work, Energy and Power",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "5. Work, Energy and Power"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Classification of Elements and Periodicity in Properties",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "3. Classification of Elements and Periodicity in Properties"
+      ]
+     },
+     {
+      "s": "english",
+      "t": "Commonwealth of Bees · This is My Prayer to Thee, My Lord",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "Poetry 1. Commonwealth of Bees",
+       "Poetry 2. This is My Prayer to Thee, My Lord"
+      ]
+     }
+    ],
+    "bipc": [
+     {
+      "s": "biology",
+      "t": "Biomolecules · Cell Cycle and Cell Division",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "9. Biomolecules",
+       "10. Cell Cycle and Cell Division"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Work, Energy and Power",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "5. Work, Energy and Power"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Classification of Elements and Periodicity in Properties",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "3. Classification of Elements and Periodicity in Properties"
+      ]
+     },
+     {
+      "s": "english",
+      "t": "Commonwealth of Bees · This is My Prayer to Thee, My Lord",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "Poetry 1. Commonwealth of Bees",
+       "Poetry 2. This is My Prayer to Thee, My Lord"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "date": "2027-02-06",
+   "type": "study",
+   "sessions": [],
+   "events": [],
+   "note": "",
+   "topics": {
+    "mpc": [
+     {
+      "s": "maths",
+      "t": "Permutations and Combinations",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "6. Permutations and Combinations"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "System of Particles and Rotational Motion",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "6. System of Particles and Rotational Motion"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Classification of Elements and Periodicity in Properties",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "3. Classification of Elements and Periodicity in Properties"
+      ]
+     }
+    ],
+    "bipc": [
+     {
+      "s": "biology",
+      "t": "Photosynthesis in Higher Plants",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "11. Photosynthesis in Higher Plants"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "System of Particles and Rotational Motion",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "6. System of Particles and Rotational Motion"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Classification of Elements and Periodicity in Properties",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "3. Classification of Elements and Periodicity in Properties"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "date": "2027-02-07",
+   "type": "selfStudy",
+   "sessions": [],
+   "events": [],
+   "note": "",
+   "topics": {
+    "mpc": [
+     {
+      "s": "maths",
+      "t": "Revise this week: Sets · Relations and Functions · Trigonometric Functions · Complex Numbers and Quadratic Equations · Linear Inequalities · Permutations and Combinations",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "1. Sets",
+       "2. Relations and Functions",
+       "3. Trigonometric Functions",
+       "4. Complex Numbers and Quadratic Equations",
+       "5. Linear Inequalities",
+       "6. Permutations and Combinations"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Revise this week: Units and Measurement · Motion in a Straight Line · Motion in a Plane · Laws of Motion · Work, Energy and Power · System of Particles and Rotational Motion",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "1. Units and Measurement",
+       "2. Motion in a Straight Line",
+       "3. Motion in a Plane",
+       "4. Laws of Motion",
+       "5. Work, Energy and Power",
+       "6. System of Particles and Rotational Motion"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Revise this week: Some Basic Concepts of Chemistry · Structure of Atom · Classification of Elements and Periodicity in Properties",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "1. Some Basic Concepts of Chemistry",
+       "2. Structure of Atom",
+       "3. Classification of Elements and Periodicity in Properties"
+      ]
+     },
+     {
+      "s": "english",
+      "t": "Revise this week: Abraham Lincoln's Letter to his Son's Teacher · She Conquered the Everest · Digital Technologies · Disaster Management · Commonwealth of Bees · This is My Prayer to Thee, My Lord",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "Prose 1. Abraham Lincoln's Letter to his Son's Teacher",
+       "Prose 2. She Conquered the Everest",
+       "Prose 3. Digital Technologies",
+       "Prose 4. Disaster Management",
+       "Poetry 1. Commonwealth of Bees",
+       "Poetry 2. This is My Prayer to Thee, My Lord"
+      ]
+     },
+     {
+      "s": "lang2",
+      "t": "Revise your 2nd language: poems, prose lessons and grammar",
+      "session": "",
+      "slip": "",
+      "ch": []
+     }
+    ],
+    "bipc": [
+     {
+      "s": "biology",
+      "t": "Revise this week: The Living World · Biological Classification · Plant Kingdom · Animal Kingdom · Morphology of Flowering Plants · Anatomy of Flowering Plants · Structural Organisation in Animals · Cell: The Unit of Life · Biomolecules · Cell Cycle and Cell Division · Photosynthesis in Higher Plants",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "1. The Living World",
+       "2. Biological Classification",
+       "3. Plant Kingdom",
+       "4. Animal Kingdom",
+       "5. Morphology of Flowering Plants",
+       "6. Anatomy of Flowering Plants",
+       "7. Structural Organisation in Animals",
+       "8. Cell: The Unit of Life",
+       "9. Biomolecules",
+       "10. Cell Cycle and Cell Division",
+       "11. Photosynthesis in Higher Plants"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Revise this week: Units and Measurement · Motion in a Straight Line · Motion in a Plane · Laws of Motion · Work, Energy and Power · System of Particles and Rotational Motion",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "1. Units and Measurement",
+       "2. Motion in a Straight Line",
+       "3. Motion in a Plane",
+       "4. Laws of Motion",
+       "5. Work, Energy and Power",
+       "6. System of Particles and Rotational Motion"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Revise this week: Some Basic Concepts of Chemistry · Structure of Atom · Classification of Elements and Periodicity in Properties",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "1. Some Basic Concepts of Chemistry",
+       "2. Structure of Atom",
+       "3. Classification of Elements and Periodicity in Properties"
+      ]
+     },
+     {
+      "s": "english",
+      "t": "Revise this week: Abraham Lincoln's Letter to his Son's Teacher · She Conquered the Everest · Digital Technologies · Disaster Management · Commonwealth of Bees · This is My Prayer to Thee, My Lord",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "Prose 1. Abraham Lincoln's Letter to his Son's Teacher",
+       "Prose 2. She Conquered the Everest",
+       "Prose 3. Digital Technologies",
+       "Prose 4. Disaster Management",
+       "Poetry 1. Commonwealth of Bees",
+       "Poetry 2. This is My Prayer to Thee, My Lord"
+      ]
+     },
+     {
+      "s": "lang2",
+      "t": "Revise your 2nd language: poems, prose lessons and grammar",
+      "session": "",
+      "slip": "",
+      "ch": []
+     }
+    ]
+   }
+  },
+  {
+   "date": "2027-02-08",
+   "type": "study",
+   "sessions": [],
+   "events": [],
+   "note": "",
+   "topics": {
+    "mpc": [
+     {
+      "s": "maths",
+      "t": "Binomial Theorem",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "7. Binomial Theorem"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Gravitation",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "7. Gravitation"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Chemical Bonding and Molecular Structure",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "4. Chemical Bonding and Molecular Structure"
+      ]
+     },
+     {
+      "s": "english",
+      "t": "As I Grew Older · Engine Trouble",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "Poetry 3. As I Grew Older",
+       "Non-detailed 1. Engine Trouble"
+      ]
+     }
+    ],
+    "bipc": [
+     {
+      "s": "biology",
+      "t": "Respiration in Plants",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "12. Respiration in Plants"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Gravitation",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "7. Gravitation"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Chemical Bonding and Molecular Structure",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "4. Chemical Bonding and Molecular Structure"
+      ]
+     },
+     {
+      "s": "english",
+      "t": "As I Grew Older · Engine Trouble",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "Poetry 3. As I Grew Older",
+       "Non-detailed 1. Engine Trouble"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "date": "2027-02-09",
+   "type": "study",
+   "sessions": [],
+   "events": [],
+   "note": "",
+   "topics": {
+    "mpc": [
+     {
+      "s": "maths",
+      "t": "Sequences and Series",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "8. Sequences and Series"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Mechanical Properties of Solids",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "8. Mechanical Properties of Solids"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Chemical Bonding and Molecular Structure",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "4. Chemical Bonding and Molecular Structure"
+      ]
+     }
+    ],
+    "bipc": [
+     {
+      "s": "biology",
+      "t": "Plant Growth and Development",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "13. Plant Growth and Development"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Mechanical Properties of Solids",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "8. Mechanical Properties of Solids"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Chemical Bonding and Molecular Structure",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "4. Chemical Bonding and Molecular Structure"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "date": "2027-02-10",
+   "type": "study",
+   "sessions": [],
+   "events": [],
+   "note": "",
+   "topics": {
+    "mpc": [
+     {
+      "s": "maths",
+      "t": "Straight Lines",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "9. Straight Lines"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Mechanical Properties of Fluids",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "9. Mechanical Properties of Fluids"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Thermodynamics",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "5. Thermodynamics"
+      ]
+     },
+     {
+      "s": "english",
+      "t": "The Last Leaf · Reading Comprehension",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "Non-detailed 2. The Last Leaf",
+       "Grammar 1. Reading Comprehension"
+      ]
+     }
+    ],
+    "bipc": [
+     {
+      "s": "biology",
+      "t": "Breathing and Exchange of Gases",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "14. Breathing and Exchange of Gases"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Mechanical Properties of Fluids",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "9. Mechanical Properties of Fluids"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Thermodynamics",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "5. Thermodynamics"
+      ]
+     },
+     {
+      "s": "english",
+      "t": "The Last Leaf · Reading Comprehension",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "Non-detailed 2. The Last Leaf",
+       "Grammar 1. Reading Comprehension"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "date": "2027-02-11",
+   "type": "study",
+   "sessions": [],
+   "events": [],
+   "note": "",
+   "topics": {
+    "mpc": [
+     {
+      "s": "maths",
+      "t": "Conic Sections",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "10. Conic Sections"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Thermal Properties of Matter",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "10. Thermal Properties of Matter"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Thermodynamics",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "5. Thermodynamics"
+      ]
+     }
+    ],
+    "bipc": [
+     {
+      "s": "biology",
+      "t": "Body Fluids and Circulation",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "15. Body Fluids and Circulation"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Thermal Properties of Matter",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "10. Thermal Properties of Matter"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Thermodynamics",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "5. Thermodynamics"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "date": "2027-02-12",
+   "type": "study",
+   "sessions": [],
+   "events": [],
+   "note": "",
+   "topics": {
+    "mpc": [
+     {
+      "s": "maths",
+      "t": "Introduction to Three Dimensional Geometry",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "11. Introduction to Three Dimensional Geometry"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Thermodynamics",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "11. Thermodynamics"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Equilibrium",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "6. Equilibrium"
+      ]
+     },
+     {
+      "s": "english",
+      "t": "Correction of Sentences · Articles and Prepositions",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "Grammar 2. Correction of Sentences",
+       "Grammar 3. Articles and Prepositions"
+      ]
+     }
+    ],
+    "bipc": [
+     {
+      "s": "biology",
+      "t": "Excretory Products and their Elimination",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "16. Excretory Products and their Elimination"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Thermodynamics",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "11. Thermodynamics"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Equilibrium",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "6. Equilibrium"
+      ]
+     },
+     {
+      "s": "english",
+      "t": "Correction of Sentences · Articles and Prepositions",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "Grammar 2. Correction of Sentences",
+       "Grammar 3. Articles and Prepositions"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "date": "2027-02-13",
+   "type": "study",
+   "sessions": [],
+   "events": [],
+   "note": "",
+   "topics": {
+    "mpc": [
+     {
+      "s": "maths",
+      "t": "Limits and Derivatives",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "12. Limits and Derivatives"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Kinetic Theory",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "12. Kinetic Theory"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Redox Reactions",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "7. Redox Reactions"
+      ]
+     }
+    ],
+    "bipc": [
+     {
+      "s": "biology",
+      "t": "Locomotion and Movement",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "17. Locomotion and Movement"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Kinetic Theory",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "12. Kinetic Theory"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Redox Reactions",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "7. Redox Reactions"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "date": "2027-02-14",
+   "type": "selfStudy",
+   "sessions": [],
+   "events": [],
+   "note": "",
+   "topics": {
+    "mpc": [
+     {
+      "s": "maths",
+      "t": "Revise this week: Binomial Theorem · Sequences and Series · Straight Lines · Conic Sections · Introduction to Three Dimensional Geometry · Limits and Derivatives",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "7. Binomial Theorem",
+       "8. Sequences and Series",
+       "9. Straight Lines",
+       "10. Conic Sections",
+       "11. Introduction to Three Dimensional Geometry",
+       "12. Limits and Derivatives"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Revise this week: Gravitation · Mechanical Properties of Solids · Mechanical Properties of Fluids · Thermal Properties of Matter · Thermodynamics · Kinetic Theory",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "7. Gravitation",
+       "8. Mechanical Properties of Solids",
+       "9. Mechanical Properties of Fluids",
+       "10. Thermal Properties of Matter",
+       "11. Thermodynamics",
+       "12. Kinetic Theory"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Revise this week: Chemical Bonding and Molecular Structure · Thermodynamics · Equilibrium · Redox Reactions",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "4. Chemical Bonding and Molecular Structure",
+       "5. Thermodynamics",
+       "6. Equilibrium",
+       "7. Redox Reactions"
+      ]
+     },
+     {
+      "s": "english",
+      "t": "Revise this week: As I Grew Older · Engine Trouble · The Last Leaf · Reading Comprehension · Correction of Sentences · Articles and Prepositions",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "Poetry 3. As I Grew Older",
+       "Non-detailed 1. Engine Trouble",
+       "Non-detailed 2. The Last Leaf",
+       "Grammar 1. Reading Comprehension",
+       "Grammar 2. Correction of Sentences",
+       "Grammar 3. Articles and Prepositions"
+      ]
+     },
+     {
+      "s": "lang2",
+      "t": "Revise your 2nd language: poems, prose lessons and grammar",
+      "session": "",
+      "slip": "",
+      "ch": []
+     }
+    ],
+    "bipc": [
+     {
+      "s": "biology",
+      "t": "Revise this week: Respiration in Plants · Plant Growth and Development · Breathing and Exchange of Gases · Body Fluids and Circulation · Excretory Products and their Elimination · Locomotion and Movement",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "12. Respiration in Plants",
+       "13. Plant Growth and Development",
+       "14. Breathing and Exchange of Gases",
+       "15. Body Fluids and Circulation",
+       "16. Excretory Products and their Elimination",
+       "17. Locomotion and Movement"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Revise this week: Gravitation · Mechanical Properties of Solids · Mechanical Properties of Fluids · Thermal Properties of Matter · Thermodynamics · Kinetic Theory",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "7. Gravitation",
+       "8. Mechanical Properties of Solids",
+       "9. Mechanical Properties of Fluids",
+       "10. Thermal Properties of Matter",
+       "11. Thermodynamics",
+       "12. Kinetic Theory"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Revise this week: Chemical Bonding and Molecular Structure · Thermodynamics · Equilibrium · Redox Reactions",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "4. Chemical Bonding and Molecular Structure",
+       "5. Thermodynamics",
+       "6. Equilibrium",
+       "7. Redox Reactions"
+      ]
+     },
+     {
+      "s": "english",
+      "t": "Revise this week: As I Grew Older · Engine Trouble · The Last Leaf · Reading Comprehension · Correction of Sentences · Articles and Prepositions",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "Poetry 3. As I Grew Older",
+       "Non-detailed 1. Engine Trouble",
+       "Non-detailed 2. The Last Leaf",
+       "Grammar 1. Reading Comprehension",
+       "Grammar 2. Correction of Sentences",
+       "Grammar 3. Articles and Prepositions"
+      ]
+     },
+     {
+      "s": "lang2",
+      "t": "Revise your 2nd language: poems, prose lessons and grammar",
+      "session": "",
+      "slip": "",
+      "ch": []
+     }
+    ]
+   }
+  },
+  {
+   "date": "2027-02-15",
+   "type": "study",
+   "sessions": [],
+   "events": [],
+   "note": "",
+   "topics": {
+    "mpc": [
+     {
+      "s": "maths",
+      "t": "Statistics",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "13. Statistics"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Oscillations",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "13. Oscillations"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Organic Chemistry – Some Basic Principles and Techniques",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "8. Organic Chemistry – Some Basic Principles and Techniques"
+      ]
+     },
+     {
+      "s": "english",
+      "t": "Tenses · Vocabulary and Silent Letters",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "Grammar 4. Tenses",
+       "Grammar 5. Vocabulary and Silent Letters"
+      ]
+     }
+    ],
+    "bipc": [
+     {
+      "s": "biology",
+      "t": "Neural Control and Coordination",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "18. Neural Control and Coordination"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Oscillations",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "13. Oscillations"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Organic Chemistry – Some Basic Principles and Techniques",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "8. Organic Chemistry – Some Basic Principles and Techniques"
+      ]
+     },
+     {
+      "s": "english",
+      "t": "Tenses · Vocabulary and Silent Letters",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "Grammar 4. Tenses",
+       "Grammar 5. Vocabulary and Silent Letters"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "date": "2027-02-16",
+   "type": "study",
+   "sessions": [],
+   "events": [],
+   "note": "",
+   "topics": {
+    "mpc": [
+     {
+      "s": "maths",
+      "t": "Probability",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "14. Probability"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Waves",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "14. Waves"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Hydrocarbons",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "9. Hydrocarbons"
+      ]
+     }
+    ],
+    "bipc": [
+     {
+      "s": "biology",
+      "t": "Chemical Coordination and Integration",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "19. Chemical Coordination and Integration"
+      ]
+     },
+     {
+      "s": "physics",
+      "t": "Waves",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "14. Waves"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Hydrocarbons",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "9. Hydrocarbons"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "date": "2027-02-17",
+   "type": "grandTest",
+   "sessions": [],
+   "events": [],
+   "note": "Round 3 (17 – 23 Feb): full-syllabus practice. Each day, also write one previous paper in 3 hours (Jr Inter Previous Questions).",
+   "topics": {
+    "mpc": [
+     {
+      "s": "maths",
+      "t": "Full syllabus practice",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "1. Sets",
+       "2. Relations and Functions",
+       "3. Trigonometric Functions",
+       "4. Complex Numbers and Quadratic Equations",
+       "5. Linear Inequalities",
+       "6. Permutations and Combinations",
+       "7. Binomial Theorem",
+       "8. Sequences and Series",
+       "9. Straight Lines",
+       "10. Conic Sections",
+       "11. Introduction to Three Dimensional Geometry",
+       "12. Limits and Derivatives",
+       "13. Statistics",
+       "14. Probability"
+      ]
+     }
+    ],
+    "bipc": [
+     {
+      "s": "biology",
+      "t": "Full syllabus practice",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "1. The Living World",
+       "2. Biological Classification",
+       "3. Plant Kingdom",
+       "4. Animal Kingdom",
+       "5. Morphology of Flowering Plants",
+       "6. Anatomy of Flowering Plants",
+       "7. Structural Organisation in Animals",
+       "8. Cell: The Unit of Life",
+       "9. Biomolecules",
+       "10. Cell Cycle and Cell Division",
+       "11. Photosynthesis in Higher Plants",
+       "12. Respiration in Plants",
+       "13. Plant Growth and Development",
+       "14. Breathing and Exchange of Gases",
+       "15. Body Fluids and Circulation",
+       "16. Excretory Products and their Elimination",
+       "17. Locomotion and Movement",
+       "18. Neural Control and Coordination",
+       "19. Chemical Coordination and Integration"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "date": "2027-02-18",
+   "type": "grandTest",
+   "sessions": [],
+   "events": [],
+   "note": "",
+   "topics": {
+    "mpc": [
+     {
+      "s": "physics",
+      "t": "Full syllabus practice",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "1. Units and Measurement",
+       "2. Motion in a Straight Line",
+       "3. Motion in a Plane",
+       "4. Laws of Motion",
+       "5. Work, Energy and Power",
+       "6. System of Particles and Rotational Motion",
+       "7. Gravitation",
+       "8. Mechanical Properties of Solids",
+       "9. Mechanical Properties of Fluids",
+       "10. Thermal Properties of Matter",
+       "11. Thermodynamics",
+       "12. Kinetic Theory",
+       "13. Oscillations",
+       "14. Waves"
+      ]
+     }
+    ],
+    "bipc": [
+     {
+      "s": "physics",
+      "t": "Full syllabus practice",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "1. Units and Measurement",
+       "2. Motion in a Straight Line",
+       "3. Motion in a Plane",
+       "4. Laws of Motion",
+       "5. Work, Energy and Power",
+       "6. System of Particles and Rotational Motion",
+       "7. Gravitation",
+       "8. Mechanical Properties of Solids",
+       "9. Mechanical Properties of Fluids",
+       "10. Thermal Properties of Matter",
+       "11. Thermodynamics",
+       "12. Kinetic Theory",
+       "13. Oscillations",
+       "14. Waves"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "date": "2027-02-19",
+   "type": "grandTest",
+   "sessions": [],
+   "events": [],
+   "note": "",
+   "topics": {
+    "mpc": [
+     {
+      "s": "chemistry",
+      "t": "Full syllabus practice",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "1. Some Basic Concepts of Chemistry",
+       "2. Structure of Atom",
+       "3. Classification of Elements and Periodicity in Properties",
+       "4. Chemical Bonding and Molecular Structure",
+       "5. Thermodynamics",
+       "6. Equilibrium",
+       "7. Redox Reactions",
+       "8. Organic Chemistry – Some Basic Principles and Techniques",
+       "9. Hydrocarbons"
+      ]
+     }
+    ],
+    "bipc": [
+     {
+      "s": "chemistry",
+      "t": "Full syllabus practice",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "1. Some Basic Concepts of Chemistry",
+       "2. Structure of Atom",
+       "3. Classification of Elements and Periodicity in Properties",
+       "4. Chemical Bonding and Molecular Structure",
+       "5. Thermodynamics",
+       "6. Equilibrium",
+       "7. Redox Reactions",
+       "8. Organic Chemistry – Some Basic Principles and Techniques",
+       "9. Hydrocarbons"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "date": "2027-02-20",
+   "type": "grandTest",
+   "sessions": [],
+   "events": [],
+   "note": "",
+   "topics": {
+    "mpc": [
+     {
+      "s": "maths",
+      "t": "Full syllabus practice",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "1. Sets",
+       "2. Relations and Functions",
+       "3. Trigonometric Functions",
+       "4. Complex Numbers and Quadratic Equations",
+       "5. Linear Inequalities",
+       "6. Permutations and Combinations",
+       "7. Binomial Theorem",
+       "8. Sequences and Series",
+       "9. Straight Lines",
+       "10. Conic Sections",
+       "11. Introduction to Three Dimensional Geometry",
+       "12. Limits and Derivatives",
+       "13. Statistics",
+       "14. Probability"
+      ]
+     }
+    ],
+    "bipc": [
+     {
+      "s": "biology",
+      "t": "Full syllabus practice",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "1. The Living World",
+       "2. Biological Classification",
+       "3. Plant Kingdom",
+       "4. Animal Kingdom",
+       "5. Morphology of Flowering Plants",
+       "6. Anatomy of Flowering Plants",
+       "7. Structural Organisation in Animals",
+       "8. Cell: The Unit of Life",
+       "9. Biomolecules",
+       "10. Cell Cycle and Cell Division",
+       "11. Photosynthesis in Higher Plants",
+       "12. Respiration in Plants",
+       "13. Plant Growth and Development",
+       "14. Breathing and Exchange of Gases",
+       "15. Body Fluids and Circulation",
+       "16. Excretory Products and their Elimination",
+       "17. Locomotion and Movement",
+       "18. Neural Control and Coordination",
+       "19. Chemical Coordination and Integration"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "date": "2027-02-21",
+   "type": "grandTest",
+   "sessions": [],
+   "events": [],
+   "note": "",
+   "topics": {
+    "mpc": [
+     {
+      "s": "physics",
+      "t": "Full syllabus practice",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "1. Units and Measurement",
+       "2. Motion in a Straight Line",
+       "3. Motion in a Plane",
+       "4. Laws of Motion",
+       "5. Work, Energy and Power",
+       "6. System of Particles and Rotational Motion",
+       "7. Gravitation",
+       "8. Mechanical Properties of Solids",
+       "9. Mechanical Properties of Fluids",
+       "10. Thermal Properties of Matter",
+       "11. Thermodynamics",
+       "12. Kinetic Theory",
+       "13. Oscillations",
+       "14. Waves"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Full syllabus practice",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "1. Some Basic Concepts of Chemistry",
+       "2. Structure of Atom",
+       "3. Classification of Elements and Periodicity in Properties",
+       "4. Chemical Bonding and Molecular Structure",
+       "5. Thermodynamics",
+       "6. Equilibrium",
+       "7. Redox Reactions",
+       "8. Organic Chemistry – Some Basic Principles and Techniques",
+       "9. Hydrocarbons"
+      ]
+     }
+    ],
+    "bipc": [
+     {
+      "s": "physics",
+      "t": "Full syllabus practice",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "1. Units and Measurement",
+       "2. Motion in a Straight Line",
+       "3. Motion in a Plane",
+       "4. Laws of Motion",
+       "5. Work, Energy and Power",
+       "6. System of Particles and Rotational Motion",
+       "7. Gravitation",
+       "8. Mechanical Properties of Solids",
+       "9. Mechanical Properties of Fluids",
+       "10. Thermal Properties of Matter",
+       "11. Thermodynamics",
+       "12. Kinetic Theory",
+       "13. Oscillations",
+       "14. Waves"
+      ]
+     },
+     {
+      "s": "chemistry",
+      "t": "Full syllabus practice",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "1. Some Basic Concepts of Chemistry",
+       "2. Structure of Atom",
+       "3. Classification of Elements and Periodicity in Properties",
+       "4. Chemical Bonding and Molecular Structure",
+       "5. Thermodynamics",
+       "6. Equilibrium",
+       "7. Redox Reactions",
+       "8. Organic Chemistry – Some Basic Principles and Techniques",
+       "9. Hydrocarbons"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "date": "2027-02-22",
+   "type": "grandTest",
+   "sessions": [],
+   "events": [],
+   "note": "",
+   "topics": {
+    "mpc": [
+     {
+      "s": "english",
+      "t": "Full syllabus practice",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "Prose 1. Abraham Lincoln's Letter to his Son's Teacher",
+       "Prose 2. She Conquered the Everest",
+       "Prose 3. Digital Technologies",
+       "Prose 4. Disaster Management",
+       "Poetry 1. Commonwealth of Bees",
+       "Poetry 2. This is My Prayer to Thee, My Lord",
+       "Poetry 3. As I Grew Older",
+       "Non-detailed 1. Engine Trouble",
+       "Non-detailed 2. The Last Leaf",
+       "Grammar 1. Reading Comprehension",
+       "Grammar 2. Correction of Sentences",
+       "Grammar 3. Articles and Prepositions",
+       "Grammar 4. Tenses",
+       "Grammar 5. Vocabulary and Silent Letters"
+      ]
+     }
+    ],
+    "bipc": [
+     {
+      "s": "english",
+      "t": "Full syllabus practice",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "Prose 1. Abraham Lincoln's Letter to his Son's Teacher",
+       "Prose 2. She Conquered the Everest",
+       "Prose 3. Digital Technologies",
+       "Prose 4. Disaster Management",
+       "Poetry 1. Commonwealth of Bees",
+       "Poetry 2. This is My Prayer to Thee, My Lord",
+       "Poetry 3. As I Grew Older",
+       "Non-detailed 1. Engine Trouble",
+       "Non-detailed 2. The Last Leaf",
+       "Grammar 1. Reading Comprehension",
+       "Grammar 2. Correction of Sentences",
+       "Grammar 3. Articles and Prepositions",
+       "Grammar 4. Tenses",
+       "Grammar 5. Vocabulary and Silent Letters"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "date": "2027-02-23",
+   "type": "grandTest",
+   "sessions": [],
+   "events": [],
+   "note": "Exams start tomorrow: 2nd Language Paper-I (24 Feb). Sleep early. All the best!",
+   "topics": {
+    "mpc": [
+     {
+      "s": "lang2",
+      "t": "Revise your 2nd language: poems, prose lessons and grammar",
+      "session": "",
+      "slip": "",
+      "ch": []
+     },
+     {
+      "s": "english",
+      "t": "Grammar revision",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "Grammar 1. Reading Comprehension",
+       "Grammar 2. Correction of Sentences",
+       "Grammar 3. Articles and Prepositions",
+       "Grammar 4. Tenses",
+       "Grammar 5. Vocabulary and Silent Letters"
+      ]
+     }
+    ],
+    "bipc": [
+     {
+      "s": "lang2",
+      "t": "Revise your 2nd language: poems, prose lessons and grammar",
+      "session": "",
+      "slip": "",
+      "ch": []
+     },
+     {
+      "s": "english",
+      "t": "Grammar revision",
+      "session": "",
+      "slip": "",
+      "ch": [
+       "Grammar 1. Reading Comprehension",
+       "Grammar 2. Correction of Sentences",
+       "Grammar 3. Articles and Prepositions",
+       "Grammar 4. Tenses",
+       "Grammar 5. Vocabulary and Silent Letters"
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

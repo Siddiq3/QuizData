@@ -1,0 +1,2770 @@
+{
+ "subject": "chemistry",
+ "name": "Chemistry",
+ "source": "NCERT Class 11 Chemistry chapters; from the Chemistry 1-mark slides, Jr Chemistry IMP Q's (new pattern) and the Jr Chemistry Gun Shot list.",
+ "chapters": [
+  "1. Some Basic Concepts of Chemistry",
+  "2. Structure of Atom",
+  "3. Classification of Elements and Periodicity in Properties",
+  "4. Chemical Bonding and Molecular Structure",
+  "5. Thermodynamics",
+  "6. Equilibrium",
+  "7. Redox Reactions",
+  "8. Organic Chemistry – Some Basic Principles and Techniques",
+  "9. Hydrocarbons"
+ ],
+ "items": [
+  {
+   "id": "chemistry-0001",
+   "type": "question",
+   "chapter": "1. Some Basic Concepts of Chemistry",
+   "marks": 1,
+   "question": "State the law of conservation of mass.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0002",
+   "type": "question",
+   "chapter": "1. Some Basic Concepts of Chemistry",
+   "marks": 1,
+   "question": "State the law of definite proportions.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0003",
+   "type": "question",
+   "chapter": "1. Some Basic Concepts of Chemistry",
+   "marks": 1,
+   "question": "State the law of multiple proportions.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0004",
+   "type": "question",
+   "chapter": "1. Some Basic Concepts of Chemistry",
+   "marks": 1,
+   "question": "Define mole.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0005",
+   "type": "question",
+   "chapter": "1. Some Basic Concepts of Chemistry",
+   "marks": 1,
+   "question": "What is the value of Avogadro's number?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0006",
+   "type": "question",
+   "chapter": "1. Some Basic Concepts of Chemistry",
+   "marks": 1,
+   "question": "Define atomic mass unit (amu).",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0007",
+   "type": "question",
+   "chapter": "1. Some Basic Concepts of Chemistry",
+   "marks": 1,
+   "question": "What is an empirical formula?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0008",
+   "type": "question",
+   "chapter": "1. Some Basic Concepts of Chemistry",
+   "marks": 1,
+   "question": "What is a molecular formula?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0009",
+   "type": "question",
+   "chapter": "1. Some Basic Concepts of Chemistry",
+   "marks": 1,
+   "question": "Define molarity.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0010",
+   "type": "question",
+   "chapter": "1. Some Basic Concepts of Chemistry",
+   "marks": 1,
+   "question": "What is STP?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0011",
+   "type": "question",
+   "chapter": "1. Some Basic Concepts of Chemistry",
+   "marks": 1,
+   "question": "How many litres are occupied by one mole of a gas at STP?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0012",
+   "type": "question",
+   "chapter": "1. Some Basic Concepts of Chemistry",
+   "marks": 1,
+   "question": "What is a limiting reagent?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0013",
+   "type": "question",
+   "chapter": "1. Some Basic Concepts of Chemistry",
+   "marks": 1,
+   "question": "Define percentage composition.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0014",
+   "type": "question",
+   "chapter": "1. Some Basic Concepts of Chemistry",
+   "marks": 1,
+   "question": "Find the molecular formula when the empirical formula is CH₂ and the molar mass is 42 g.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0015",
+   "type": "question",
+   "chapter": "1. Some Basic Concepts of Chemistry",
+   "marks": 1,
+   "question": "How many moles of NaOH are needed to prepare 1 L of 0.2 M solution?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0016",
+   "type": "question",
+   "chapter": "1. Some Basic Concepts of Chemistry",
+   "marks": 1,
+   "question": "How many atoms are present in 64 g of sulphur (S₈)?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0017",
+   "type": "question",
+   "chapter": "1. Some Basic Concepts of Chemistry",
+   "marks": 1,
+   "question": "Find the molarity when 20 g of sugar is dissolved to make 2 L of solution (molar mass of sugar = 342 g).",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0018",
+   "type": "question",
+   "chapter": "1. Some Basic Concepts of Chemistry",
+   "marks": 1,
+   "question": "Write the relation between the Kelvin and Celsius scales.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0019",
+   "type": "question",
+   "chapter": "1. Some Basic Concepts of Chemistry",
+   "marks": 2,
+   "question": "Define molarity and molality. Which of them changes with temperature?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0020",
+   "type": "question",
+   "chapter": "1. Some Basic Concepts of Chemistry",
+   "marks": 2,
+   "question": "Calculate the number of moles in 22 g of CO₂.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0021",
+   "type": "question",
+   "chapter": "1. Some Basic Concepts of Chemistry",
+   "marks": 2,
+   "question": "Calculate the mass of 0.5 mole of water.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0022",
+   "type": "question",
+   "chapter": "1. Some Basic Concepts of Chemistry",
+   "marks": 4,
+   "question": "A compound contains 4.07% hydrogen, 24.27% carbon and 71.65% chlorine. Its molar mass is 98.96 g. Find its empirical and molecular formulas.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0023",
+   "type": "question",
+   "chapter": "1. Some Basic Concepts of Chemistry",
+   "marks": 4,
+   "question": "Explain the laws of chemical combination with examples.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0024",
+   "type": "question",
+   "chapter": "2. Structure of Atom",
+   "marks": 1,
+   "question": "Name the sub-atomic particles present in an atom.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0025",
+   "type": "question",
+   "chapter": "2. Structure of Atom",
+   "marks": 1,
+   "question": "Mention one limitation of Rutherford's model.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0026",
+   "type": "question",
+   "chapter": "2. Structure of Atom",
+   "marks": 1,
+   "question": "What is the Rydberg constant?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0027",
+   "type": "question",
+   "chapter": "2. Structure of Atom",
+   "marks": 1,
+   "question": "Define an orbit.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0028",
+   "type": "question",
+   "chapter": "2. Structure of Atom",
+   "marks": 1,
+   "question": "Define an orbital.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0029",
+   "type": "question",
+   "chapter": "2. Structure of Atom",
+   "marks": 1,
+   "question": "What are degenerate orbitals?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0030",
+   "type": "question",
+   "chapter": "2. Structure of Atom",
+   "marks": 1,
+   "question": "How many nodal planes are present in d-orbitals?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0031",
+   "type": "question",
+   "chapter": "2. Structure of Atom",
+   "marks": 1,
+   "question": "Define isotopes.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0032",
+   "type": "question",
+   "chapter": "2. Structure of Atom",
+   "marks": 1,
+   "question": "What is the Zeeman effect?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0033",
+   "type": "question",
+   "chapter": "2. Structure of Atom",
+   "marks": 1,
+   "question": "What is the Stark effect?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0034",
+   "type": "question",
+   "chapter": "2. Structure of Atom",
+   "marks": 1,
+   "question": "Why does chromium show an exceptional electronic configuration?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0035",
+   "type": "question",
+   "chapter": "2. Structure of Atom",
+   "marks": 1,
+   "question": "Write the electronic configuration of copper.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0036",
+   "type": "question",
+   "chapter": "2. Structure of Atom",
+   "marks": 1,
+   "question": "How many p-electrons are there in a sulphur atom?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0037",
+   "type": "question",
+   "chapter": "2. Structure of Atom",
+   "marks": 2,
+   "question": "State the Aufbau principle.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0038",
+   "type": "question",
+   "chapter": "2. Structure of Atom",
+   "marks": 2,
+   "question": "State Pauli's exclusion principle.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0039",
+   "type": "question",
+   "chapter": "2. Structure of Atom",
+   "marks": 2,
+   "question": "State Hund's rule of maximum multiplicity.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0040",
+   "type": "question",
+   "chapter": "2. Structure of Atom",
+   "marks": 2,
+   "question": "State Heisenberg's uncertainty principle.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0041",
+   "type": "question",
+   "chapter": "2. Structure of Atom",
+   "marks": 2,
+   "question": "Calculate the energy of a photon of frequency 3 × 10¹⁵ Hz (E = hν, h = 6.626 × 10⁻³⁴ J s).",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0042",
+   "type": "question",
+   "chapter": "2. Structure of Atom",
+   "marks": 4,
+   "question": "Explain the photoelectric effect.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0043",
+   "type": "question",
+   "chapter": "2. Structure of Atom",
+   "marks": 4,
+   "question": "Explain Planck's quantum theory.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0044",
+   "type": "question",
+   "chapter": "2. Structure of Atom",
+   "marks": 4,
+   "question": "Distinguish between absorption and emission spectra.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0045",
+   "type": "question",
+   "chapter": "2. Structure of Atom",
+   "marks": 4,
+   "question": "Write the differences between an orbit and an orbital.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0046",
+   "type": "question",
+   "chapter": "2. Structure of Atom",
+   "marks": 8,
+   "question": "What are the postulates of Bohr's model of the hydrogen atom? Discuss how this model explains the various series of line spectra of hydrogen.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0047",
+   "type": "question",
+   "chapter": "2. Structure of Atom",
+   "marks": 8,
+   "question": "How are the quantum numbers n, l and m arrived at? Explain the significance of these quantum numbers.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0048",
+   "type": "question",
+   "chapter": "3. Classification of Elements and Periodicity in Properties",
+   "marks": 1,
+   "question": "State the modern periodic law.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0049",
+   "type": "question",
+   "chapter": "3. Classification of Elements and Periodicity in Properties",
+   "marks": 1,
+   "question": "Who proposed the modern periodic law?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0050",
+   "type": "question",
+   "chapter": "3. Classification of Elements and Periodicity in Properties",
+   "marks": 1,
+   "question": "What is the screening effect?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0051",
+   "type": "question",
+   "chapter": "3. Classification of Elements and Periodicity in Properties",
+   "marks": 1,
+   "question": "Define atomic radius.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0052",
+   "type": "question",
+   "chapter": "3. Classification of Elements and Periodicity in Properties",
+   "marks": 1,
+   "question": "How does ionisation enthalpy vary across a period?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0053",
+   "type": "question",
+   "chapter": "3. Classification of Elements and Periodicity in Properties",
+   "marks": 1,
+   "question": "Which element has the highest electronegativity?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0054",
+   "type": "question",
+   "chapter": "3. Classification of Elements and Periodicity in Properties",
+   "marks": 1,
+   "question": "Which element has the highest electron gain enthalpy?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0055",
+   "type": "question",
+   "chapter": "3. Classification of Elements and Periodicity in Properties",
+   "marks": 1,
+   "question": "What are isoelectronic species?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0056",
+   "type": "question",
+   "chapter": "3. Classification of Elements and Periodicity in Properties",
+   "marks": 1,
+   "question": "Name the starting element of the fifth period.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0057",
+   "type": "question",
+   "chapter": "3. Classification of Elements and Periodicity in Properties",
+   "marks": 1,
+   "question": "What are neutral oxides?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0058",
+   "type": "question",
+   "chapter": "3. Classification of Elements and Periodicity in Properties",
+   "marks": 1,
+   "question": "Why are alkali metals highly reactive?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0059",
+   "type": "question",
+   "chapter": "3. Classification of Elements and Periodicity in Properties",
+   "marks": 1,
+   "question": "Write the IUPAC name of the element with atomic number 104.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0060",
+   "type": "question",
+   "chapter": "3. Classification of Elements and Periodicity in Properties",
+   "marks": 2,
+   "question": "What is a diagonal relationship? Give an example.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0061",
+   "type": "question",
+   "chapter": "3. Classification of Elements and Periodicity in Properties",
+   "marks": 2,
+   "question": "How do you find the position (period and group) of an element from its electronic configuration?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0062",
+   "type": "question",
+   "chapter": "3. Classification of Elements and Periodicity in Properties",
+   "marks": 4,
+   "question": "Define atomic radius, ionisation enthalpy, electronegativity and electron gain enthalpy.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0063",
+   "type": "question",
+   "chapter": "3. Classification of Elements and Periodicity in Properties",
+   "marks": 4,
+   "question": "Explain Döbereiner's law of triads and Newlands' law of octaves.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0064",
+   "type": "question",
+   "chapter": "3. Classification of Elements and Periodicity in Properties",
+   "marks": 4,
+   "question": "Write the general properties of transition elements.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0065",
+   "type": "question",
+   "chapter": "3. Classification of Elements and Periodicity in Properties",
+   "marks": 8,
+   "question": "What is a periodic property? How do atomic radius, electron gain enthalpy, electronegativity and ionisation enthalpy vary in a group and in a period?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0066",
+   "type": "question",
+   "chapter": "3. Classification of Elements and Periodicity in Properties",
+   "marks": 8,
+   "question": "Define IE₁ and IE₂. Why is IE₂ > IE₁ for a given atom? Discuss the factors that affect the ionisation enthalpy of an element.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0067",
+   "type": "question",
+   "chapter": "3. Classification of Elements and Periodicity in Properties",
+   "marks": 8,
+   "question": "Write an essay on s, p, d and f block elements.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0068",
+   "type": "question",
+   "chapter": "4. Chemical Bonding and Molecular Structure",
+   "marks": 1,
+   "question": "State the octet rule.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0069",
+   "type": "question",
+   "chapter": "4. Chemical Bonding and Molecular Structure",
+   "marks": 1,
+   "question": "Write one limitation of the octet rule.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0070",
+   "type": "question",
+   "chapter": "4. Chemical Bonding and Molecular Structure",
+   "marks": 1,
+   "question": "What is bond order?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0071",
+   "type": "question",
+   "chapter": "4. Chemical Bonding and Molecular Structure",
+   "marks": 1,
+   "question": "What is a dipole moment?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0072",
+   "type": "question",
+   "chapter": "4. Chemical Bonding and Molecular Structure",
+   "marks": 1,
+   "question": "Which molecule has zero dipole moment: CO₂ or H₂O?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0073",
+   "type": "question",
+   "chapter": "4. Chemical Bonding and Molecular Structure",
+   "marks": 1,
+   "question": "What is the shape of the NH₃ molecule?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0074",
+   "type": "question",
+   "chapter": "4. Chemical Bonding and Molecular Structure",
+   "marks": 1,
+   "question": "What is the shape of the NH₄⁺ ion?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0075",
+   "type": "question",
+   "chapter": "4. Chemical Bonding and Molecular Structure",
+   "marks": 1,
+   "question": "What is the bond order of N₂?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0076",
+   "type": "question",
+   "chapter": "4. Chemical Bonding and Molecular Structure",
+   "marks": 1,
+   "question": "What is formal charge?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0077",
+   "type": "question",
+   "chapter": "4. Chemical Bonding and Molecular Structure",
+   "marks": 1,
+   "question": "How many sigma and pi bonds are present in C₂H₄?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0078",
+   "type": "question",
+   "chapter": "4. Chemical Bonding and Molecular Structure",
+   "marks": 2,
+   "question": "Explain the hybridisation in CH₄.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0079",
+   "type": "question",
+   "chapter": "4. Chemical Bonding and Molecular Structure",
+   "marks": 2,
+   "question": "Explain the hybridisation in BF₃.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0080",
+   "type": "question",
+   "chapter": "4. Chemical Bonding and Molecular Structure",
+   "marks": 2,
+   "question": "Define lattice enthalpy. Which factors affect it?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0081",
+   "type": "question",
+   "chapter": "4. Chemical Bonding and Molecular Structure",
+   "marks": 2,
+   "question": "Calculate the bond order of O₂ and say whether it is paramagnetic.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0082",
+   "type": "question",
+   "chapter": "4. Chemical Bonding and Molecular Structure",
+   "marks": 4,
+   "question": "State Fajans' rules and give suitable examples.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0083",
+   "type": "question",
+   "chapter": "4. Chemical Bonding and Molecular Structure",
+   "marks": 4,
+   "question": "Explain the hybridisation involved in the PCl₅ molecule.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0084",
+   "type": "question",
+   "chapter": "4. Chemical Bonding and Molecular Structure",
+   "marks": 4,
+   "question": "Explain the hybridisation involved in the SF₆ molecule.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0085",
+   "type": "question",
+   "chapter": "4. Chemical Bonding and Molecular Structure",
+   "marks": 4,
+   "question": "What is a hydrogen bond? Explain the different types of hydrogen bonds with examples.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0086",
+   "type": "question",
+   "chapter": "4. Chemical Bonding and Molecular Structure",
+   "marks": 4,
+   "question": "Explain the formation of a coordinate covalent bond with one example.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0087",
+   "type": "question",
+   "chapter": "4. Chemical Bonding and Molecular Structure",
+   "marks": 4,
+   "question": "Draw the molecular orbital energy diagram of N₂ and find its bond order.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0088",
+   "type": "question",
+   "chapter": "5. Thermodynamics",
+   "marks": 1,
+   "question": "Define a system.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0089",
+   "type": "question",
+   "chapter": "5. Thermodynamics",
+   "marks": 1,
+   "question": "What is an isolated system?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0090",
+   "type": "question",
+   "chapter": "5. Thermodynamics",
+   "marks": 1,
+   "question": "Define a state function.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0091",
+   "type": "question",
+   "chapter": "5. Thermodynamics",
+   "marks": 1,
+   "question": "Give an example of a path function.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0092",
+   "type": "question",
+   "chapter": "5. Thermodynamics",
+   "marks": 1,
+   "question": "Define internal energy.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0093",
+   "type": "question",
+   "chapter": "5. Thermodynamics",
+   "marks": 1,
+   "question": "What is an extensive property?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0094",
+   "type": "question",
+   "chapter": "5. Thermodynamics",
+   "marks": 1,
+   "question": "What is an intensive property?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0095",
+   "type": "question",
+   "chapter": "5. Thermodynamics",
+   "marks": 1,
+   "question": "Define an adiabatic process.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0096",
+   "type": "question",
+   "chapter": "5. Thermodynamics",
+   "marks": 1,
+   "question": "What is a bomb calorimeter used for?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0097",
+   "type": "question",
+   "chapter": "5. Thermodynamics",
+   "marks": 1,
+   "question": "What is the value of ΔU for an isolated system?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0098",
+   "type": "question",
+   "chapter": "5. Thermodynamics",
+   "marks": 2,
+   "question": "Distinguish between intensive and extensive properties with examples.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0099",
+   "type": "question",
+   "chapter": "5. Thermodynamics",
+   "marks": 2,
+   "question": "Distinguish between open, closed and isolated systems.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0100",
+   "type": "question",
+   "chapter": "5. Thermodynamics",
+   "marks": 2,
+   "question": "What are exothermic and endothermic reactions? Give the sign of ΔH for each.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0101",
+   "type": "question",
+   "chapter": "5. Thermodynamics",
+   "marks": 2,
+   "question": "What is a spontaneous process? How does temperature affect spontaneity (ΔG = ΔH − TΔS)?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0102",
+   "type": "question",
+   "chapter": "5. Thermodynamics",
+   "marks": 4,
+   "question": "State and explain Hess's law of constant heat summation.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0103",
+   "type": "question",
+   "chapter": "5. Thermodynamics",
+   "marks": 4,
+   "question": "Define heat capacity. What are Cp and Cv? Derive Cp − Cv = R.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0104",
+   "type": "question",
+   "chapter": "5. Thermodynamics",
+   "marks": 4,
+   "question": "State the first law of thermodynamics and write its mathematical form.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0105",
+   "type": "question",
+   "chapter": "5. Thermodynamics",
+   "marks": 4,
+   "question": "What is entropy? How does it change when a solid melts?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0106",
+   "type": "question",
+   "chapter": "6. Equilibrium",
+   "marks": 1,
+   "question": "Define chemical equilibrium.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0107",
+   "type": "question",
+   "chapter": "6. Equilibrium",
+   "marks": 1,
+   "question": "State the law of mass action.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0108",
+   "type": "question",
+   "chapter": "6. Equilibrium",
+   "marks": 1,
+   "question": "Define pH.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0109",
+   "type": "question",
+   "chapter": "6. Equilibrium",
+   "marks": 1,
+   "question": "What is the ionic product of water?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0110",
+   "type": "question",
+   "chapter": "6. Equilibrium",
+   "marks": 1,
+   "question": "Write the value of Kw at 25 °C.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0111",
+   "type": "question",
+   "chapter": "6. Equilibrium",
+   "marks": 1,
+   "question": "What is a Brønsted base?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0112",
+   "type": "question",
+   "chapter": "6. Equilibrium",
+   "marks": 1,
+   "question": "What is a Lewis acid?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0113",
+   "type": "question",
+   "chapter": "6. Equilibrium",
+   "marks": 1,
+   "question": "Define a conjugate acid–base pair.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0114",
+   "type": "question",
+   "chapter": "6. Equilibrium",
+   "marks": 1,
+   "question": "What is the nature of an NH₄Cl solution?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0115",
+   "type": "question",
+   "chapter": "6. Equilibrium",
+   "marks": 1,
+   "question": "What is the molarity of HCl when pH = 4?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0116",
+   "type": "question",
+   "chapter": "6. Equilibrium",
+   "marks": 2,
+   "question": "What is dynamic equilibrium? Give an example.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0117",
+   "type": "question",
+   "chapter": "6. Equilibrium",
+   "marks": 2,
+   "question": "What is the reaction quotient Q? How is it used to predict the direction of a reaction?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0118",
+   "type": "question",
+   "chapter": "6. Equilibrium",
+   "marks": 2,
+   "question": "Define solubility product.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0119",
+   "type": "question",
+   "chapter": "6. Equilibrium",
+   "marks": 2,
+   "question": "Calculate the pH of 0.001 M HCl.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0120",
+   "type": "question",
+   "chapter": "6. Equilibrium",
+   "marks": 4,
+   "question": "Derive the relation between Kp and Kc.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0121",
+   "type": "question",
+   "chapter": "6. Equilibrium",
+   "marks": 4,
+   "question": "State Le Chatelier's principle and apply it to the synthesis of ammonia.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0122",
+   "type": "question",
+   "chapter": "6. Equilibrium",
+   "marks": 4,
+   "question": "Explain the Arrhenius, Brønsted–Lowry and Lewis theories of acids and bases.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0123",
+   "type": "question",
+   "chapter": "7. Redox Reactions",
+   "marks": 1,
+   "question": "Define oxidation.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0124",
+   "type": "question",
+   "chapter": "7. Redox Reactions",
+   "marks": 1,
+   "question": "Define reduction.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0125",
+   "type": "question",
+   "chapter": "7. Redox Reactions",
+   "marks": 1,
+   "question": "What is an oxidation number?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0126",
+   "type": "question",
+   "chapter": "7. Redox Reactions",
+   "marks": 1,
+   "question": "What is the oxidation number of oxygen in peroxides?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0127",
+   "type": "question",
+   "chapter": "7. Redox Reactions",
+   "marks": 1,
+   "question": "What is a disproportionation reaction?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0128",
+   "type": "question",
+   "chapter": "7. Redox Reactions",
+   "marks": 1,
+   "question": "Why does KMnO₄ act as a self-indicator?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0129",
+   "type": "question",
+   "chapter": "7. Redox Reactions",
+   "marks": 1,
+   "question": "What is a salt bridge?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0130",
+   "type": "question",
+   "chapter": "7. Redox Reactions",
+   "marks": 1,
+   "question": "What is the oxidation number of sulphur in Na₂S₄O₆?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0131",
+   "type": "question",
+   "chapter": "7. Redox Reactions",
+   "marks": 1,
+   "question": "Which metals do not react with dilute HCl?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0132",
+   "type": "question",
+   "chapter": "7. Redox Reactions",
+   "marks": 2,
+   "question": "What are oxidising and reducing agents? Give one example of each.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0133",
+   "type": "question",
+   "chapter": "7. Redox Reactions",
+   "marks": 2,
+   "question": "Explain the types of redox reactions with examples.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0134",
+   "type": "question",
+   "chapter": "7. Redox Reactions",
+   "marks": 4,
+   "question": "Balance by the ion-electron method in acidic medium: MnO₄⁻ + Fe²⁺ → Mn²⁺ + Fe³⁺.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0135",
+   "type": "question",
+   "chapter": "7. Redox Reactions",
+   "marks": 4,
+   "question": "Balance by the ion-electron method in basic medium: MnO₄⁻ + I⁻ → MnO₂ + I₂.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0136",
+   "type": "question",
+   "chapter": "8. Organic Chemistry – Some Basic Principles and Techniques",
+   "marks": 1,
+   "question": "What is catenation?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0137",
+   "type": "question",
+   "chapter": "8. Organic Chemistry – Some Basic Principles and Techniques",
+   "marks": 1,
+   "question": "Define a functional group.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0138",
+   "type": "question",
+   "chapter": "8. Organic Chemistry – Some Basic Principles and Techniques",
+   "marks": 1,
+   "question": "What is a homologous series?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0139",
+   "type": "question",
+   "chapter": "8. Organic Chemistry – Some Basic Principles and Techniques",
+   "marks": 1,
+   "question": "What are alicyclic compounds?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0140",
+   "type": "question",
+   "chapter": "8. Organic Chemistry – Some Basic Principles and Techniques",
+   "marks": 1,
+   "question": "Define an electrophile.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0141",
+   "type": "question",
+   "chapter": "8. Organic Chemistry – Some Basic Principles and Techniques",
+   "marks": 1,
+   "question": "Define a nucleophile.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0142",
+   "type": "question",
+   "chapter": "8. Organic Chemistry – Some Basic Principles and Techniques",
+   "marks": 1,
+   "question": "What is the inductive effect?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0143",
+   "type": "question",
+   "chapter": "8. Organic Chemistry – Some Basic Principles and Techniques",
+   "marks": 1,
+   "question": "What is the electromeric effect?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0144",
+   "type": "question",
+   "chapter": "8. Organic Chemistry – Some Basic Principles and Techniques",
+   "marks": 1,
+   "question": "Write the IUPAC name of neopentane.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0145",
+   "type": "question",
+   "chapter": "8. Organic Chemistry – Some Basic Principles and Techniques",
+   "marks": 1,
+   "question": "Which technique is used to separate chloroform and aniline?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0146",
+   "type": "question",
+   "chapter": "8. Organic Chemistry – Some Basic Principles and Techniques",
+   "marks": 2,
+   "question": "Write the IUPAC names of CH₃CH(CH₃)CH₂OH and CH₃COCH₂CH₃.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0147",
+   "type": "question",
+   "chapter": "8. Organic Chemistry – Some Basic Principles and Techniques",
+   "marks": 2,
+   "question": "What is resonance? Draw the resonance structures of benzene.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0148",
+   "type": "question",
+   "chapter": "8. Organic Chemistry – Some Basic Principles and Techniques",
+   "marks": 2,
+   "question": "Explain hyperconjugation with an example.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0149",
+   "type": "question",
+   "chapter": "8. Organic Chemistry – Some Basic Principles and Techniques",
+   "marks": 4,
+   "question": "Explain chromatography and its types.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0150",
+   "type": "question",
+   "chapter": "8. Organic Chemistry – Some Basic Principles and Techniques",
+   "marks": 4,
+   "question": "Explain simple and fractional distillation.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0151",
+   "type": "question",
+   "chapter": "8. Organic Chemistry – Some Basic Principles and Techniques",
+   "marks": 4,
+   "question": "Distinguish between homolytic and heterolytic fission.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0152",
+   "type": "question",
+   "chapter": "8. Organic Chemistry – Some Basic Principles and Techniques",
+   "marks": 4,
+   "question": "What are positional isomers and functional isomers? Give examples.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0153",
+   "type": "question",
+   "chapter": "9. Hydrocarbons",
+   "marks": 1,
+   "question": "What are arenes?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0154",
+   "type": "question",
+   "chapter": "9. Hydrocarbons",
+   "marks": 1,
+   "question": "What is halogenation?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0155",
+   "type": "question",
+   "chapter": "9. Hydrocarbons",
+   "marks": 1,
+   "question": "What is polymerisation?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0156",
+   "type": "question",
+   "chapter": "9. Hydrocarbons",
+   "marks": 1,
+   "question": "What is decarboxylation?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0157",
+   "type": "question",
+   "chapter": "9. Hydrocarbons",
+   "marks": 1,
+   "question": "What is Lindlar's catalyst?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0158",
+   "type": "question",
+   "chapter": "9. Hydrocarbons",
+   "marks": 1,
+   "question": "Why do aromatic compounds burn with a sooty flame?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0159",
+   "type": "question",
+   "chapter": "9. Hydrocarbons",
+   "marks": 1,
+   "question": "How many isomers are possible for C₄H₁₀?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0160",
+   "type": "question",
+   "chapter": "9. Hydrocarbons",
+   "marks": 1,
+   "question": "Write the products of complete combustion of methane.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0161",
+   "type": "question",
+   "chapter": "9. Hydrocarbons",
+   "marks": 1,
+   "question": "Write the acidity order of ethane, ethene and ethyne.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0162",
+   "type": "question",
+   "chapter": "9. Hydrocarbons",
+   "marks": 1,
+   "question": "What is conformational isomerism?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0163",
+   "type": "question",
+   "chapter": "9. Hydrocarbons",
+   "marks": 2,
+   "question": "Explain the Wurtz reaction with an example.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0164",
+   "type": "question",
+   "chapter": "9. Hydrocarbons",
+   "marks": 2,
+   "question": "Explain the Fittig and Wurtz–Fittig reactions.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0165",
+   "type": "question",
+   "chapter": "9. Hydrocarbons",
+   "marks": 2,
+   "question": "Draw the Newman projections of the conformations of ethane.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0166",
+   "type": "question",
+   "chapter": "9. Hydrocarbons",
+   "marks": 2,
+   "question": "What is cis–trans isomerism? Give an example.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0167",
+   "type": "question",
+   "chapter": "9. Hydrocarbons",
+   "marks": 4,
+   "question": "Explain the preparation of alkenes and alkynes.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0168",
+   "type": "question",
+   "chapter": "9. Hydrocarbons",
+   "marks": 4,
+   "question": "Write any four reactions of acetylene.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0169",
+   "type": "question",
+   "chapter": "9. Hydrocarbons",
+   "marks": 4,
+   "question": "What are aromatic compounds? State Hückel's rule.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0170",
+   "type": "question",
+   "chapter": "9. Hydrocarbons",
+   "marks": 8,
+   "question": "Explain the preparation and properties of ethane.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0171",
+   "type": "question",
+   "chapter": "9. Hydrocarbons",
+   "marks": 8,
+   "question": "Explain the preparation and properties of ethene.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "chemistry-0172",
+   "type": "question",
+   "chapter": "9. Hydrocarbons",
+   "marks": 8,
+   "question": "Explain the preparation and properties of acetylene (ethyne).",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  }
+ ]
+}

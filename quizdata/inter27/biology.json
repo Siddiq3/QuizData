@@ -1,0 +1,2252 @@
+{
+ "subject": "biology",
+ "name": "Biology",
+ "source": "NCERT Class 11 Biology chapters; important topics from the Biology 1-mark slides.",
+ "chapters": [
+  "1. The Living World",
+  "2. Biological Classification",
+  "3. Plant Kingdom",
+  "4. Animal Kingdom",
+  "5. Morphology of Flowering Plants",
+  "6. Anatomy of Flowering Plants",
+  "7. Structural Organisation in Animals",
+  "8. Cell: The Unit of Life",
+  "9. Biomolecules",
+  "10. Cell Cycle and Cell Division",
+  "11. Photosynthesis in Higher Plants",
+  "12. Respiration in Plants",
+  "13. Plant Growth and Development",
+  "14. Breathing and Exchange of Gases",
+  "15. Body Fluids and Circulation",
+  "16. Excretory Products and their Elimination",
+  "17. Locomotion and Movement",
+  "18. Neural Control and Coordination",
+  "19. Chemical Coordination and Integration"
+ ],
+ "items": [
+  {
+   "id": "biology-0001",
+   "type": "question",
+   "chapter": "1. The Living World",
+   "marks": null,
+   "question": "What is binomial nomenclature? Who proposed it?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0002",
+   "type": "question",
+   "chapter": "1. The Living World",
+   "marks": null,
+   "question": "Define taxonomy.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0003",
+   "type": "question",
+   "chapter": "1. The Living World",
+   "marks": null,
+   "question": "What is a taxon?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0004",
+   "type": "question",
+   "chapter": "1. The Living World",
+   "marks": null,
+   "question": "Write the scientific name of man correctly.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0005",
+   "type": "question",
+   "chapter": "1. The Living World",
+   "marks": null,
+   "question": "Arrange the taxonomic categories in descending order (kingdom to species).",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0006",
+   "type": "question",
+   "chapter": "1. The Living World",
+   "marks": null,
+   "question": "Write the taxonomic hierarchy of the housefly or mango with an example of each category.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0007",
+   "type": "question",
+   "chapter": "1. The Living World",
+   "marks": null,
+   "question": "What is the role of herbaria and botanical gardens in taxonomy?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0008",
+   "type": "question",
+   "chapter": "1. The Living World",
+   "marks": null,
+   "question": "Write the rules of binomial nomenclature.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0009",
+   "type": "question",
+   "chapter": "2. Biological Classification",
+   "marks": null,
+   "question": "Who proposed the five kingdom classification?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0010",
+   "type": "question",
+   "chapter": "2. Biological Classification",
+   "marks": null,
+   "question": "Name the two kingdoms proposed by Linnaeus.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0011",
+   "type": "question",
+   "chapter": "2. Biological Classification",
+   "marks": null,
+   "question": "Write one criterion used by R.H. Whittaker for the five kingdom classification.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0012",
+   "type": "question",
+   "chapter": "2. Biological Classification",
+   "marks": null,
+   "question": "What are viroids? Who discovered them?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0013",
+   "type": "question",
+   "chapter": "2. Biological Classification",
+   "marks": null,
+   "question": "Which kingdom includes fungi?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0014",
+   "type": "question",
+   "chapter": "2. Biological Classification",
+   "marks": null,
+   "question": "Name the chief protists that cause malaria and sleeping sickness.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0015",
+   "type": "question",
+   "chapter": "2. Biological Classification",
+   "marks": null,
+   "question": "Write the life cycle stages of fungi (plasmogamy, karyogamy, meiosis).",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0016",
+   "type": "question",
+   "chapter": "2. Biological Classification",
+   "marks": null,
+   "question": "What are lichens?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0017",
+   "type": "question",
+   "chapter": "2. Biological Classification",
+   "marks": null,
+   "question": "Why are viruses called obligate parasites?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0018",
+   "type": "question",
+   "chapter": "2. Biological Classification",
+   "marks": null,
+   "question": "Write the salient features of the five kingdoms with one example each.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0019",
+   "type": "question",
+   "chapter": "3. Plant Kingdom",
+   "marks": null,
+   "question": "What is meant by heterospory?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0020",
+   "type": "question",
+   "chapter": "3. Plant Kingdom",
+   "marks": null,
+   "question": "Name a red alga.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0021",
+   "type": "question",
+   "chapter": "3. Plant Kingdom",
+   "marks": null,
+   "question": "What is a prothallus?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0022",
+   "type": "question",
+   "chapter": "3. Plant Kingdom",
+   "marks": null,
+   "question": "Differentiate between red algae and brown algae.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0023",
+   "type": "question",
+   "chapter": "3. Plant Kingdom",
+   "marks": null,
+   "question": "Differentiate between liverworts and mosses.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0024",
+   "type": "question",
+   "chapter": "3. Plant Kingdom",
+   "marks": null,
+   "question": "What is meant by homosporous and heterosporous pteridophytes? Give two examples.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0025",
+   "type": "question",
+   "chapter": "3. Plant Kingdom",
+   "marks": null,
+   "question": "Write a note on the economic importance of algae and bryophytes.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0026",
+   "type": "question",
+   "chapter": "3. Plant Kingdom",
+   "marks": null,
+   "question": "Describe the alternation of generations in plants (haplontic, diplontic, haplo-diplontic).",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0027",
+   "type": "question",
+   "chapter": "4. Animal Kingdom",
+   "marks": null,
+   "question": "What is a coelom?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0028",
+   "type": "question",
+   "chapter": "4. Animal Kingdom",
+   "marks": null,
+   "question": "Give one example of a cyclostome.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0029",
+   "type": "question",
+   "chapter": "4. Animal Kingdom",
+   "marks": null,
+   "question": "Name the phylum with water vascular system.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0030",
+   "type": "question",
+   "chapter": "4. Animal Kingdom",
+   "marks": null,
+   "question": "Distinguish between diploblastic and triploblastic animals.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0031",
+   "type": "question",
+   "chapter": "4. Animal Kingdom",
+   "marks": null,
+   "question": "Write the levels of organisation in animals with examples.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0032",
+   "type": "question",
+   "chapter": "4. Animal Kingdom",
+   "marks": null,
+   "question": "Give two important characters of phylum Arthropoda with examples.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0033",
+   "type": "question",
+   "chapter": "4. Animal Kingdom",
+   "marks": null,
+   "question": "Write the salient features of chordates.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0034",
+   "type": "question",
+   "chapter": "4. Animal Kingdom",
+   "marks": null,
+   "question": "Write the important characters of class Mammalia with examples.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0035",
+   "type": "question",
+   "chapter": "5. Morphology of Flowering Plants",
+   "marks": null,
+   "question": "What is a phyllode?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0036",
+   "type": "question",
+   "chapter": "5. Morphology of Flowering Plants",
+   "marks": null,
+   "question": "What is placentation?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0037",
+   "type": "question",
+   "chapter": "5. Morphology of Flowering Plants",
+   "marks": null,
+   "question": "Name a plant with prop roots.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0038",
+   "type": "question",
+   "chapter": "5. Morphology of Flowering Plants",
+   "marks": null,
+   "question": "Differentiate between racemose and cymose inflorescence.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0039",
+   "type": "question",
+   "chapter": "5. Morphology of Flowering Plants",
+   "marks": null,
+   "question": "What are modifications of the stem? Give examples.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0040",
+   "type": "question",
+   "chapter": "5. Morphology of Flowering Plants",
+   "marks": null,
+   "question": "What is aestivation? Name its types.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0041",
+   "type": "question",
+   "chapter": "5. Morphology of Flowering Plants",
+   "marks": null,
+   "question": "Describe the floral characters of the family Fabaceae.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0042",
+   "type": "question",
+   "chapter": "6. Anatomy of Flowering Plants",
+   "marks": null,
+   "question": "What is a cambium?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0043",
+   "type": "question",
+   "chapter": "6. Anatomy of Flowering Plants",
+   "marks": null,
+   "question": "What are lenticels?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0044",
+   "type": "question",
+   "chapter": "6. Anatomy of Flowering Plants",
+   "marks": null,
+   "question": "Differentiate between dicot and monocot leaves.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0045",
+   "type": "question",
+   "chapter": "6. Anatomy of Flowering Plants",
+   "marks": null,
+   "question": "Distinguish between xylem and phloem.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0046",
+   "type": "question",
+   "chapter": "6. Anatomy of Flowering Plants",
+   "marks": null,
+   "question": "Describe the internal structure of a dicot root.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0047",
+   "type": "question",
+   "chapter": "6. Anatomy of Flowering Plants",
+   "marks": null,
+   "question": "Explain secondary growth in a dicot stem.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0048",
+   "type": "question",
+   "chapter": "7. Structural Organisation in Animals",
+   "marks": null,
+   "question": "Name the four types of animal tissues.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0049",
+   "type": "question",
+   "chapter": "7. Structural Organisation in Animals",
+   "marks": null,
+   "question": "What is a tendon?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0050",
+   "type": "question",
+   "chapter": "7. Structural Organisation in Animals",
+   "marks": null,
+   "question": "Differentiate between bone and cartilage.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0051",
+   "type": "question",
+   "chapter": "7. Structural Organisation in Animals",
+   "marks": null,
+   "question": "What is epithelial tissue? Name its types.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0052",
+   "type": "question",
+   "chapter": "7. Structural Organisation in Animals",
+   "marks": null,
+   "question": "Describe the digestive system of the frog.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0053",
+   "type": "question",
+   "chapter": "8. Cell: The Unit of Life",
+   "marks": null,
+   "question": "Who proposed the cell theory?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0054",
+   "type": "question",
+   "chapter": "8. Cell: The Unit of Life",
+   "marks": null,
+   "question": "What is the function of ribosomes?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0055",
+   "type": "question",
+   "chapter": "8. Cell: The Unit of Life",
+   "marks": null,
+   "question": "What are mesosomes?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0056",
+   "type": "question",
+   "chapter": "8. Cell: The Unit of Life",
+   "marks": null,
+   "question": "Distinguish between prokaryotic and eukaryotic cells.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0057",
+   "type": "question",
+   "chapter": "8. Cell: The Unit of Life",
+   "marks": null,
+   "question": "Describe the structure of the mitochondrion.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0058",
+   "type": "question",
+   "chapter": "8. Cell: The Unit of Life",
+   "marks": null,
+   "question": "What is the fluid mosaic model?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0059",
+   "type": "question",
+   "chapter": "8. Cell: The Unit of Life",
+   "marks": null,
+   "question": "Describe the structure and functions of the Golgi apparatus and endoplasmic reticulum.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0060",
+   "type": "question",
+   "chapter": "9. Biomolecules",
+   "marks": null,
+   "question": "What are the elements found in living tissues in the largest amounts?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0061",
+   "type": "question",
+   "chapter": "9. Biomolecules",
+   "marks": null,
+   "question": "Give one example each of a nucleoside and a nucleotide.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0062",
+   "type": "question",
+   "chapter": "9. Biomolecules",
+   "marks": null,
+   "question": "Name the bond that links amino acids in a protein.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0063",
+   "type": "question",
+   "chapter": "9. Biomolecules",
+   "marks": null,
+   "question": "How many carbon atoms does palmitic acid have?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0064",
+   "type": "question",
+   "chapter": "9. Biomolecules",
+   "marks": null,
+   "question": "What is a cofactor?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0065",
+   "type": "question",
+   "chapter": "9. Biomolecules",
+   "marks": null,
+   "question": "Differentiate between nucleosides and nucleotides with examples.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0066",
+   "type": "question",
+   "chapter": "9. Biomolecules",
+   "marks": null,
+   "question": "Write the types of lipids with examples.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0067",
+   "type": "question",
+   "chapter": "9. Biomolecules",
+   "marks": null,
+   "question": "Write the factors affecting enzyme activity.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0068",
+   "type": "question",
+   "chapter": "9. Biomolecules",
+   "marks": null,
+   "question": "Explain the classification of enzymes.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0069",
+   "type": "question",
+   "chapter": "9. Biomolecules",
+   "marks": null,
+   "question": "Describe the structure of proteins (primary, secondary, tertiary, quaternary).",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0070",
+   "type": "question",
+   "chapter": "10. Cell Cycle and Cell Division",
+   "marks": null,
+   "question": "What is the duration of the cell cycle of a human cell?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0071",
+   "type": "question",
+   "chapter": "10. Cell Cycle and Cell Division",
+   "marks": null,
+   "question": "In which stage of mitosis do chromosomes line up at the equator?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0072",
+   "type": "question",
+   "chapter": "10. Cell Cycle and Cell Division",
+   "marks": null,
+   "question": "What is a chiasma?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0073",
+   "type": "question",
+   "chapter": "10. Cell Cycle and Cell Division",
+   "marks": null,
+   "question": "What happens in interphase? Name its stages.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0074",
+   "type": "question",
+   "chapter": "10. Cell Cycle and Cell Division",
+   "marks": null,
+   "question": "Distinguish between mitosis and meiosis.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0075",
+   "type": "question",
+   "chapter": "10. Cell Cycle and Cell Division",
+   "marks": null,
+   "question": "What is the significance of mitosis?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0076",
+   "type": "question",
+   "chapter": "10. Cell Cycle and Cell Division",
+   "marks": null,
+   "question": "Describe prophase I of meiosis in detail.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0077",
+   "type": "question",
+   "chapter": "10. Cell Cycle and Cell Division",
+   "marks": null,
+   "question": "Describe the stages of mitosis.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0078",
+   "type": "question",
+   "chapter": "11. Photosynthesis in Higher Plants",
+   "marks": null,
+   "question": "Where does the light reaction take place?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0079",
+   "type": "question",
+   "chapter": "11. Photosynthesis in Higher Plants",
+   "marks": null,
+   "question": "What is the primary CO₂ acceptor in C₃ plants?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0080",
+   "type": "question",
+   "chapter": "11. Photosynthesis in Higher Plants",
+   "marks": null,
+   "question": "What is RuBisCO?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0081",
+   "type": "question",
+   "chapter": "11. Photosynthesis in Higher Plants",
+   "marks": null,
+   "question": "What is the first stable product in C₄ plants?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0082",
+   "type": "question",
+   "chapter": "11. Photosynthesis in Higher Plants",
+   "marks": null,
+   "question": "State Blackman's law of limiting factors.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0083",
+   "type": "question",
+   "chapter": "11. Photosynthesis in Higher Plants",
+   "marks": null,
+   "question": "Describe the structure of the chloroplast.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0084",
+   "type": "question",
+   "chapter": "11. Photosynthesis in Higher Plants",
+   "marks": null,
+   "question": "Differentiate between PS I and PS II.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0085",
+   "type": "question",
+   "chapter": "11. Photosynthesis in Higher Plants",
+   "marks": null,
+   "question": "What is photorespiration?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0086",
+   "type": "question",
+   "chapter": "11. Photosynthesis in Higher Plants",
+   "marks": null,
+   "question": "Distinguish between C₃ and C₄ pathways.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0087",
+   "type": "question",
+   "chapter": "11. Photosynthesis in Higher Plants",
+   "marks": null,
+   "question": "Explain the Calvin cycle.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0088",
+   "type": "question",
+   "chapter": "12. Respiration in Plants",
+   "marks": null,
+   "question": "What is the end product of glycolysis?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0089",
+   "type": "question",
+   "chapter": "12. Respiration in Plants",
+   "marks": null,
+   "question": "Define respiratory quotient (RQ).",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0090",
+   "type": "question",
+   "chapter": "12. Respiration in Plants",
+   "marks": null,
+   "question": "What is the RQ of carbohydrates?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0091",
+   "type": "question",
+   "chapter": "12. Respiration in Plants",
+   "marks": null,
+   "question": "Distinguish between alcoholic and lactic acid fermentation.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0092",
+   "type": "question",
+   "chapter": "12. Respiration in Plants",
+   "marks": null,
+   "question": "How many ATP molecules are produced in glycolysis?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0093",
+   "type": "question",
+   "chapter": "12. Respiration in Plants",
+   "marks": null,
+   "question": "Explain the Krebs cycle.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0094",
+   "type": "question",
+   "chapter": "12. Respiration in Plants",
+   "marks": null,
+   "question": "Explain glycolysis.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0095",
+   "type": "question",
+   "chapter": "12. Respiration in Plants",
+   "marks": null,
+   "question": "Why is the respiratory pathway called an amphibolic pathway?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0096",
+   "type": "question",
+   "chapter": "13. Plant Growth and Development",
+   "marks": null,
+   "question": "Name a plant hormone that promotes cell division.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0097",
+   "type": "question",
+   "chapter": "13. Plant Growth and Development",
+   "marks": null,
+   "question": "What is vernalisation?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0098",
+   "type": "question",
+   "chapter": "13. Plant Growth and Development",
+   "marks": null,
+   "question": "Write the physiological effects of auxins.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0099",
+   "type": "question",
+   "chapter": "13. Plant Growth and Development",
+   "marks": null,
+   "question": "What is photoperiodism?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0100",
+   "type": "question",
+   "chapter": "13. Plant Growth and Development",
+   "marks": null,
+   "question": "Describe the physiological effects of gibberellins and cytokinins.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0101",
+   "type": "question",
+   "chapter": "14. Breathing and Exchange of Gases",
+   "marks": null,
+   "question": "What is tidal volume?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0102",
+   "type": "question",
+   "chapter": "14. Breathing and Exchange of Gases",
+   "marks": null,
+   "question": "What is vital capacity?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0103",
+   "type": "question",
+   "chapter": "14. Breathing and Exchange of Gases",
+   "marks": null,
+   "question": "Explain the mechanism of breathing.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0104",
+   "type": "question",
+   "chapter": "14. Breathing and Exchange of Gases",
+   "marks": null,
+   "question": "What are the disorders of the respiratory system?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0105",
+   "type": "question",
+   "chapter": "14. Breathing and Exchange of Gases",
+   "marks": null,
+   "question": "Explain the transport of oxygen and carbon dioxide in blood.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0106",
+   "type": "question",
+   "chapter": "15. Body Fluids and Circulation",
+   "marks": null,
+   "question": "Which blood cells are most numerous?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0107",
+   "type": "question",
+   "chapter": "15. Body Fluids and Circulation",
+   "marks": null,
+   "question": "Which blood group is a universal donor?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0108",
+   "type": "question",
+   "chapter": "15. Body Fluids and Circulation",
+   "marks": null,
+   "question": "What is the pacemaker of the heart?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0109",
+   "type": "question",
+   "chapter": "15. Body Fluids and Circulation",
+   "marks": null,
+   "question": "What does the P wave in an ECG represent?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0110",
+   "type": "question",
+   "chapter": "15. Body Fluids and Circulation",
+   "marks": null,
+   "question": "Explain the ABO blood grouping with antigens and antibodies.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0111",
+   "type": "question",
+   "chapter": "15. Body Fluids and Circulation",
+   "marks": null,
+   "question": "What is the Rh factor? Why is it important in pregnancy?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0112",
+   "type": "question",
+   "chapter": "15. Body Fluids and Circulation",
+   "marks": null,
+   "question": "Describe the formed elements of blood (number, structure, function).",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0113",
+   "type": "question",
+   "chapter": "15. Body Fluids and Circulation",
+   "marks": null,
+   "question": "Describe the internal structure of the human heart (with SAN and AVN).",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0114",
+   "type": "question",
+   "chapter": "15. Body Fluids and Circulation",
+   "marks": null,
+   "question": "Explain the ECG and its waves.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0115",
+   "type": "question",
+   "chapter": "16. Excretory Products and their Elimination",
+   "marks": null,
+   "question": "Name the nitrogenous waste excreted by birds.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0116",
+   "type": "question",
+   "chapter": "16. Excretory Products and their Elimination",
+   "marks": null,
+   "question": "What is the functional unit of the kidney?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0117",
+   "type": "question",
+   "chapter": "16. Excretory Products and their Elimination",
+   "marks": null,
+   "question": "What is dialysis?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0118",
+   "type": "question",
+   "chapter": "16. Excretory Products and their Elimination",
+   "marks": null,
+   "question": "Give one example of an ammonotelic animal.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0119",
+   "type": "question",
+   "chapter": "16. Excretory Products and their Elimination",
+   "marks": null,
+   "question": "Name the three types of nitrogenous wastes with examples of animals.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0120",
+   "type": "question",
+   "chapter": "16. Excretory Products and their Elimination",
+   "marks": null,
+   "question": "Name the other organs that help in excretion besides the kidneys.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0121",
+   "type": "question",
+   "chapter": "16. Excretory Products and their Elimination",
+   "marks": null,
+   "question": "Write a short note on disorders of the excretory system.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0122",
+   "type": "question",
+   "chapter": "16. Excretory Products and their Elimination",
+   "marks": null,
+   "question": "Describe the internal structure of the kidney and the nephron.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0123",
+   "type": "question",
+   "chapter": "16. Excretory Products and their Elimination",
+   "marks": null,
+   "question": "Explain the renin–angiotensin–aldosterone system (RAAS).",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0124",
+   "type": "question",
+   "chapter": "17. Locomotion and Movement",
+   "marks": null,
+   "question": "What is the functional unit of a muscle?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0125",
+   "type": "question",
+   "chapter": "17. Locomotion and Movement",
+   "marks": null,
+   "question": "Name the types of joints.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0126",
+   "type": "question",
+   "chapter": "17. Locomotion and Movement",
+   "marks": null,
+   "question": "Explain the sliding filament theory.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0127",
+   "type": "question",
+   "chapter": "17. Locomotion and Movement",
+   "marks": null,
+   "question": "Name the disorders of the muscular and skeletal system.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0128",
+   "type": "question",
+   "chapter": "17. Locomotion and Movement",
+   "marks": null,
+   "question": "Describe the structure of a skeletal muscle.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0129",
+   "type": "question",
+   "chapter": "18. Neural Control and Coordination",
+   "marks": null,
+   "question": "What is a synapse?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0130",
+   "type": "question",
+   "chapter": "18. Neural Control and Coordination",
+   "marks": null,
+   "question": "Name the parts of the human brain.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0131",
+   "type": "question",
+   "chapter": "18. Neural Control and Coordination",
+   "marks": null,
+   "question": "How is a nerve impulse transmitted across a synapse?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0132",
+   "type": "question",
+   "chapter": "18. Neural Control and Coordination",
+   "marks": null,
+   "question": "What is a reflex action? Give an example.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0133",
+   "type": "question",
+   "chapter": "18. Neural Control and Coordination",
+   "marks": null,
+   "question": "Describe the structure of the human eye.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0134",
+   "type": "question",
+   "chapter": "18. Neural Control and Coordination",
+   "marks": null,
+   "question": "Describe the structure of a neuron.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0135",
+   "type": "question",
+   "chapter": "19. Chemical Coordination and Integration",
+   "marks": null,
+   "question": "Which gland is called the master gland?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0136",
+   "type": "question",
+   "chapter": "19. Chemical Coordination and Integration",
+   "marks": null,
+   "question": "Which hormone regulates blood sugar level?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0137",
+   "type": "question",
+   "chapter": "19. Chemical Coordination and Integration",
+   "marks": null,
+   "question": "Name the hormones of the pituitary gland.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0138",
+   "type": "question",
+   "chapter": "19. Chemical Coordination and Integration",
+   "marks": null,
+   "question": "What is diabetes mellitus?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "biology-0139",
+   "type": "question",
+   "chapter": "19. Chemical Coordination and Integration",
+   "marks": null,
+   "question": "Describe the human endocrine system with a labelled diagram.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  }
+ ]
+}

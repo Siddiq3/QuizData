@@ -1,0 +1,2086 @@
+{
+ "subject": "english",
+ "name": "English",
+ "source": "English Paper-I Minimum Learning Material (prose, poetry, non-detailed, grammar) with its model answers.",
+ "chapters": [
+  "Prose 1. Abraham Lincoln's Letter to his Son's Teacher",
+  "Prose 2. She Conquered the Everest",
+  "Prose 3. Digital Technologies",
+  "Prose 4. Disaster Management",
+  "Poetry 1. Commonwealth of Bees",
+  "Poetry 2. This is My Prayer to Thee, My Lord",
+  "Poetry 3. As I Grew Older",
+  "Non-detailed 1. Engine Trouble",
+  "Non-detailed 2. The Last Leaf",
+  "Grammar 1. Reading Comprehension",
+  "Grammar 2. Correction of Sentences",
+  "Grammar 3. Articles and Prepositions",
+  "Grammar 4. Tenses",
+  "Grammar 5. Vocabulary and Silent Letters"
+ ],
+ "items": [
+  {
+   "id": "english-0001",
+   "type": "question",
+   "chapter": "Prose 1. Abraham Lincoln's Letter to his Son's Teacher",
+   "marks": null,
+   "question": "Annotate: \"It's all going to be strange and new to him for a while and I wish you would treat him gently.\"",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0002",
+   "type": "question",
+   "chapter": "Prose 1. Abraham Lincoln's Letter to his Son's Teacher",
+   "marks": null,
+   "question": "Annotate: \"Teach him how to gracefully lose and enjoy winning when he does win.\"",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0003",
+   "type": "question",
+   "chapter": "Prose 1. Abraham Lincoln's Letter to his Son's Teacher",
+   "marks": null,
+   "question": "Annotate: \"There can be glory in failure and despair in success.\"",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0004",
+   "type": "question",
+   "chapter": "Prose 1. Abraham Lincoln's Letter to his Son's Teacher",
+   "marks": null,
+   "question": "Annotate: \"Teach him to have faith in his own ideas, even if everyone tells him they are wrong.\"",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0005",
+   "type": "question",
+   "chapter": "Prose 1. Abraham Lincoln's Letter to his Son's Teacher",
+   "marks": null,
+   "question": "How is the teacher expected to inculcate honesty and worldly wisdom in the child?",
+   "answer": "The letter was written by Abraham Lincoln as a request to his son's teacher. He asks the teacher to make the boy honest and confident, to teach him about the world, people, good and evil, and the truth. The boy should have faith in mankind and God, need not follow others, should read books and enjoy nature, and grow into a global citizen. A child's mind is tender and flexible.",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0006",
+   "type": "question",
+   "chapter": "Prose 1. Abraham Lincoln's Letter to his Son's Teacher",
+   "marks": null,
+   "question": "How can the teacher instil faith, love and courage in Lincoln's son?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0007",
+   "type": "question",
+   "chapter": "Prose 1. Abraham Lincoln's Letter to his Son's Teacher",
+   "marks": null,
+   "question": "What should the teacher do to help the child tackle good and evil in the world?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0008",
+   "type": "question",
+   "chapter": "Prose 2. She Conquered the Everest",
+   "marks": null,
+   "question": "Annotate: \"She hung up her boots for a while and although she was a law graduate, she was facing the brunt of unemployment.\"",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0009",
+   "type": "question",
+   "chapter": "Prose 2. She Conquered the Everest",
+   "marks": null,
+   "question": "Annotate: \"The compartment was full of people, but no one came to the rescue of the girl being robbed and attacked.\"",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0010",
+   "type": "question",
+   "chapter": "Prose 2. She Conquered the Everest",
+   "marks": null,
+   "question": "Annotate: \"Someday I will prove, without a doubt, the truth of what happened to me.\"",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0011",
+   "type": "question",
+   "chapter": "Prose 2. She Conquered the Everest",
+   "marks": null,
+   "question": "Annotate: \"Her oxygen was critically low and her Sherpa warned her that she might lose her life.\"",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0012",
+   "type": "question",
+   "chapter": "Prose 2. She Conquered the Everest",
+   "marks": null,
+   "question": "Why was Arunima Sinha desperately trying to get a job?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0013",
+   "type": "question",
+   "chapter": "Prose 2. She Conquered the Everest",
+   "marks": null,
+   "question": "Describe the incident that led to the amputation of Arunima's left leg and how she was treated after she was found beside the tracks.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0014",
+   "type": "question",
+   "chapter": "Prose 2. She Conquered the Everest",
+   "marks": null,
+   "question": "What were the difficulties faced by Arunima while climbing the Everest? What do you learn from her story?",
+   "answer": "The lesson was compiled by Dr. B. Sowjanya. Arunima Sinha, a national-level volleyball player, was attacked and robbed on a train. She fought back and lost her left leg when she was thrown on the railway track. Many rumours were spread about the incident and she wanted to prove herself. She faced many hurdles and climbed the Everest in 2013, the first Indian female amputee to do so. It taught her the power of humility. Will power is the weapon to win.",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0015",
+   "type": "question",
+   "chapter": "Prose 3. Digital Technologies",
+   "marks": null,
+   "question": "Annotate: \"Rapid improvements in advanced sensors could make it possible to have such sensing systems at affordable prices in many of our sectors.\"",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0016",
+   "type": "question",
+   "chapter": "Prose 3. Digital Technologies",
+   "marks": null,
+   "question": "Annotate: \"Biodegradable tapioca linked paper packages have been developed in our country.\"",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0017",
+   "type": "question",
+   "chapter": "Prose 3. Digital Technologies",
+   "marks": null,
+   "question": "How does information technology, according to Abdul Kalam and Rajan, change the agriculture sector?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0018",
+   "type": "question",
+   "chapter": "Prose 3. Digital Technologies",
+   "marks": null,
+   "question": "Why is marketing communication crucial for the economic development of the country?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0019",
+   "type": "question",
+   "chapter": "Prose 3. Digital Technologies",
+   "marks": null,
+   "question": "What is cultural or knowledge-oriented tourism?",
+   "answer": "The essay was written by A.P.J. Abdul Kalam and Y.S. Rajan, from the book India 2020. It is about using information technology and digital skills to develop the economy. Agriculture and industry can use sensors; banking, insurance and cultural tourism use IT; multi-presentations about tourist spots can be made available. Mobile communication and satellite navigation help marketing logistics. Digital technology is a boon to mankind.",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0020",
+   "type": "question",
+   "chapter": "Prose 4. Disaster Management",
+   "marks": null,
+   "question": "Annotate: \"India is one of the most disaster-prone countries in the world.\"",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0021",
+   "type": "question",
+   "chapter": "Prose 4. Disaster Management",
+   "marks": null,
+   "question": "Annotate: \"This tsunamigenic earthquake was one of the ten worst earthquakes in recorded history and was also the single worst tsunami.\"",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0022",
+   "type": "question",
+   "chapter": "Prose 4. Disaster Management",
+   "marks": null,
+   "question": "How do you define disaster management? Name some natural disasters.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0023",
+   "type": "question",
+   "chapter": "Prose 4. Disaster Management",
+   "marks": null,
+   "question": "Illustrate the difference between natural disasters and man-made disasters.",
+   "answer": "Natural disasters are nature's fury – tsunamis, hurricanes, earthquakes, forest fires and volcanic eruptions. Man-made disasters are caused by human error – gas leaks, oil spills, nuclear meltdowns and industrial fires.",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0024",
+   "type": "question",
+   "chapter": "Prose 4. Disaster Management",
+   "marks": null,
+   "question": "Write about the Bhopal gas leak disaster.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0025",
+   "type": "question",
+   "chapter": "Prose 4. Disaster Management",
+   "marks": null,
+   "question": "What are the steps that the National Institute of Disaster Management is taking to manage disasters?",
+   "answer": "The lesson was compiled by Dr A. Madhavi Latha. India is disaster-prone because of its geography. Disaster management is a strategy to reduce the hazards caused by disasters. The Red Cross and Red Crescent societies help the government and people. The NDMA's vision is a disaster-resilient India through prevention, preparedness and mitigation; NIDM runs online courses. If we protect nature, nature protects us.",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0026",
+   "type": "question",
+   "chapter": "Poetry 1. Commonwealth of Bees",
+   "marks": null,
+   "question": "Annotate: \"Creatures that, by a rule in nature, teach the act of order to a peopled kingdom.\"",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0027",
+   "type": "question",
+   "chapter": "Poetry 1. Commonwealth of Bees",
+   "marks": null,
+   "question": "Annotate: \"Others, like soldiers, armed in their stings, make boot upon the summer's velvet buds.\"",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0028",
+   "type": "question",
+   "chapter": "Poetry 1. Commonwealth of Bees",
+   "marks": null,
+   "question": "Annotate: \"The poor mechanic porters crowding in their heavy burdens at his narrow gate.\"",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0029",
+   "type": "question",
+   "chapter": "Poetry 1. Commonwealth of Bees",
+   "marks": null,
+   "question": "Annotate: \"So may a thousand actions, once afoot, end in one purpose, and be all well borne without defeat.\"",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0030",
+   "type": "question",
+   "chapter": "Poetry 1. Commonwealth of Bees",
+   "marks": null,
+   "question": "According to Shakespeare, what are the lessons that human beings must learn from honey bees?",
+   "answer": "The poem is by William Shakespeare, from the play Henry V. The Archbishop compares a beehive to an organised kingdom. Many kinds of bees – the king, soldiers, merchants, judges and porters – work for the welfare of the hive and a common cause. With teamwork and cooperation we can achieve our goals; a kingdom run like a beehive can win any battle. Unity is strength.",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0031",
+   "type": "question",
+   "chapter": "Poetry 1. Commonwealth of Bees",
+   "marks": null,
+   "question": "\"Real results will emerge when we realise the power of combined individual actions.\" Justify this in the light of the poem.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0032",
+   "type": "question",
+   "chapter": "Poetry 2. This is My Prayer to Thee, My Lord",
+   "marks": null,
+   "question": "Annotate: \"Strike, strike at the root of penury in my heart.\"",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0033",
+   "type": "question",
+   "chapter": "Poetry 2. This is My Prayer to Thee, My Lord",
+   "marks": null,
+   "question": "Annotate: \"Give me the strength to raise my mind high above daily trifles.\"",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0034",
+   "type": "question",
+   "chapter": "Poetry 2. This is My Prayer to Thee, My Lord",
+   "marks": null,
+   "question": "Annotate: \"Give me the strength to make my love fruitful in service.\"",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0035",
+   "type": "question",
+   "chapter": "Poetry 2. This is My Prayer to Thee, My Lord",
+   "marks": null,
+   "question": "Annotate: \"Give me the strength never to disown the poor.\"",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0036",
+   "type": "question",
+   "chapter": "Poetry 2. This is My Prayer to Thee, My Lord",
+   "marks": null,
+   "question": "What kind of strength does Tagore seek and why?",
+   "answer": "The poem is by Rabindranath Tagore, from Gitanjali. It is a universal prayer. Tagore asks God to remove poverty from his heart, to bear joy and sorrow equally, to make his love fruitful in service, never to disown the poor, and to raise his mind above daily trifles, surrendering his strength to God's will with love. Service is divine.",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0037",
+   "type": "question",
+   "chapter": "Poetry 2. This is My Prayer to Thee, My Lord",
+   "marks": null,
+   "question": "How unique is Tagore's prayer to God?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0038",
+   "type": "question",
+   "chapter": "Poetry 2. This is My Prayer to Thee, My Lord",
+   "marks": null,
+   "question": "What are Tagore's views on equanimity?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0039",
+   "type": "question",
+   "chapter": "Poetry 3. As I Grew Older",
+   "marks": null,
+   "question": "Annotate: \"It was a long time ago. I have almost forgotten my dream.\"",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0040",
+   "type": "question",
+   "chapter": "Poetry 3. As I Grew Older",
+   "marks": null,
+   "question": "Annotate: \"And then the wall rose, rose slowly, slowly, between me and my dream.\"",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0041",
+   "type": "question",
+   "chapter": "Poetry 3. As I Grew Older",
+   "marks": null,
+   "question": "Annotate: \"To break this shadow into a thousand lights of sun, into a thousand whirling dreams of sun!\"",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0042",
+   "type": "question",
+   "chapter": "Poetry 3. As I Grew Older",
+   "marks": null,
+   "question": "What is the theme of the poem \"As I Grew Older\"?",
+   "answer": "The poem is by Langston Hughes. The poet recalls his childhood dream, bright like the sun, now almost forgotten. A wall – racism – rises between him and his dream and he feels trapped in its shadow. He does not give up: with his dark hands he breaks the wall and brings his dream back to life. Hope and determination lead to success.",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0043",
+   "type": "question",
+   "chapter": "Poetry 3. As I Grew Older",
+   "marks": null,
+   "question": "\"Hold fast to dreams, for when dreams go, life is a barren field frozen with snow.\" How did Langston hold fast to this as he grew older?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0044",
+   "type": "question",
+   "chapter": "Non-detailed 1. Engine Trouble",
+   "marks": null,
+   "question": "Give an account of the series of troubles the narrator experienced after winning a road engine.",
+   "answer": "The story is by R.K. Narayan. A poor man wins a road engine in a lottery but cannot take it home, sell it or earn from it. He pays rent to the municipality to park it. He tries to move it with fifty men, an elephant and a bus driver; it crashes into a compound wall and he is arrested. A swamiji's trick with the engine is banned. Unable to pay his debts, he plans to leave town – then an earthquake rolls the engine into an unused well, and the well's owner pays all his debts in return for leaving it there.",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0045",
+   "type": "question",
+   "chapter": "Non-detailed 1. Engine Trouble",
+   "marks": null,
+   "question": "\"Nature came to my rescue in an unexpected manner.\" How did nature help the narrator get rid of his troubles?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0046",
+   "type": "question",
+   "chapter": "Non-detailed 2. The Last Leaf",
+   "marks": null,
+   "question": "How is \"The Last Leaf\" by O. Henry a story of hope, friendship and sacrifice?",
+   "answer": "The story is set in New York. Two young artists, Sue and Johnsy, live in the same building as an old artist, Mr Behrman. During a pneumonia outbreak Johnsy falls ill and believes she will die when the last leaf falls from an old vine. The doctor says she will recover only if she becomes hopeful. On a rainy, windy night Behrman paints a leaf on the wall; it \"stays\" on the vine, Johnsy regains hope and recovers. Behrman dies of pneumonia – the painted leaf was his masterpiece.",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0047",
+   "type": "question",
+   "chapter": "Non-detailed 2. The Last Leaf",
+   "marks": null,
+   "question": "Justify: \"A diseased mind is even more harmful than the actual disease itself\", with reference to \"The Last Leaf\".",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0048",
+   "type": "passage",
+   "chapter": "Grammar 1. Reading Comprehension",
+   "passage": "Bapuji is in prison, but the magic of his message has stolen the hearts of India's millions. Men and women, and even little children, come out of their little shells and become India's soldiers of freedom. You and I are fortunate to see this happening before our eyes and to take some part ourselves in this great drama. What part shall we play in it? If we are to be India's soldiers we have to respect India's honour, and that honour is a sacred trust. It is no easy matter to decide what is right and what is not. One little test I shall ask you to apply whenever you are in doubt. Never do anything in secret or anything that you wish to hide. For, the desire to hide anything means that you are afraid and fear is a bad thing and unworthy of you. Be brave and all the rest follows.",
+   "questions": [
+    {
+     "question": "What has stolen the hearts of India's millions?",
+     "options": null
+    },
+    {
+     "question": "Who have become India's soldiers of freedom?",
+     "options": null
+    },
+    {
+     "question": "Find the word in the passage that means 'lucky'.",
+     "options": null
+    },
+    {
+     "question": "What is India's sacred trust?",
+     "options": null
+    },
+    {
+     "question": "Why should one not do things in secret?",
+     "options": null
+    }
+   ],
+   "answer": "1. The magic of Bapuji's message\n2. Men and women and even little children\n3. Fortunate\n4. To respect India's honour\n5. The desire to hide anything means that you are afraid, and fear is a bad thing.",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0049",
+   "type": "passage",
+   "chapter": "Grammar 1. Reading Comprehension",
+   "passage": "The 'Swachh Bharat Abhiyan' is a massive mass movement that seeks to create a Clean India. To accelerate the efforts to achieve universal sanitation coverage and to put focus on sanitation, the Prime Minister of India launched the Swachh Bharat Mission on 2 October 2014. The Mission has two Sub-Missions – the Swachh Bharat Mission (Gramin) and the Swachh Bharat Mission (Urban). The Mission aimed to achieve a Swachh Bharat by 2019, 'Swachchhata' (cleanliness) of our motherland being a fitting tribute to Mahatma Gandhi on his 150th birth anniversary. The Government of Andhra Pradesh established the Swachha Andhra Corporation on 1st May 2015 with a goal to achieve the \"Swachh Bharat Mission\". Its main aim is to eliminate open defecation, manage solid and liquid waste, and maintain cleanliness and hygiene in urban and rural areas of Andhra Pradesh.",
+   "questions": [
+    {
+     "question": "What are the two Sub-Missions of the Swachh Bharat Mission?",
+     "options": null
+    },
+    {
+     "question": "What is the best tribute that we can pay to Mahatma Gandhi?",
+     "options": null
+    },
+    {
+     "question": "What is the goal of the Swachha Andhra Corporation?",
+     "options": null
+    },
+    {
+     "question": "Write the antonym of 'liquid' from the passage.",
+     "options": null
+    },
+    {
+     "question": "Pick out the word in the passage that is closest in meaning to 'hygiene'.",
+     "options": null
+    }
+   ],
+   "answer": "1. Swachh Bharat Mission (Gramin) and Swachh Bharat Mission (Urban)\n2. A clean India (Swachh Bharat)\n3. To achieve the Swachh Bharat Mission in Andhra Pradesh\n4. Solid\n5. Cleanliness",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0050",
+   "type": "passage",
+   "chapter": "Grammar 1. Reading Comprehension",
+   "passage": "Many people think of bees simply as a summertime nuisance. But these small and hard-working insects actually make it possible for many of your favourite foods to reach your table. From apples to almonds to pumpkins, we have bees to thank. Now, a condition known as Colony Collapse Disorder is causing bee populations to plummet, which means these foods are also at risk. Researchers think this Colony Collapse Disorder may be caused by global warming, pesticide use and habitat loss. Bees are one of a myriad of animals, including birds, bats, beetles and butterflies, called pollinators. Pollinators transfer pollen from one flower to another, fertilizing the plant so it can grow and produce food. Without bees, many plants including food crops would die off.",
+   "questions": [
+    {
+     "question": "Who are called pollinators?",
+     "options": null
+    },
+    {
+     "question": "What do many people think about bees?",
+     "options": null
+    },
+    {
+     "question": "Name any one cause of Colony Collapse Disorder.",
+     "options": null
+    },
+    {
+     "question": "The word 'plummet' means: (a) drastic fall (b) a fruit (c) uprise",
+     "options": null
+    },
+    {
+     "question": "What happens to food crops without bees?",
+     "options": null
+    }
+   ],
+   "answer": "1. Bees, birds, bats, beetles and butterflies\n2. That they are a summertime nuisance\n3. Global warming (or pesticide use, or habitat loss)\n4. (a) drastic fall\n5. Many of them would die off.",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0051",
+   "type": "question",
+   "chapter": "Grammar 2. Correction of Sentences",
+   "marks": null,
+   "question": "Correct the sentence: Each of the students are studying for the test.",
+   "answer": "Each of the students is studying for the test.",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0052",
+   "type": "question",
+   "chapter": "Grammar 2. Correction of Sentences",
+   "marks": null,
+   "question": "Correct the sentence: Neither of my daughters look like me.",
+   "answer": "Neither of my daughters looks like me.",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0053",
+   "type": "question",
+   "chapter": "Grammar 2. Correction of Sentences",
+   "marks": null,
+   "question": "Correct the sentence: A small group of birds are flying in the sky.",
+   "answer": "A small group of birds is flying in the sky.",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0054",
+   "type": "question",
+   "chapter": "Grammar 2. Correction of Sentences",
+   "marks": null,
+   "question": "Correct the sentence: The furniture of this room are made of teak.",
+   "answer": "The furniture of this room is made of teak.",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0055",
+   "type": "question",
+   "chapter": "Grammar 2. Correction of Sentences",
+   "marks": null,
+   "question": "Correct the sentence: The iron is a useful metal.",
+   "answer": "Iron is a useful metal.",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0056",
+   "type": "question",
+   "chapter": "Grammar 2. Correction of Sentences",
+   "marks": null,
+   "question": "Correct the sentence: His name is in middle of the list.",
+   "answer": "His name is in the middle of the list.",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0057",
+   "type": "question",
+   "chapter": "Grammar 2. Correction of Sentences",
+   "marks": null,
+   "question": "Correct the sentence: She has been absent since three days.",
+   "answer": "She has been absent for three days.",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0058",
+   "type": "question",
+   "chapter": "Grammar 2. Correction of Sentences",
+   "marks": null,
+   "question": "Correct the sentence: She has been teaching for 2001.",
+   "answer": "She has been teaching since 2001.",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0059",
+   "type": "question",
+   "chapter": "Grammar 2. Correction of Sentences",
+   "marks": null,
+   "question": "Correct the sentence: We do not sell things for credit.",
+   "answer": "We do not sell things on credit.",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0060",
+   "type": "question",
+   "chapter": "Grammar 2. Correction of Sentences",
+   "marks": null,
+   "question": "Correct the sentence: Gautham gave me a chair to sit.",
+   "answer": "Gautham gave me a chair to sit on.",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0061",
+   "type": "question",
+   "chapter": "Grammar 2. Correction of Sentences",
+   "marks": null,
+   "question": "Correct the sentence: This is a comfortable house to live.",
+   "answer": "This is a comfortable house to live in.",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0062",
+   "type": "question",
+   "chapter": "Grammar 2. Correction of Sentences",
+   "marks": null,
+   "question": "Correct the sentence: See you on next Friday.",
+   "answer": "See you next Friday.",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0063",
+   "type": "question",
+   "chapter": "Grammar 2. Correction of Sentences",
+   "marks": null,
+   "question": "Correct the sentence: Sanjana is going to home.",
+   "answer": "Sanjana is going home.",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0064",
+   "type": "question",
+   "chapter": "Grammar 2. Correction of Sentences",
+   "marks": null,
+   "question": "Correct the sentence: Don't ask me money.",
+   "answer": "Don't ask me for money.",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0065",
+   "type": "question",
+   "chapter": "Grammar 2. Correction of Sentences",
+   "marks": null,
+   "question": "Correct the sentence: I am hearing a cry.",
+   "answer": "I hear a cry.",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0066",
+   "type": "question",
+   "chapter": "Grammar 2. Correction of Sentences",
+   "marks": null,
+   "question": "Correct the sentence: I am owning a car.",
+   "answer": "I own a car.",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0067",
+   "type": "question",
+   "chapter": "Grammar 2. Correction of Sentences",
+   "marks": null,
+   "question": "Correct the sentence: Swetha's house is besides the parlour.",
+   "answer": "Swetha's house is beside the parlour.",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0068",
+   "type": "question",
+   "chapter": "Grammar 3. Articles and Prepositions",
+   "marks": null,
+   "question": "Fill in the blank with a, an or the: Rohit is ___ IAS officer.",
+   "answer": "an",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0069",
+   "type": "question",
+   "chapter": "Grammar 3. Articles and Prepositions",
+   "marks": null,
+   "question": "Fill in the blank with a, an or the: Hockey is ___ interesting game.",
+   "answer": "an",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0070",
+   "type": "question",
+   "chapter": "Grammar 3. Articles and Prepositions",
+   "marks": null,
+   "question": "Fill in the blank with a, an or the: Can you find me ___ small house?",
+   "answer": "a",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0071",
+   "type": "question",
+   "chapter": "Grammar 3. Articles and Prepositions",
+   "marks": null,
+   "question": "Fill in the blank with a, an or the: Mummy is in ___ kitchen.",
+   "answer": "the",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0072",
+   "type": "question",
+   "chapter": "Grammar 3. Articles and Prepositions",
+   "marks": null,
+   "question": "Fill in the blank with a, an or the: Here is ___ pen you lost yesterday.",
+   "answer": "the",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0073",
+   "type": "question",
+   "chapter": "Grammar 3. Articles and Prepositions",
+   "marks": null,
+   "question": "Fill in the blank with a, an or the: This is the better of ___ two sarees.",
+   "answer": "the",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0074",
+   "type": "question",
+   "chapter": "Grammar 3. Articles and Prepositions",
+   "marks": null,
+   "question": "Fill in the blank with a, an or the: Telugu is called ___ Italian of the East.",
+   "answer": "the",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0075",
+   "type": "question",
+   "chapter": "Grammar 3. Articles and Prepositions",
+   "marks": null,
+   "question": "Fill in the blank with the right preposition: Bhanu goes ___ school by bus.",
+   "answer": "to",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0076",
+   "type": "question",
+   "chapter": "Grammar 3. Articles and Prepositions",
+   "marks": null,
+   "question": "Fill in the blank with the right preposition: Let us meet at the restaurant ___ 7:00 PM.",
+   "answer": "at",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0077",
+   "type": "question",
+   "chapter": "Grammar 3. Articles and Prepositions",
+   "marks": null,
+   "question": "Fill in the blank with the right preposition: We have a party ___ his birthday.",
+   "answer": "on",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0078",
+   "type": "question",
+   "chapter": "Grammar 3. Articles and Prepositions",
+   "marks": null,
+   "question": "Fill in the blank with the right preposition: I saw it ___ television.",
+   "answer": "on",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0079",
+   "type": "question",
+   "chapter": "Grammar 3. Articles and Prepositions",
+   "marks": null,
+   "question": "Fill in the blank with the right preposition: Prasad is a cousin ___ mine.",
+   "answer": "of",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0080",
+   "type": "question",
+   "chapter": "Grammar 3. Articles and Prepositions",
+   "marks": null,
+   "question": "Fill in the blank with the right preposition: Balu is afraid ___ snakes.",
+   "answer": "of",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0081",
+   "type": "question",
+   "chapter": "Grammar 3. Articles and Prepositions",
+   "marks": null,
+   "question": "Fill in the blank with the right preposition: The flat consists ___ four rooms.",
+   "answer": "of",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0082",
+   "type": "question",
+   "chapter": "Grammar 3. Articles and Prepositions",
+   "marks": null,
+   "question": "Fill in the blank with the right preposition: Amaravati is the capital city ___ Andhra Pradesh.",
+   "answer": "of",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0083",
+   "type": "question",
+   "chapter": "Grammar 3. Articles and Prepositions",
+   "marks": null,
+   "question": "Fill in the blank with the right preposition: Lalitha bought this dress ___ two thousand rupees.",
+   "answer": "for",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0084",
+   "type": "question",
+   "chapter": "Grammar 3. Articles and Prepositions",
+   "marks": null,
+   "question": "Fill in the blank with the right preposition: Look ___ the word in a dictionary.",
+   "answer": "up",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0085",
+   "type": "question",
+   "chapter": "Grammar 3. Articles and Prepositions",
+   "marks": null,
+   "question": "Fill in the blank with the right preposition: Teja has been absent ___ Monday.",
+   "answer": "since",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0086",
+   "type": "question",
+   "chapter": "Grammar 3. Articles and Prepositions",
+   "marks": null,
+   "question": "Fill in the blank with the right preposition: Shivamani is the man ___ long hair.",
+   "answer": "with",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0087",
+   "type": "question",
+   "chapter": "Grammar 3. Articles and Prepositions",
+   "marks": null,
+   "question": "Fill in the blank with the right preposition: Sindhuri takes ___ her mother.",
+   "answer": "after",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0088",
+   "type": "question",
+   "chapter": "Grammar 4. Tenses",
+   "marks": null,
+   "question": "Use the correct form of the verb: The earth ___ round the sun. (revolve)",
+   "answer": "revolves",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0089",
+   "type": "question",
+   "chapter": "Grammar 4. Tenses",
+   "marks": null,
+   "question": "Use the correct form of the verb: The sun ___ in the east. (rise)",
+   "answer": "rises",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0090",
+   "type": "question",
+   "chapter": "Grammar 4. Tenses",
+   "marks": null,
+   "question": "Use the correct form of the verb: Pratap ___ TV every day. (watch)",
+   "answer": "watches",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0091",
+   "type": "question",
+   "chapter": "Grammar 4. Tenses",
+   "marks": null,
+   "question": "Use the correct form of the verb: Let's wait till he ___ his work. (finish)",
+   "answer": "finishes",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0092",
+   "type": "question",
+   "chapter": "Grammar 4. Tenses",
+   "marks": null,
+   "question": "Use the correct form of the verb: He often ___ coffee. (drink)",
+   "answer": "drinks",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0093",
+   "type": "question",
+   "chapter": "Grammar 4. Tenses",
+   "marks": null,
+   "question": "Use the correct form of the verb: Abdul ___ to be a doctor. (want)",
+   "answer": "wants",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0094",
+   "type": "question",
+   "chapter": "Grammar 4. Tenses",
+   "marks": null,
+   "question": "Use the correct form of the verb: The next term ___ on Monday. (begin)",
+   "answer": "begins",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0095",
+   "type": "question",
+   "chapter": "Grammar 4. Tenses",
+   "marks": null,
+   "question": "Use the correct form of the verb: What ___ snakes eat? (do)",
+   "answer": "do",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0096",
+   "type": "question",
+   "chapter": "Grammar 4. Tenses",
+   "marks": null,
+   "question": "Use the correct form of the verb: Mumbai ___ one of the largest cities in the world. (be)",
+   "answer": "is",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0097",
+   "type": "question",
+   "chapter": "Grammar 4. Tenses",
+   "marks": null,
+   "question": "Use the correct form of the verb: Bread and butter ___ my favourite breakfast. (be)",
+   "answer": "is",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0098",
+   "type": "question",
+   "chapter": "Grammar 4. Tenses",
+   "marks": null,
+   "question": "Use the correct form of the verb: They ___ our relatives. (be)",
+   "answer": "are",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0099",
+   "type": "question",
+   "chapter": "Grammar 4. Tenses",
+   "marks": null,
+   "question": "Use the correct form of the verb: Cows ___ on grass. (feed)",
+   "answer": "feed",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0100",
+   "type": "question",
+   "chapter": "Grammar 5. Vocabulary and Silent Letters",
+   "marks": null,
+   "question": "Give the meaning of 'penury'.",
+   "answer": "The state of being very poor",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0101",
+   "type": "question",
+   "chapter": "Grammar 5. Vocabulary and Silent Letters",
+   "marks": null,
+   "question": "Give the meaning of 'trifle'.",
+   "answer": "Something that is not valuable or important",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0102",
+   "type": "question",
+   "chapter": "Grammar 5. Vocabulary and Silent Letters",
+   "marks": null,
+   "question": "Give the meaning of 'afoot'.",
+   "answer": "Happening; being planned",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0103",
+   "type": "question",
+   "chapter": "Grammar 5. Vocabulary and Silent Letters",
+   "marks": null,
+   "question": "Give the meaning of 'mitigated'.",
+   "answer": "Made less severe, serious or painful",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0104",
+   "type": "question",
+   "chapter": "Grammar 5. Vocabulary and Silent Letters",
+   "marks": null,
+   "question": "Give the meaning of 'seismic'.",
+   "answer": "Relating to earthquakes",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0105",
+   "type": "question",
+   "chapter": "Grammar 5. Vocabulary and Silent Letters",
+   "marks": null,
+   "question": "Give the meaning of 'en route'.",
+   "answer": "On the way",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0106",
+   "type": "question",
+   "chapter": "Grammar 5. Vocabulary and Silent Letters",
+   "marks": null,
+   "question": "Give the meaning of 'forlorn'.",
+   "answer": "Abandoned or lonely",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0107",
+   "type": "question",
+   "chapter": "Grammar 5. Vocabulary and Silent Letters",
+   "marks": null,
+   "question": "Give the meaning of 'tempest'.",
+   "answer": "A violent windy storm",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0108",
+   "type": "question",
+   "chapter": "Grammar 5. Vocabulary and Silent Letters",
+   "marks": null,
+   "question": "Give the meaning of 'kindred'.",
+   "answer": "Related, connected",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0109",
+   "type": "question",
+   "chapter": "Grammar 5. Vocabulary and Silent Letters",
+   "marks": null,
+   "question": "Give the meaning of 'rectitude'.",
+   "answer": "Honesty and correct moral behaviour",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0110",
+   "type": "question",
+   "chapter": "Grammar 5. Vocabulary and Silent Letters",
+   "marks": null,
+   "question": "Give the meaning of 'harangue'.",
+   "answer": "A lengthy and aggressive speech",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0111",
+   "type": "question",
+   "chapter": "Grammar 5. Vocabulary and Silent Letters",
+   "marks": null,
+   "question": "Give the meaning of 'pillage'.",
+   "answer": "To loot or plunder by force",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0112",
+   "type": "question",
+   "chapter": "Grammar 5. Vocabulary and Silent Letters",
+   "marks": null,
+   "question": "Identify the silent letter in 'climb'.",
+   "answer": "b",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0113",
+   "type": "question",
+   "chapter": "Grammar 5. Vocabulary and Silent Letters",
+   "marks": null,
+   "question": "Identify the silent letter in 'debt'.",
+   "answer": "b",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0114",
+   "type": "question",
+   "chapter": "Grammar 5. Vocabulary and Silent Letters",
+   "marks": null,
+   "question": "Identify the silent letter in 'scissors'.",
+   "answer": "c",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0115",
+   "type": "question",
+   "chapter": "Grammar 5. Vocabulary and Silent Letters",
+   "marks": null,
+   "question": "Identify the silent letter in 'Wednesday'.",
+   "answer": "d",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0116",
+   "type": "question",
+   "chapter": "Grammar 5. Vocabulary and Silent Letters",
+   "marks": null,
+   "question": "Identify the silent letter in 'reign'.",
+   "answer": "g",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0117",
+   "type": "question",
+   "chapter": "Grammar 5. Vocabulary and Silent Letters",
+   "marks": null,
+   "question": "Identify the silent letter in 'honest'.",
+   "answer": "h",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0118",
+   "type": "question",
+   "chapter": "Grammar 5. Vocabulary and Silent Letters",
+   "marks": null,
+   "question": "Identify the silent letter in 'knee'.",
+   "answer": "k",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0119",
+   "type": "question",
+   "chapter": "Grammar 5. Vocabulary and Silent Letters",
+   "marks": null,
+   "question": "Identify the silent letter in 'calm'.",
+   "answer": "l",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0120",
+   "type": "question",
+   "chapter": "Grammar 5. Vocabulary and Silent Letters",
+   "marks": null,
+   "question": "Identify the silent letter in 'autumn'.",
+   "answer": "n",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0121",
+   "type": "question",
+   "chapter": "Grammar 5. Vocabulary and Silent Letters",
+   "marks": null,
+   "question": "Identify the silent letter in 'receipt'.",
+   "answer": "p",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0122",
+   "type": "question",
+   "chapter": "Grammar 5. Vocabulary and Silent Letters",
+   "marks": null,
+   "question": "Identify the silent letter in 'island'.",
+   "answer": "s",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0123",
+   "type": "question",
+   "chapter": "Grammar 5. Vocabulary and Silent Letters",
+   "marks": null,
+   "question": "Identify the silent letter in 'castle'.",
+   "answer": "t",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0124",
+   "type": "question",
+   "chapter": "Grammar 5. Vocabulary and Silent Letters",
+   "marks": null,
+   "question": "Identify the silent letter in 'wrist'.",
+   "answer": "w",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "english-0125",
+   "type": "question",
+   "chapter": "Grammar 5. Vocabulary and Silent Letters",
+   "marks": null,
+   "question": "Identify the silent letter in 'answer'.",
+   "answer": "w",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  }
+ ]
+}

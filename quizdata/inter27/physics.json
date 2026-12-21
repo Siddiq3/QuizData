@@ -1,0 +1,1591 @@
+{
+ "subject": "physics",
+ "name": "Physics",
+ "source": "NCERT Class 11 Physics chapters; includes the Jr Physics Gun Shot questions that match them.",
+ "chapters": [
+  "1. Units and Measurement",
+  "2. Motion in a Straight Line",
+  "3. Motion in a Plane",
+  "4. Laws of Motion",
+  "5. Work, Energy and Power",
+  "6. System of Particles and Rotational Motion",
+  "7. Gravitation",
+  "8. Mechanical Properties of Solids",
+  "9. Mechanical Properties of Fluids",
+  "10. Thermal Properties of Matter",
+  "11. Thermodynamics",
+  "12. Kinetic Theory",
+  "13. Oscillations",
+  "14. Waves"
+ ],
+ "items": [
+  {
+   "id": "physics-0001",
+   "type": "question",
+   "chapter": "1. Units and Measurement",
+   "marks": null,
+   "question": "What is the SI unit of luminous intensity?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0002",
+   "type": "question",
+   "chapter": "1. Units and Measurement",
+   "marks": null,
+   "question": "How many significant figures are there in 0.007 m²?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0003",
+   "type": "question",
+   "chapter": "1. Units and Measurement",
+   "marks": null,
+   "question": "Define one light year.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0004",
+   "type": "question",
+   "chapter": "1. Units and Measurement",
+   "marks": null,
+   "question": "Distinguish between fundamental units and derived units.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0005",
+   "type": "question",
+   "chapter": "1. Units and Measurement",
+   "marks": null,
+   "question": "Write the dimensional formula of (i) force (ii) work.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0006",
+   "type": "question",
+   "chapter": "1. Units and Measurement",
+   "marks": null,
+   "question": "State the principle of homogeneity of dimensions.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0007",
+   "type": "question",
+   "chapter": "1. Units and Measurement",
+   "marks": null,
+   "question": "Check the correctness of the equation v² = u² + 2as using dimensions.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0008",
+   "type": "question",
+   "chapter": "1. Units and Measurement",
+   "marks": null,
+   "question": "What are the limitations of dimensional analysis?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0009",
+   "type": "question",
+   "chapter": "2. Motion in a Straight Line",
+   "marks": null,
+   "question": "Can a body have zero velocity and still be accelerating? Give an example.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0010",
+   "type": "question",
+   "chapter": "2. Motion in a Straight Line",
+   "marks": null,
+   "question": "What does the slope of a position–time graph give?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0011",
+   "type": "question",
+   "chapter": "2. Motion in a Straight Line",
+   "marks": null,
+   "question": "Distinguish between distance and displacement.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0012",
+   "type": "question",
+   "chapter": "2. Motion in a Straight Line",
+   "marks": null,
+   "question": "What does the area under a velocity–time graph represent?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0013",
+   "type": "question",
+   "chapter": "2. Motion in a Straight Line",
+   "marks": null,
+   "question": "A car moving at 72 km/h stops in 4 s. Find its retardation.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0014",
+   "type": "question",
+   "chapter": "2. Motion in a Straight Line",
+   "marks": null,
+   "question": "Derive v = u + at and s = ut + ½at² using a velocity–time graph.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0015",
+   "type": "question",
+   "chapter": "2. Motion in a Straight Line",
+   "marks": null,
+   "question": "A ball is thrown vertically upward with 20 m/s. Find the maximum height and the time to return (g = 10 m/s²).",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0016",
+   "type": "question",
+   "chapter": "2. Motion in a Straight Line",
+   "marks": null,
+   "question": "Derive the three equations of motion for uniformly accelerated motion by the graphical method.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0017",
+   "type": "question",
+   "chapter": "3. Motion in a Plane",
+   "marks": null,
+   "question": "What is a unit vector?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0018",
+   "type": "question",
+   "chapter": "3. Motion in a Plane",
+   "marks": null,
+   "question": "What is the angle of projection for maximum horizontal range?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0019",
+   "type": "question",
+   "chapter": "3. Motion in a Plane",
+   "marks": null,
+   "question": "Distinguish between scalar and vector quantities with two examples each.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0020",
+   "type": "question",
+   "chapter": "3. Motion in a Plane",
+   "marks": null,
+   "question": "Write the expression for the time of flight of a projectile.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0021",
+   "type": "question",
+   "chapter": "3. Motion in a Plane",
+   "marks": null,
+   "question": "State the parallelogram law of vectors. Derive an expression for the magnitude and direction of the resultant vector.",
+   "answer": null,
+   "source": "Jr Physics Gun Shot",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0022",
+   "type": "question",
+   "chapter": "3. Motion in a Plane",
+   "marks": null,
+   "question": "Show that the trajectory of an object thrown at a certain angle with the horizontal is a parabola.",
+   "answer": null,
+   "source": "Jr Physics Gun Shot",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0023",
+   "type": "question",
+   "chapter": "3. Motion in a Plane",
+   "marks": null,
+   "question": "Derive an expression for the centripetal acceleration of a body in uniform circular motion.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0024",
+   "type": "question",
+   "chapter": "3. Motion in a Plane",
+   "marks": null,
+   "question": "Derive expressions for the maximum height, time of flight and horizontal range of a projectile.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0025",
+   "type": "question",
+   "chapter": "4. Laws of Motion",
+   "marks": null,
+   "question": "State Newton's first law of motion.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0026",
+   "type": "question",
+   "chapter": "4. Laws of Motion",
+   "marks": null,
+   "question": "What is the SI unit of impulse?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0027",
+   "type": "question",
+   "chapter": "4. Laws of Motion",
+   "marks": null,
+   "question": "Why does a cricketer lower his hands while catching a ball?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0028",
+   "type": "question",
+   "chapter": "4. Laws of Motion",
+   "marks": null,
+   "question": "State the law of conservation of linear momentum.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0029",
+   "type": "question",
+   "chapter": "4. Laws of Motion",
+   "marks": null,
+   "question": "State Newton's second law of motion. Hence derive the equation F = ma.",
+   "answer": null,
+   "source": "Jr Physics Gun Shot",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0030",
+   "type": "question",
+   "chapter": "4. Laws of Motion",
+   "marks": null,
+   "question": "Explain the advantages and disadvantages of friction.",
+   "answer": null,
+   "source": "Jr Physics Gun Shot",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0031",
+   "type": "question",
+   "chapter": "4. Laws of Motion",
+   "marks": null,
+   "question": "Mention the methods used to decrease friction.",
+   "answer": null,
+   "source": "Jr Physics Gun Shot",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0032",
+   "type": "question",
+   "chapter": "4. Laws of Motion",
+   "marks": null,
+   "question": "Explain the motion of a car on a banked road and find the maximum safe speed.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0033",
+   "type": "question",
+   "chapter": "5. Work, Energy and Power",
+   "marks": null,
+   "question": "Define one joule.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0034",
+   "type": "question",
+   "chapter": "5. Work, Energy and Power",
+   "marks": null,
+   "question": "What is the SI unit of power?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0035",
+   "type": "question",
+   "chapter": "5. Work, Energy and Power",
+   "marks": null,
+   "question": "State the work–energy theorem.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0036",
+   "type": "question",
+   "chapter": "5. Work, Energy and Power",
+   "marks": null,
+   "question": "Distinguish between conservative and non-conservative forces.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0037",
+   "type": "question",
+   "chapter": "5. Work, Energy and Power",
+   "marks": null,
+   "question": "Show that the potential energy of a stretched spring is ½kx².",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0038",
+   "type": "question",
+   "chapter": "5. Work, Energy and Power",
+   "marks": null,
+   "question": "Distinguish between elastic and inelastic collisions.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0039",
+   "type": "question",
+   "chapter": "5. Work, Energy and Power",
+   "marks": null,
+   "question": "State and prove the law of conservation of energy in the case of a freely falling body.",
+   "answer": null,
+   "source": "Jr Physics Gun Shot",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0040",
+   "type": "question",
+   "chapter": "5. Work, Energy and Power",
+   "marks": null,
+   "question": "Explain an elastic collision in one dimension and find the final velocities of the two bodies.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0041",
+   "type": "question",
+   "chapter": "6. System of Particles and Rotational Motion",
+   "marks": null,
+   "question": "Define centre of mass.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0042",
+   "type": "question",
+   "chapter": "6. System of Particles and Rotational Motion",
+   "marks": null,
+   "question": "What is the SI unit of torque?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0043",
+   "type": "question",
+   "chapter": "6. System of Particles and Rotational Motion",
+   "marks": null,
+   "question": "State the law of conservation of angular momentum with an example.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0044",
+   "type": "question",
+   "chapter": "6. System of Particles and Rotational Motion",
+   "marks": null,
+   "question": "Define moment of inertia. On what factors does it depend?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0045",
+   "type": "question",
+   "chapter": "6. System of Particles and Rotational Motion",
+   "marks": null,
+   "question": "Define vector product. Explain the properties of a vector product with two examples.",
+   "answer": null,
+   "source": "Jr Physics Gun Shot",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0046",
+   "type": "question",
+   "chapter": "6. System of Particles and Rotational Motion",
+   "marks": null,
+   "question": "Define angular acceleration and torque. Establish the relation between angular acceleration and torque.",
+   "answer": null,
+   "source": "Jr Physics Gun Shot",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0047",
+   "type": "question",
+   "chapter": "6. System of Particles and Rotational Motion",
+   "marks": null,
+   "question": "State and prove the parallel axis and perpendicular axis theorems.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0048",
+   "type": "question",
+   "chapter": "7. Gravitation",
+   "marks": null,
+   "question": "State Kepler's law of areas.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0049",
+   "type": "question",
+   "chapter": "7. Gravitation",
+   "marks": null,
+   "question": "What is the value of the universal gravitational constant G?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0050",
+   "type": "question",
+   "chapter": "7. Gravitation",
+   "marks": null,
+   "question": "Why is a geostationary satellite useful for communication?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0051",
+   "type": "question",
+   "chapter": "7. Gravitation",
+   "marks": null,
+   "question": "How does the acceleration due to gravity change with height?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0052",
+   "type": "question",
+   "chapter": "7. Gravitation",
+   "marks": null,
+   "question": "What is orbital velocity? Obtain an expression for it.",
+   "answer": null,
+   "source": "Jr Physics Gun Shot",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0053",
+   "type": "question",
+   "chapter": "7. Gravitation",
+   "marks": null,
+   "question": "What is escape velocity? Obtain an expression for it.",
+   "answer": null,
+   "source": "Jr Physics Gun Shot",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0054",
+   "type": "question",
+   "chapter": "7. Gravitation",
+   "marks": null,
+   "question": "State Newton's law of gravitation and derive the relation between g and G.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0055",
+   "type": "question",
+   "chapter": "8. Mechanical Properties of Solids",
+   "marks": null,
+   "question": "State Hooke's law.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0056",
+   "type": "question",
+   "chapter": "8. Mechanical Properties of Solids",
+   "marks": null,
+   "question": "Define Young's modulus.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0057",
+   "type": "question",
+   "chapter": "8. Mechanical Properties of Solids",
+   "marks": null,
+   "question": "What is Poisson's ratio?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0058",
+   "type": "question",
+   "chapter": "8. Mechanical Properties of Solids",
+   "marks": null,
+   "question": "Why are steel rods used in buildings rather than copper rods?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0059",
+   "type": "question",
+   "chapter": "8. Mechanical Properties of Solids",
+   "marks": null,
+   "question": "Describe the behaviour of a wire under gradually increasing load.",
+   "answer": null,
+   "source": "Jr Physics Gun Shot",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0060",
+   "type": "question",
+   "chapter": "8. Mechanical Properties of Solids",
+   "marks": null,
+   "question": "Define stress and strain and write their types.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0061",
+   "type": "question",
+   "chapter": "9. Mechanical Properties of Fluids",
+   "marks": null,
+   "question": "State Pascal's law.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0062",
+   "type": "question",
+   "chapter": "9. Mechanical Properties of Fluids",
+   "marks": null,
+   "question": "What is the SI unit of coefficient of viscosity?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0063",
+   "type": "question",
+   "chapter": "9. Mechanical Properties of Fluids",
+   "marks": null,
+   "question": "Why are drops and bubbles spherical?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0064",
+   "type": "question",
+   "chapter": "9. Mechanical Properties of Fluids",
+   "marks": null,
+   "question": "What is terminal velocity?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0065",
+   "type": "question",
+   "chapter": "9. Mechanical Properties of Fluids",
+   "marks": null,
+   "question": "State Bernoulli's principle and explain one application.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0066",
+   "type": "question",
+   "chapter": "9. Mechanical Properties of Fluids",
+   "marks": null,
+   "question": "Explain surface tension and surface energy.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0067",
+   "type": "question",
+   "chapter": "9. Mechanical Properties of Fluids",
+   "marks": null,
+   "question": "State and prove Bernoulli's theorem.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0068",
+   "type": "question",
+   "chapter": "10. Thermal Properties of Matter",
+   "marks": null,
+   "question": "Define specific heat capacity.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0069",
+   "type": "question",
+   "chapter": "10. Thermal Properties of Matter",
+   "marks": null,
+   "question": "State Wien's displacement law.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0070",
+   "type": "question",
+   "chapter": "10. Thermal Properties of Matter",
+   "marks": null,
+   "question": "Why does a metal bar feel colder than a wooden bar at the same temperature?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0071",
+   "type": "question",
+   "chapter": "10. Thermal Properties of Matter",
+   "marks": null,
+   "question": "Define the coefficient of linear expansion.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0072",
+   "type": "question",
+   "chapter": "10. Thermal Properties of Matter",
+   "marks": null,
+   "question": "In what way is the anomalous behaviour of water advantageous to aquatic animals?",
+   "answer": null,
+   "source": "Jr Physics Gun Shot",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0073",
+   "type": "question",
+   "chapter": "10. Thermal Properties of Matter",
+   "marks": null,
+   "question": "State Newton's law of cooling and explain it with a graph.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0074",
+   "type": "question",
+   "chapter": "10. Thermal Properties of Matter",
+   "marks": null,
+   "question": "Explain conduction, convection and radiation with one example each.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0075",
+   "type": "question",
+   "chapter": "11. Thermodynamics",
+   "marks": null,
+   "question": "State the zeroth law of thermodynamics.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0076",
+   "type": "question",
+   "chapter": "11. Thermodynamics",
+   "marks": null,
+   "question": "What is an adiabatic process?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0077",
+   "type": "question",
+   "chapter": "11. Thermodynamics",
+   "marks": null,
+   "question": "Can a substance contract on heating? Give an example.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0078",
+   "type": "question",
+   "chapter": "11. Thermodynamics",
+   "marks": null,
+   "question": "State the first law of thermodynamics.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0079",
+   "type": "question",
+   "chapter": "11. Thermodynamics",
+   "marks": null,
+   "question": "Explain reversible and irreversible processes. Describe the working of a Carnot engine and obtain an expression for its efficiency.",
+   "answer": null,
+   "source": "Jr Physics Gun Shot",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0080",
+   "type": "question",
+   "chapter": "11. Thermodynamics",
+   "marks": null,
+   "question": "State the second law of thermodynamics. How is a heat engine different from a refrigerator?",
+   "answer": null,
+   "source": "Jr Physics Gun Shot",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0081",
+   "type": "question",
+   "chapter": "12. Kinetic Theory",
+   "marks": null,
+   "question": "When does a real gas behave like an ideal gas?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0082",
+   "type": "question",
+   "chapter": "12. Kinetic Theory",
+   "marks": null,
+   "question": "What is the mean free path of a gas molecule?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0083",
+   "type": "question",
+   "chapter": "12. Kinetic Theory",
+   "marks": null,
+   "question": "Write the expression relating the pressure and kinetic energy of a gas molecule.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0084",
+   "type": "question",
+   "chapter": "12. Kinetic Theory",
+   "marks": null,
+   "question": "State the law of equipartition of energy.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0085",
+   "type": "question",
+   "chapter": "12. Kinetic Theory",
+   "marks": null,
+   "question": "Write the postulates of the kinetic theory of gases.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0086",
+   "type": "question",
+   "chapter": "13. Oscillations",
+   "marks": null,
+   "question": "Define simple harmonic motion.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0087",
+   "type": "question",
+   "chapter": "13. Oscillations",
+   "marks": null,
+   "question": "What is the time period of a seconds pendulum?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0088",
+   "type": "question",
+   "chapter": "13. Oscillations",
+   "marks": null,
+   "question": "Write the expression for the time period of a simple pendulum.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0089",
+   "type": "question",
+   "chapter": "13. Oscillations",
+   "marks": null,
+   "question": "What are free and forced oscillations?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0090",
+   "type": "question",
+   "chapter": "13. Oscillations",
+   "marks": null,
+   "question": "Show that the motion of a simple pendulum is simple harmonic and hence derive an equation for its time period. What is a seconds pendulum?",
+   "answer": null,
+   "source": "Jr Physics Gun Shot",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0091",
+   "type": "question",
+   "chapter": "13. Oscillations",
+   "marks": null,
+   "question": "Define simple harmonic motion. Show that the projection of a particle in uniform circular motion on any diameter is simple harmonic.",
+   "answer": null,
+   "source": "Jr Physics Gun Shot",
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0092",
+   "type": "question",
+   "chapter": "14. Waves",
+   "marks": null,
+   "question": "What is the speed of sound in air at room temperature (approximately)?",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0093",
+   "type": "question",
+   "chapter": "14. Waves",
+   "marks": null,
+   "question": "Define wavelength.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0094",
+   "type": "question",
+   "chapter": "14. Waves",
+   "marks": null,
+   "question": "Distinguish between transverse and longitudinal waves.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0095",
+   "type": "question",
+   "chapter": "14. Waves",
+   "marks": null,
+   "question": "What are beats? Write one use.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0096",
+   "type": "question",
+   "chapter": "14. Waves",
+   "marks": null,
+   "question": "Explain the formation of stationary waves in a stretched string.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  },
+  {
+   "id": "physics-0097",
+   "type": "question",
+   "chapter": "14. Waves",
+   "marks": null,
+   "question": "Explain the different modes of vibration of air columns in open and closed pipes.",
+   "answer": null,
+   "options": null,
+   "level": null,
+   "explanation": {
+    "en": null,
+    "te": null
+   },
+   "flags": [],
+   "lang": "en"
+  }
+ ]
+}
