@@ -570,27 +570,30 @@ def build_ap_police_pc():
         "days": days,
         "facts": [
             {"text": "Prelims on 31 Jan 2027, 10 AM to 1 PM, as reported from the board's press note of 26 Nov 2026", "status": "reported"},
-            {"text": "One paper of 200 questions in 3 hours. The 2023 paper had English, arithmetic, reasoning, science, history, geography, polity, economy and current affairs", "status": "reported"},
-            {"text": "Pass marks, negative marking and the exact syllabus: read them in your Constable notification", "status": "check"},
+            {"text": "One paper: 200 questions, 200 marks, 3 hours, Intermediate standard. English, arithmetic, reasoning, general science, history and culture, geography, polity, economy and current events", "status": "confirmed"},
+            {"text": "Pass with at least 40% (OC and EWS), 35% (BC) or 30% (SC and ST). Prelims marks do not count in the final selection", "status": "confirmed"},
+            {"text": "Questions are in English, Telugu and Urdu. The English section stays in English in every version", "status": "confirmed"},
+            {"text": "The notification gives no penalty for wrong answers: a right answer gets full marks and a blank gets zero", "status": "confirmed"},
             {"text": "Exam dates can change. Check slprb.ap.gov.in before your last week", "status": "check"},
         ],
         "source": {
-            "label": "SLPRB press note, 26 Nov 2026, as reported, and the 2023 Constable paper",
-            "url": "https://slprb.ap.gov.in",
-            "note": "The date is from news reports of the press note, and the topic mix is from the 2023 paper. Check both on slprb.ap.gov.in.",
+            "label": "SLPRB Constable notification, 16 Sep 2026",
+            "url": "https://siddiq3.github.io/Api/apsi/constable-notification-2026.pdf",
+            "note": "Pattern, pass marks and physical tests are from the notification (Rc.No.91/SLPRB/Rect.2/2026). The exam date is from news reports of the 26 Nov 2026 press note, so check it on slprb.ap.gov.in.",
         },
         "extras": [
             {"title": "Physical tests", "icon": "walk", "rows": [
                 "The running and jumping tests come after the prelims. Start training now, outside your 4 study hours.",
                 "Train 30 to 45 minutes, 5 days a week: easy runs, short sprints, long jump practice and body-weight exercises. Rest 2 days.",
                 "Run a timed 1600 m every two weeks to see your progress. Add a little each week, not a lot.",
-                "The time and distance you need depend on your post and category. Read them in your notification.",
+                "Constable (Civil): run 1600 m (men 8 min, women 10 min 30 s) and pass one of 100 m (men 15 s, women 18 s) or long jump (men 3.80 m, women 2.75 m).",
+                "Constable (AR) must pass all three events. Ex-servicemen have their own limits: see the notification.",
                 "New to exercise? See a doctor first. If something hurts, stop and rest.",
             ]},
             {"title": "On exam day", "icon": "flag", "rows": [
                 "One paper: 200 questions in 3 hours, so less than a minute each. Answer your strongest sections first and come back to hard questions.",
                 "Match each answer to the right question number on the answer sheet.",
-                "If there is no negative marking, answer every question. If there is, guess only when you can rule out an option.",
+                "There is no penalty for wrong answers, so answer every question.",
             ]},
         ],
     }
