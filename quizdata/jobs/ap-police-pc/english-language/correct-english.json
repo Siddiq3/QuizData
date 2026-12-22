@@ -1,0 +1,904 @@
+{
+ "results": [
+  {
+   "id": "APPPC-EL-COR-001",
+   "name": "English Language",
+   "subject": "English Language",
+   "chapter": "Correct English",
+   "question": "Choose the word closest in meaning to BRAVE: Constable Anitha was praised for her brave act.",
+   "correct_answer": "Courageous",
+   "incorrect_answers": [
+    "Fearful",
+    "Lazy",
+    "Polite"
+   ],
+   "explanation": "Brave means ready to face danger, which is courageous.",
+   "difficulty": "easy",
+   "syllabus_ref": "AP SLPRB Constable notification 2026 (Rc.No.91/SLPRB/Rect.2/2026), Annexure II, 1. English (Intermediate standard)",
+   "origin": "original, AI-drafted practice question",
+   "verification_status": "approved"
+  },
+  {
+   "id": "APPPC-EL-COR-002",
+   "name": "English Language",
+   "subject": "English Language",
+   "chapter": "Correct English",
+   "question": "Choose the word closest in meaning to RAPID.",
+   "correct_answer": "Quick",
+   "incorrect_answers": [
+    "Slow",
+    "Steady",
+    "Heavy"
+   ],
+   "explanation": "Rapid means happening fast, which is quick.",
+   "difficulty": "easy",
+   "syllabus_ref": "AP SLPRB Constable notification 2026 (Rc.No.91/SLPRB/Rect.2/2026), Annexure II, 1. English (Intermediate standard)",
+   "origin": "original, AI-drafted practice question",
+   "verification_status": "approved"
+  },
+  {
+   "id": "APPPC-EL-COR-003",
+   "name": "English Language",
+   "subject": "English Language",
+   "chapter": "Correct English",
+   "question": "Choose the word closest in meaning to HUMBLE: Though he topped the district, Venkat stayed humble.",
+   "correct_answer": "Modest",
+   "incorrect_answers": [
+    "Proud",
+    "Rude",
+    "Weak"
+   ],
+   "explanation": "Humble means not proud of oneself, which is modest. Proud is its opposite.",
+   "difficulty": "medium",
+   "syllabus_ref": "AP SLPRB Constable notification 2026 (Rc.No.91/SLPRB/Rect.2/2026), Annexure II, 1. English (Intermediate standard)",
+   "origin": "original, AI-drafted practice question",
+   "verification_status": "approved"
+  },
+  {
+   "id": "APPPC-EL-COR-004",
+   "name": "English Language",
+   "subject": "English Language",
+   "chapter": "Correct English",
+   "question": "Choose the word closest in meaning to METICULOUS: The SI was meticulous while writing the case diary.",
+   "correct_answer": "Very careful about details",
+   "incorrect_answers": [
+    "Careless",
+    "Hurried",
+    "Talkative"
+   ],
+   "explanation": "Meticulous means paying great attention to every detail.",
+   "difficulty": "hard",
+   "syllabus_ref": "AP SLPRB Constable notification 2026 (Rc.No.91/SLPRB/Rect.2/2026), Annexure II, 1. English (Intermediate standard)",
+   "origin": "original, AI-drafted practice question",
+   "verification_status": "approved"
+  },
+  {
+   "id": "APPPC-EL-COR-005",
+   "name": "English Language",
+   "subject": "English Language",
+   "chapter": "Correct English",
+   "question": "Choose the word opposite in meaning to GENEROUS.",
+   "correct_answer": "Selfish",
+   "incorrect_answers": [
+    "Kind",
+    "Rich",
+    "Honest"
+   ],
+   "explanation": "Generous means ready to give to others; selfish means caring only for oneself.",
+   "difficulty": "easy",
+   "syllabus_ref": "AP SLPRB Constable notification 2026 (Rc.No.91/SLPRB/Rect.2/2026), Annexure II, 1. English (Intermediate standard)",
+   "origin": "original, AI-drafted practice question",
+   "verification_status": "approved"
+  },
+  {
+   "id": "APPPC-EL-COR-006",
+   "name": "English Language",
+   "subject": "English Language",
+   "chapter": "Correct English",
+   "question": "Choose the word opposite in meaning to TEMPORARY.",
+   "correct_answer": "Permanent",
+   "incorrect_answers": [
+    "Short",
+    "Brief",
+    "Sudden"
+   ],
+   "explanation": "Temporary means lasting a short time; permanent means lasting for ever. Short and brief are similar in meaning.",
+   "difficulty": "easy",
+   "syllabus_ref": "AP SLPRB Constable notification 2026 (Rc.No.91/SLPRB/Rect.2/2026), Annexure II, 1. English (Intermediate standard)",
+   "origin": "original, AI-drafted practice question",
+   "verification_status": "approved"
+  },
+  {
+   "id": "APPPC-EL-COR-007",
+   "name": "English Language",
+   "subject": "English Language",
+   "chapter": "Correct English",
+   "question": "Choose the word opposite in meaning to SCARCE: Water is scarce in Anantapur during summer.",
+   "correct_answer": "Plentiful",
+   "incorrect_answers": [
+    "Rare",
+    "Costly",
+    "Small"
+   ],
+   "explanation": "Scarce means not enough; plentiful means more than enough. Rare is close in meaning to scarce.",
+   "difficulty": "medium",
+   "syllabus_ref": "AP SLPRB Constable notification 2026 (Rc.No.91/SLPRB/Rect.2/2026), Annexure II, 1. English (Intermediate standard)",
+   "origin": "original, AI-drafted practice question",
+   "verification_status": "approved"
+  },
+  {
+   "id": "APPPC-EL-COR-008",
+   "name": "English Language",
+   "subject": "English Language",
+   "chapter": "Correct English",
+   "question": "Choose the wrongly spelt word.",
+   "correct_answer": "Recieve",
+   "incorrect_answers": [
+    "Believe",
+    "Achieve",
+    "Deceive"
+   ],
+   "explanation": "The correct spelling is receive: after c, write ei.",
+   "difficulty": "easy",
+   "syllabus_ref": "AP SLPRB Constable notification 2026 (Rc.No.91/SLPRB/Rect.2/2026), Annexure II, 1. English (Intermediate standard)",
+   "origin": "original, AI-drafted practice question",
+   "verification_status": "approved"
+  },
+  {
+   "id": "APPPC-EL-COR-009",
+   "name": "English Language",
+   "subject": "English Language",
+   "chapter": "Correct English",
+   "question": "Choose the correctly spelt word to fill the blank: It is ___ to carry your hall ticket to the exam.",
+   "correct_answer": "Necessary",
+   "incorrect_answers": [
+    "Neccessary",
+    "Necesary",
+    "Neccesary"
+   ],
+   "explanation": "Necessary has one c and double s.",
+   "difficulty": "easy",
+   "syllabus_ref": "AP SLPRB Constable notification 2026 (Rc.No.91/SLPRB/Rect.2/2026), Annexure II, 1. English (Intermediate standard)",
+   "origin": "original, AI-drafted practice question",
+   "verification_status": "approved"
+  },
+  {
+   "id": "APPPC-EL-COR-010",
+   "name": "English Language",
+   "subject": "English Language",
+   "chapter": "Correct English",
+   "question": "Choose the correctly spelt word to fill the blank: The hostel gives free ___ to students from villages.",
+   "correct_answer": "Accommodation",
+   "incorrect_answers": [
+    "Acommodation",
+    "Accomodation",
+    "Acomodation"
+   ],
+   "explanation": "Accommodation has double c and double m.",
+   "difficulty": "medium",
+   "syllabus_ref": "AP SLPRB Constable notification 2026 (Rc.No.91/SLPRB/Rect.2/2026), Annexure II, 1. English (Intermediate standard)",
+   "origin": "original, AI-drafted practice question",
+   "verification_status": "approved"
+  },
+  {
+   "id": "APPPC-EL-COR-011",
+   "name": "English Language",
+   "subject": "English Language",
+   "chapter": "Correct English",
+   "question": "One word for: the story of a person's life written by that person himself or herself",
+   "correct_answer": "Autobiography",
+   "incorrect_answers": [
+    "Biography",
+    "Diary",
+    "Novel"
+   ],
+   "explanation": "An autobiography is written by the person; a biography is written by someone else.",
+   "difficulty": "easy",
+   "syllabus_ref": "AP SLPRB Constable notification 2026 (Rc.No.91/SLPRB/Rect.2/2026), Annexure II, 1. English (Intermediate standard)",
+   "origin": "original, AI-drafted practice question",
+   "verification_status": "approved"
+  },
+  {
+   "id": "APPPC-EL-COR-012",
+   "name": "English Language",
+   "subject": "English Language",
+   "chapter": "Correct English",
+   "question": "One word for: animals that eat only plants",
+   "correct_answer": "Herbivores",
+   "incorrect_answers": [
+    "Carnivores",
+    "Omnivores",
+    "Insectivores"
+   ],
+   "explanation": "Herbivores eat plants; carnivores eat flesh; omnivores eat both.",
+   "difficulty": "easy",
+   "syllabus_ref": "AP SLPRB Constable notification 2026 (Rc.No.91/SLPRB/Rect.2/2026), Annexure II, 1. English (Intermediate standard)",
+   "origin": "original, AI-drafted practice question",
+   "verification_status": "approved"
+  },
+  {
+   "id": "APPPC-EL-COR-013",
+   "name": "English Language",
+   "subject": "English Language",
+   "chapter": "Correct English",
+   "question": "One word for: an extreme fear of water",
+   "correct_answer": "Hydrophobia",
+   "incorrect_answers": [
+    "Claustrophobia",
+    "Acrophobia",
+    "Xenophobia"
+   ],
+   "explanation": "Hydro means water. Claustrophobia is fear of closed spaces, acrophobia of heights, xenophobia of foreigners.",
+   "difficulty": "medium",
+   "syllabus_ref": "AP SLPRB Constable notification 2026 (Rc.No.91/SLPRB/Rect.2/2026), Annexure II, 1. English (Intermediate standard)",
+   "origin": "original, AI-drafted practice question",
+   "verification_status": "approved"
+  },
+  {
+   "id": "APPPC-EL-COR-014",
+   "name": "English Language",
+   "subject": "English Language",
+   "chapter": "Correct English",
+   "question": "One word for: a person who cannot be corrected or reformed",
+   "correct_answer": "Incorrigible",
+   "incorrect_answers": [
+    "Invincible",
+    "Incredible",
+    "Inevitable"
+   ],
+   "explanation": "Incorrigible means not able to be corrected. Invincible means unbeatable; inevitable means certain to happen.",
+   "difficulty": "medium",
+   "syllabus_ref": "AP SLPRB Constable notification 2026 (Rc.No.91/SLPRB/Rect.2/2026), Annexure II, 1. English (Intermediate standard)",
+   "origin": "original, AI-drafted practice question",
+   "verification_status": "approved"
+  },
+  {
+   "id": "APPPC-EL-COR-015",
+   "name": "English Language",
+   "subject": "English Language",
+   "chapter": "Correct English",
+   "question": "Fill in the blank with the correct article: Ravi is ___ honest man.",
+   "correct_answer": "an",
+   "incorrect_answers": [
+    "a",
+    "the",
+    "No article is needed"
+   ],
+   "explanation": "Honest begins with a vowel sound (the h is silent), so we use an.",
+   "difficulty": "easy",
+   "syllabus_ref": "AP SLPRB Constable notification 2026 (Rc.No.91/SLPRB/Rect.2/2026), Annexure II, 1. English (Intermediate standard)",
+   "origin": "original, AI-drafted practice question",
+   "verification_status": "approved"
+  },
+  {
+   "id": "APPPC-EL-COR-016",
+   "name": "English Language",
+   "subject": "English Language",
+   "chapter": "Correct English",
+   "question": "Fill in the blank with the correct article: Kiran wants to become ___ IPS officer.",
+   "correct_answer": "an",
+   "incorrect_answers": [
+    "a",
+    "the",
+    "No article is needed"
+   ],
+   "explanation": "IPS is read letter by letter, starting with the vowel sound 'eye', so we use an.",
+   "difficulty": "medium",
+   "syllabus_ref": "AP SLPRB Constable notification 2026 (Rc.No.91/SLPRB/Rect.2/2026), Annexure II, 1. English (Intermediate standard)",
+   "origin": "original, AI-drafted practice question",
+   "verification_status": "approved"
+  },
+  {
+   "id": "APPPC-EL-COR-017",
+   "name": "English Language",
+   "subject": "English Language",
+   "chapter": "Correct English",
+   "question": "Fill in the blank with the correct article: Sravani found ___ one-rupee coin on the road.",
+   "correct_answer": "a",
+   "incorrect_answers": [
+    "an",
+    "the",
+    "No article is needed"
+   ],
+   "explanation": "One begins with the consonant sound 'w', so we use a, not an.",
+   "difficulty": "hard",
+   "syllabus_ref": "AP SLPRB Constable notification 2026 (Rc.No.91/SLPRB/Rect.2/2026), Annexure II, 1. English (Intermediate standard)",
+   "origin": "original, AI-drafted practice question",
+   "verification_status": "approved"
+  },
+  {
+   "id": "APPPC-EL-COR-018",
+   "name": "English Language",
+   "subject": "English Language",
+   "chapter": "Correct English",
+   "question": "Fill in the blank: The bus to Kadapa will leave ___ 6 o'clock.",
+   "correct_answer": "at",
+   "incorrect_answers": [
+    "in",
+    "on",
+    "since"
+   ],
+   "explanation": "We use at with an exact time of the clock.",
+   "difficulty": "easy",
+   "syllabus_ref": "AP SLPRB Constable notification 2026 (Rc.No.91/SLPRB/Rect.2/2026), Annexure II, 1. English (Intermediate standard)",
+   "origin": "original, AI-drafted practice question",
+   "verification_status": "approved"
+  },
+  {
+   "id": "APPPC-EL-COR-019",
+   "name": "English Language",
+   "subject": "English Language",
+   "chapter": "Correct English",
+   "question": "Fill in the blank: Shabana is very fond ___ music.",
+   "correct_answer": "of",
+   "incorrect_answers": [
+    "with",
+    "for",
+    "about"
+   ],
+   "explanation": "The fixed phrase is fond of.",
+   "difficulty": "easy",
+   "syllabus_ref": "AP SLPRB Constable notification 2026 (Rc.No.91/SLPRB/Rect.2/2026), Annexure II, 1. English (Intermediate standard)",
+   "origin": "original, AI-drafted practice question",
+   "verification_status": "approved"
+  },
+  {
+   "id": "APPPC-EL-COR-020",
+   "name": "English Language",
+   "subject": "English Language",
+   "chapter": "Correct English",
+   "question": "Fill in the blank: The two brothers divided their father's land ___ themselves.",
+   "correct_answer": "between",
+   "incorrect_answers": [
+    "among",
+    "with",
+    "into"
+   ],
+   "explanation": "We use between when two people share something.",
+   "difficulty": "easy",
+   "syllabus_ref": "AP SLPRB Constable notification 2026 (Rc.No.91/SLPRB/Rect.2/2026), Annexure II, 1. English (Intermediate standard)",
+   "origin": "original, AI-drafted practice question",
+   "verification_status": "approved"
+  },
+  {
+   "id": "APPPC-EL-COR-021",
+   "name": "English Language",
+   "subject": "English Language",
+   "chapter": "Correct English",
+   "question": "Fill in the blank: Mohan insisted ___ paying the hotel bill.",
+   "correct_answer": "on",
+   "incorrect_answers": [
+    "for",
+    "in",
+    "at"
+   ],
+   "explanation": "The verb insist takes the preposition on: insist on doing something.",
+   "difficulty": "medium",
+   "syllabus_ref": "AP SLPRB Constable notification 2026 (Rc.No.91/SLPRB/Rect.2/2026), Annexure II, 1. English (Intermediate standard)",
+   "origin": "original, AI-drafted practice question",
+   "verification_status": "approved"
+  },
+  {
+   "id": "APPPC-EL-COR-022",
+   "name": "English Language",
+   "subject": "English Language",
+   "chapter": "Correct English",
+   "question": "Fill in the blank: Look! The children ___ in the park.",
+   "correct_answer": "are playing",
+   "incorrect_answers": [
+    "play",
+    "played",
+    "have played"
+   ],
+   "explanation": "'Look!' shows the action is happening now, so we use the present continuous.",
+   "difficulty": "easy",
+   "syllabus_ref": "AP SLPRB Constable notification 2026 (Rc.No.91/SLPRB/Rect.2/2026), Annexure II, 1. English (Intermediate standard)",
+   "origin": "original, AI-drafted practice question",
+   "verification_status": "approved"
+  },
+  {
+   "id": "APPPC-EL-COR-023",
+   "name": "English Language",
+   "subject": "English Language",
+   "chapter": "Correct English",
+   "question": "Fill in the blank: By the time the police reached the house, the thief ___.",
+   "correct_answer": "had escaped",
+   "incorrect_answers": [
+    "has escaped",
+    "escapes",
+    "will escape"
+   ],
+   "explanation": "Of two past actions, the one that happened first takes the past perfect: had escaped.",
+   "difficulty": "medium",
+   "syllabus_ref": "AP SLPRB Constable notification 2026 (Rc.No.91/SLPRB/Rect.2/2026), Annexure II, 1. English (Intermediate standard)",
+   "origin": "original, AI-drafted practice question",
+   "verification_status": "approved"
+  },
+  {
+   "id": "APPPC-EL-COR-024",
+   "name": "English Language",
+   "subject": "English Language",
+   "chapter": "Correct English",
+   "question": "Fill in the blank: If it rains tomorrow, we ___ the match.",
+   "correct_answer": "will cancel",
+   "incorrect_answers": [
+    "would cancel",
+    "cancelled",
+    "had cancelled"
+   ],
+   "explanation": "A real future condition uses the simple present in the if-clause and will in the main clause.",
+   "difficulty": "medium",
+   "syllabus_ref": "AP SLPRB Constable notification 2026 (Rc.No.91/SLPRB/Rect.2/2026), Annexure II, 1. English (Intermediate standard)",
+   "origin": "original, AI-drafted practice question",
+   "verification_status": "approved"
+  },
+  {
+   "id": "APPPC-EL-COR-025",
+   "name": "English Language",
+   "subject": "English Language",
+   "chapter": "Correct English",
+   "question": "Fill in the blank: Ramesh was tired because he ___ in the field since dawn.",
+   "correct_answer": "had been working",
+   "incorrect_answers": [
+    "has been working",
+    "is working",
+    "works"
+   ],
+   "explanation": "An action that went on up to a moment in the past, with since, takes the past perfect continuous.",
+   "difficulty": "hard",
+   "syllabus_ref": "AP SLPRB Constable notification 2026 (Rc.No.91/SLPRB/Rect.2/2026), Annexure II, 1. English (Intermediate standard)",
+   "origin": "original, AI-drafted practice question",
+   "verification_status": "approved"
+  },
+  {
+   "id": "APPPC-EL-COR-026",
+   "name": "English Language",
+   "subject": "English Language",
+   "chapter": "Correct English",
+   "question": "Fill in the blank: Every student ___ to wear the school uniform.",
+   "correct_answer": "has",
+   "incorrect_answers": [
+    "have",
+    "are",
+    "were"
+   ],
+   "explanation": "Every takes a singular verb: every student has.",
+   "difficulty": "easy",
+   "syllabus_ref": "AP SLPRB Constable notification 2026 (Rc.No.91/SLPRB/Rect.2/2026), Annexure II, 1. English (Intermediate standard)",
+   "origin": "original, AI-drafted practice question",
+   "verification_status": "approved"
+  },
+  {
+   "id": "APPPC-EL-COR-027",
+   "name": "English Language",
+   "subject": "English Language",
+   "chapter": "Correct English",
+   "question": "Fill in the blank: Bread and butter ___ my usual breakfast.",
+   "correct_answer": "is",
+   "incorrect_answers": [
+    "are",
+    "were",
+    "have been"
+   ],
+   "explanation": "Bread and butter is one dish, so it takes a singular verb.",
+   "difficulty": "medium",
+   "syllabus_ref": "AP SLPRB Constable notification 2026 (Rc.No.91/SLPRB/Rect.2/2026), Annexure II, 1. English (Intermediate standard)",
+   "origin": "original, AI-drafted practice question",
+   "verification_status": "approved"
+  },
+  {
+   "id": "APPPC-EL-COR-028",
+   "name": "English Language",
+   "subject": "English Language",
+   "chapter": "Correct English",
+   "question": "Fill in the blank: The police ___ arrived at the spot.",
+   "correct_answer": "have",
+   "incorrect_answers": [
+    "has",
+    "is",
+    "was"
+   ],
+   "explanation": "Police is always plural, so it takes have.",
+   "difficulty": "medium",
+   "syllabus_ref": "AP SLPRB Constable notification 2026 (Rc.No.91/SLPRB/Rect.2/2026), Annexure II, 1. English (Intermediate standard)",
+   "origin": "original, AI-drafted practice question",
+   "verification_status": "approved"
+  },
+  {
+   "id": "APPPC-EL-COR-029",
+   "name": "English Language",
+   "subject": "English Language",
+   "chapter": "Correct English",
+   "question": "Choose the passive voice of: Lakshmi writes a letter.",
+   "correct_answer": "A letter is written by Lakshmi.",
+   "incorrect_answers": [
+    "A letter was written by Lakshmi.",
+    "A letter has been written by Lakshmi.",
+    "A letter is being written by Lakshmi."
+   ],
+   "explanation": "Simple present active becomes is or are plus the past participle.",
+   "difficulty": "easy",
+   "syllabus_ref": "AP SLPRB Constable notification 2026 (Rc.No.91/SLPRB/Rect.2/2026), Annexure II, 1. English (Intermediate standard)",
+   "origin": "original, AI-drafted practice question",
+   "verification_status": "approved"
+  },
+  {
+   "id": "APPPC-EL-COR-030",
+   "name": "English Language",
+   "subject": "English Language",
+   "chapter": "Correct English",
+   "question": "Choose the passive voice of: The teacher is checking the answer papers.",
+   "correct_answer": "The answer papers are being checked by the teacher.",
+   "incorrect_answers": [
+    "The answer papers are checked by the teacher.",
+    "The answer papers were being checked by the teacher.",
+    "The answer papers have been checked by the teacher."
+   ],
+   "explanation": "Present continuous active becomes are being plus the past participle.",
+   "difficulty": "medium",
+   "syllabus_ref": "AP SLPRB Constable notification 2026 (Rc.No.91/SLPRB/Rect.2/2026), Annexure II, 1. English (Intermediate standard)",
+   "origin": "original, AI-drafted practice question",
+   "verification_status": "approved"
+  },
+  {
+   "id": "APPPC-EL-COR-031",
+   "name": "English Language",
+   "subject": "English Language",
+   "chapter": "Correct English",
+   "question": "Choose the passive voice of: Open the door.",
+   "correct_answer": "Let the door be opened.",
+   "incorrect_answers": [
+    "The door is opened.",
+    "Let the door is opened.",
+    "The door be opened."
+   ],
+   "explanation": "A command becomes let plus object plus be plus the past participle.",
+   "difficulty": "medium",
+   "syllabus_ref": "AP SLPRB Constable notification 2026 (Rc.No.91/SLPRB/Rect.2/2026), Annexure II, 1. English (Intermediate standard)",
+   "origin": "original, AI-drafted practice question",
+   "verification_status": "approved"
+  },
+  {
+   "id": "APPPC-EL-COR-032",
+   "name": "English Language",
+   "subject": "English Language",
+   "chapter": "Correct English",
+   "question": "Choose the passive voice of: Who broke the window?",
+   "correct_answer": "By whom was the window broken?",
+   "incorrect_answers": [
+    "Who was broken the window?",
+    "By whom the window was broken?",
+    "By whom is the window broken?"
+   ],
+   "explanation": "Who becomes by whom, and a question keeps the helping verb before the subject: was the window broken.",
+   "difficulty": "hard",
+   "syllabus_ref": "AP SLPRB Constable notification 2026 (Rc.No.91/SLPRB/Rect.2/2026), Annexure II, 1. English (Intermediate standard)",
+   "origin": "original, AI-drafted practice question",
+   "verification_status": "approved"
+  },
+  {
+   "id": "APPPC-EL-COR-033",
+   "name": "English Language",
+   "subject": "English Language",
+   "chapter": "Correct English",
+   "question": "Choose the indirect speech of: Ravi said, \"I am tired.\"",
+   "correct_answer": "Ravi said that he was tired.",
+   "incorrect_answers": [
+    "Ravi said that I am tired.",
+    "Ravi told that he was tired.",
+    "Ravi said that he had been tired."
+   ],
+   "explanation": "With said in the past, I becomes he and am becomes was. Told needs an object.",
+   "difficulty": "easy",
+   "syllabus_ref": "AP SLPRB Constable notification 2026 (Rc.No.91/SLPRB/Rect.2/2026), Annexure II, 1. English (Intermediate standard)",
+   "origin": "original, AI-drafted practice question",
+   "verification_status": "approved"
+  },
+  {
+   "id": "APPPC-EL-COR-034",
+   "name": "English Language",
+   "subject": "English Language",
+   "chapter": "Correct English",
+   "question": "Choose the indirect speech of: The teacher said to us, \"Do not make a noise.\"",
+   "correct_answer": "The teacher told us not to make a noise.",
+   "incorrect_answers": [
+    "The teacher told us do not make a noise.",
+    "The teacher said us not to make a noise.",
+    "The teacher asked us that we do not make a noise."
+   ],
+   "explanation": "A negative command becomes told plus not to plus the verb.",
+   "difficulty": "medium",
+   "syllabus_ref": "AP SLPRB Constable notification 2026 (Rc.No.91/SLPRB/Rect.2/2026), Annexure II, 1. English (Intermediate standard)",
+   "origin": "original, AI-drafted practice question",
+   "verification_status": "approved"
+  },
+  {
+   "id": "APPPC-EL-COR-035",
+   "name": "English Language",
+   "subject": "English Language",
+   "chapter": "Correct English",
+   "question": "Choose the indirect speech of: Meena said to me, \"Where do you live?\"",
+   "correct_answer": "Meena asked me where I lived.",
+   "incorrect_answers": [
+    "Meena asked me where did I live.",
+    "Meena asked me where do you live.",
+    "Meena said to me where I lived."
+   ],
+   "explanation": "A question becomes asked; the question form changes to statement order, you becomes I and live becomes lived.",
+   "difficulty": "hard",
+   "syllabus_ref": "AP SLPRB Constable notification 2026 (Rc.No.91/SLPRB/Rect.2/2026), Annexure II, 1. English (Intermediate standard)",
+   "origin": "original, AI-drafted practice question",
+   "verification_status": "approved"
+  },
+  {
+   "id": "APPPC-EL-COR-036",
+   "name": "English Language",
+   "subject": "English Language",
+   "chapter": "Correct English",
+   "question": "Find the part with an error: (A) She did not / (B) went to school / (C) yesterday / (D) No error",
+   "correct_answer": "(B) went to school",
+   "incorrect_answers": [
+    "(A) She did not",
+    "(C) yesterday",
+    "(D) No error"
+   ],
+   "explanation": "After did not we use the base form: go, not went.",
+   "difficulty": "easy",
+   "syllabus_ref": "AP SLPRB Constable notification 2026 (Rc.No.91/SLPRB/Rect.2/2026), Annexure II, 1. English (Intermediate standard)",
+   "origin": "original, AI-drafted practice question",
+   "verification_status": "approved"
+  },
+  {
+   "id": "APPPC-EL-COR-037",
+   "name": "English Language",
+   "subject": "English Language",
+   "chapter": "Correct English",
+   "question": "Find the part with an error: (A) We discussed about / (B) the problem / (C) for an hour / (D) No error",
+   "correct_answer": "(A) We discussed about",
+   "incorrect_answers": [
+    "(B) the problem",
+    "(C) for an hour",
+    "(D) No error"
+   ],
+   "explanation": "Discuss takes a direct object; discussed about is wrong. It should be discussed the problem.",
+   "difficulty": "medium",
+   "syllabus_ref": "AP SLPRB Constable notification 2026 (Rc.No.91/SLPRB/Rect.2/2026), Annexure II, 1. English (Intermediate standard)",
+   "origin": "original, AI-drafted practice question",
+   "verification_status": "approved"
+  },
+  {
+   "id": "APPPC-EL-COR-038",
+   "name": "English Language",
+   "subject": "English Language",
+   "chapter": "Correct English",
+   "question": "Find the part with an error: (A) The doctor advised him / (B) to give up smoking / (C) at once / (D) No error",
+   "correct_answer": "(D) No error",
+   "incorrect_answers": [
+    "(A) The doctor advised him",
+    "(B) to give up smoking",
+    "(C) at once"
+   ],
+   "explanation": "Advise someone to do something is correct, so the sentence has no error.",
+   "difficulty": "medium",
+   "syllabus_ref": "AP SLPRB Constable notification 2026 (Rc.No.91/SLPRB/Rect.2/2026), Annexure II, 1. English (Intermediate standard)",
+   "origin": "original, AI-drafted practice question",
+   "verification_status": "approved"
+  },
+  {
+   "id": "APPPC-EL-COR-039",
+   "name": "English Language",
+   "subject": "English Language",
+   "chapter": "Correct English",
+   "question": "Find the part with an error: (A) The boy along with his parents / (B) have gone / (C) to Tirupati / (D) No error",
+   "correct_answer": "(B) have gone",
+   "incorrect_answers": [
+    "(A) The boy along with his parents",
+    "(C) to Tirupati",
+    "(D) No error"
+   ],
+   "explanation": "With along with, the verb agrees with the first subject, the boy, so it should be has gone.",
+   "difficulty": "hard",
+   "syllabus_ref": "AP SLPRB Constable notification 2026 (Rc.No.91/SLPRB/Rect.2/2026), Annexure II, 1. English (Intermediate standard)",
+   "origin": "original, AI-drafted practice question",
+   "verification_status": "approved"
+  },
+  {
+   "id": "APPPC-EL-COR-040",
+   "name": "English Language",
+   "subject": "English Language",
+   "chapter": "Correct English",
+   "question": "Arrange the parts to make a meaningful sentence. Sunitha ... P: a letter  Q: wrote  R: to her grandmother  S: yesterday",
+   "correct_answer": "QPRS",
+   "incorrect_answers": [
+    "PQRS",
+    "RQPS",
+    "SPQR"
+   ],
+   "explanation": "Sunitha wrote a letter to her grandmother yesterday.",
+   "difficulty": "easy",
+   "syllabus_ref": "AP SLPRB Constable notification 2026 (Rc.No.91/SLPRB/Rect.2/2026), Annexure II, 1. English (Intermediate standard)",
+   "origin": "original, AI-drafted practice question",
+   "verification_status": "approved"
+  },
+  {
+   "id": "APPPC-EL-COR-041",
+   "name": "English Language",
+   "subject": "English Language",
+   "chapter": "Correct English",
+   "question": "Arrange the parts to make a meaningful sentence. The old man ... P: because he  Q: could not walk fast  R: had hurt  S: his leg",
+   "correct_answer": "QPRS",
+   "incorrect_answers": [
+    "PQRS",
+    "RSPQ",
+    "QRSP"
+   ],
+   "explanation": "The old man could not walk fast because he had hurt his leg.",
+   "difficulty": "medium",
+   "syllabus_ref": "AP SLPRB Constable notification 2026 (Rc.No.91/SLPRB/Rect.2/2026), Annexure II, 1. English (Intermediate standard)",
+   "origin": "original, AI-drafted practice question",
+   "verification_status": "approved"
+  },
+  {
+   "id": "APPPC-EL-COR-042",
+   "name": "English Language",
+   "subject": "English Language",
+   "chapter": "Correct English",
+   "question": "Arrange the parts to make a meaningful sentence. It was ... P: that the villagers  Q: only after the flood  R: realised  S: the value of the dam",
+   "correct_answer": "QPRS",
+   "incorrect_answers": [
+    "PQRS",
+    "QRPS",
+    "PRSQ"
+   ],
+   "explanation": "It was only after the flood that the villagers realised the value of the dam.",
+   "difficulty": "hard",
+   "syllabus_ref": "AP SLPRB Constable notification 2026 (Rc.No.91/SLPRB/Rect.2/2026), Annexure II, 1. English (Intermediate standard)",
+   "origin": "original, AI-drafted practice question",
+   "verification_status": "approved"
+  },
+  {
+   "id": "APPPC-EL-COR-043",
+   "name": "English Language",
+   "subject": "English Language",
+   "chapter": "Correct English",
+   "question": "Identify the kind of sentence: What a beautiful sunset it is!",
+   "correct_answer": "Exclamatory",
+   "incorrect_answers": [
+    "Interrogative",
+    "Imperative",
+    "Assertive"
+   ],
+   "explanation": "It expresses strong feeling and ends with an exclamation mark.",
+   "difficulty": "easy",
+   "syllabus_ref": "AP SLPRB Constable notification 2026 (Rc.No.91/SLPRB/Rect.2/2026), Annexure II, 1. English (Intermediate standard)",
+   "origin": "original, AI-drafted practice question",
+   "verification_status": "approved"
+  },
+  {
+   "id": "APPPC-EL-COR-044",
+   "name": "English Language",
+   "subject": "English Language",
+   "chapter": "Correct English",
+   "question": "In the sentence 'I know that she is honest', the part 'that she is honest' is a:",
+   "correct_answer": "Noun clause",
+   "incorrect_answers": [
+    "Adjective clause",
+    "Adverb clause",
+    "Principal clause"
+   ],
+   "explanation": "It is the object of the verb know (I know what?), so it does the work of a noun.",
+   "difficulty": "medium",
+   "syllabus_ref": "AP SLPRB Constable notification 2026 (Rc.No.91/SLPRB/Rect.2/2026), Annexure II, 1. English (Intermediate standard)",
+   "origin": "original, AI-drafted practice question",
+   "verification_status": "approved"
+  },
+  {
+   "id": "APPPC-EL-COR-045",
+   "name": "English Language",
+   "subject": "English Language",
+   "chapter": "Correct English",
+   "question": "Which of these is a complex sentence?",
+   "correct_answer": "Although it was raining, we went out.",
+   "incorrect_answers": [
+    "It was raining, but we went out.",
+    "We went out in the rain.",
+    "It was raining and cold."
+   ],
+   "explanation": "A complex sentence has a main clause and a dependent clause; 'although it was raining' is dependent. The sentence with but is compound.",
+   "difficulty": "hard",
+   "syllabus_ref": "AP SLPRB Constable notification 2026 (Rc.No.91/SLPRB/Rect.2/2026), Annexure II, 1. English (Intermediate standard)",
+   "origin": "original, AI-drafted practice question",
+   "verification_status": "approved"
+  },
+  {
+   "id": "APPPC-EL-COR-046",
+   "name": "English Language",
+   "subject": "English Language",
+   "chapter": "Correct English",
+   "question": "What does 'to let the cat out of the bag' mean?",
+   "correct_answer": "To reveal a secret",
+   "incorrect_answers": [
+    "To set an animal free",
+    "To make a mistake",
+    "To lose something"
+   ],
+   "explanation": "To let the cat out of the bag is to tell a secret, often by accident.",
+   "difficulty": "easy",
+   "syllabus_ref": "AP SLPRB Constable notification 2026 (Rc.No.91/SLPRB/Rect.2/2026), Annexure II, 1. English (Intermediate standard)",
+   "origin": "original, AI-drafted practice question",
+   "verification_status": "approved"
+  },
+  {
+   "id": "APPPC-EL-COR-047",
+   "name": "English Language",
+   "subject": "English Language",
+   "chapter": "Correct English",
+   "question": "What does 'to be in hot water' mean?",
+   "correct_answer": "To be in trouble",
+   "incorrect_answers": [
+    "To take a bath",
+    "To be very angry",
+    "To be ill"
+   ],
+   "explanation": "In hot water means in trouble or difficulty.",
+   "difficulty": "easy",
+   "syllabus_ref": "AP SLPRB Constable notification 2026 (Rc.No.91/SLPRB/Rect.2/2026), Annexure II, 1. English (Intermediate standard)",
+   "origin": "original, AI-drafted practice question",
+   "verification_status": "approved"
+  },
+  {
+   "id": "APPPC-EL-COR-048",
+   "name": "English Language",
+   "subject": "English Language",
+   "chapter": "Correct English",
+   "question": "What does 'a blessing in disguise' mean?",
+   "correct_answer": "Something that seems bad at first but turns out to be good",
+   "incorrect_answers": [
+    "A gift hidden inside a box",
+    "A prayer said quietly",
+    "A sudden loss of money"
+   ],
+   "explanation": "A blessing in disguise looks like a misfortune but brings good results.",
+   "difficulty": "medium",
+   "syllabus_ref": "AP SLPRB Constable notification 2026 (Rc.No.91/SLPRB/Rect.2/2026), Annexure II, 1. English (Intermediate standard)",
+   "origin": "original, AI-drafted practice question",
+   "verification_status": "approved"
+  },
+  {
+   "id": "APPPC-EL-COR-049",
+   "name": "English Language",
+   "subject": "English Language",
+   "chapter": "Correct English",
+   "question": "Fill in the blank: This new road to Ongole is ___ than the old one.",
+   "correct_answer": "wider",
+   "incorrect_answers": [
+    "wide",
+    "widest",
+    "more wider"
+   ],
+   "explanation": "Two things are compared, so we use the comparative wider. More wider is a double comparative.",
+   "difficulty": "easy",
+   "syllabus_ref": "AP SLPRB Constable notification 2026 (Rc.No.91/SLPRB/Rect.2/2026), Annexure II, 1. English (Intermediate standard)",
+   "origin": "original, AI-drafted practice question",
+   "verification_status": "approved"
+  },
+  {
+   "id": "APPPC-EL-COR-050",
+   "name": "English Language",
+   "subject": "English Language",
+   "chapter": "Correct English",
+   "question": "Fill in the blank: No sooner had the bell rung ___ the students ran out.",
+   "correct_answer": "than",
+   "incorrect_answers": [
+    "when",
+    "then",
+    "that"
+   ],
+   "explanation": "The fixed pair is no sooner ... than.",
+   "difficulty": "medium",
+   "syllabus_ref": "AP SLPRB Constable notification 2026 (Rc.No.91/SLPRB/Rect.2/2026), Annexure II, 1. English (Intermediate standard)",
+   "origin": "original, AI-drafted practice question",
+   "verification_status": "approved"
+  }
+ ]
+}
