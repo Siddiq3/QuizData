@@ -2484,6 +2484,1741 @@
           "The 2023 paper had no negative marks. Unless your question paper says otherwise, answer every question.": "2023 పేపర్‌లో నెగటివ్ మార్కులు లేవు. మీ ప్రశ్నాపత్రంలో వేరేగా చెప్పకపోతే, ప్రతి ప్రశ్నకు జవాబు రాయండి."
         }
       }
+    },
+    {
+      "id": "ap-police-pc-2027",
+      "jobId": "ap-police",
+      "name": "AP Police Constable prelims: 40-day plan",
+      "short": "Constable 40-day plan",
+      "examDate": "2027-01-31",
+      "examName": "AP Police Constable prelims, 31 Jan 2027",
+      "hours": 4,
+      "intro": "A day-by-day plan for the Constable preliminary test. Every day has about 4 hours of work. Tick each task when you finish it, and the app keeps your progress on this phone.",
+      "howTo": [
+        "Pick your start day. Day 1 is the day you start.",
+        "Days 1 to 30: learn every topic once, with a test at the end of each week.",
+        "Days 31 to 38: three full mocks, a second round and a current affairs round-up.",
+        "Days 39 and 40: light revision and rest.",
+        "Keep a mistake book: every wrong answer, why you missed it and the right method.",
+        "Missed a day? Do it next, and keep going. You do not have to start again."
+      ],
+      "slots": [
+        {
+          "id": "maths",
+          "name": "Arithmetic",
+          "minutes": 45,
+          "icon": "calculator"
+        },
+        {
+          "id": "reasoning",
+          "name": "Reasoning",
+          "minutes": 30,
+          "icon": "extension-puzzle"
+        },
+        {
+          "id": "gs",
+          "name": "General studies",
+          "minutes": 75,
+          "icon": "library"
+        },
+        {
+          "id": "english",
+          "name": "English",
+          "minutes": 30,
+          "icon": "language"
+        },
+        {
+          "id": "news",
+          "name": "Current affairs",
+          "minutes": 30,
+          "icon": "newspaper"
+        },
+        {
+          "id": "revise",
+          "name": "Revision",
+          "minutes": 30,
+          "icon": "refresh"
+        },
+        {
+          "id": "test",
+          "name": "Weekly test",
+          "minutes": 120,
+          "icon": "document-text"
+        },
+        {
+          "id": "mock",
+          "name": "Mock test",
+          "minutes": 180,
+          "icon": "timer"
+        },
+        {
+          "id": "review",
+          "name": "Check mistakes",
+          "minutes": 60,
+          "icon": "search"
+        },
+        {
+          "id": "ready",
+          "name": "Get ready",
+          "minutes": 30,
+          "icon": "checkmark-done"
+        }
+      ],
+      "phases": [
+        {
+          "from": 1,
+          "to": 30,
+          "name": "Learn every topic"
+        },
+        {
+          "from": 31,
+          "to": 38,
+          "name": "Mocks and second round"
+        },
+        {
+          "from": 39,
+          "to": 40,
+          "name": "Final revision"
+        }
+      ],
+      "days": [
+        {
+          "day": 1,
+          "type": "study",
+          "tasks": [
+            {
+              "slot": "maths",
+              "text": "Number system: kinds of numbers and divisibility rules. Solve 25 questions",
+              "quiz": {
+                "group": "Maths",
+                "chapter": "Number system"
+              }
+            },
+            {
+              "slot": "reasoning",
+              "text": "Analogies with words, letters and numbers. Solve 20 questions",
+              "quiz": {
+                "group": "Reasoning",
+                "chapter": "Analogies"
+              }
+            },
+            {
+              "slot": "gs",
+              "text": "Physics: motion, force, work, energy and units. Make a one-page note",
+              "quiz": {
+                "group": "General awareness",
+                "chapter": "Scientific research"
+              }
+            },
+            {
+              "slot": "english",
+              "text": "English: synonyms and antonyms. Solve 20 questions",
+              "quiz": {
+                "group": "English",
+                "chapter": "Correct English"
+              }
+            },
+            {
+              "slot": "news",
+              "text": "Read the newspaper and note 5 to 8 points. Today's focus: national news"
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "type": "study",
+          "tasks": [
+            {
+              "slot": "maths",
+              "text": "Number system: remainders and unit digits. Solve 25 questions",
+              "quiz": {
+                "group": "Maths",
+                "chapter": "Number system"
+              }
+            },
+            {
+              "slot": "reasoning",
+              "text": "Classification: find the odd one out. Solve 20 questions",
+              "quiz": {
+                "group": "Reasoning",
+                "chapter": "Classification"
+              }
+            },
+            {
+              "slot": "gs",
+              "text": "History: the Indus Valley civilisation and the Vedic age. Make a one-page note",
+              "quiz": {
+                "group": "General awareness",
+                "chapter": "History and culture"
+              }
+            },
+            {
+              "slot": "english",
+              "text": "English: spelling and one-word substitution. Solve 20 questions",
+              "quiz": {
+                "group": "English",
+                "chapter": "Correct English"
+              }
+            },
+            {
+              "slot": "news",
+              "text": "Read the newspaper and note 5 to 8 points. Today's focus: Andhra Pradesh news"
+            }
+          ]
+        },
+        {
+          "day": 3,
+          "type": "study",
+          "tasks": [
+            {
+              "slot": "maths",
+              "text": "Simplification: order of operations (BODMAS), fractions and decimals. Solve 25 questions",
+              "quiz": {
+                "group": "Maths",
+                "chapter": "Number system"
+              }
+            },
+            {
+              "slot": "reasoning",
+              "text": "Number series. Solve 20 questions",
+              "quiz": {
+                "group": "Reasoning",
+                "chapter": "Series"
+              }
+            },
+            {
+              "slot": "gs",
+              "text": "Polity: how the Constitution was made, the Preamble and its main features. Make a one-page note",
+              "quiz": {
+                "group": "General awareness",
+                "chapter": "General polity"
+              }
+            },
+            {
+              "slot": "english",
+              "text": "English: articles and prepositions. Solve 20 questions",
+              "quiz": {
+                "group": "English",
+                "chapter": "Correct English"
+              }
+            },
+            {
+              "slot": "news",
+              "text": "Read the newspaper and note 5 to 8 points. Today's focus: international news"
+            }
+          ]
+        },
+        {
+          "day": 4,
+          "type": "study",
+          "tasks": [
+            {
+              "slot": "maths",
+              "text": "Squares, cubes, square roots and quick approximation. Solve 25 questions",
+              "quiz": {
+                "group": "Maths",
+                "chapter": "Number system"
+              }
+            },
+            {
+              "slot": "reasoning",
+              "text": "Letter series and alphabet tests. Solve 20 questions",
+              "quiz": {
+                "group": "Reasoning",
+                "chapter": "Series"
+              }
+            },
+            {
+              "slot": "gs",
+              "text": "Geography: India's mountains, plateaus, plains and coasts. Make a one-page note",
+              "quiz": {
+                "group": "General awareness",
+                "chapter": "Geography"
+              }
+            },
+            {
+              "slot": "english",
+              "text": "English: tenses and subject-verb agreement. Solve 20 questions",
+              "quiz": {
+                "group": "English",
+                "chapter": "Correct English"
+              }
+            },
+            {
+              "slot": "news",
+              "text": "Read the newspaper and note 5 to 8 points. Today's focus: economy and banking"
+            }
+          ]
+        },
+        {
+          "day": 5,
+          "type": "study",
+          "tasks": [
+            {
+              "slot": "maths",
+              "text": "HCF and LCM, with word problems. Solve 25 questions",
+              "quiz": {
+                "group": "Maths",
+                "chapter": "Number system"
+              }
+            },
+            {
+              "slot": "reasoning",
+              "text": "Coding and decoding. Solve 20 questions",
+              "quiz": {
+                "group": "Reasoning",
+                "chapter": "Coding and decoding"
+              }
+            },
+            {
+              "slot": "gs",
+              "text": "Economy: basic ideas, national income and GDP. Make a one-page note",
+              "quiz": {
+                "group": "General awareness",
+                "chapter": "Economic scene"
+              }
+            },
+            {
+              "slot": "english",
+              "text": "English: active and passive voice. Solve 20 questions",
+              "quiz": {
+                "group": "English",
+                "chapter": "Correct English"
+              }
+            },
+            {
+              "slot": "news",
+              "text": "Read the newspaper and note 5 to 8 points. Today's focus: science and technology"
+            }
+          ]
+        },
+        {
+          "day": 6,
+          "type": "study",
+          "tasks": [
+            {
+              "slot": "maths",
+              "text": "Percentage: the basics and fraction-to-percent conversions. Solve 25 questions",
+              "quiz": {
+                "group": "Maths",
+                "chapter": "Percentage"
+              }
+            },
+            {
+              "slot": "reasoning",
+              "text": "Blood relations. Solve 20 questions",
+              "quiz": {
+                "group": "Reasoning",
+                "chapter": "Blood relations"
+              }
+            },
+            {
+              "slot": "gs",
+              "text": "Physics: heat, light, sound, electricity and magnetism. Make a one-page note",
+              "quiz": {
+                "group": "General awareness",
+                "chapter": "Scientific research"
+              }
+            },
+            {
+              "slot": "english",
+              "text": "English: direct and indirect speech. Solve 20 questions",
+              "quiz": {
+                "group": "English",
+                "chapter": "Correct English"
+              }
+            },
+            {
+              "slot": "news",
+              "text": "Read the newspaper and note 5 to 8 points. Today's focus: sports, awards and appointments"
+            }
+          ]
+        },
+        {
+          "day": 7,
+          "type": "test",
+          "title": "Week 1 test",
+          "tasks": [
+            {
+              "slot": "test",
+              "minutes": 120,
+              "text": "Weekly test: 100 mixed questions in 90 minutes from every topic so far, English included",
+              "practice": true
+            },
+            {
+              "slot": "review",
+              "minutes": 90,
+              "text": "Check every wrong answer. Write the question, why you got it wrong and the right method in your mistake book"
+            },
+            {
+              "slot": "news",
+              "text": "Read the newspaper, then go over this week's current affairs notes"
+            }
+          ]
+        },
+        {
+          "day": 8,
+          "type": "study",
+          "tasks": [
+            {
+              "slot": "maths",
+              "text": "Percentage in word problems: population, marks and spending. Solve 25 questions",
+              "quiz": {
+                "group": "Maths",
+                "chapter": "Percentage"
+              }
+            },
+            {
+              "slot": "reasoning",
+              "text": "Direction sense. Solve 20 questions",
+              "quiz": {
+                "group": "Reasoning",
+                "chapter": "Direction sense"
+              }
+            },
+            {
+              "slot": "gs",
+              "text": "History: Buddhism and Jainism, the Mauryas and the Guptas. Make a one-page note",
+              "quiz": {
+                "group": "General awareness",
+                "chapter": "History and culture"
+              }
+            },
+            {
+              "slot": "english",
+              "text": "English: spot the error and improve the sentence. Solve 20 questions",
+              "quiz": {
+                "group": "English",
+                "chapter": "Correct English"
+              }
+            },
+            {
+              "slot": "news",
+              "text": "Read the newspaper and note 5 to 8 points. Today's focus: national news"
+            }
+          ]
+        },
+        {
+          "day": 9,
+          "type": "study",
+          "tasks": [
+            {
+              "slot": "maths",
+              "text": "Ratio and proportion. Solve 25 questions",
+              "quiz": {
+                "group": "Maths",
+                "chapter": "Ratio and proportion"
+              }
+            },
+            {
+              "slot": "reasoning",
+              "text": "Order and ranking. Solve 20 questions",
+              "quiz": {
+                "group": "Reasoning",
+                "chapter": "Order and ranking"
+              }
+            },
+            {
+              "slot": "gs",
+              "text": "Polity: Fundamental Rights, Directive Principles and Fundamental Duties. Make a one-page note",
+              "quiz": {
+                "group": "General awareness",
+                "chapter": "General polity"
+              }
+            },
+            {
+              "slot": "english",
+              "text": "English: jumbled sentences. Solve 15 questions",
+              "quiz": {
+                "group": "English",
+                "chapter": "Correct English"
+              }
+            },
+            {
+              "slot": "news",
+              "text": "Read the newspaper and note 5 to 8 points. Today's focus: Andhra Pradesh news"
+            }
+          ]
+        },
+        {
+          "day": 10,
+          "type": "study",
+          "tasks": [
+            {
+              "slot": "maths",
+              "text": "Problems on ages. Solve 25 questions",
+              "quiz": {
+                "group": "Maths",
+                "chapter": "Ratio and proportion"
+              }
+            },
+            {
+              "slot": "reasoning",
+              "text": "Seating arrangement in a row and around a table. Solve 20 questions",
+              "quiz": {
+                "group": "Reasoning",
+                "chapter": "Seating arrangement"
+              }
+            },
+            {
+              "slot": "gs",
+              "text": "Geography: India's rivers, soils and forests. Make a one-page note",
+              "quiz": {
+                "group": "General awareness",
+                "chapter": "Geography"
+              }
+            },
+            {
+              "slot": "english",
+              "text": "English: clauses, phrases and kinds of sentences. Solve 20 questions",
+              "quiz": {
+                "group": "English",
+                "chapter": "Correct English"
+              }
+            },
+            {
+              "slot": "news",
+              "text": "Read the newspaper and note 5 to 8 points. Today's focus: international news"
+            }
+          ]
+        },
+        {
+          "day": 11,
+          "type": "study",
+          "tasks": [
+            {
+              "slot": "maths",
+              "text": "Averages. Solve 25 questions",
+              "quiz": {
+                "group": "Maths",
+                "chapter": "Averages"
+              }
+            },
+            {
+              "slot": "reasoning",
+              "text": "Syllogisms. Solve 20 questions",
+              "quiz": {
+                "group": "Reasoning",
+                "chapter": "Drawing inferences"
+              }
+            },
+            {
+              "slot": "gs",
+              "text": "Economy: the budget, taxes and GST, rural development and government schemes. Make a one-page note",
+              "quiz": {
+                "group": "General awareness",
+                "chapter": "General policy"
+              }
+            },
+            {
+              "slot": "english",
+              "text": "English: idioms and phrases. Solve 20 questions",
+              "quiz": {
+                "group": "English",
+                "chapter": "Correct English"
+              }
+            },
+            {
+              "slot": "news",
+              "text": "Read the newspaper and note 5 to 8 points. Today's focus: economy and banking"
+            }
+          ]
+        },
+        {
+          "day": 12,
+          "type": "study",
+          "tasks": [
+            {
+              "slot": "maths",
+              "text": "Profit and loss. Solve 25 questions",
+              "quiz": {
+                "group": "Maths",
+                "chapter": "Profit, loss and discount"
+              }
+            },
+            {
+              "slot": "reasoning",
+              "text": "Venn diagrams. Solve 20 questions",
+              "quiz": {
+                "group": "Reasoning",
+                "chapter": "Venn diagrams"
+              }
+            },
+            {
+              "slot": "gs",
+              "text": "Chemistry: matter, atoms, the periodic table, and acids, bases and salts. Make a one-page note",
+              "quiz": {
+                "group": "General awareness",
+                "chapter": "Scientific research"
+              }
+            },
+            {
+              "slot": "english",
+              "text": "English: reading comprehension. Read 2 passages and answer their questions",
+              "quiz": {
+                "group": "English",
+                "chapter": "Comprehension"
+              }
+            },
+            {
+              "slot": "news",
+              "text": "Read the newspaper and note 5 to 8 points. Today's focus: science and technology"
+            }
+          ]
+        },
+        {
+          "day": 13,
+          "type": "study",
+          "tasks": [
+            {
+              "slot": "maths",
+              "text": "Discount, marked price and successive discounts. Solve 25 questions",
+              "quiz": {
+                "group": "Maths",
+                "chapter": "Profit, loss and discount"
+              }
+            },
+            {
+              "slot": "reasoning",
+              "text": "Statements and assumptions. Solve 20 questions",
+              "quiz": {
+                "group": "Reasoning",
+                "chapter": "Critical thinking"
+              }
+            },
+            {
+              "slot": "gs",
+              "text": "History: kingdoms of south India, the Delhi Sultanate and Vijayanagara. Make a one-page note",
+              "quiz": {
+                "group": "General awareness",
+                "chapter": "History and culture"
+              }
+            },
+            {
+              "slot": "english",
+              "text": "English: fill in the blanks with the right word. Solve 20 questions",
+              "quiz": {
+                "group": "English",
+                "chapter": "Correct English"
+              }
+            },
+            {
+              "slot": "news",
+              "text": "Read the newspaper and note 5 to 8 points. Today's focus: sports, awards and appointments"
+            }
+          ]
+        },
+        {
+          "day": 14,
+          "type": "test",
+          "title": "Week 2 test",
+          "tasks": [
+            {
+              "slot": "test",
+              "minutes": 120,
+              "text": "Weekly test: 100 mixed questions in 90 minutes from every topic so far, English included",
+              "practice": true
+            },
+            {
+              "slot": "review",
+              "minutes": 90,
+              "text": "Check every wrong answer. Write the question, why you got it wrong and the right method in your mistake book"
+            },
+            {
+              "slot": "news",
+              "text": "Read the newspaper, then go over this week's current affairs notes"
+            }
+          ]
+        },
+        {
+          "day": 15,
+          "type": "study",
+          "tasks": [
+            {
+              "slot": "maths",
+              "text": "Simple interest. Solve 25 questions",
+              "quiz": {
+                "group": "Maths",
+                "chapter": "Interest"
+              }
+            },
+            {
+              "slot": "reasoning",
+              "text": "Assertion and reason: is each statement true, and does the reason explain the assertion? Solve 20 questions",
+              "quiz": {
+                "group": "Reasoning",
+                "chapter": "Critical thinking"
+              }
+            },
+            {
+              "slot": "gs",
+              "text": "Polity: the President, Vice-President, Prime Minister and Parliament. Make a one-page note",
+              "quiz": {
+                "group": "General awareness",
+                "chapter": "General polity"
+              }
+            },
+            {
+              "slot": "english",
+              "text": "English: mixed set, 30 questions in 20 minutes",
+              "quiz": {
+                "group": "English",
+                "chapter": "Correct English"
+              }
+            },
+            {
+              "slot": "news",
+              "text": "Read the newspaper and note 5 to 8 points. Today's focus: national news"
+            }
+          ]
+        },
+        {
+          "day": 16,
+          "type": "study",
+          "tasks": [
+            {
+              "slot": "maths",
+              "text": "Compound interest, and how it differs from simple interest. Solve 25 questions",
+              "quiz": {
+                "group": "Maths",
+                "chapter": "Interest"
+              }
+            },
+            {
+              "slot": "reasoning",
+              "text": "Decision making and problem solving. Solve 20 questions",
+              "quiz": {
+                "group": "Reasoning",
+                "chapter": "Critical thinking"
+              }
+            },
+            {
+              "slot": "gs",
+              "text": "Geography: agriculture, irrigation, minerals and energy. Make a one-page note",
+              "quiz": {
+                "group": "General awareness",
+                "chapter": "Geography"
+              }
+            },
+            {
+              "slot": "english",
+              "text": "English: synonyms and antonyms. Solve 20 questions",
+              "quiz": {
+                "group": "English",
+                "chapter": "Correct English"
+              }
+            },
+            {
+              "slot": "news",
+              "text": "Read the newspaper and note 5 to 8 points. Today's focus: Andhra Pradesh news"
+            }
+          ]
+        },
+        {
+          "day": 17,
+          "type": "study",
+          "tasks": [
+            {
+              "slot": "maths",
+              "text": "Partnership. Solve 25 questions",
+              "quiz": {
+                "group": "Maths",
+                "chapter": "Ratio and proportion"
+              }
+            },
+            {
+              "slot": "reasoning",
+              "text": "Similarities and differences between words. Solve 20 questions",
+              "quiz": {
+                "group": "Reasoning",
+                "chapter": "Classification"
+              }
+            },
+            {
+              "slot": "gs",
+              "text": "Current affairs: reports, indexes and rankings of the last year, and where India and the states stand. Make a one-page note"
+            },
+            {
+              "slot": "english",
+              "text": "English: spelling and one-word substitution. Solve 20 questions",
+              "quiz": {
+                "group": "English",
+                "chapter": "Correct English"
+              }
+            },
+            {
+              "slot": "news",
+              "text": "Read the newspaper and note 5 to 8 points. Today's focus: international news"
+            }
+          ]
+        },
+        {
+          "day": 18,
+          "type": "study",
+          "tasks": [
+            {
+              "slot": "maths",
+              "text": "Time and work. Solve 25 questions",
+              "quiz": {
+                "group": "Maths",
+                "chapter": "Time and work"
+              }
+            },
+            {
+              "slot": "reasoning",
+              "text": "Symbols and mathematical operations. Solve 20 questions",
+              "quiz": {
+                "group": "Reasoning",
+                "chapter": "Symbols and mathematical operations"
+              }
+            },
+            {
+              "slot": "gs",
+              "text": "Chemistry: metals and non-metals, carbon compounds and chemistry in daily life. Make a one-page note",
+              "quiz": {
+                "group": "General awareness",
+                "chapter": "Scientific research"
+              }
+            },
+            {
+              "slot": "english",
+              "text": "English: articles and prepositions. Solve 20 questions",
+              "quiz": {
+                "group": "English",
+                "chapter": "Correct English"
+              }
+            },
+            {
+              "slot": "news",
+              "text": "Read the newspaper and note 5 to 8 points. Today's focus: economy and banking"
+            }
+          ]
+        },
+        {
+          "day": 19,
+          "type": "study",
+          "tasks": [
+            {
+              "slot": "maths",
+              "text": "Pipes and cisterns, and work and wages. Solve 25 questions",
+              "quiz": {
+                "group": "Maths",
+                "chapter": "Time and work"
+              }
+            },
+            {
+              "slot": "reasoning",
+              "text": "Figure series and the odd figure out. Solve 20 questions"
+            },
+            {
+              "slot": "gs",
+              "text": "History: the Mughals, the Marathas, and the Bhakti and Sufi movements. Make a one-page note",
+              "quiz": {
+                "group": "General awareness",
+                "chapter": "History and culture"
+              }
+            },
+            {
+              "slot": "english",
+              "text": "English: tenses and subject-verb agreement. Solve 20 questions",
+              "quiz": {
+                "group": "English",
+                "chapter": "Correct English"
+              }
+            },
+            {
+              "slot": "news",
+              "text": "Read the newspaper and note 5 to 8 points. Today's focus: science and technology"
+            }
+          ]
+        },
+        {
+          "day": 20,
+          "type": "study",
+          "tasks": [
+            {
+              "slot": "maths",
+              "text": "Speed, time and distance, and average speed. Solve 25 questions",
+              "quiz": {
+                "group": "Maths",
+                "chapter": "Time and distance"
+              }
+            },
+            {
+              "slot": "reasoning",
+              "text": "Mirror images and water images. Solve 20 questions",
+              "quiz": {
+                "group": "Reasoning",
+                "chapter": "Space orientation"
+              }
+            },
+            {
+              "slot": "gs",
+              "text": "Polity: the Supreme Court, High Courts and the rest of the judiciary. Make a one-page note",
+              "quiz": {
+                "group": "General awareness",
+                "chapter": "General polity"
+              }
+            },
+            {
+              "slot": "english",
+              "text": "English: active and passive voice. Solve 20 questions",
+              "quiz": {
+                "group": "English",
+                "chapter": "Correct English"
+              }
+            },
+            {
+              "slot": "news",
+              "text": "Read the newspaper and note 5 to 8 points. Today's focus: sports, awards and appointments"
+            }
+          ]
+        },
+        {
+          "day": 21,
+          "type": "test",
+          "title": "Week 3 test",
+          "tasks": [
+            {
+              "slot": "test",
+              "minutes": 120,
+              "text": "Weekly test: 100 mixed questions in 90 minutes from every topic so far, English included",
+              "practice": true
+            },
+            {
+              "slot": "review",
+              "minutes": 90,
+              "text": "Check every wrong answer. Write the question, why you got it wrong and the right method in your mistake book"
+            },
+            {
+              "slot": "news",
+              "text": "Read the newspaper, then go over this week's current affairs notes"
+            }
+          ]
+        },
+        {
+          "day": 22,
+          "type": "study",
+          "tasks": [
+            {
+              "slot": "maths",
+              "text": "Trains and relative speed. Solve 25 questions",
+              "quiz": {
+                "group": "Maths",
+                "chapter": "Time and distance"
+              }
+            },
+            {
+              "slot": "reasoning",
+              "text": "Paper folding and cutting. Solve 20 questions",
+              "quiz": {
+                "group": "Reasoning",
+                "chapter": "Space orientation"
+              }
+            },
+            {
+              "slot": "gs",
+              "text": "AP extra (lower priority): Andhra history, the formation of the state, and AP geography and schemes. Make a one-page note",
+              "quiz": {
+                "group": "Andhra Pradesh general knowledge",
+                "chapter": "Geography of Andhra Pradesh"
+              }
+            },
+            {
+              "slot": "english",
+              "text": "English: direct and indirect speech. Solve 20 questions",
+              "quiz": {
+                "group": "English",
+                "chapter": "Correct English"
+              }
+            },
+            {
+              "slot": "news",
+              "text": "Read the newspaper and note 5 to 8 points. Today's focus: national news"
+            }
+          ]
+        },
+        {
+          "day": 23,
+          "type": "study",
+          "tasks": [
+            {
+              "slot": "maths",
+              "text": "Clocks: angles between the hands, gaining and losing time. Solve 25 questions",
+              "quiz": {
+                "group": "Maths",
+                "chapter": "Clocks"
+              }
+            },
+            {
+              "slot": "reasoning",
+              "text": "Cubes and dice. Solve 20 questions",
+              "quiz": {
+                "group": "Reasoning",
+                "chapter": "Space orientation"
+              }
+            },
+            {
+              "slot": "gs",
+              "text": "Biology: the cell and the systems of the human body. Make a one-page note",
+              "quiz": {
+                "group": "General awareness",
+                "chapter": "Scientific research"
+              }
+            },
+            {
+              "slot": "english",
+              "text": "English: spot the error and improve the sentence. Solve 20 questions",
+              "quiz": {
+                "group": "English",
+                "chapter": "Correct English"
+              }
+            },
+            {
+              "slot": "news",
+              "text": "Read the newspaper and note 5 to 8 points. Today's focus: Andhra Pradesh news"
+            }
+          ]
+        },
+        {
+          "day": 24,
+          "type": "study",
+          "tasks": [
+            {
+              "slot": "maths",
+              "text": "Calendars: odd days and finding the day of a date. Solve 25 questions",
+              "quiz": {
+                "group": "Maths",
+                "chapter": "Calendars"
+              }
+            },
+            {
+              "slot": "reasoning",
+              "text": "Mixed set: analogies, odd one out and series. 25 questions in 25 minutes",
+              "quiz": {
+                "group": "Reasoning",
+                "chapter": "Analogies"
+              }
+            },
+            {
+              "slot": "gs",
+              "text": "History: the Europeans in India, British rule and the revolt of 1857. Make a one-page note",
+              "quiz": {
+                "group": "General awareness",
+                "chapter": "History and culture"
+              }
+            },
+            {
+              "slot": "english",
+              "text": "English: jumbled sentences. Solve 15 questions",
+              "quiz": {
+                "group": "English",
+                "chapter": "Correct English"
+              }
+            },
+            {
+              "slot": "news",
+              "text": "Read the newspaper and note 5 to 8 points. Today's focus: international news"
+            }
+          ]
+        },
+        {
+          "day": 25,
+          "type": "study",
+          "tasks": [
+            {
+              "slot": "maths",
+              "text": "Area and perimeter: triangles, rectangles, squares and other four-sided shapes. Solve 25 questions",
+              "quiz": {
+                "group": "Maths",
+                "chapter": "Mensuration"
+              }
+            },
+            {
+              "slot": "reasoning",
+              "text": "Mixed set: coding, blood relations, direction and ranking. 25 questions in 25 minutes",
+              "quiz": {
+                "group": "Reasoning",
+                "chapter": "Coding and decoding"
+              }
+            },
+            {
+              "slot": "gs",
+              "text": "Polity: Panchayati Raj and municipalities, the Election Commission, other constitutional bodies, key amendments and emergency provisions. Make a one-page note",
+              "quiz": {
+                "group": "General awareness",
+                "chapter": "General polity"
+              }
+            },
+            {
+              "slot": "english",
+              "text": "English: clauses, phrases and kinds of sentences. Solve 20 questions",
+              "quiz": {
+                "group": "English",
+                "chapter": "Correct English"
+              }
+            },
+            {
+              "slot": "news",
+              "text": "Read the newspaper and note 5 to 8 points. Today's focus: economy and banking"
+            }
+          ]
+        },
+        {
+          "day": 26,
+          "type": "study",
+          "tasks": [
+            {
+              "slot": "maths",
+              "text": "Area and perimeter: circles, sectors and paths. Solve 25 questions",
+              "quiz": {
+                "group": "Maths",
+                "chapter": "Mensuration"
+              }
+            },
+            {
+              "slot": "reasoning",
+              "text": "Mixed set: syllogisms, statements and decisions. 25 questions in 25 minutes",
+              "quiz": {
+                "group": "Reasoning",
+                "chapter": "Drawing inferences"
+              }
+            },
+            {
+              "slot": "gs",
+              "text": "Biology: nutrition, vitamins, diseases and plants. Make a one-page note",
+              "quiz": {
+                "group": "General awareness",
+                "chapter": "Scientific research"
+              }
+            },
+            {
+              "slot": "english",
+              "text": "English: idioms and phrases. Solve 20 questions",
+              "quiz": {
+                "group": "English",
+                "chapter": "Correct English"
+              }
+            },
+            {
+              "slot": "news",
+              "text": "Read the newspaper and note 5 to 8 points. Today's focus: science and technology"
+            }
+          ]
+        },
+        {
+          "day": 27,
+          "type": "study",
+          "tasks": [
+            {
+              "slot": "maths",
+              "text": "Volume and surface area: cube, cuboid and cylinder. Solve 25 questions",
+              "quiz": {
+                "group": "Maths",
+                "chapter": "Mensuration"
+              }
+            },
+            {
+              "slot": "reasoning",
+              "text": "Mixed set: figures, mirror images, paper folding and dice. 20 questions in 20 minutes",
+              "quiz": {
+                "group": "Reasoning",
+                "chapter": "Space orientation"
+              }
+            },
+            {
+              "slot": "gs",
+              "text": "History: social reform movements and the national movement up to 1919. Make a one-page note",
+              "quiz": {
+                "group": "General awareness",
+                "chapter": "History and culture"
+              }
+            },
+            {
+              "slot": "english",
+              "text": "English: reading comprehension. Read 2 passages and answer their questions",
+              "quiz": {
+                "group": "English",
+                "chapter": "Comprehension"
+              }
+            },
+            {
+              "slot": "news",
+              "text": "Read the newspaper and note 5 to 8 points. Today's focus: sports, awards and appointments"
+            }
+          ]
+        },
+        {
+          "day": 28,
+          "type": "test",
+          "title": "Week 4 test",
+          "tasks": [
+            {
+              "slot": "test",
+              "minutes": 120,
+              "text": "Weekly test: 100 mixed questions in 90 minutes from every topic so far, English included",
+              "practice": true
+            },
+            {
+              "slot": "review",
+              "minutes": 90,
+              "text": "Check every wrong answer. Write the question, why you got it wrong and the right method in your mistake book"
+            },
+            {
+              "slot": "news",
+              "text": "Read the newspaper, then go over this week's current affairs notes"
+            }
+          ]
+        },
+        {
+          "day": 29,
+          "type": "study",
+          "tasks": [
+            {
+              "slot": "maths",
+              "text": "Volume and surface area: cone, sphere and hemisphere. Solve 25 questions",
+              "quiz": {
+                "group": "Maths",
+                "chapter": "Mensuration"
+              }
+            },
+            {
+              "slot": "reasoning",
+              "text": "Analysis and judgement: mixed puzzles. Solve 20 questions",
+              "quiz": {
+                "group": "Reasoning",
+                "chapter": "Critical thinking"
+              }
+            },
+            {
+              "slot": "gs",
+              "text": "History: the national movement from 1919 to independence in 1947. Make a one-page note",
+              "quiz": {
+                "group": "General awareness",
+                "chapter": "History and culture"
+              }
+            },
+            {
+              "slot": "english",
+              "text": "English: fill in the blanks with the right word. Solve 20 questions",
+              "quiz": {
+                "group": "English",
+                "chapter": "Correct English"
+              }
+            },
+            {
+              "slot": "news",
+              "text": "Read the newspaper and note 5 to 8 points. Today's focus: national news"
+            }
+          ]
+        },
+        {
+          "day": 30,
+          "type": "study",
+          "tasks": [
+            {
+              "slot": "maths",
+              "text": "Write every formula on one page. Then solve 30 mixed questions"
+            },
+            {
+              "slot": "reasoning",
+              "text": "Timed set: 25 mixed questions in 25 minutes"
+            },
+            {
+              "slot": "gs",
+              "text": "Indian culture: art, architecture, dance, music, festivals and languages. Make a one-page note",
+              "quiz": {
+                "group": "General awareness",
+                "chapter": "History and culture"
+              }
+            },
+            {
+              "slot": "english",
+              "text": "English: mixed set, 30 questions in 20 minutes",
+              "quiz": {
+                "group": "English",
+                "chapter": "Correct English"
+              }
+            },
+            {
+              "slot": "news",
+              "text": "Read the newspaper and note 5 to 8 points. Today's focus: Andhra Pradesh news"
+            }
+          ]
+        },
+        {
+          "day": 31,
+          "type": "mock",
+          "title": "Mock 1",
+          "tasks": [
+            {
+              "slot": "mock",
+              "minutes": 180,
+              "text": "Full paper: 200 questions in 3 hours, timed and without breaks. Sit it from 10 AM to 1 PM, the exam's own time",
+              "practice": true
+            },
+            {
+              "slot": "review",
+              "minutes": 60,
+              "text": "Go through every wrong and skipped answer. Add them to your mistake book"
+            }
+          ]
+        },
+        {
+          "day": 32,
+          "type": "study",
+          "title": "Second round",
+          "tasks": [
+            {
+              "slot": "maths",
+              "text": "Your weakest arithmetic topic from the mistake book. Solve 30 questions"
+            },
+            {
+              "slot": "reasoning",
+              "text": "Mixed reasoning: 30 questions in 30 minutes"
+            },
+            {
+              "slot": "gs",
+              "text": "Second round, history and culture: re-read your notes, then 30 questions in 30 minutes",
+              "quiz": {
+                "group": "General awareness",
+                "chapter": "History and culture"
+              }
+            },
+            {
+              "slot": "english",
+              "text": "English: mixed set, 30 questions in 20 minutes",
+              "quiz": {
+                "group": "English",
+                "chapter": "Correct English"
+              }
+            },
+            {
+              "slot": "news",
+              "text": "Revise your current affairs notes for Jul to Sep 2026"
+            }
+          ]
+        },
+        {
+          "day": 33,
+          "type": "study",
+          "title": "Second round",
+          "tasks": [
+            {
+              "slot": "maths",
+              "text": "Your weakest arithmetic topic from the mistake book. Solve 30 questions"
+            },
+            {
+              "slot": "reasoning",
+              "text": "Mixed reasoning: 30 questions in 30 minutes"
+            },
+            {
+              "slot": "gs",
+              "text": "Second round, science and technology: re-read your notes, then 30 questions in 30 minutes",
+              "quiz": {
+                "group": "General awareness",
+                "chapter": "Scientific research"
+              }
+            },
+            {
+              "slot": "english",
+              "text": "English: spot the error and improve the sentence. Solve 20 questions",
+              "quiz": {
+                "group": "English",
+                "chapter": "Correct English"
+              }
+            },
+            {
+              "slot": "news",
+              "text": "Revise your current affairs notes for Oct to Dec 2026"
+            }
+          ]
+        },
+        {
+          "day": 34,
+          "type": "mock",
+          "title": "Mock 2",
+          "tasks": [
+            {
+              "slot": "mock",
+              "minutes": 180,
+              "text": "Full paper: 200 questions in 3 hours, timed and without breaks. Sit it from 10 AM to 1 PM, the exam's own time",
+              "practice": true
+            },
+            {
+              "slot": "review",
+              "minutes": 60,
+              "text": "Go through every wrong and skipped answer. Add them to your mistake book"
+            }
+          ]
+        },
+        {
+          "day": 35,
+          "type": "study",
+          "title": "Second round",
+          "tasks": [
+            {
+              "slot": "maths",
+              "text": "Your weakest arithmetic topic from the mistake book. Solve 30 questions"
+            },
+            {
+              "slot": "reasoning",
+              "text": "Mixed reasoning: 30 questions in 30 minutes"
+            },
+            {
+              "slot": "gs",
+              "text": "Second round, polity: re-read your polity notes, then 30 questions in 30 minutes",
+              "quiz": {
+                "group": "General awareness",
+                "chapter": "General polity"
+              }
+            },
+            {
+              "slot": "english",
+              "text": "English: reading comprehension. Read 2 passages and answer their questions",
+              "quiz": {
+                "group": "English",
+                "chapter": "Correct English"
+              }
+            },
+            {
+              "slot": "news",
+              "text": "Revise your current affairs notes for Jan 2027 to today"
+            }
+          ]
+        },
+        {
+          "day": 36,
+          "type": "study",
+          "title": "Current affairs round-up",
+          "tasks": [
+            {
+              "slot": "maths",
+              "text": "Read your formula page, then 30 mixed questions in 30 minutes"
+            },
+            {
+              "slot": "reasoning",
+              "text": "Mixed reasoning: 30 questions in 30 minutes"
+            },
+            {
+              "slot": "gs",
+              "text": "Current affairs round-up: national and Andhra Pradesh events of the last year, then 50 questions",
+              "minutes": 105
+            },
+            {
+              "slot": "english",
+              "text": "English: mixed set, 30 questions in 20 minutes",
+              "quiz": {
+                "group": "English",
+                "chapter": "Correct English"
+              }
+            }
+          ]
+        },
+        {
+          "day": 37,
+          "type": "mock",
+          "title": "Mock 3",
+          "tasks": [
+            {
+              "slot": "mock",
+              "minutes": 180,
+              "text": "Full paper: 200 questions in 3 hours, timed and without breaks. Sit it from 10 AM to 1 PM, the exam's own time",
+              "practice": true
+            },
+            {
+              "slot": "review",
+              "minutes": 60,
+              "text": "Go through every wrong and skipped answer. Add them to your mistake book"
+            }
+          ]
+        },
+        {
+          "day": 38,
+          "type": "study",
+          "title": "Last practice",
+          "tasks": [
+            {
+              "slot": "maths",
+              "text": "Read your formula page and solve 30 easy questions to keep your speed"
+            },
+            {
+              "slot": "reasoning",
+              "text": "20 mixed reasoning questions in 20 minutes"
+            },
+            {
+              "slot": "gs",
+              "text": "Re-read your polity, history and culture one-page notes"
+            },
+            {
+              "slot": "english",
+              "text": "English: mixed set, 30 questions in 20 minutes",
+              "quiz": {
+                "group": "English",
+                "chapter": "Correct English"
+              }
+            },
+            {
+              "slot": "news",
+              "text": "Read the newspaper and your last month's current affairs notes"
+            }
+          ]
+        },
+        {
+          "day": 39,
+          "type": "light",
+          "title": "Light revision",
+          "tasks": [
+            {
+              "slot": "revise",
+              "minutes": 120,
+              "text": "Light revision: one-page notes and formula page only. No new topics"
+            },
+            {
+              "slot": "ready",
+              "minutes": 30,
+              "text": "Download your hall ticket, check the exam centre route and the reporting time"
+            }
+          ]
+        },
+        {
+          "day": 40,
+          "type": "light",
+          "title": "Rest and get ready",
+          "tasks": [
+            {
+              "slot": "revise",
+              "minutes": 60,
+              "text": "Read only your mistake book and formula page"
+            },
+            {
+              "slot": "ready",
+              "minutes": 30,
+              "text": "Pack your hall ticket, photo ID, pens and water. Sleep early"
+            }
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "text": "Prelims on 31 Jan 2027, 10 AM to 1 PM, as reported from the board's press note of 26 Nov 2026",
+          "status": "reported"
+        },
+        {
+          "text": "One paper of 200 questions in 3 hours. The 2023 paper had English, arithmetic, reasoning, science, history, geography, polity, economy and current affairs",
+          "status": "reported"
+        },
+        {
+          "text": "Pass marks, negative marking and the exact syllabus: read them in your Constable notification",
+          "status": "check"
+        },
+        {
+          "text": "Exam dates can change. Check slprb.ap.gov.in before your last week",
+          "status": "check"
+        }
+      ],
+      "source": {
+        "label": "SLPRB press note, 26 Nov 2026, as reported, and the 2023 Constable paper",
+        "url": "https://slprb.ap.gov.in",
+        "note": "The date is from news reports of the press note, and the topic mix is from the 2023 paper. Check both on slprb.ap.gov.in."
+      },
+      "extras": [
+        {
+          "title": "Physical tests",
+          "icon": "walk",
+          "rows": [
+            "The running and jumping tests come after the prelims. Start training now, outside your 4 study hours.",
+            "Train 30 to 45 minutes, 5 days a week: easy runs, short sprints, long jump practice and body-weight exercises. Rest 2 days.",
+            "Run a timed 1600 m every two weeks to see your progress. Add a little each week, not a lot.",
+            "The time and distance you need depend on your post and category. Read them in your notification.",
+            "New to exercise? See a doctor first. If something hurts, stop and rest."
+          ]
+        },
+        {
+          "title": "On exam day",
+          "icon": "flag",
+          "rows": [
+            "One paper: 200 questions in 3 hours, so less than a minute each. Answer your strongest sections first and come back to hard questions.",
+            "Match each answer to the right question number on the answer sheet.",
+            "If there is no negative marking, answer every question. If there is, guess only when you can rule out an option."
+          ]
+        }
+      ],
+      "i18n": {
+        "te": {
+          "AP Police Constable prelims: 40-day plan": "AP Police కానిస్టేబుల్ ప్రిలిమ్స్: 40 రోజుల ప్లాన్",
+          "Constable 40-day plan": "కానిస్టేబుల్ 40 రోజుల ప్లాన్",
+          "AP Police Constable prelims, 31 Jan 2027": "AP Police కానిస్టేబుల్ ప్రిలిమ్స్, 31 జనవరి 2027",
+          "A day-by-day plan for the Constable preliminary test. Every day has about 4 hours of work. Tick each task when you finish it, and the app keeps your progress on this phone.": "కానిస్టేబుల్ ప్రిలిమినరీ పరీక్ష కోసం రోజువారీ ప్లాన్. ప్రతి రోజు దాదాపు 4 గంటల పని ఉంటుంది. ప్రతి పని పూర్తవగానే టిక్ చేయండి, మీ ప్రోగ్రెస్ ఈ ఫోన్‌లోనే సేవ్ అవుతుంది.",
+          "Pick your start day. Day 1 is the day you start.": "మీరు మొదలుపెట్టే రోజు ఎంచుకోండి. మొదలుపెట్టిన రోజే 1వ రోజు.",
+          "Days 1 to 30: learn every topic once, with a test at the end of each week.": "1 నుండి 30 రోజులు: ప్రతి టాపిక్ ఒకసారి నేర్చుకోండి, ప్రతి వారం చివర ఒక టెస్ట్.",
+          "Days 31 to 38: three full mocks, a second round and a current affairs round-up.": "31 నుండి 38 రోజులు: మూడు పూర్తి Mock టెస్టులు, రెండో రౌండ్, కరెంట్ అఫైర్స్ రివిజన్.",
+          "Days 39 and 40: light revision and rest.": "39, 40 రోజులు: తేలికపాటి రివిజన్, విశ్రాంతి.",
+          "Keep a mistake book: every wrong answer, why you missed it and the right method.": "తప్పుల పుస్తకం పెట్టుకోండి: ప్రతి తప్పు సమాధానం, ఎందుకు తప్పయింది, సరైన పద్ధతి రాయండి.",
+          "Missed a day? Do it next, and keep going. You do not have to start again.": "ఒక రోజు మిస్ అయ్యారా? దాన్ని తర్వాత చేసి ముందుకు వెళ్ళండి. మళ్ళీ మొదటి నుండి మొదలుపెట్టాల్సిన పని లేదు.",
+          "Arithmetic": "అంకగణితం",
+          "Reasoning": "రీజనింగ్",
+          "General studies": "జనరల్ స్టడీస్",
+          "English": "ఇంగ్లీష్",
+          "Current affairs": "కరెంట్ అఫైర్స్",
+          "Revision": "రివిజన్",
+          "Weekly test": "వారపు టెస్ట్",
+          "Mock test": "మాక్ టెస్ట్",
+          "Check mistakes": "తప్పులు చూసుకోండి",
+          "Get ready": "సిద్ధం అవ్వండి",
+          "Learn every topic": "ప్రతి టాపిక్ నేర్చుకోండి",
+          "Mocks and second round": "మాక్ టెస్టులు, రెండో రౌండ్",
+          "Final revision": "చివరి రివిజన్",
+          "Number system: kinds of numbers and divisibility rules. Solve 25 questions": "సంఖ్యా వ్యవస్థ (Number system): సంఖ్యల రకాలు, భాజనీయత నియమాలు. 25 ప్రశ్నలు చేయండి",
+          "Analogies with words, letters and numbers. Solve 20 questions": "పదాలు, అక్షరాలు, సంఖ్యలతో సాదృశ్యాలు (Analogies). 20 ప్రశ్నలు చేయండి",
+          "Physics: motion, force, work, energy and units. Make a one-page note": "Physics: చలనం, బలం, పని, శక్తి, ప్రమాణాలు. ఒక పేజీ నోట్ రాయండి",
+          "English: synonyms and antonyms. Solve 20 questions": "ఇంగ్లీష్: పర్యాయ పదాలు, వ్యతిరేక పదాలు (Synonyms, Antonyms). 20 ప్రశ్నలు చేయండి",
+          "Read the newspaper and note 5 to 8 points. Today's focus: national news": "న్యూస్‌పేపర్ చదివి 5 నుండి 8 పాయింట్లు రాయండి. ఈరోజు దృష్టి: జాతీయ వార్తలు",
+          "Number system: remainders and unit digits. Solve 25 questions": "సంఖ్యా వ్యవస్థ: శేషాలు (remainders), ఒకట్ల స్థానం అంకె (unit digit). 25 ప్రశ్నలు చేయండి",
+          "Classification: find the odd one out. Solve 20 questions": "వర్గీకరణ (Classification): భిన్నమైనది కనుక్కోండి. 20 ప్రశ్నలు చేయండి",
+          "History: the Indus Valley civilisation and the Vedic age. Make a one-page note": "History: సింధు లోయ నాగరికత, వేద యుగం. ఒక పేజీ నోట్ రాయండి",
+          "English: spelling and one-word substitution. Solve 20 questions": "ఇంగ్లీష్: స్పెల్లింగ్, ఒక్క పదంతో చెప్పడం (One-word substitution). 20 ప్రశ్నలు చేయండి",
+          "Read the newspaper and note 5 to 8 points. Today's focus: Andhra Pradesh news": "న్యూస్‌పేపర్ చదివి 5 నుండి 8 పాయింట్లు రాయండి. ఈరోజు దృష్టి: ఆంధ్రప్రదేశ్ వార్తలు",
+          "Simplification: order of operations (BODMAS), fractions and decimals. Solve 25 questions": "సూక్ష్మీకరణ (Simplification): BODMAS క్రమం, భిన్నాలు, దశాంశాలు. 25 ప్రశ్నలు చేయండి",
+          "Number series. Solve 20 questions": "సంఖ్యా శ్రేణి (Number series). 20 ప్రశ్నలు చేయండి",
+          "Polity: how the Constitution was made, the Preamble and its main features. Make a one-page note": "Polity: రాజ్యాంగం ఎలా రూపొందింది, ప్రవేశిక (Preamble), ముఖ్య లక్షణాలు. ఒక పేజీ నోట్ రాయండి",
+          "English: articles and prepositions. Solve 20 questions": "ఇంగ్లీష్: Articles, Prepositions. 20 ప్రశ్నలు చేయండి",
+          "Read the newspaper and note 5 to 8 points. Today's focus: international news": "న్యూస్‌పేపర్ చదివి 5 నుండి 8 పాయింట్లు రాయండి. ఈరోజు దృష్టి: అంతర్జాతీయ వార్తలు",
+          "Squares, cubes, square roots and quick approximation. Solve 25 questions": "వర్గాలు, ఘనాలు, వర్గమూలాలు, వేగంగా సుమారు విలువ. 25 ప్రశ్నలు చేయండి",
+          "Letter series and alphabet tests. Solve 20 questions": "అక్షర శ్రేణి, ఆల్ఫాబెట్ టెస్టులు. 20 ప్రశ్నలు చేయండి",
+          "Geography: India's mountains, plateaus, plains and coasts. Make a one-page note": "Geography: భారతదేశ పర్వతాలు, పీఠభూములు, మైదానాలు, తీరాలు. ఒక పేజీ నోట్ రాయండి",
+          "English: tenses and subject-verb agreement. Solve 20 questions": "ఇంగ్లీష్: Tenses, Subject-verb agreement. 20 ప్రశ్నలు చేయండి",
+          "Read the newspaper and note 5 to 8 points. Today's focus: economy and banking": "న్యూస్‌పేపర్ చదివి 5 నుండి 8 పాయింట్లు రాయండి. ఈరోజు దృష్టి: ఆర్థిక వ్యవస్థ, బ్యాంకింగ్",
+          "HCF and LCM, with word problems. Solve 25 questions": "గ.సా.భా (HCF), క.సా.గు (LCM), వాటి లెక్కలు. 25 ప్రశ్నలు చేయండి",
+          "Coding and decoding. Solve 20 questions": "కోడింగ్, డీకోడింగ్. 20 ప్రశ్నలు చేయండి",
+          "Economy: basic ideas, national income and GDP. Make a one-page note": "Economy: ప్రాథమిక భావనలు, జాతీయ ఆదాయం, GDP. ఒక పేజీ నోట్ రాయండి",
+          "English: active and passive voice. Solve 20 questions": "ఇంగ్లీష్: Active, Passive voice. 20 ప్రశ్నలు చేయండి",
+          "Read the newspaper and note 5 to 8 points. Today's focus: science and technology": "న్యూస్‌పేపర్ చదివి 5 నుండి 8 పాయింట్లు రాయండి. ఈరోజు దృష్టి: సైన్స్, టెక్నాలజీ",
+          "Percentage: the basics and fraction-to-percent conversions. Solve 25 questions": "శాతం (Percentage): ప్రాథమికాలు, భిన్నాన్ని శాతంగా మార్చడం. 25 ప్రశ్నలు చేయండి",
+          "Blood relations. Solve 20 questions": "రక్త సంబంధాలు (Blood relations). 20 ప్రశ్నలు చేయండి",
+          "Physics: heat, light, sound, electricity and magnetism. Make a one-page note": "Physics: ఉష్ణం, కాంతి, ధ్వని, విద్యుత్, అయస్కాంతత్వం. ఒక పేజీ నోట్ రాయండి",
+          "English: direct and indirect speech. Solve 20 questions": "ఇంగ్లీష్: Direct, Indirect speech. 20 ప్రశ్నలు చేయండి",
+          "Read the newspaper and note 5 to 8 points. Today's focus: sports, awards and appointments": "న్యూస్‌పేపర్ చదివి 5 నుండి 8 పాయింట్లు రాయండి. ఈరోజు దృష్టి: క్రీడలు, అవార్డులు, నియామకాలు",
+          "Week 1 test": "1వ వారం టెస్ట్",
+          "Weekly test: 100 mixed questions in 90 minutes from every topic so far, English included": "వారపు టెస్ట్: ఇప్పటివరకు చదివిన అన్ని టాపిక్‌ల నుండి, ఇంగ్లీష్‌తో సహా, 90 నిమిషాల్లో 100 ప్రశ్నలు",
+          "Check every wrong answer. Write the question, why you got it wrong and the right method in your mistake book": "ప్రతి తప్పు సమాధానం చూడండి. ప్రశ్న, ఎందుకు తప్పయింది, సరైన పద్ధతి మీ తప్పుల పుస్తకంలో రాయండి",
+          "Read the newspaper, then go over this week's current affairs notes": "న్యూస్‌పేపర్ చదివి, ఈ వారం కరెంట్ అఫైర్స్ నోట్స్ మళ్ళీ చూడండి",
+          "Percentage in word problems: population, marks and spending. Solve 25 questions": "శాతం లెక్కలు: జనాభా, మార్కులు, ఖర్చులు. 25 ప్రశ్నలు చేయండి",
+          "Direction sense. Solve 20 questions": "దిశలు (Direction sense). 20 ప్రశ్నలు చేయండి",
+          "History: Buddhism and Jainism, the Mauryas and the Guptas. Make a one-page note": "History: బౌద్ధం, జైనం, మౌర్యులు, గుప్తులు. ఒక పేజీ నోట్ రాయండి",
+          "English: spot the error and improve the sentence. Solve 20 questions": "ఇంగ్లీష్: తప్పు కనుక్కోవడం, వాక్యాన్ని సరిచేయడం. 20 ప్రశ్నలు చేయండి",
+          "Ratio and proportion. Solve 25 questions": "నిష్పత్తి, అనుపాతం (Ratio and proportion). 25 ప్రశ్నలు చేయండి",
+          "Order and ranking. Solve 20 questions": "క్రమం, ర్యాంకింగ్ (Order and ranking). 20 ప్రశ్నలు చేయండి",
+          "Polity: Fundamental Rights, Directive Principles and Fundamental Duties. Make a one-page note": "Polity: ప్రాథమిక హక్కులు, ఆదేశిక సూత్రాలు, ప్రాథమిక విధులు. ఒక పేజీ నోట్ రాయండి",
+          "English: jumbled sentences. Solve 15 questions": "ఇంగ్లీష్: Jumbled sentences (వాక్యాల క్రమం). 15 ప్రశ్నలు చేయండి",
+          "Problems on ages. Solve 25 questions": "వయస్సుల లెక్కలు. 25 ప్రశ్నలు చేయండి",
+          "Seating arrangement in a row and around a table. Solve 20 questions": "వరుసలో, టేబుల్ చుట్టూ కూర్చునే అమరిక (Seating arrangement). 20 ప్రశ్నలు చేయండి",
+          "Geography: India's rivers, soils and forests. Make a one-page note": "Geography: భారతదేశ నదులు, నేలలు, అడవులు. ఒక పేజీ నోట్ రాయండి",
+          "English: clauses, phrases and kinds of sentences. Solve 20 questions": "ఇంగ్లీష్: Clauses, Phrases, వాక్యాల రకాలు. 20 ప్రశ్నలు చేయండి",
+          "Averages. Solve 25 questions": "సగటు (Averages). 25 ప్రశ్నలు చేయండి",
+          "Syllogisms. Solve 20 questions": "Syllogisms. 20 ప్రశ్నలు చేయండి",
+          "Economy: the budget, taxes and GST, rural development and government schemes. Make a one-page note": "Economy: బడ్జెట్, పన్నులు, GST, గ్రామీణాభివృద్ధి, ప్రభుత్వ పథకాలు. ఒక పేజీ నోట్ రాయండి",
+          "English: idioms and phrases. Solve 20 questions": "ఇంగ్లీష్: Idioms, Phrases. 20 ప్రశ్నలు చేయండి",
+          "Profit and loss. Solve 25 questions": "లాభనష్టాలు (Profit and loss). 25 ప్రశ్నలు చేయండి",
+          "Venn diagrams. Solve 20 questions": "వెన్ చిత్రాలు (Venn diagrams). 20 ప్రశ్నలు చేయండి",
+          "Chemistry: matter, atoms, the periodic table, and acids, bases and salts. Make a one-page note": "Chemistry: పదార్థం, పరమాణువులు, ఆవర్తన పట్టిక, ఆమ్లాలు, క్షారాలు, లవణాలు. ఒక పేజీ నోట్ రాయండి",
+          "English: reading comprehension. Read 2 passages and answer their questions": "ఇంగ్లీష్: Reading comprehension. 2 పేరాలు చదివి వాటి ప్రశ్నలకు జవాబు రాయండి",
+          "Discount, marked price and successive discounts. Solve 25 questions": "డిస్కౌంట్, ముద్రిత ధర (Marked price), వరుస డిస్కౌంట్లు. 25 ప్రశ్నలు చేయండి",
+          "Statements and assumptions. Solve 20 questions": "ప్రకటనలు, ఊహలు (Statements and assumptions). 20 ప్రశ్నలు చేయండి",
+          "History: kingdoms of south India, the Delhi Sultanate and Vijayanagara. Make a one-page note": "History: దక్షిణ భారత రాజ్యాలు, ఢిల్లీ సుల్తానులు, విజయనగరం. ఒక పేజీ నోట్ రాయండి",
+          "English: fill in the blanks with the right word. Solve 20 questions": "ఇంగ్లీష్: సరైన పదంతో ఖాళీలు నింపండి. 20 ప్రశ్నలు చేయండి",
+          "Week 2 test": "2వ వారం టెస్ట్",
+          "Simple interest. Solve 25 questions": "బారువడ్డీ (Simple interest). 25 ప్రశ్నలు చేయండి",
+          "Assertion and reason: is each statement true, and does the reason explain the assertion? Solve 20 questions": "నిశ్చితం, కారణం (Assertion and reason): ప్రతి వాక్యం నిజమేనా, కారణం నిశ్చితాన్ని వివరిస్తుందా? 20 ప్రశ్నలు చేయండి",
+          "Polity: the President, Vice-President, Prime Minister and Parliament. Make a one-page note": "Polity: రాష్ట్రపతి, ఉపరాష్ట్రపతి, ప్రధానమంత్రి, పార్లమెంట్. ఒక పేజీ నోట్ రాయండి",
+          "English: mixed set, 30 questions in 20 minutes": "ఇంగ్లీష్: మిశ్రమ సెట్, 20 నిమిషాల్లో 30 ప్రశ్నలు",
+          "Compound interest, and how it differs from simple interest. Solve 25 questions": "చక్రవడ్డీ (Compound interest), బారువడ్డీకి దానికి తేడా. 25 ప్రశ్నలు చేయండి",
+          "Decision making and problem solving. Solve 20 questions": "నిర్ణయం తీసుకోవడం, సమస్య పరిష్కారం. 20 ప్రశ్నలు చేయండి",
+          "Geography: agriculture, irrigation, minerals and energy. Make a one-page note": "Geography: వ్యవసాయం, నీటిపారుదల, ఖనిజాలు, ఇంధన వనరులు. ఒక పేజీ నోట్ రాయండి",
+          "Partnership. Solve 25 questions": "భాగస్వామ్యం (Partnership). 25 ప్రశ్నలు చేయండి",
+          "Similarities and differences between words. Solve 20 questions": "పదాల మధ్య పోలికలు, తేడాలు. 20 ప్రశ్నలు చేయండి",
+          "Current affairs: reports, indexes and rankings of the last year, and where India and the states stand. Make a one-page note": "కరెంట్ అఫైర్స్: గత ఏడాది నివేదికలు, సూచీలు, ర్యాంకులు; భారత్, రాష్ట్రాలు ఎక్కడ ఉన్నాయి. ఒక పేజీ నోట్ రాయండి",
+          "Time and work. Solve 25 questions": "కాలం, పని (Time and work). 25 ప్రశ్నలు చేయండి",
+          "Symbols and mathematical operations. Solve 20 questions": "గుర్తులు, గణిత క్రియలు (Mathematical operations). 20 ప్రశ్నలు చేయండి",
+          "Chemistry: metals and non-metals, carbon compounds and chemistry in daily life. Make a one-page note": "Chemistry: లోహాలు, అలోహాలు, కార్బన్ సమ్మేళనాలు, నిత్యజీవితంలో రసాయనశాస్త్రం. ఒక పేజీ నోట్ రాయండి",
+          "Pipes and cisterns, and work and wages. Solve 25 questions": "పైపులు, తొట్లు (Pipes and cisterns), పని, వేతనాలు. 25 ప్రశ్నలు చేయండి",
+          "Figure series and the odd figure out. Solve 20 questions": "చిత్రాల శ్రేణి (Figure series), భిన్నమైన చిత్రం. 20 ప్రశ్నలు చేయండి",
+          "History: the Mughals, the Marathas, and the Bhakti and Sufi movements. Make a one-page note": "History: మొఘలులు, మరాఠాలు, భక్తి, సూఫీ ఉద్యమాలు. ఒక పేజీ నోట్ రాయండి",
+          "Speed, time and distance, and average speed. Solve 25 questions": "వేగం, కాలం, దూరం, సగటు వేగం. 25 ప్రశ్నలు చేయండి",
+          "Mirror images and water images. Solve 20 questions": "అద్దం ప్రతిబింబాలు, నీటి ప్రతిబింబాలు (Mirror and water images). 20 ప్రశ్నలు చేయండి",
+          "Polity: the Supreme Court, High Courts and the rest of the judiciary. Make a one-page note": "Polity: సుప్రీంకోర్టు, హైకోర్టులు, మిగతా న్యాయవ్యవస్థ. ఒక పేజీ నోట్ రాయండి",
+          "Week 3 test": "3వ వారం టెస్ట్",
+          "Trains and relative speed. Solve 25 questions": "రైళ్లు, సాపేక్ష వేగం (Relative speed). 25 ప్రశ్నలు చేయండి",
+          "Paper folding and cutting. Solve 20 questions": "కాగితం మడత, కత్తిరింపు (Paper folding and cutting). 20 ప్రశ్నలు చేయండి",
+          "AP extra (lower priority): Andhra history, the formation of the state, and AP geography and schemes. Make a one-page note": "AP అదనం (తక్కువ ప్రాధాన్యం): ఆంధ్ర చరిత్ర, రాష్ట్ర అవతరణ, AP భౌగోళికం, పథకాలు. ఒక పేజీ నోట్ రాయండి",
+          "Clocks: angles between the hands, gaining and losing time. Solve 25 questions": "గడియారాలు: ముళ్ల మధ్య కోణాలు, ముందుకు, వెనక్కి పోయే సమయం. 25 ప్రశ్నలు చేయండి",
+          "Cubes and dice. Solve 20 questions": "ఘనాలు, పాచికలు (Cubes and dice). 20 ప్రశ్నలు చేయండి",
+          "Biology: the cell and the systems of the human body. Make a one-page note": "Biology: కణం, మానవ శరీర వ్యవస్థలు. ఒక పేజీ నోట్ రాయండి",
+          "Calendars: odd days and finding the day of a date. Solve 25 questions": "క్యాలెండర్లు: బేసి రోజులు (odd days), ఒక తేదీ ఏ వారమో కనుక్కోవడం. 25 ప్రశ్నలు చేయండి",
+          "Mixed set: analogies, odd one out and series. 25 questions in 25 minutes": "మిశ్రమ సెట్: సాదృశ్యాలు, భిన్నమైనది, శ్రేణులు. 25 నిమిషాల్లో 25 ప్రశ్నలు",
+          "History: the Europeans in India, British rule and the revolt of 1857. Make a one-page note": "History: భారతదేశానికి యూరోపియన్ల రాక, బ్రిటిష్ పాలన, 1857 తిరుగుబాటు. ఒక పేజీ నోట్ రాయండి",
+          "Area and perimeter: triangles, rectangles, squares and other four-sided shapes. Solve 25 questions": "వైశాల్యం, చుట్టుకొలత: త్రిభుజాలు, దీర్ఘచతురస్రాలు, చతురస్రాలు, ఇతర చతుర్భుజాలు. 25 ప్రశ్నలు చేయండి",
+          "Mixed set: coding, blood relations, direction and ranking. 25 questions in 25 minutes": "మిశ్రమ సెట్: కోడింగ్, రక్త సంబంధాలు, దిశలు, ర్యాంకింగ్. 25 నిమిషాల్లో 25 ప్రశ్నలు",
+          "Polity: Panchayati Raj and municipalities, the Election Commission, other constitutional bodies, key amendments and emergency provisions. Make a one-page note": "Polity: పంచాయతీ రాజ్, మున్సిపాలిటీలు, ఎన్నికల సంఘం, ఇతర రాజ్యాంగ సంస్థలు, ముఖ్య సవరణలు, అత్యవసర నిబంధనలు. ఒక పేజీ నోట్ రాయండి",
+          "Area and perimeter: circles, sectors and paths. Solve 25 questions": "వైశాల్యం, చుట్టుకొలత: వృత్తాలు, సెక్టార్లు, దారులు. 25 ప్రశ్నలు చేయండి",
+          "Mixed set: syllogisms, statements and decisions. 25 questions in 25 minutes": "మిశ్రమ సెట్: Syllogisms, ప్రకటనలు, నిర్ణయాలు. 25 నిమిషాల్లో 25 ప్రశ్నలు",
+          "Biology: nutrition, vitamins, diseases and plants. Make a one-page note": "Biology: పోషణ, విటమిన్లు, వ్యాధులు, మొక్కలు. ఒక పేజీ నోట్ రాయండి",
+          "Volume and surface area: cube, cuboid and cylinder. Solve 25 questions": "ఘనపరిమాణం, ఉపరితల వైశాల్యం: ఘనం, దీర్ఘఘనం, స్థూపం. 25 ప్రశ్నలు చేయండి",
+          "Mixed set: figures, mirror images, paper folding and dice. 20 questions in 20 minutes": "మిశ్రమ సెట్: చిత్రాలు, అద్దం ప్రతిబింబాలు, కాగితం మడత, పాచికలు. 20 నిమిషాల్లో 20 ప్రశ్నలు",
+          "History: social reform movements and the national movement up to 1919. Make a one-page note": "History: సాంఘిక సంస్కరణ ఉద్యమాలు, 1919 వరకు జాతీయోద్యమం. ఒక పేజీ నోట్ రాయండి",
+          "Week 4 test": "4వ వారం టెస్ట్",
+          "Volume and surface area: cone, sphere and hemisphere. Solve 25 questions": "ఘనపరిమాణం, ఉపరితల వైశాల్యం: శంకువు, గోళం, అర్ధగోళం. 25 ప్రశ్నలు చేయండి",
+          "Analysis and judgement: mixed puzzles. Solve 20 questions": "విశ్లేషణ, తీర్పు: మిశ్రమ పజిల్స్. 20 ప్రశ్నలు చేయండి",
+          "History: the national movement from 1919 to independence in 1947. Make a one-page note": "History: 1919 నుండి 1947 స్వాతంత్ర్యం వరకు జాతీయోద్యమం. ఒక పేజీ నోట్ రాయండి",
+          "Write every formula on one page. Then solve 30 mixed questions": "అన్ని ఫార్ములాలు ఒకే పేజీలో రాయండి. తర్వాత 30 మిశ్రమ ప్రశ్నలు చేయండి",
+          "Timed set: 25 mixed questions in 25 minutes": "టైమ్డ్ సెట్: 25 నిమిషాల్లో 25 మిశ్రమ ప్రశ్నలు",
+          "Indian culture: art, architecture, dance, music, festivals and languages. Make a one-page note": "భారతీయ సంస్కృతి: కళలు, వాస్తుశిల్పం, నృత్యం, సంగీతం, పండుగలు, భాషలు. ఒక పేజీ నోట్ రాయండి",
+          "Mock 1": "Mock 1",
+          "Full paper: 200 questions in 3 hours, timed and without breaks. Sit it from 10 AM to 1 PM, the exam's own time": "పూర్తి పేపర్: 3 గంటల్లో 200 ప్రశ్నలు, సమయం చూసుకుంటూ, విరామం లేకుండా. పరీక్ష సమయమైన ఉదయం 10 నుండి మధ్యాహ్నం 1 వరకు రాయండి",
+          "Go through every wrong and skipped answer. Add them to your mistake book": "ప్రతి తప్పు సమాధానం, వదిలేసిన ప్రశ్న చూడండి. వాటిని మీ తప్పుల పుస్తకంలో రాయండి",
+          "Second round": "రెండో రౌండ్",
+          "Your weakest arithmetic topic from the mistake book. Solve 30 questions": "తప్పుల పుస్తకం ప్రకారం మీకు అతి బలహీనమైన అంకగణిత టాపిక్. 30 ప్రశ్నలు చేయండి",
+          "Mixed reasoning: 30 questions in 30 minutes": "మిశ్రమ రీజనింగ్: 30 నిమిషాల్లో 30 ప్రశ్నలు",
+          "Second round, history and culture: re-read your notes, then 30 questions in 30 minutes": "రెండో రౌండ్, చరిత్ర, సంస్కృతి: నోట్స్ మళ్ళీ చదివి, 30 నిమిషాల్లో 30 ప్రశ్నలు చేయండి",
+          "Revise your current affairs notes for Jul to Sep 2026": "జూలై నుండి సెప్టెంబర్ 2026 కరెంట్ అఫైర్స్ నోట్స్ రివిజన్ చేయండి",
+          "Second round, science and technology: re-read your notes, then 30 questions in 30 minutes": "రెండో రౌండ్, సైన్స్, టెక్నాలజీ: నోట్స్ మళ్ళీ చదివి, 30 నిమిషాల్లో 30 ప్రశ్నలు చేయండి",
+          "Revise your current affairs notes for Oct to Dec 2026": "అక్టోబర్ నుండి డిసెంబర్ 2026 కరెంట్ అఫైర్స్ నోట్స్ రివిజన్ చేయండి",
+          "Mock 2": "Mock 2",
+          "Second round, polity: re-read your polity notes, then 30 questions in 30 minutes": "రెండో రౌండ్, Polity: మీ Polity నోట్స్ మళ్ళీ చదివి, 30 నిమిషాల్లో 30 ప్రశ్నలు చేయండి",
+          "Revise your current affairs notes for Jan 2027 to today": "జనవరి 2027 నుండి ఈరోజు వరకు కరెంట్ అఫైర్స్ నోట్స్ రివిజన్ చేయండి",
+          "Current affairs round-up": "కరెంట్ అఫైర్స్ పునశ్చరణ",
+          "Read your formula page, then 30 mixed questions in 30 minutes": "మీ ఫార్ములా పేజీ చదివి, 30 నిమిషాల్లో 30 మిశ్రమ ప్రశ్నలు చేయండి",
+          "Current affairs round-up: national and Andhra Pradesh events of the last year, then 50 questions": "కరెంట్ అఫైర్స్ పునశ్చరణ: గత ఏడాది జాతీయ, ఆంధ్రప్రదేశ్ సంఘటనలు, తర్వాత 50 ప్రశ్నలు",
+          "Mock 3": "Mock 3",
+          "Last practice": "చివరి ప్రాక్టీస్",
+          "Read your formula page and solve 30 easy questions to keep your speed": "మీ ఫార్ములా పేజీ చదివి, వేగం తగ్గకుండా 30 సులభమైన ప్రశ్నలు చేయండి",
+          "20 mixed reasoning questions in 20 minutes": "20 నిమిషాల్లో 20 మిశ్రమ రీజనింగ్ ప్రశ్నలు",
+          "Re-read your polity, history and culture one-page notes": "మీ Polity, History, సంస్కృతి ఒక పేజీ నోట్స్ మళ్ళీ చదవండి",
+          "Read the newspaper and your last month's current affairs notes": "న్యూస్‌పేపర్, గత నెల కరెంట్ అఫైర్స్ నోట్స్ చదవండి",
+          "Light revision": "తేలికపాటి రివిజన్",
+          "Light revision: one-page notes and formula page only. No new topics": "తేలికపాటి రివిజన్: ఒక పేజీ నోట్స్, ఫార్ములా పేజీ మాత్రమే. కొత్త టాపిక్‌లు వద్దు",
+          "Download your hall ticket, check the exam centre route and the reporting time": "హాల్ టికెట్ డౌన్‌లోడ్ చేసి, పరీక్ష కేంద్రానికి దారి, రిపోర్టింగ్ సమయం చూసుకోండి",
+          "Rest and get ready": "విశ్రాంతి, సిద్ధం అవ్వండి",
+          "Read only your mistake book and formula page": "మీ తప్పుల పుస్తకం, ఫార్ములా పేజీ మాత్రమే చదవండి",
+          "Pack your hall ticket, photo ID, pens and water. Sleep early": "హాల్ టికెట్, ఫోటో ID, పెన్నులు, నీళ్లు సర్దుకోండి. త్వరగా నిద్రపోండి",
+          "Prelims on 31 Jan 2027, 10 AM to 1 PM, as reported from the board's press note of 26 Nov 2026": "ప్రిలిమ్స్ 31 జనవరి 2027, ఉదయం 10 నుండి మధ్యాహ్నం 1 వరకు, బోర్డు 26 నవంబర్ 2026 ప్రెస్ నోట్ ప్రకారం వార్తల్లో వచ్చింది",
+          "One paper of 200 questions in 3 hours. The 2023 paper had English, arithmetic, reasoning, science, history, geography, polity, economy and current affairs": "3 గంటల్లో 200 ప్రశ్నలతో ఒకే పేపర్. 2023 పేపర్‌లో ఇంగ్లీష్, అంకగణితం, రీజనింగ్, సైన్స్, చరిత్ర, భూగోళం, రాజ్యాంగం, ఆర్థిక వ్యవస్థ, కరెంట్ అఫైర్స్ వచ్చాయి",
+          "Pass marks, negative marking and the exact syllabus: read them in your Constable notification": "పాస్ మార్కులు, నెగటివ్ మార్కింగ్, పూర్తి సిలబస్: మీ కానిస్టేబుల్ నోటిఫికేషన్‌లో చూడండి",
+          "Exam dates can change. Check slprb.ap.gov.in before your last week": "పరీక్ష తేదీలు మారవచ్చు. చివరి వారానికి ముందు slprb.ap.gov.in లో చూడండి",
+          "SLPRB press note, 26 Nov 2026, as reported, and the 2023 Constable paper": "SLPRB ప్రెస్ నోట్, 26 నవంబర్ 2026 (వార్తల ప్రకారం), 2023 కానిస్టేబుల్ పేపర్",
+          "The date is from news reports of the press note, and the topic mix is from the 2023 paper. Check both on slprb.ap.gov.in.": "తేదీ ప్రెస్ నోట్ గురించిన వార్తల నుండి, టాపిక్‌ల వాటా 2023 పేపర్ నుండి తీసుకున్నాం. రెండూ slprb.ap.gov.in లో చూడండి.",
+          "Physical tests": "ఫిజికల్ టెస్టులు",
+          "The running and jumping tests come after the prelims. Start training now, outside your 4 study hours.": "పరుగు, జంప్ టెస్టులు ప్రిలిమ్స్ తర్వాత ఉంటాయి. మీ 4 గంటల చదువు కాకుండా, ఇప్పటినుండే ట్రైనింగ్ మొదలుపెట్టండి.",
+          "Train 30 to 45 minutes, 5 days a week: easy runs, short sprints, long jump practice and body-weight exercises. Rest 2 days.": "వారానికి 5 రోజులు, 30 నుండి 45 నిమిషాలు ట్రైన్ అవ్వండి: తేలికపాటి పరుగు, చిన్న స్ప్రింట్లు, లాంగ్ జంప్ ప్రాక్టీస్, శరీర బరువుతో వ్యాయామాలు. 2 రోజులు విశ్రాంతి.",
+          "Run a timed 1600 m every two weeks to see your progress. Add a little each week, not a lot.": "ప్రోగ్రెస్ చూసుకోవడానికి ప్రతి రెండు వారాలకు ఒకసారి టైమర్ పెట్టి 1600 మీ. పరిగెత్తండి. ప్రతి వారం కొంచెం కొంచెం పెంచండి, ఒకేసారి ఎక్కువ కాదు.",
+          "The time and distance you need depend on your post and category. Read them in your notification.": "మీకు కావాల్సిన సమయం, దూరం మీ పోస్టు, కేటగిరీపై ఆధారపడి ఉంటాయి. మీ నోటిఫికేషన్‌లో చూడండి.",
+          "New to exercise? See a doctor first. If something hurts, stop and rest.": "వ్యాయామం అలవాటు లేదా? ముందు డాక్టర్‌ను కలవండి. ఎక్కడైనా నొప్పి వస్తే ఆపి విశ్రాంతి తీసుకోండి.",
+          "On exam day": "పరీక్ష రోజు",
+          "One paper: 200 questions in 3 hours, so less than a minute each. Answer your strongest sections first and come back to hard questions.": "ఒకే పేపర్: 3 గంటల్లో 200 ప్రశ్నలు, అంటే ఒక్కోదానికి నిమిషం కన్నా తక్కువ. మీకు బాగా వచ్చిన విభాగాలు ముందు రాసి, కష్టమైన ప్రశ్నలకు తర్వాత రండి.",
+          "Match each answer to the right question number on the answer sheet.": "ప్రతి సమాధానాన్ని ఆన్సర్ షీట్‌లో సరైన ప్రశ్న నంబర్‌కే గుర్తించండి.",
+          "If there is no negative marking, answer every question. If there is, guess only when you can rule out an option.": "నెగటివ్ మార్కింగ్ లేకపోతే అన్ని ప్రశ్నలకూ సమాధానం రాయండి. ఉంటే, కనీసం ఒక ఆప్షన్ తీసేయగలిగినప్పుడే ఊహించి రాయండి."
+        }
+      }
     }
   ]
 }

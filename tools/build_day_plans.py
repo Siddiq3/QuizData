@@ -398,6 +398,204 @@ def build_ap_police_si():
     }
 
 
+# ---------- AP Police Constable prelims 2027 ----------
+# One paper of 200 questions. The 2023 paper had about: English 30, arithmetic 25, reasoning 20, science 30,
+# history 30, geography 15, polity 15, economy 12 and current affairs 22. Topics reuse the SI plan's texts,
+# so their translations carry over; only English and the Constable-specific lines are new.
+E = "English"
+PC_TEST_DAYS = [7, 14, 21, 28]
+PC_MATHS = [MATHS[i] for i in (0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 16, 17, 18, 19, 21, 22, 23, 24, 25, 26, 33)]
+PC_REASONING = [REASONING[i] for i in (0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 14, 16, 17, 18, 19, 20, 22, 24, 25, 26, 27, 28, 29)]
+# GS: science and history first in weight, as in the 2023 paper; subjects take turns so no week is one subject.
+_gs = {
+    "science": [GS[i] for i in (24, 25, 26, 27, 28, 29)],
+    "history": [GS[i] for i in (6, 7, 8, 9, 10, 11, 12, 13)],
+    "polity": [GS[i] for i in (0, 1, 2, 4, 5)],
+    "geography": [GS[i] for i in (16, 17, 18)],
+    "other": [GS[i] for i in (20, 23, 32, 34)],
+}
+PC_GS = []
+while any(_gs.values()):
+    for key in _gs:
+        if _gs[key]:
+            PC_GS.append(_gs[key].pop(0))
+ENGLISH = [
+    ("English: synonyms and antonyms. Solve 20 questions", q(E, "Correct English")),
+    ("English: spelling and one-word substitution. Solve 20 questions", q(E, "Correct English")),
+    ("English: articles and prepositions. Solve 20 questions", q(E, "Correct English")),
+    ("English: tenses and subject-verb agreement. Solve 20 questions", q(E, "Correct English")),
+    ("English: active and passive voice. Solve 20 questions", q(E, "Correct English")),
+    ("English: direct and indirect speech. Solve 20 questions", q(E, "Correct English")),
+    ("English: spot the error and improve the sentence. Solve 20 questions", q(E, "Correct English")),
+    ("English: jumbled sentences. Solve 15 questions", q(E, "Correct English")),
+    ("English: clauses, phrases and kinds of sentences. Solve 20 questions", q(E, "Correct English")),
+    ("English: idioms and phrases. Solve 20 questions", q(E, "Correct English")),
+    ("English: reading comprehension. Read 2 passages and answer their questions", q(E, "Comprehension")),
+    ("English: fill in the blanks with the right word. Solve 20 questions", q(E, "Correct English")),
+    ("English: mixed set, 30 questions in 20 minutes", q(E, "Correct English")),
+]
+
+
+def build_ap_police_pc():
+    days = []
+    study_days = [d for d in range(1, 31) if d not in PC_TEST_DAYS]
+    assert len(study_days) == len(PC_MATHS) == len(PC_REASONING) == len(PC_GS) == 26
+    week = 0
+    for d in range(1, 31):
+        if d in PC_TEST_DAYS:
+            week += 1
+            days.append({
+                "day": d, "type": "test", "title": f"Week {week} test",
+                "tasks": [
+                    {"slot": "test", "minutes": 120,
+                     "text": "Weekly test: 100 mixed questions in 90 minutes from every topic so far, English included",
+                     "practice": True},
+                    {"slot": "review", "minutes": 90,
+                     "text": "Check every wrong answer. Write the question, why you got it wrong and the right method in your mistake book"},
+                    news("Read the newspaper, then go over this week's current affairs notes"),
+                ],
+            })
+            continue
+        i = study_days.index(d)
+        tasks = []
+        for slot, (text, quiz) in (("maths", PC_MATHS[i]), ("reasoning", PC_REASONING[i]), ("gs", PC_GS[i]), ("english", ENGLISH[i % len(ENGLISH)])):
+            task = {"slot": slot, "text": text if slot != "gs" else text + ". Make a one-page note"}
+            if quiz:
+                task["quiz"] = quiz
+            tasks.append(task)
+        tasks.append(news(f"Read the newspaper and note 5 to 8 points. Today's focus: {NEWS_FOCUS[i % len(NEWS_FOCUS)]}"))
+        days.append({"day": d, "type": "study", "tasks": tasks})
+
+    def mock(d, n):
+        return {
+            "day": d, "type": "mock", "title": f"Mock {n}",
+            "tasks": [
+                {"slot": "mock", "minutes": 180,
+                 "text": "Full paper: 200 questions in 3 hours, timed and without breaks. Sit it from 10 AM to 1 PM, the exam's own time",
+                 "practice": True},
+                {"slot": "review", "minutes": 60, "text": "Go through every wrong and skipped answer. Add them to your mistake book"},
+            ],
+        }
+
+    def round2(d, gs_text, gs_quiz, english, news_text):
+        return {
+            "day": d, "type": "study", "title": "Second round",
+            "tasks": [
+                {"slot": "maths", "text": "Your weakest arithmetic topic from the mistake book. Solve 30 questions"},
+                {"slot": "reasoning", "text": "Mixed reasoning: 30 questions in 30 minutes"},
+                {"slot": "gs", "text": gs_text, "quiz": gs_quiz},
+                {"slot": "english", "text": english, "quiz": q(E, "Correct English")},
+                news(news_text),
+            ],
+        }
+
+    days.append(mock(31, 1))
+    days.append(round2(32, "Second round, history and culture: re-read your notes, then 30 questions in 30 minutes", q(G, "History and culture"),
+                       "English: mixed set, 30 questions in 20 minutes", f"Revise your current affairs notes for {NEWS_MONTHS[2]}"))
+    days.append(round2(33, "Second round, science and technology: re-read your notes, then 30 questions in 30 minutes", q(G, "Scientific research"),
+                       "English: spot the error and improve the sentence. Solve 20 questions", f"Revise your current affairs notes for {NEWS_MONTHS[3]}"))
+    days.append(mock(34, 2))
+    days.append(round2(35, "Second round, polity: re-read your polity notes, then 30 questions in 30 minutes", q(G, "General polity"),
+                       "English: reading comprehension. Read 2 passages and answer their questions", f"Revise your current affairs notes for {NEWS_MONTHS[4]}"))
+    days.append({
+        "day": 36, "type": "study", "title": "Current affairs round-up",
+        "tasks": [
+            {"slot": "maths", "text": "Read your formula page, then 30 mixed questions in 30 minutes"},
+            {"slot": "reasoning", "text": "Mixed reasoning: 30 questions in 30 minutes"},
+            {"slot": "gs", "text": "Current affairs round-up: national and Andhra Pradesh events of the last year, then 50 questions", "minutes": 105},
+            {"slot": "english", "text": "English: mixed set, 30 questions in 20 minutes", "quiz": q(E, "Correct English")},
+        ],
+    })
+    days.append(mock(37, 3))
+    days.append({
+        "day": 38, "type": "study", "title": "Last practice",
+        "tasks": [
+            {"slot": "maths", "text": "Read your formula page and solve 30 easy questions to keep your speed"},
+            {"slot": "reasoning", "text": "20 mixed reasoning questions in 20 minutes"},
+            {"slot": "gs", "text": "Re-read your polity, history and culture one-page notes"},
+            {"slot": "english", "text": "English: mixed set, 30 questions in 20 minutes", "quiz": q(E, "Correct English")},
+            news("Read the newspaper and your last month's current affairs notes"),
+        ],
+    })
+    days.append({
+        "day": 39, "type": "light", "title": "Light revision",
+        "tasks": [
+            {"slot": "revise", "minutes": 120, "text": "Light revision: one-page notes and formula page only. No new topics"},
+            {"slot": "ready", "minutes": 30, "text": "Download your hall ticket, check the exam centre route and the reporting time"},
+        ],
+    })
+    days.append({
+        "day": 40, "type": "light", "title": "Rest and get ready",
+        "tasks": [
+            {"slot": "revise", "minutes": 60, "text": "Read only your mistake book and formula page"},
+            {"slot": "ready", "minutes": 30, "text": "Pack your hall ticket, photo ID, pens and water. Sleep early"},
+        ],
+    })
+    assert [d["day"] for d in days] == list(range(1, 41))
+
+    return {
+        "id": "ap-police-pc-2027",
+        "jobId": "ap-police",
+        "name": "AP Police Constable prelims: 40-day plan",
+        "short": "Constable 40-day plan",
+        "examDate": "2027-01-31",
+        "examName": "AP Police Constable prelims, 31 Jan 2027",
+        "hours": 4,
+        "intro": "A day-by-day plan for the Constable preliminary test. Every day has about 4 hours of work. Tick each task when you finish it, and the app keeps your progress on this phone.",
+        "howTo": [
+            "Pick your start day. Day 1 is the day you start.",
+            "Days 1 to 30: learn every topic once, with a test at the end of each week.",
+            "Days 31 to 38: three full mocks, a second round and a current affairs round-up.",
+            "Days 39 and 40: light revision and rest.",
+            "Keep a mistake book: every wrong answer, why you missed it and the right method.",
+            "Missed a day? Do it next, and keep going. You do not have to start again.",
+        ],
+        "slots": [
+            {"id": "maths", "name": "Arithmetic", "minutes": 45, "icon": "calculator"},
+            {"id": "reasoning", "name": "Reasoning", "minutes": 30, "icon": "extension-puzzle"},
+            {"id": "gs", "name": "General studies", "minutes": 75, "icon": "library"},
+            {"id": "english", "name": "English", "minutes": 30, "icon": "language"},
+            {"id": "news", "name": "Current affairs", "minutes": 30, "icon": "newspaper"},
+            {"id": "revise", "name": "Revision", "minutes": 30, "icon": "refresh"},
+            {"id": "test", "name": "Weekly test", "minutes": 120, "icon": "document-text"},
+            {"id": "mock", "name": "Mock test", "minutes": 180, "icon": "timer"},
+            {"id": "review", "name": "Check mistakes", "minutes": 60, "icon": "search"},
+            {"id": "ready", "name": "Get ready", "minutes": 30, "icon": "checkmark-done"},
+        ],
+        "phases": [
+            {"from": 1, "to": 30, "name": "Learn every topic"},
+            {"from": 31, "to": 38, "name": "Mocks and second round"},
+            {"from": 39, "to": 40, "name": "Final revision"},
+        ],
+        "days": days,
+        "facts": [
+            {"text": "Prelims on 31 Jan 2027, 10 AM to 1 PM, as reported from the board's press note of 26 Nov 2026", "status": "reported"},
+            {"text": "One paper of 200 questions in 3 hours. The 2023 paper had English, arithmetic, reasoning, science, history, geography, polity, economy and current affairs", "status": "reported"},
+            {"text": "Pass marks, negative marking and the exact syllabus: read them in your Constable notification", "status": "check"},
+            {"text": "Exam dates can change. Check slprb.ap.gov.in before your last week", "status": "check"},
+        ],
+        "source": {
+            "label": "SLPRB press note, 26 Nov 2026, as reported, and the 2023 Constable paper",
+            "url": "https://slprb.ap.gov.in",
+            "note": "The date is from news reports of the press note, and the topic mix is from the 2023 paper. Check both on slprb.ap.gov.in.",
+        },
+        "extras": [
+            {"title": "Physical tests", "icon": "walk", "rows": [
+                "The running and jumping tests come after the prelims. Start training now, outside your 4 study hours.",
+                "Train 30 to 45 minutes, 5 days a week: easy runs, short sprints, long jump practice and body-weight exercises. Rest 2 days.",
+                "Run a timed 1600 m every two weeks to see your progress. Add a little each week, not a lot.",
+                "The time and distance you need depend on your post and category. Read them in your notification.",
+                "New to exercise? See a doctor first. If something hurts, stop and rest.",
+            ]},
+            {"title": "On exam day", "icon": "flag", "rows": [
+                "One paper: 200 questions in 3 hours, so less than a minute each. Answer your strongest sections first and come back to hard questions.",
+                "Match each answer to the right question number on the answer sheet.",
+                "If there is no negative marking, answer every question. If there is, guess only when you can rule out an option.",
+            ]},
+        ],
+    }
+
+
 def plan_texts(plan):
     """Every text a student reads in a plan, in order, once each."""
     out = []
@@ -430,7 +628,7 @@ def plan_texts(plan):
 
 def main():
     out = sys.argv[1]
-    plans = [build_ap_police_si()]
+    plans = [build_ap_police_si(), build_ap_police_pc()]
     # Translations: tools/day_plans_i18n.json maps each English text to its translation, per language.
     # The app shows the translation when the student's language has one, and English otherwise.
     import os
