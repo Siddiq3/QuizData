@@ -1,0 +1,544 @@
+{
+ "results": [
+  {
+   "id": "APPPC-EL-CMP-001",
+   "name": "English Language",
+   "subject": "English Language",
+   "chapter": "Comprehension",
+   "question": "Read the passage: \"Every morning, Lakshmi wakes up at five o'clock and waters the plants in front of her house in Ongole. After that, she prepares breakfast for her two children and packs their lunch boxes. Her husband, Ramu, drops the children at school on his way to the bank where he works. Lakshmi then opens her small tailoring shop, which she started three years ago with a loan from a women's self-help group. She has already repaid most of the loan. In the evening, she helps the children with their homework and teaches her neighbour's daughter to stitch, without taking any money.\" At what time does Lakshmi wake up?",
+   "correct_answer": "At five o'clock",
+   "incorrect_answers": [
+    "At four o'clock",
+    "At six o'clock",
+    "At seven o'clock"
+   ],
+   "explanation": "The passage says she wakes up at five o'clock.",
+   "difficulty": "easy",
+   "syllabus_ref": "AP SLPRB Constable notification 2026 (Rc.No.91/SLPRB/Rect.2/2026), Annexure II, 1. English (Intermediate standard)",
+   "origin": "original, AI-drafted practice question",
+   "verification_status": "approved"
+  },
+  {
+   "id": "APPPC-EL-CMP-002",
+   "name": "English Language",
+   "subject": "English Language",
+   "chapter": "Comprehension",
+   "question": "Read the passage: \"Every morning, Lakshmi wakes up at five o'clock and waters the plants in front of her house in Ongole. After that, she prepares breakfast for her two children and packs their lunch boxes. Her husband, Ramu, drops the children at school on his way to the bank where he works. Lakshmi then opens her small tailoring shop, which she started three years ago with a loan from a women's self-help group. She has already repaid most of the loan. In the evening, she helps the children with their homework and teaches her neighbour's daughter to stitch, without taking any money.\" Who drops the children at school?",
+   "correct_answer": "Her husband, Ramu",
+   "incorrect_answers": [
+    "Lakshmi",
+    "The neighbour's daughter",
+    "A school bus driver"
+   ],
+   "explanation": "Ramu drops the children at school on his way to the bank.",
+   "difficulty": "easy",
+   "syllabus_ref": "AP SLPRB Constable notification 2026 (Rc.No.91/SLPRB/Rect.2/2026), Annexure II, 1. English (Intermediate standard)",
+   "origin": "original, AI-drafted practice question",
+   "verification_status": "approved"
+  },
+  {
+   "id": "APPPC-EL-CMP-003",
+   "name": "English Language",
+   "subject": "English Language",
+   "chapter": "Comprehension",
+   "question": "Read the passage: \"Every morning, Lakshmi wakes up at five o'clock and waters the plants in front of her house in Ongole. After that, she prepares breakfast for her two children and packs their lunch boxes. Her husband, Ramu, drops the children at school on his way to the bank where he works. Lakshmi then opens her small tailoring shop, which she started three years ago with a loan from a women's self-help group. She has already repaid most of the loan. In the evening, she helps the children with their homework and teaches her neighbour's daughter to stitch, without taking any money.\" How did Lakshmi start her tailoring shop?",
+   "correct_answer": "With a loan from a women's self-help group",
+   "incorrect_answers": [
+    "With a loan from the bank where her husband works",
+    "With money her neighbour gave her",
+    "With money she earned teaching stitching"
+   ],
+   "explanation": "She started it with a loan from a women's self-help group.",
+   "difficulty": "easy",
+   "syllabus_ref": "AP SLPRB Constable notification 2026 (Rc.No.91/SLPRB/Rect.2/2026), Annexure II, 1. English (Intermediate standard)",
+   "origin": "original, AI-drafted practice question",
+   "verification_status": "approved"
+  },
+  {
+   "id": "APPPC-EL-CMP-004",
+   "name": "English Language",
+   "subject": "English Language",
+   "chapter": "Comprehension",
+   "question": "Read the passage: \"Every morning, Lakshmi wakes up at five o'clock and waters the plants in front of her house in Ongole. After that, she prepares breakfast for her two children and packs their lunch boxes. Her husband, Ramu, drops the children at school on his way to the bank where he works. Lakshmi then opens her small tailoring shop, which she started three years ago with a loan from a women's self-help group. She has already repaid most of the loan. In the evening, she helps the children with their homework and teaches her neighbour's daughter to stitch, without taking any money.\" What does the passage tell us about Lakshmi's loan now?",
+   "correct_answer": "She has paid back most of it",
+   "incorrect_answers": [
+    "She has not paid back any of it",
+    "She has paid back all of it",
+    "She took it last month"
+   ],
+   "explanation": "Repaid means paid back, and she has repaid most of the loan.",
+   "difficulty": "medium",
+   "syllabus_ref": "AP SLPRB Constable notification 2026 (Rc.No.91/SLPRB/Rect.2/2026), Annexure II, 1. English (Intermediate standard)",
+   "origin": "original, AI-drafted practice question",
+   "verification_status": "approved"
+  },
+  {
+   "id": "APPPC-EL-CMP-005",
+   "name": "English Language",
+   "subject": "English Language",
+   "chapter": "Comprehension",
+   "question": "Read the passage: \"Every morning, Lakshmi wakes up at five o'clock and waters the plants in front of her house in Ongole. After that, she prepares breakfast for her two children and packs their lunch boxes. Her husband, Ramu, drops the children at school on his way to the bank where he works. Lakshmi then opens her small tailoring shop, which she started three years ago with a loan from a women's self-help group. She has already repaid most of the loan. In the evening, she helps the children with their homework and teaches her neighbour's daughter to stitch, without taking any money.\" Which words best describe Lakshmi?",
+   "correct_answer": "Hard-working and generous",
+   "incorrect_answers": [
+    "Lazy and careless",
+    "Rich and proud",
+    "Shy and unhappy"
+   ],
+   "explanation": "She works from early morning and teaches stitching free of charge.",
+   "difficulty": "medium",
+   "syllabus_ref": "AP SLPRB Constable notification 2026 (Rc.No.91/SLPRB/Rect.2/2026), Annexure II, 1. English (Intermediate standard)",
+   "origin": "original, AI-drafted practice question",
+   "verification_status": "approved"
+  },
+  {
+   "id": "APPPC-EL-CMP-006",
+   "name": "English Language",
+   "subject": "English Language",
+   "chapter": "Comprehension",
+   "question": "Read the passage: \"Last Sunday, the traffic police in Guntur held a road safety camp near the bus stand. Sub-Inspector Prasad told the people that many two-wheeler riders who die in accidents were not wearing helmets. He said a helmet should be fastened properly, as a loose helmet can fall off during a crash. He also warned young people against using mobile phones while riding. 'A message can wait, but a life cannot be replaced,' he said. At the end of the camp, the police gave free helmets to twenty riders who promised to wear them every day.\" Where was the road safety camp held?",
+   "correct_answer": "Near the bus stand in Guntur",
+   "incorrect_answers": [
+    "Near a school in Guntur",
+    "At the police station in Guntur",
+    "Near the railway station in Guntur"
+   ],
+   "explanation": "The camp was held near the bus stand.",
+   "difficulty": "easy",
+   "syllabus_ref": "AP SLPRB Constable notification 2026 (Rc.No.91/SLPRB/Rect.2/2026), Annexure II, 1. English (Intermediate standard)",
+   "origin": "original, AI-drafted practice question",
+   "verification_status": "approved"
+  },
+  {
+   "id": "APPPC-EL-CMP-007",
+   "name": "English Language",
+   "subject": "English Language",
+   "chapter": "Comprehension",
+   "question": "Read the passage: \"Last Sunday, the traffic police in Guntur held a road safety camp near the bus stand. Sub-Inspector Prasad told the people that many two-wheeler riders who die in accidents were not wearing helmets. He said a helmet should be fastened properly, as a loose helmet can fall off during a crash. He also warned young people against using mobile phones while riding. 'A message can wait, but a life cannot be replaced,' he said. At the end of the camp, the police gave free helmets to twenty riders who promised to wear them every day.\" What did the riders who got free helmets promise?",
+   "correct_answer": "To wear them every day",
+   "incorrect_answers": [
+    "To pay for them later",
+    "To teach others to ride",
+    "To ride only on Sundays"
+   ],
+   "explanation": "The twenty riders promised to wear them every day.",
+   "difficulty": "easy",
+   "syllabus_ref": "AP SLPRB Constable notification 2026 (Rc.No.91/SLPRB/Rect.2/2026), Annexure II, 1. English (Intermediate standard)",
+   "origin": "original, AI-drafted practice question",
+   "verification_status": "approved"
+  },
+  {
+   "id": "APPPC-EL-CMP-008",
+   "name": "English Language",
+   "subject": "English Language",
+   "chapter": "Comprehension",
+   "question": "Read the passage: \"Last Sunday, the traffic police in Guntur held a road safety camp near the bus stand. Sub-Inspector Prasad told the people that many two-wheeler riders who die in accidents were not wearing helmets. He said a helmet should be fastened properly, as a loose helmet can fall off during a crash. He also warned young people against using mobile phones while riding. 'A message can wait, but a life cannot be replaced,' he said. At the end of the camp, the police gave free helmets to twenty riders who promised to wear them every day.\" Why should a helmet be fastened properly?",
+   "correct_answer": "A loose helmet can fall off during a crash",
+   "incorrect_answers": [
+    "It looks neat",
+    "It keeps the head cool",
+    "It makes the helmet last longer"
+   ],
+   "explanation": "Prasad said a loose helmet can fall off during a crash.",
+   "difficulty": "medium",
+   "syllabus_ref": "AP SLPRB Constable notification 2026 (Rc.No.91/SLPRB/Rect.2/2026), Annexure II, 1. English (Intermediate standard)",
+   "origin": "original, AI-drafted practice question",
+   "verification_status": "approved"
+  },
+  {
+   "id": "APPPC-EL-CMP-009",
+   "name": "English Language",
+   "subject": "English Language",
+   "chapter": "Comprehension",
+   "question": "Read the passage: \"Last Sunday, the traffic police in Guntur held a road safety camp near the bus stand. Sub-Inspector Prasad told the people that many two-wheeler riders who die in accidents were not wearing helmets. He said a helmet should be fastened properly, as a loose helmet can fall off during a crash. He also warned young people against using mobile phones while riding. 'A message can wait, but a life cannot be replaced,' he said. At the end of the camp, the police gave free helmets to twenty riders who promised to wear them every day.\" What did Prasad mean by 'A message can wait, but a life cannot be replaced'?",
+   "correct_answer": "Using a phone while riding is not worth risking a life",
+   "incorrect_answers": [
+    "Messages are more important than riding",
+    "Riders should reply to messages quickly",
+    "Old phones should be replaced"
+   ],
+   "explanation": "He said it while warning against using phones while riding.",
+   "difficulty": "medium",
+   "syllabus_ref": "AP SLPRB Constable notification 2026 (Rc.No.91/SLPRB/Rect.2/2026), Annexure II, 1. English (Intermediate standard)",
+   "origin": "original, AI-drafted practice question",
+   "verification_status": "approved"
+  },
+  {
+   "id": "APPPC-EL-CMP-010",
+   "name": "English Language",
+   "subject": "English Language",
+   "chapter": "Comprehension",
+   "question": "Read the passage: \"Last Sunday, the traffic police in Guntur held a road safety camp near the bus stand. Sub-Inspector Prasad told the people that many two-wheeler riders who die in accidents were not wearing helmets. He said a helmet should be fastened properly, as a loose helmet can fall off during a crash. He also warned young people against using mobile phones while riding. 'A message can wait, but a life cannot be replaced,' he said. At the end of the camp, the police gave free helmets to twenty riders who promised to wear them every day.\" Which two dangers did Sub-Inspector Prasad warn about?",
+   "correct_answer": "Not wearing a helmet properly, and using a phone while riding",
+   "incorrect_answers": [
+    "Speeding, and drunk driving",
+    "Riding without a licence, and carrying too many people",
+    "Bad roads, and heavy traffic"
+   ],
+   "explanation": "He spoke about helmets fastened properly and about phones while riding; the other dangers are not in the passage.",
+   "difficulty": "hard",
+   "syllabus_ref": "AP SLPRB Constable notification 2026 (Rc.No.91/SLPRB/Rect.2/2026), Annexure II, 1. English (Intermediate standard)",
+   "origin": "original, AI-drafted practice question",
+   "verification_status": "approved"
+  },
+  {
+   "id": "APPPC-EL-CMP-011",
+   "name": "English Language",
+   "subject": "English Language",
+   "chapter": "Comprehension",
+   "question": "Read the passage: \"The people of Kothapalli village were unhappy that the drain near their school was always blocked with plastic waste. Instead of waiting for the panchayat, the students of class nine decided to act. With their teacher, Mrs. Fatima, they cleaned the drain on two Saturdays. They then went from house to house, asking families to keep dry waste and wet waste separate and to stop throwing plastic into the drain. The sarpanch was so impressed that he arranged two large dustbins near the school. Within a month, the drain was flowing freely, and the mosquito problem in the area had become much smaller.\" What was blocking the drain near the school?",
+   "correct_answer": "Plastic waste",
+   "incorrect_answers": [
+    "Mud and stones",
+    "Fallen leaves",
+    "Food waste"
+   ],
+   "explanation": "The drain was blocked with plastic waste.",
+   "difficulty": "easy",
+   "syllabus_ref": "AP SLPRB Constable notification 2026 (Rc.No.91/SLPRB/Rect.2/2026), Annexure II, 1. English (Intermediate standard)",
+   "origin": "original, AI-drafted practice question",
+   "verification_status": "approved"
+  },
+  {
+   "id": "APPPC-EL-CMP-012",
+   "name": "English Language",
+   "subject": "English Language",
+   "chapter": "Comprehension",
+   "question": "Read the passage: \"The people of Kothapalli village were unhappy that the drain near their school was always blocked with plastic waste. Instead of waiting for the panchayat, the students of class nine decided to act. With their teacher, Mrs. Fatima, they cleaned the drain on two Saturdays. They then went from house to house, asking families to keep dry waste and wet waste separate and to stop throwing plastic into the drain. The sarpanch was so impressed that he arranged two large dustbins near the school. Within a month, the drain was flowing freely, and the mosquito problem in the area had become much smaller.\" Who helped the students clean the drain?",
+   "correct_answer": "Their teacher, Mrs. Fatima",
+   "incorrect_answers": [
+    "The sarpanch",
+    "The panchayat workers",
+    "Their parents"
+   ],
+   "explanation": "They cleaned it with their teacher, Mrs. Fatima.",
+   "difficulty": "easy",
+   "syllabus_ref": "AP SLPRB Constable notification 2026 (Rc.No.91/SLPRB/Rect.2/2026), Annexure II, 1. English (Intermediate standard)",
+   "origin": "original, AI-drafted practice question",
+   "verification_status": "approved"
+  },
+  {
+   "id": "APPPC-EL-CMP-013",
+   "name": "English Language",
+   "subject": "English Language",
+   "chapter": "Comprehension",
+   "question": "Read the passage: \"The people of Kothapalli village were unhappy that the drain near their school was always blocked with plastic waste. Instead of waiting for the panchayat, the students of class nine decided to act. With their teacher, Mrs. Fatima, they cleaned the drain on two Saturdays. They then went from house to house, asking families to keep dry waste and wet waste separate and to stop throwing plastic into the drain. The sarpanch was so impressed that he arranged two large dustbins near the school. Within a month, the drain was flowing freely, and the mosquito problem in the area had become much smaller.\" What did the students ask families to do?",
+   "correct_answer": "Keep dry and wet waste separate and stop throwing plastic into the drain",
+   "incorrect_answers": [
+    "Pay money to the panchayat",
+    "Clean the drain every Saturday",
+    "Buy their own dustbins"
+   ],
+   "explanation": "They went from house to house asking for exactly this.",
+   "difficulty": "medium",
+   "syllabus_ref": "AP SLPRB Constable notification 2026 (Rc.No.91/SLPRB/Rect.2/2026), Annexure II, 1. English (Intermediate standard)",
+   "origin": "original, AI-drafted practice question",
+   "verification_status": "approved"
+  },
+  {
+   "id": "APPPC-EL-CMP-014",
+   "name": "English Language",
+   "subject": "English Language",
+   "chapter": "Comprehension",
+   "question": "Read the passage: \"The people of Kothapalli village were unhappy that the drain near their school was always blocked with plastic waste. Instead of waiting for the panchayat, the students of class nine decided to act. With their teacher, Mrs. Fatima, they cleaned the drain on two Saturdays. They then went from house to house, asking families to keep dry waste and wet waste separate and to stop throwing plastic into the drain. The sarpanch was so impressed that he arranged two large dustbins near the school. Within a month, the drain was flowing freely, and the mosquito problem in the area had become much smaller.\" The words 'Instead of waiting for the panchayat' show that the students:",
+   "correct_answer": "Acted on their own without waiting for others",
+   "incorrect_answers": [
+    "Were angry with the panchayat",
+    "Were told by the panchayat to clean the drain",
+    "Did not know there was a panchayat"
+   ],
+   "explanation": "They decided to act themselves rather than wait.",
+   "difficulty": "medium",
+   "syllabus_ref": "AP SLPRB Constable notification 2026 (Rc.No.91/SLPRB/Rect.2/2026), Annexure II, 1. English (Intermediate standard)",
+   "origin": "original, AI-drafted practice question",
+   "verification_status": "approved"
+  },
+  {
+   "id": "APPPC-EL-CMP-015",
+   "name": "English Language",
+   "subject": "English Language",
+   "chapter": "Comprehension",
+   "question": "Read the passage: \"The people of Kothapalli village were unhappy that the drain near their school was always blocked with plastic waste. Instead of waiting for the panchayat, the students of class nine decided to act. With their teacher, Mrs. Fatima, they cleaned the drain on two Saturdays. They then went from house to house, asking families to keep dry waste and wet waste separate and to stop throwing plastic into the drain. The sarpanch was so impressed that he arranged two large dustbins near the school. Within a month, the drain was flowing freely, and the mosquito problem in the area had become much smaller.\" Which of the following was NOT a result of the students' work?",
+   "correct_answer": "The panchayat built a new drain",
+   "incorrect_answers": [
+    "The sarpanch arranged two dustbins",
+    "The drain began flowing freely",
+    "The mosquito problem became smaller"
+   ],
+   "explanation": "The passage mentions the dustbins, the free-flowing drain and fewer mosquitoes, but no new drain.",
+   "difficulty": "hard",
+   "syllabus_ref": "AP SLPRB Constable notification 2026 (Rc.No.91/SLPRB/Rect.2/2026), Annexure II, 1. English (Intermediate standard)",
+   "origin": "original, AI-drafted practice question",
+   "verification_status": "approved"
+  },
+  {
+   "id": "APPPC-EL-CMP-016",
+   "name": "English Language",
+   "subject": "English Language",
+   "chapter": "Comprehension",
+   "question": "Read the passage: \"The neem tree grows well in the hot and dry parts of Andhra Pradesh. It needs very little water, and its many leaves give cool shade even in May. In many villages, people sit under a neem tree to rest in the afternoon. Farmers say that birds such as parrots and mynas build their nests in its branches. Some families keep dried neem leaves with stored grain because they believe the smell keeps insects away. Because the tree is so useful, the elders of many villages advise young people to plant at least one neem tree near their homes.\" According to the passage, how much water does the neem tree need?",
+   "correct_answer": "Very little",
+   "incorrect_answers": [
+    "A lot",
+    "Water every day",
+    "Water only in May"
+   ],
+   "explanation": "The passage says it needs very little water.",
+   "difficulty": "easy",
+   "syllabus_ref": "AP SLPRB Constable notification 2026 (Rc.No.91/SLPRB/Rect.2/2026), Annexure II, 1. English (Intermediate standard)",
+   "origin": "original, AI-drafted practice question",
+   "verification_status": "approved"
+  },
+  {
+   "id": "APPPC-EL-CMP-017",
+   "name": "English Language",
+   "subject": "English Language",
+   "chapter": "Comprehension",
+   "question": "Read the passage: \"The neem tree grows well in the hot and dry parts of Andhra Pradesh. It needs very little water, and its many leaves give cool shade even in May. In many villages, people sit under a neem tree to rest in the afternoon. Farmers say that birds such as parrots and mynas build their nests in its branches. Some families keep dried neem leaves with stored grain because they believe the smell keeps insects away. Because the tree is so useful, the elders of many villages advise young people to plant at least one neem tree near their homes.\" Why do people in villages sit under a neem tree in the afternoon?",
+   "correct_answer": "To rest in its cool shade",
+   "incorrect_answers": [
+    "To pick its fruit",
+    "To watch the birds",
+    "To dry their grain"
+   ],
+   "explanation": "Its leaves give cool shade, and people sit under it to rest.",
+   "difficulty": "easy",
+   "syllabus_ref": "AP SLPRB Constable notification 2026 (Rc.No.91/SLPRB/Rect.2/2026), Annexure II, 1. English (Intermediate standard)",
+   "origin": "original, AI-drafted practice question",
+   "verification_status": "approved"
+  },
+  {
+   "id": "APPPC-EL-CMP-018",
+   "name": "English Language",
+   "subject": "English Language",
+   "chapter": "Comprehension",
+   "question": "Read the passage: \"The neem tree grows well in the hot and dry parts of Andhra Pradesh. It needs very little water, and its many leaves give cool shade even in May. In many villages, people sit under a neem tree to rest in the afternoon. Farmers say that birds such as parrots and mynas build their nests in its branches. Some families keep dried neem leaves with stored grain because they believe the smell keeps insects away. Because the tree is so useful, the elders of many villages advise young people to plant at least one neem tree near their homes.\" Why do some families keep dried neem leaves with stored grain?",
+   "correct_answer": "They believe the smell keeps insects away",
+   "incorrect_answers": [
+    "To make the grain taste better",
+    "To keep the grain dry",
+    "To sell the leaves later"
+   ],
+   "explanation": "The passage says they believe the smell keeps insects away.",
+   "difficulty": "medium",
+   "syllabus_ref": "AP SLPRB Constable notification 2026 (Rc.No.91/SLPRB/Rect.2/2026), Annexure II, 1. English (Intermediate standard)",
+   "origin": "original, AI-drafted practice question",
+   "verification_status": "approved"
+  },
+  {
+   "id": "APPPC-EL-CMP-019",
+   "name": "English Language",
+   "subject": "English Language",
+   "chapter": "Comprehension",
+   "question": "Read the passage: \"The neem tree grows well in the hot and dry parts of Andhra Pradesh. It needs very little water, and its many leaves give cool shade even in May. In many villages, people sit under a neem tree to rest in the afternoon. Farmers say that birds such as parrots and mynas build their nests in its branches. Some families keep dried neem leaves with stored grain because they believe the smell keeps insects away. Because the tree is so useful, the elders of many villages advise young people to plant at least one neem tree near their homes.\" What do the elders advise young people to do?",
+   "correct_answer": "Plant at least one neem tree near their homes",
+   "incorrect_answers": [
+    "Cut down old neem trees",
+    "Sell dried neem leaves",
+    "Rest under a neem tree every afternoon"
+   ],
+   "explanation": "The last sentence gives this advice.",
+   "difficulty": "medium",
+   "syllabus_ref": "AP SLPRB Constable notification 2026 (Rc.No.91/SLPRB/Rect.2/2026), Annexure II, 1. English (Intermediate standard)",
+   "origin": "original, AI-drafted practice question",
+   "verification_status": "approved"
+  },
+  {
+   "id": "APPPC-EL-CMP-020",
+   "name": "English Language",
+   "subject": "English Language",
+   "chapter": "Comprehension",
+   "question": "Read the passage: \"The neem tree grows well in the hot and dry parts of Andhra Pradesh. It needs very little water, and its many leaves give cool shade even in May. In many villages, people sit under a neem tree to rest in the afternoon. Farmers say that birds such as parrots and mynas build their nests in its branches. Some families keep dried neem leaves with stored grain because they believe the smell keeps insects away. Because the tree is so useful, the elders of many villages advise young people to plant at least one neem tree near their homes.\" Which statement agrees with the passage?",
+   "correct_answer": "Farmers say parrots and mynas nest in neem trees.",
+   "incorrect_answers": [
+    "The neem tree grows well only near rivers.",
+    "The neem tree gives shade only in winter.",
+    "Elders tell young people not to plant neem trees."
+   ],
+   "explanation": "Farmers say birds such as parrots and mynas nest in its branches; the other statements go against the passage.",
+   "difficulty": "hard",
+   "syllabus_ref": "AP SLPRB Constable notification 2026 (Rc.No.91/SLPRB/Rect.2/2026), Annexure II, 1. English (Intermediate standard)",
+   "origin": "original, AI-drafted practice question",
+   "verification_status": "approved"
+  },
+  {
+   "id": "APPPC-EL-CMP-021",
+   "name": "English Language",
+   "subject": "English Language",
+   "chapter": "Comprehension",
+   "question": "Read the passage: \"Raju, a ten-year-old boy, found a purse lying on the steps of the temple in Srikalahasti. Inside were two thousand rupees and a bus ticket to Tirupati. Raju's friend said, 'Let us buy cricket bats with this money.' But Raju shook his head. He walked to the bus stand, which was nearby, and asked the conductor about the passenger with the Tirupati ticket. An old woman was crying near the bus because she had lost her purse. Raju returned it to her. She blessed him and tried to give him a hundred rupees, but he politely refused. That evening, his mother told him she was proud of him.\" Where did Raju find the purse?",
+   "correct_answer": "On the steps of the temple",
+   "incorrect_answers": [
+    "At the bus stand",
+    "Inside the bus",
+    "Near his school"
+   ],
+   "explanation": "He found it on the steps of the temple in Srikalahasti.",
+   "difficulty": "easy",
+   "syllabus_ref": "AP SLPRB Constable notification 2026 (Rc.No.91/SLPRB/Rect.2/2026), Annexure II, 1. English (Intermediate standard)",
+   "origin": "original, AI-drafted practice question",
+   "verification_status": "approved"
+  },
+  {
+   "id": "APPPC-EL-CMP-022",
+   "name": "English Language",
+   "subject": "English Language",
+   "chapter": "Comprehension",
+   "question": "Read the passage: \"Raju, a ten-year-old boy, found a purse lying on the steps of the temple in Srikalahasti. Inside were two thousand rupees and a bus ticket to Tirupati. Raju's friend said, 'Let us buy cricket bats with this money.' But Raju shook his head. He walked to the bus stand, which was nearby, and asked the conductor about the passenger with the Tirupati ticket. An old woman was crying near the bus because she had lost her purse. Raju returned it to her. She blessed him and tried to give him a hundred rupees, but he politely refused. That evening, his mother told him she was proud of him.\" What did Raju's friend want to do with the money?",
+   "correct_answer": "Buy cricket bats",
+   "incorrect_answers": [
+    "Give it to the police",
+    "Buy a bus ticket",
+    "Give it to the temple"
+   ],
+   "explanation": "The friend said, 'Let us buy cricket bats with this money.'",
+   "difficulty": "easy",
+   "syllabus_ref": "AP SLPRB Constable notification 2026 (Rc.No.91/SLPRB/Rect.2/2026), Annexure II, 1. English (Intermediate standard)",
+   "origin": "original, AI-drafted practice question",
+   "verification_status": "approved"
+  },
+  {
+   "id": "APPPC-EL-CMP-023",
+   "name": "English Language",
+   "subject": "English Language",
+   "chapter": "Comprehension",
+   "question": "Read the passage: \"Raju, a ten-year-old boy, found a purse lying on the steps of the temple in Srikalahasti. Inside were two thousand rupees and a bus ticket to Tirupati. Raju's friend said, 'Let us buy cricket bats with this money.' But Raju shook his head. He walked to the bus stand, which was nearby, and asked the conductor about the passenger with the Tirupati ticket. An old woman was crying near the bus because she had lost her purse. Raju returned it to her. She blessed him and tried to give him a hundred rupees, but he politely refused. That evening, his mother told him she was proud of him.\" How did Raju find the owner of the purse?",
+   "correct_answer": "He used the Tirupati bus ticket in the purse and went to the bus stand",
+   "incorrect_answers": [
+    "He asked the temple priest",
+    "He waited on the temple steps",
+    "He took the purse to the police station"
+   ],
+   "explanation": "He asked the conductor about the passenger with the Tirupati ticket.",
+   "difficulty": "medium",
+   "syllabus_ref": "AP SLPRB Constable notification 2026 (Rc.No.91/SLPRB/Rect.2/2026), Annexure II, 1. English (Intermediate standard)",
+   "origin": "original, AI-drafted practice question",
+   "verification_status": "approved"
+  },
+  {
+   "id": "APPPC-EL-CMP-024",
+   "name": "English Language",
+   "subject": "English Language",
+   "chapter": "Comprehension",
+   "question": "Read the passage: \"Raju, a ten-year-old boy, found a purse lying on the steps of the temple in Srikalahasti. Inside were two thousand rupees and a bus ticket to Tirupati. Raju's friend said, 'Let us buy cricket bats with this money.' But Raju shook his head. He walked to the bus stand, which was nearby, and asked the conductor about the passenger with the Tirupati ticket. An old woman was crying near the bus because she had lost her purse. Raju returned it to her. She blessed him and tried to give him a hundred rupees, but he politely refused. That evening, his mother told him she was proud of him.\" What did Raju do when the old woman offered him money?",
+   "correct_answer": "He politely refused it",
+   "incorrect_answers": [
+    "He took it and thanked her",
+    "He gave it to his friend",
+    "He gave it to the temple"
+   ],
+   "explanation": "The passage says he politely refused.",
+   "difficulty": "medium",
+   "syllabus_ref": "AP SLPRB Constable notification 2026 (Rc.No.91/SLPRB/Rect.2/2026), Annexure II, 1. English (Intermediate standard)",
+   "origin": "original, AI-drafted practice question",
+   "verification_status": "approved"
+  },
+  {
+   "id": "APPPC-EL-CMP-025",
+   "name": "English Language",
+   "subject": "English Language",
+   "chapter": "Comprehension",
+   "question": "Read the passage: \"Raju, a ten-year-old boy, found a purse lying on the steps of the temple in Srikalahasti. Inside were two thousand rupees and a bus ticket to Tirupati. Raju's friend said, 'Let us buy cricket bats with this money.' But Raju shook his head. He walked to the bus stand, which was nearby, and asked the conductor about the passenger with the Tirupati ticket. An old woman was crying near the bus because she had lost her purse. Raju returned it to her. She blessed him and tried to give him a hundred rupees, but he politely refused. That evening, his mother told him she was proud of him.\" Which quality of Raju does the story mainly show?",
+   "correct_answer": "Honesty",
+   "incorrect_answers": [
+    "Pride",
+    "Fear",
+    "Greed"
+   ],
+   "explanation": "He returned the money to its owner and refused a reward.",
+   "difficulty": "medium",
+   "syllabus_ref": "AP SLPRB Constable notification 2026 (Rc.No.91/SLPRB/Rect.2/2026), Annexure II, 1. English (Intermediate standard)",
+   "origin": "original, AI-drafted practice question",
+   "verification_status": "approved"
+  },
+  {
+   "id": "APPPC-EL-CMP-026",
+   "name": "English Language",
+   "subject": "English Language",
+   "chapter": "Comprehension",
+   "question": "Read the passage: \"When the new public library opened in Nandyal, very few people used it in the first few weeks. The librarian, Mr. Suresh, noticed that most visitors were retired men who came only to read newspapers. To change this, he started a reading hour for children every Sunday morning and a free spoken English class for young job seekers on weekday evenings. He also placed a box at the entrance where people could donate old books. Six months later, the library had more than four hundred members, and the shelves held twice as many books as before.\" Who mostly visited the library in its first few weeks?",
+   "correct_answer": "Retired men who came to read newspapers",
+   "incorrect_answers": [
+    "Schoolchildren",
+    "Young job seekers",
+    "College teachers"
+   ],
+   "explanation": "Mr. Suresh noticed that most visitors were retired men reading newspapers.",
+   "difficulty": "easy",
+   "syllabus_ref": "AP SLPRB Constable notification 2026 (Rc.No.91/SLPRB/Rect.2/2026), Annexure II, 1. English (Intermediate standard)",
+   "origin": "original, AI-drafted practice question",
+   "verification_status": "approved"
+  },
+  {
+   "id": "APPPC-EL-CMP-027",
+   "name": "English Language",
+   "subject": "English Language",
+   "chapter": "Comprehension",
+   "question": "Read the passage: \"When the new public library opened in Nandyal, very few people used it in the first few weeks. The librarian, Mr. Suresh, noticed that most visitors were retired men who came only to read newspapers. To change this, he started a reading hour for children every Sunday morning and a free spoken English class for young job seekers on weekday evenings. He also placed a box at the entrance where people could donate old books. Six months later, the library had more than four hundred members, and the shelves held twice as many books as before.\" What did Mr. Suresh start for children?",
+   "correct_answer": "A reading hour every Sunday morning",
+   "incorrect_answers": [
+    "A free spoken English class",
+    "A drawing class on weekdays",
+    "A book-selling stall"
+   ],
+   "explanation": "He started a reading hour for children every Sunday morning.",
+   "difficulty": "easy",
+   "syllabus_ref": "AP SLPRB Constable notification 2026 (Rc.No.91/SLPRB/Rect.2/2026), Annexure II, 1. English (Intermediate standard)",
+   "origin": "original, AI-drafted practice question",
+   "verification_status": "approved"
+  },
+  {
+   "id": "APPPC-EL-CMP-028",
+   "name": "English Language",
+   "subject": "English Language",
+   "chapter": "Comprehension",
+   "question": "Read the passage: \"When the new public library opened in Nandyal, very few people used it in the first few weeks. The librarian, Mr. Suresh, noticed that most visitors were retired men who came only to read newspapers. To change this, he started a reading hour for children every Sunday morning and a free spoken English class for young job seekers on weekday evenings. He also placed a box at the entrance where people could donate old books. Six months later, the library had more than four hundred members, and the shelves held twice as many books as before.\" Why did Mr. Suresh place a box at the entrance?",
+   "correct_answer": "So that people could donate old books",
+   "incorrect_answers": [
+    "To collect complaints",
+    "To collect membership fees",
+    "To keep lost items"
+   ],
+   "explanation": "The box was for people to donate old books.",
+   "difficulty": "medium",
+   "syllabus_ref": "AP SLPRB Constable notification 2026 (Rc.No.91/SLPRB/Rect.2/2026), Annexure II, 1. English (Intermediate standard)",
+   "origin": "original, AI-drafted practice question",
+   "verification_status": "approved"
+  },
+  {
+   "id": "APPPC-EL-CMP-029",
+   "name": "English Language",
+   "subject": "English Language",
+   "chapter": "Comprehension",
+   "question": "Read the passage: \"When the new public library opened in Nandyal, very few people used it in the first few weeks. The librarian, Mr. Suresh, noticed that most visitors were retired men who came only to read newspapers. To change this, he started a reading hour for children every Sunday morning and a free spoken English class for young job seekers on weekday evenings. He also placed a box at the entrance where people could donate old books. Six months later, the library had more than four hundred members, and the shelves held twice as many books as before.\" What can we conclude from the passage?",
+   "correct_answer": "Mr. Suresh's changes brought more people to the library",
+   "incorrect_answers": [
+    "The library closed after six months",
+    "Children did not like the reading hour",
+    "The library had fewer books after six months"
+   ],
+   "explanation": "Six months after his changes, it had over four hundred members and twice the books.",
+   "difficulty": "hard",
+   "syllabus_ref": "AP SLPRB Constable notification 2026 (Rc.No.91/SLPRB/Rect.2/2026), Annexure II, 1. English (Intermediate standard)",
+   "origin": "original, AI-drafted practice question",
+   "verification_status": "approved"
+  },
+  {
+   "id": "APPPC-EL-CMP-030",
+   "name": "English Language",
+   "subject": "English Language",
+   "chapter": "Comprehension",
+   "question": "Read the passage: \"When the new public library opened in Nandyal, very few people used it in the first few weeks. The librarian, Mr. Suresh, noticed that most visitors were retired men who came only to read newspapers. To change this, he started a reading hour for children every Sunday morning and a free spoken English class for young job seekers on weekday evenings. He also placed a box at the entrance where people could donate old books. Six months later, the library had more than four hundred members, and the shelves held twice as many books as before.\" How did the number of books in the library change in six months?",
+   "correct_answer": "It doubled",
+   "incorrect_answers": [
+    "It halved",
+    "It stayed the same",
+    "It tripled"
+   ],
+   "explanation": "The shelves held twice as many books as before.",
+   "difficulty": "medium",
+   "syllabus_ref": "AP SLPRB Constable notification 2026 (Rc.No.91/SLPRB/Rect.2/2026), Annexure II, 1. English (Intermediate standard)",
+   "origin": "original, AI-drafted practice question",
+   "verification_status": "approved"
+  }
+ ]
+}
