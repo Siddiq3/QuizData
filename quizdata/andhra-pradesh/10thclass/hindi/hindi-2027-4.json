@@ -1,0 +1,124 @@
+{
+  "results": [
+    {
+      "name": "Hindi",
+      "subject": "Hindi",
+      "chapter": "लिंग, वचन और कारक",
+      "question": "'लड़का' का स्त्रीलिंग रूप क्या है?",
+      "correct_answer": "लड़की",
+      "incorrect_answers": [
+        "लड़के",
+        "लड़कियाँ",
+        "लड़कपन"
+      ]
+    },
+    {
+      "name": "Hindi",
+      "subject": "Hindi",
+      "chapter": "लिंग, वचन और कारक",
+      "question": "'कवि' का स्त्रीलिंग रूप क्या है?",
+      "correct_answer": "कवयित्री",
+      "incorrect_answers": [
+        "कविता",
+        "कवित्व",
+        "कविगण"
+      ]
+    },
+    {
+      "name": "Hindi",
+      "subject": "Hindi",
+      "chapter": "लिंग, वचन और कारक",
+      "question": "'पुस्तक' का बहुवचन क्या है?",
+      "correct_answer": "पुस्तकें",
+      "incorrect_answers": [
+        "पुस्तकों से",
+        "पुस्तकीय",
+        "पुस्तकालय"
+      ]
+    },
+    {
+      "name": "Hindi",
+      "subject": "Hindi",
+      "chapter": "लिंग, वचन और कारक",
+      "question": "'नदी' का बहुवचन क्या है?",
+      "correct_answer": "नदियाँ",
+      "incorrect_answers": [
+        "नदीयाँ",
+        "नदे",
+        "नदीं"
+      ]
+    },
+    {
+      "name": "Hindi",
+      "subject": "Hindi",
+      "chapter": "लिंग, वचन और कारक",
+      "question": "'आँख' का बहुवचन क्या है?",
+      "correct_answer": "आँखें",
+      "incorrect_answers": [
+        "आँखियाँ",
+        "आँखा",
+        "आँखे"
+      ]
+    },
+    {
+      "name": "Hindi",
+      "subject": "Hindi",
+      "chapter": "लिंग, वचन और कारक",
+      "question": "'राम ने फल खाया।' वाक्य में 'ने' कौन-सा कारक है?",
+      "correct_answer": "कर्ता कारक",
+      "incorrect_answers": [
+        "कर्म कारक",
+        "करण कारक",
+        "संप्रदान कारक"
+      ]
+    },
+    {
+      "name": "Hindi",
+      "subject": "Hindi",
+      "chapter": "लिंग, वचन और कारक",
+      "question": "'वह कलम से लिखता है।' वाक्य में 'से' कौन-सा कारक है?",
+      "correct_answer": "करण कारक",
+      "incorrect_answers": [
+        "अपादान कारक",
+        "कर्म कारक",
+        "संबंध कारक"
+      ]
+    },
+    {
+      "name": "Hindi",
+      "subject": "Hindi",
+      "chapter": "लिंग, वचन और कारक",
+      "question": "'पेड़ से पत्ता गिरा।' वाक्य में 'से' कौन-सा कारक है?",
+      "correct_answer": "अपादान कारक",
+      "incorrect_answers": [
+        "करण कारक",
+        "कर्ता कारक",
+        "अधिकरण कारक"
+      ]
+    },
+    {
+      "name": "Hindi",
+      "subject": "Hindi",
+      "chapter": "लिंग, वचन और कारक",
+      "question": "'मेज़ पर किताब है।' वाक्य में 'पर' कौन-सा कारक है?",
+      "correct_answer": "अधिकरण कारक",
+      "incorrect_answers": [
+        "संबंध कारक",
+        "कर्म कारक",
+        "करण कारक"
+      ]
+    },
+    {
+      "name": "Hindi",
+      "subject": "Hindi",
+      "chapter": "लिंग, वचन और कारक",
+      "question": "'यह सीता का घर है।' वाक्य में 'का' कौन-सा कारक है?",
+      "correct_answer": "संबंध कारक",
+      "incorrect_answers": [
+        "अधिकरण कारक",
+        "कर्ता कारक",
+        "अपादान कारक"
+      ]
+    }
+  ]
+}

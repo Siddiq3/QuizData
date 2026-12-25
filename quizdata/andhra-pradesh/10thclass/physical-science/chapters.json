@@ -1,0 +1,52 @@
+{
+  "results": [
+    {
+      "subject": "Physical Science",
+      "chapter": "Chemical Reactions and Equations",
+      "slug": "chemical-reactions-and-equations",
+      "file": "chemical-reactions-and-equations.json"
+    },
+    {
+      "subject": "Physical Science",
+      "chapter": "Acids, Bases and Salts",
+      "slug": "acids-bases-and-salts",
+      "file": "acids-bases-and-salts.json"
+    },
+    {
+      "subject": "Physical Science",
+      "chapter": "Metals and Non-metals",
+      "slug": "metals-and-non-metals",
+      "file": "metals-and-non-metals.json"
+    },
+    {
+      "subject": "Physical Science",
+      "chapter": "Carbon and its Compounds",
+      "slug": "carbon-and-its-compounds",
+      "file": "carbon-and-its-compounds.json"
+    },
+    {
+      "subject": "Physical Science",
+      "chapter": "Light: Reflection and Refraction",
+      "slug": "light-reflection-and-refraction",
+      "file": "light-reflection-and-refraction.json"
+    },
+    {
+      "subject": "Physical Science",
+      "chapter": "The Human Eye and the Colourful World",
+      "slug": "the-human-eye-and-the-colourful-world",
+      "file": "the-human-eye-and-the-colourful-world.json"
+    },
+    {
+      "subject": "Physical Science",
+      "chapter": "Electricity",
+      "slug": "electricity",
+      "file": "electricity.json"
+    },
+    {
+      "subject": "Physical Science",
+      "chapter": "Magnetic Effects of Electric Current",
+      "slug": "magnetic-effects-of-electric-current",
+      "file": "magnetic-effects-of-electric-current.json"
+    }
+  ]
+}

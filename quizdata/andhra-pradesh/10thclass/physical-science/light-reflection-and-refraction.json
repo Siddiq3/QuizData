@@ -1,0 +1,256 @@
+{
+  "results": [
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Light: Reflection and Refraction",
+      "question": "The focal length of a spherical mirror of radius of curvature 24 cm is",
+      "correct_answer": "12 cm",
+      "incorrect_answers": [
+        "24 cm",
+        "48 cm",
+        "6 cm"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Light: Reflection and Refraction",
+      "question": "Which mirror is used as the rear-view mirror in vehicles?",
+      "correct_answer": "Convex mirror",
+      "incorrect_answers": [
+        "Concave mirror",
+        "Plane mirror",
+        "Parabolic mirror"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Light: Reflection and Refraction",
+      "question": "Which mirror do dentists use to see an enlarged image of a tooth?",
+      "correct_answer": "Concave mirror",
+      "incorrect_answers": [
+        "Convex mirror",
+        "Plane mirror",
+        "Cylindrical mirror"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Light: Reflection and Refraction",
+      "question": "A convex mirror always forms an image that is",
+      "correct_answer": "virtual, erect and diminished",
+      "incorrect_answers": [
+        "real, inverted and enlarged",
+        "virtual, erect and enlarged",
+        "real, inverted and diminished"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Light: Reflection and Refraction",
+      "question": "An object at the centre of curvature of a concave mirror forms an image at",
+      "correct_answer": "the centre of curvature",
+      "incorrect_answers": [
+        "the focus",
+        "the pole",
+        "infinity"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Light: Reflection and Refraction",
+      "question": "Rays parallel to the principal axis of a concave mirror pass, after reflection, through the",
+      "correct_answer": "focus",
+      "incorrect_answers": [
+        "pole",
+        "centre of curvature",
+        "edge of the mirror"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Light: Reflection and Refraction",
+      "question": "The magnification of a mirror is given by",
+      "correct_answer": "−v/u",
+      "incorrect_answers": [
+        "v + u",
+        "u/v",
+        "uv"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Light: Reflection and Refraction",
+      "question": "A magnification of −1 means the image is",
+      "correct_answer": "real, inverted and the same size as the object",
+      "incorrect_answers": [
+        "virtual and enlarged",
+        "virtual and diminished",
+        "erect and the same size"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Light: Reflection and Refraction",
+      "question": "An object is 30 cm in front of a concave mirror of focal length 20 cm. The image forms at a distance of",
+      "correct_answer": "60 cm",
+      "incorrect_answers": [
+        "12 cm",
+        "30 cm",
+        "50 cm"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Light: Reflection and Refraction",
+      "question": "The radius of curvature of a convex mirror of focal length 16 cm is",
+      "correct_answer": "32 cm",
+      "incorrect_answers": [
+        "16 cm",
+        "8 cm",
+        "48 cm"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Light: Reflection and Refraction",
+      "question": "The power of a convex lens of focal length 50 cm is",
+      "correct_answer": "+2 D",
+      "incorrect_answers": [
+        "−2 D",
+        "+0.5 D",
+        "+50 D"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Light: Reflection and Refraction",
+      "question": "A lens of power −4.0 D is a",
+      "correct_answer": "concave lens",
+      "incorrect_answers": [
+        "convex lens",
+        "plane glass",
+        "convex mirror"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Light: Reflection and Refraction",
+      "question": "A corrective lens has power +1.5 D. Its focal length is about",
+      "correct_answer": "0.66 m",
+      "incorrect_answers": [
+        "0.66 cm",
+        "1.5 m",
+        "6.6 m"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Light: Reflection and Refraction",
+      "question": "The point on a lens through which light passes without deviation is the",
+      "correct_answer": "optical centre",
+      "incorrect_answers": [
+        "principal focus",
+        "centre of curvature",
+        "pole"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Light: Reflection and Refraction",
+      "question": "The lens formula is",
+      "correct_answer": "1/v − 1/u = 1/f",
+      "incorrect_answers": [
+        "1/v + 1/u = 1/f",
+        "v − u = f",
+        "uv = f"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Light: Reflection and Refraction",
+      "question": "The mirror formula is",
+      "correct_answer": "1/v + 1/u = 1/f",
+      "incorrect_answers": [
+        "1/v − 1/u = 1/f",
+        "v + u = f",
+        "v/u = f"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Light: Reflection and Refraction",
+      "question": "A concave mirror can form",
+      "correct_answer": "both real and virtual images",
+      "incorrect_answers": [
+        "only real images",
+        "only virtual images",
+        "no images"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Light: Reflection and Refraction",
+      "question": "Which image can be obtained on a screen?",
+      "correct_answer": "A real image",
+      "incorrect_answers": [
+        "A virtual image",
+        "Any erect image",
+        "An image in a plane mirror"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Light: Reflection and Refraction",
+      "question": "The speed of light is greater in",
+      "correct_answer": "air",
+      "incorrect_answers": [
+        "diamond",
+        "glass",
+        "water"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Light: Reflection and Refraction",
+      "question": "A concave mirror is used for shaving because it gives an image that is",
+      "correct_answer": "magnified and erect",
+      "incorrect_answers": [
+        "diminished and erect",
+        "real and inverted",
+        "the same size"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Light: Reflection and Refraction",
+      "question": "The refractive index of a medium is the speed of light in vacuum divided by",
+      "correct_answer": "its speed in the medium",
+      "incorrect_answers": [
+        "its wavelength",
+        "the angle of incidence",
+        "its frequency"
+      ]
+    }
+  ]
+}

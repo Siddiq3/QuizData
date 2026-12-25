@@ -1,0 +1,124 @@
+{
+  "results": [
+    {
+      "name": "Hindi",
+      "subject": "Hindi",
+      "chapter": "शब्द भंडार",
+      "question": "'सूरज' का पर्यायवाची शब्द कौन-सा है?",
+      "correct_answer": "दिनकर",
+      "incorrect_answers": [
+        "शशि",
+        "जलधि",
+        "पवन"
+      ]
+    },
+    {
+      "name": "Hindi",
+      "subject": "Hindi",
+      "chapter": "शब्द भंडार",
+      "question": "'चाँद' का पर्यायवाची शब्द कौन-सा है?",
+      "correct_answer": "शशि",
+      "incorrect_answers": [
+        "रवि",
+        "भानु",
+        "अनल"
+      ]
+    },
+    {
+      "name": "Hindi",
+      "subject": "Hindi",
+      "chapter": "शब्द भंडार",
+      "question": "'पानी' का पर्यायवाची शब्द कौन-सा है?",
+      "correct_answer": "जल",
+      "incorrect_answers": [
+        "अग्नि",
+        "वायु",
+        "धरा"
+      ]
+    },
+    {
+      "name": "Hindi",
+      "subject": "Hindi",
+      "chapter": "शब्द भंडार",
+      "question": "'पृथ्वी' का पर्यायवाची शब्द कौन-सा है?",
+      "correct_answer": "धरती",
+      "incorrect_answers": [
+        "गगन",
+        "सागर",
+        "पवन"
+      ]
+    },
+    {
+      "name": "Hindi",
+      "subject": "Hindi",
+      "chapter": "शब्द भंडार",
+      "question": "'सत्य' का विलोम शब्द क्या है?",
+      "correct_answer": "असत्य",
+      "incorrect_answers": [
+        "सच्चा",
+        "यथार्थ",
+        "न्याय"
+      ]
+    },
+    {
+      "name": "Hindi",
+      "subject": "Hindi",
+      "chapter": "शब्द भंडार",
+      "question": "'लाभ' का विलोम शब्द क्या है?",
+      "correct_answer": "हानि",
+      "incorrect_answers": [
+        "फ़ायदा",
+        "आय",
+        "धन"
+      ]
+    },
+    {
+      "name": "Hindi",
+      "subject": "Hindi",
+      "chapter": "शब्द भंडार",
+      "question": "'प्राचीन' का विलोम शब्द क्या है?",
+      "correct_answer": "नवीन",
+      "incorrect_answers": [
+        "पुराना",
+        "पुरातन",
+        "बूढ़ा"
+      ]
+    },
+    {
+      "name": "Hindi",
+      "subject": "Hindi",
+      "chapter": "शब्द भंडार",
+      "question": "'जो पढ़ा-लिखा न हो' के लिए एक शब्द क्या है?",
+      "correct_answer": "अनपढ़",
+      "incorrect_answers": [
+        "विद्वान",
+        "शिक्षक",
+        "साक्षर"
+      ]
+    },
+    {
+      "name": "Hindi",
+      "subject": "Hindi",
+      "chapter": "शब्द भंडार",
+      "question": "'जिसका कोई अंत न हो' के लिए एक शब्द क्या है?",
+      "correct_answer": "अनंत",
+      "incorrect_answers": [
+        "अंतिम",
+        "अनाथ",
+        "सीमित"
+      ]
+    },
+    {
+      "name": "Hindi",
+      "subject": "Hindi",
+      "chapter": "शब्द भंडार",
+      "question": "'अस्वस्थ' में कौन-सा उपसर्ग है?",
+      "correct_answer": "अ",
+      "incorrect_answers": [
+        "अस्",
+        "स्व",
+        "स्थ"
+      ]
+    }
+  ]
+}

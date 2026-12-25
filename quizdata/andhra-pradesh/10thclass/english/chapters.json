@@ -8,13 +8,13 @@
     },
     {
       "subject": "English",
-      "chapter": "Nelson Mandela Long Walk to Freedom",
+      "chapter": "Nelson Mandela: Long Walk to Freedom",
       "slug": "nelson-mandela-long-walk-to-freedom",
       "file": "nelson-mandela-long-walk-to-freedom.json"
     },
     {
       "subject": "English",
-      "chapter": "Two Stories About Flying",
+      "chapter": "Two Stories about Flying",
       "slug": "two-stories-about-flying",
       "file": "two-stories-about-flying.json"
     },
@@ -26,27 +26,9 @@
     },
     {
       "subject": "English",
-      "chapter": "The Hundred Dresses Part One",
-      "slug": "the-hundred-dresses-part-one",
-      "file": "the-hundred-dresses-part-one.json"
-    },
-    {
-      "subject": "English",
-      "chapter": "The Hundred Dresses Part Two",
-      "slug": "the-hundred-dresses-part-two",
-      "file": "the-hundred-dresses-part-two.json"
-    },
-    {
-      "subject": "English",
       "chapter": "Glimpses of India",
       "slug": "glimpses-of-india",
       "file": "glimpses-of-india.json"
-    },
-    {
-      "subject": "English",
-      "chapter": "Mijbil the Otter",
-      "slug": "mijbil-the-otter",
-      "file": "mijbil-the-otter.json"
     },
     {
       "subject": "English",
@@ -62,63 +44,39 @@
     },
     {
       "subject": "English",
-      "chapter": "The Proposal",
-      "slug": "the-proposal",
-      "file": "the-proposal.json"
+      "chapter": "Footprints without Feet: Stories",
+      "slug": "footprints-without-feet-stories",
+      "file": "footprints-without-feet-stories.json"
     },
     {
       "subject": "English",
-      "chapter": "A Triumph of Surgery",
-      "slug": "a-triumph-of-surgery",
-      "file": "a-triumph-of-surgery.json"
+      "chapter": "Grammar: Articles and Relative Pronouns",
+      "slug": "grammar-articles-and-relative-pronouns",
+      "file": "grammar-articles-and-relative-pronouns.json"
     },
     {
       "subject": "English",
-      "chapter": "The Thief Story",
-      "slug": "the-thief-story",
-      "file": "the-thief-story.json"
+      "chapter": "Grammar: Passive Voice",
+      "slug": "grammar-passive-voice",
+      "file": "grammar-passive-voice.json"
     },
     {
       "subject": "English",
-      "chapter": "The Midnight Visitor",
-      "slug": "the-midnight-visitor",
-      "file": "the-midnight-visitor.json"
+      "chapter": "Grammar: Prepositions",
+      "slug": "grammar-prepositions",
+      "file": "grammar-prepositions.json"
     },
     {
       "subject": "English",
-      "chapter": "A Question of Trust",
-      "slug": "a-question-of-trust",
-      "file": "a-question-of-trust.json"
+      "chapter": "Spelling: Find the Mistake",
+      "slug": "spelling-find-the-mistake",
+      "file": "spelling-find-the-mistake.json"
     },
     {
       "subject": "English",
-      "chapter": "Footprints Without Feet",
-      "slug": "footprints-without-feet",
-      "file": "footprints-without-feet.json"
-    },
-    {
-      "subject": "English",
-      "chapter": "The Making of a Scientist",
-      "slug": "the-making-of-a-scientist",
-      "file": "the-making-of-a-scientist.json"
-    },
-    {
-      "subject": "English",
-      "chapter": "The Necklace",
-      "slug": "the-necklace",
-      "file": "the-necklace.json"
-    },
-    {
-      "subject": "English",
-      "chapter": "Bholi",
-      "slug": "bholi",
-      "file": "bholi.json"
-    },
-    {
-      "subject": "English",
-      "chapter": "The Book That Saved the Earth",
-      "slug": "the-book-that-saved-the-earth",
-      "file": "the-book-that-saved-the-earth.json"
+      "chapter": "Vocabulary: Synonyms and Antonyms",
+      "slug": "vocabulary-synonyms-and-antonyms",
+      "file": "vocabulary-synonyms-and-antonyms.json"
     }
   ]
 }

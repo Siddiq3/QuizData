@@ -5,8 +5,12 @@
       "subject": "Mathematics"
     },
     {
-      "name": "General Science",
-      "subject": "General Science"
+      "name": "Physical Science",
+      "subject": "Physical Science"
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science"
     },
     {
       "name": "Social Studies",
@@ -17,12 +21,12 @@
       "subject": "English"
     },
     {
-      "name": "Hindi",
-      "subject": "Hindi"
-    },
-    {
       "name": "Telugu",
       "subject": "Telugu"
+    },
+    {
+      "name": "Hindi",
+      "subject": "Hindi"
     }
   ]
 }

@@ -4,143 +4,167 @@
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Polynomials",
-      "question": "For p(x) = 3x^2 + (3)x + -5, find p(-2).",
-      "correct_answer": "1",
+      "question": "The general form of a quadratic polynomial is (a ≠ 0)",
+      "correct_answer": "ax² + bx + c",
+      "incorrect_answers": [
+        "ax + b",
+        "ax³ + bx² + cx + d",
+        "a/x + b"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Polynomials",
+      "question": "The graph of a quadratic polynomial is a",
+      "correct_answer": "parabola",
+      "incorrect_answers": [
+        "straight line",
+        "circle",
+        "triangle"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Polynomials",
+      "question": "The graph of a linear polynomial is a",
+      "correct_answer": "straight line",
+      "incorrect_answers": [
+        "parabola",
+        "circle",
+        "curve that never meets the axes"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Polynomials",
+      "question": "A cubic polynomial can have at most how many zeroes?",
+      "correct_answer": "3",
+      "incorrect_answers": [
+        "2",
+        "1",
+        "4"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Polynomials",
+      "question": "Which polynomial has zeroes whose sum is 0?",
+      "correct_answer": "x² − 9",
+      "incorrect_answers": [
+        "x² − 3x",
+        "x² + 5x + 6",
+        "x² + 2x + 1"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Polynomials",
+      "question": "Which polynomial has zeroes whose product is 0?",
+      "correct_answer": "x² − 4x",
+      "incorrect_answers": [
+        "x² − 4",
+        "x² + 4",
+        "x² − 5x + 6"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Polynomials",
+      "question": "The product of the zeroes of x² + 3x − 4 is",
+      "correct_answer": "−4",
       "incorrect_answers": [
         "4",
-        "-1",
-        "Distractor 3"
+        "−3",
+        "3"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Polynomials",
-      "question": "For p(x) = 1x^2 + (0)x + -3, find p(2).",
-      "correct_answer": "1",
+      "question": "The product of the zeroes of x² − 13x + 42 is",
+      "correct_answer": "42",
       "incorrect_answers": [
-        "5",
-        "-2",
-        "-1"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Polynomials",
-      "question": "For p(x) = 4x^2 + (5)x + 0, find p(-2).",
-      "correct_answer": "6",
-      "incorrect_answers": [
-        "11",
-        "3",
-        "-6"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Polynomials",
-      "question": "For p(x) = 2x^2 + (5)x + 0, find p(2).",
-      "correct_answer": "18",
-      "incorrect_answers": [
-        "20",
-        "15",
-        "-18"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Polynomials",
-      "question": "For p(x) = 3x^2 + (4)x + 6, find p(2).",
-      "correct_answer": "26",
-      "incorrect_answers": [
-        "28",
-        "21",
-        "-26"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Polynomials",
-      "question": "For p(x) = 1x^2 + (-2)x + -1, find p(-2).",
-      "correct_answer": "7",
-      "incorrect_answers": [
+        "−42",
         "13",
+        "−13"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Polynomials",
+      "question": "The sum of the zeroes of x² − 2x − 24 is",
+      "correct_answer": "2",
+      "incorrect_answers": [
+        "−2",
+        "−24",
+        "24"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Polynomials",
+      "question": "The product of the zeroes of x² − 7x + 12 is",
+      "correct_answer": "12",
+      "incorrect_answers": [
+        "−12",
+        "7",
+        "−7"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Polynomials",
+      "question": "The product of the zeroes of x² − 2x − 24 is",
+      "correct_answer": "−24",
+      "incorrect_answers": [
+        "24",
         "2",
-        "-7"
+        "−2"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Polynomials",
-      "question": "For p(x) = 2x^2 + (5)x + 5, find p(4).",
-      "correct_answer": "57",
+      "question": "The sum of the zeroes of x² + 8x + 12 is",
+      "correct_answer": "−8",
       "incorrect_answers": [
-        "62",
-        "53",
-        "-57"
+        "8",
+        "12",
+        "−12"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Polynomials",
-      "question": "For p(x) = 5x^2 + (1)x + 6, find p(2).",
-      "correct_answer": "28",
+      "question": "If p(x) = 2x² + 3x + 3, then p(−2) is",
+      "correct_answer": "5",
       "incorrect_answers": [
-        "31",
-        "27",
-        "-28"
+        "7",
+        "17",
+        "−5"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Polynomials",
-      "question": "For p(x) = 4x^2 + (4)x + -3, find p(2).",
-      "correct_answer": "21",
+      "question": "The product of the zeroes of x² − 4x + 4 is",
+      "correct_answer": "4",
       "incorrect_answers": [
-        "22",
-        "19",
-        "-21"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Polynomials",
-      "question": "For p(x) = 4x^2 + (5)x + 5, find p(-2).",
-      "correct_answer": "11",
-      "incorrect_answers": [
-        "13",
-        "6",
-        "-11"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Polynomials",
-      "question": "For p(x) = 5x^2 + (0)x + -1, find p(3).",
-      "correct_answer": "44",
-      "incorrect_answers": [
-        "50",
-        "40",
-        "-44"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Polynomials",
-      "question": "For p(x) = 5x^2 + (4)x + -6, find p(0).",
-      "correct_answer": "-6",
-      "incorrect_answers": [
-        "0",
-        "-12",
+        "−4",
+        "5",
         "6"
       ]
     },
@@ -148,863 +172,59 @@
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Polynomials",
-      "question": "For p(x) = 2x^2 + (-2)x + -3, find p(-2).",
-      "correct_answer": "9",
+      "question": "The sum of the zeroes of x² − 8x + 7 is",
+      "correct_answer": "8",
       "incorrect_answers": [
-        "13",
-        "4",
-        "-9"
+        "−8",
+        "7",
+        "−7"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Polynomials",
-      "question": "For p(x) = 2x^2 + (4)x + -5, find p(2).",
-      "correct_answer": "11",
-      "incorrect_answers": [
-        "15",
-        "9",
-        "-11"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Polynomials",
-      "question": "For p(x) = 4x^2 + (3)x + 0, find p(1).",
-      "correct_answer": "7",
-      "incorrect_answers": [
-        "12",
-        "6",
-        "-7"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Polynomials",
-      "question": "For p(x) = 4x^2 + (3)x + 6, find p(-1).",
-      "correct_answer": "7",
-      "incorrect_answers": [
-        "11",
-        "2",
-        "-7"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Polynomials",
-      "question": "For p(x) = 5x^2 + (1)x + -6, find p(1).",
-      "correct_answer": "0",
-      "incorrect_answers": [
-        "2",
-        "-5",
-        "Distractor 3"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Polynomials",
-      "question": "For p(x) = 4x^2 + (5)x + -4, find p(4).",
-      "correct_answer": "80",
-      "incorrect_answers": [
-        "82",
-        "79",
-        "-80"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Polynomials",
-      "question": "For p(x) = 5x^2 + (-1)x + -3, find p(0).",
-      "correct_answer": "-3",
-      "incorrect_answers": [
-        "-2",
-        "-4",
-        "3"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Polynomials",
-      "question": "For p(x) = 3x^2 + (1)x + 6, find p(1).",
-      "correct_answer": "10",
-      "incorrect_answers": [
-        "12",
-        "8",
-        "-10"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Polynomials",
-      "question": "For p(x) = 1x^2 + (2)x + 4, find p(-1).",
-      "correct_answer": "3",
-      "incorrect_answers": [
-        "8",
-        "-2",
-        "-3"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Polynomials",
-      "question": "For p(x) = 1x^2 + (4)x + -6, find p(1).",
-      "correct_answer": "-1",
+      "question": "If p(x) = x² − 3x + 3, then p(2) is",
+      "correct_answer": "1",
       "incorrect_answers": [
         "3",
-        "-6",
-        "1"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Polynomials",
-      "question": "For p(x) = 5x^2 + (2)x + -2, find p(2).",
-      "correct_answer": "22",
-      "incorrect_answers": [
-        "27",
-        "18",
-        "-22"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Polynomials",
-      "question": "For p(x) = 3x^2 + (-2)x + 1, find p(-3).",
-      "correct_answer": "34",
-      "incorrect_answers": [
-        "38",
-        "32",
-        "-34"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Polynomials",
-      "question": "For p(x) = 3x^2 + (0)x + -2, find p(3).",
-      "correct_answer": "25",
-      "incorrect_answers": [
-        "26",
-        "21",
-        "-25"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Polynomials",
-      "question": "For p(x) = 1x^2 + (4)x + -3, find p(4).",
-      "correct_answer": "29",
-      "incorrect_answers": [
-        "33",
-        "25",
-        "-29"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Polynomials",
-      "question": "For p(x) = 4x^2 + (-3)x + 5, find p(2).",
-      "correct_answer": "15",
-      "incorrect_answers": [
-        "21",
-        "9",
-        "-15"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Polynomials",
-      "question": "For p(x) = 5x^2 + (-3)x + 2, find p(-1).",
-      "correct_answer": "10",
-      "incorrect_answers": [
         "13",
-        "9",
-        "-10"
+        "−1"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Polynomials",
-      "question": "For p(x) = 3x^2 + (-3)x + 4, find p(2).",
-      "correct_answer": "10",
+      "question": "If p(x) = 4x² − 5x + 4, then p(1) is",
+      "correct_answer": "3",
       "incorrect_answers": [
-        "11",
-        "8",
-        "-10"
+        "5",
+        "13",
+        "−3"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Polynomials",
-      "question": "For p(x) = 4x^2 + (5)x + 5, find p(3).",
-      "correct_answer": "56",
-      "incorrect_answers": [
-        "57",
-        "53",
-        "-56"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Polynomials",
-      "question": "For p(x) = 1x^2 + (2)x + 6, find p(-2).",
+      "question": "If p(x) = x² + 2x + 3, then p(−3) is",
       "correct_answer": "6",
       "incorrect_answers": [
-        "10",
-        "3",
-        "-6"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Polynomials",
-      "question": "For p(x) = 3x^2 + (4)x + -6, find p(-2).",
-      "correct_answer": "-2",
-      "incorrect_answers": [
-        "1",
-        "-5",
-        "2"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Polynomials",
-      "question": "For p(x) = 3x^2 + (-3)x + 5, find p(2).",
-      "correct_answer": "11",
-      "incorrect_answers": [
-        "13",
-        "10",
-        "-11"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Polynomials",
-      "question": "For p(x) = 5x^2 + (3)x + 0, find p(2).",
-      "correct_answer": "26",
-      "incorrect_answers": [
-        "27",
-        "24",
-        "-26"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Polynomials",
-      "question": "For p(x) = 5x^2 + (4)x + -5, find p(-1).",
-      "correct_answer": "-4",
-      "incorrect_answers": [
-        "-2",
-        "-9",
-        "4"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Polynomials",
-      "question": "For p(x) = 5x^2 + (-1)x + -3, find p(3).",
-      "correct_answer": "39",
-      "incorrect_answers": [
-        "43",
-        "36",
-        "-39"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Polynomials",
-      "question": "For p(x) = 2x^2 + (1)x + 0, find p(2).",
-      "correct_answer": "10",
-      "incorrect_answers": [
-        "14",
-        "6",
-        "-10"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Polynomials",
-      "question": "For p(x) = 4x^2 + (-3)x + -2, find p(-3).",
-      "correct_answer": "43",
-      "incorrect_answers": [
-        "44",
-        "42",
-        "-43"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Polynomials",
-      "question": "For p(x) = 5x^2 + (3)x + 1, find p(3).",
-      "correct_answer": "55",
-      "incorrect_answers": [
-        "61",
-        "54",
-        "-55"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Polynomials",
-      "question": "For p(x) = 1x^2 + (-4)x + 0, find p(1).",
-      "correct_answer": "-3",
-      "incorrect_answers": [
-        "-1",
-        "-9",
-        "3"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Polynomials",
-      "question": "For p(x) = 3x^2 + (-2)x + -2, find p(3).",
-      "correct_answer": "19",
-      "incorrect_answers": [
-        "23",
-        "14",
-        "-19"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Polynomials",
-      "question": "For p(x) = 4x^2 + (1)x + -3, find p(0).",
-      "correct_answer": "-3",
-      "incorrect_answers": [
-        "1",
-        "-9",
-        "3"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Polynomials",
-      "question": "For p(x) = 4x^2 + (1)x + 0, find p(-1).",
-      "correct_answer": "3",
-      "incorrect_answers": [
-        "5",
-        "1",
-        "-3"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Polynomials",
-      "question": "For p(x) = 5x^2 + (0)x + 6, find p(-3).",
-      "correct_answer": "51",
-      "incorrect_answers": [
-        "57",
-        "48",
-        "-51"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Polynomials",
-      "question": "For p(x) = 5x^2 + (-1)x + 1, find p(0).",
-      "correct_answer": "1",
-      "incorrect_answers": [
-        "5",
-        "-5",
-        "-1"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Polynomials",
-      "question": "For p(x) = 3x^2 + (-1)x + 5, find p(-3).",
-      "correct_answer": "35",
-      "incorrect_answers": [
-        "40",
-        "30",
-        "-35"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Polynomials",
-      "question": "For p(x) = 5x^2 + (-1)x + 4, find p(0).",
-      "correct_answer": "4",
-      "incorrect_answers": [
-        "7",
-        "0",
-        "-4"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Polynomials",
-      "question": "For p(x) = 1x^2 + (-1)x + 6, find p(2).",
-      "correct_answer": "8",
-      "incorrect_answers": [
-        "9",
-        "4",
-        "-8"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Polynomials",
-      "question": "For p(x) = 4x^2 + (-4)x + -4, find p(0).",
-      "correct_answer": "-4",
-      "incorrect_answers": [
-        "0",
-        "-10",
-        "4"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Polynomials",
-      "question": "For p(x) = 2x^2 + (5)x + -2, find p(1).",
-      "correct_answer": "5",
-      "incorrect_answers": [
-        "9",
-        "4",
-        "-5"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Polynomials",
-      "question": "For p(x) = 3x^2 + (-4)x + -5, find p(-1).",
-      "correct_answer": "2",
-      "incorrect_answers": [
-        "7",
-        "1",
-        "-2"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Polynomials",
-      "question": "For p(x) = 5x^2 + (-3)x + 6, find p(-1).",
-      "correct_answer": "14",
-      "incorrect_answers": [
-        "16",
-        "13",
-        "-14"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Polynomials",
-      "question": "For p(x) = 1x^2 + (-3)x + -2, find p(-2).",
-      "correct_answer": "8",
-      "incorrect_answers": [
-        "9",
-        "7",
-        "-8"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Polynomials",
-      "question": "For p(x) = 2x^2 + (-3)x + 5, find p(1).",
-      "correct_answer": "4",
-      "incorrect_answers": [
-        "5",
-        "1",
-        "-4"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Polynomials",
-      "question": "For p(x) = 3x^2 + (2)x + 5, find p(3).",
-      "correct_answer": "38",
-      "incorrect_answers": [
-        "41",
-        "37",
-        "-38"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Polynomials",
-      "question": "For p(x) = 1x^2 + (-2)x + 6, find p(4).",
-      "correct_answer": "14",
-      "incorrect_answers": [
-        "20",
-        "12",
-        "-14"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Polynomials",
-      "question": "For p(x) = 3x^2 + (1)x + 3, find p(1).",
-      "correct_answer": "7",
-      "incorrect_answers": [
-        "9",
-        "3",
-        "-7"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Polynomials",
-      "question": "For p(x) = 1x^2 + (4)x + -1, find p(-3).",
-      "correct_answer": "-4",
-      "incorrect_answers": [
-        "0",
-        "-7",
-        "4"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Polynomials",
-      "question": "For p(x) = 1x^2 + (-4)x + -4, find p(4).",
-      "correct_answer": "-4",
-      "incorrect_answers": [
-        "1",
-        "-5",
-        "4"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Polynomials",
-      "question": "For p(x) = 1x^2 + (-1)x + 0, find p(1).",
-      "correct_answer": "0",
-      "incorrect_answers": [
-        "4",
-        "-3",
-        "Distractor 3"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Polynomials",
-      "question": "For p(x) = 5x^2 + (2)x + 6, find p(2).",
-      "correct_answer": "30",
-      "incorrect_answers": [
-        "35",
-        "29",
-        "-30"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Polynomials",
-      "question": "For p(x) = 1x^2 + (-1)x + -4, find p(1).",
-      "correct_answer": "-4",
-      "incorrect_answers": [
-        "-3",
-        "-10",
-        "4"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Polynomials",
-      "question": "For p(x) = 2x^2 + (-4)x + 3, find p(-2).",
-      "correct_answer": "19",
-      "incorrect_answers": [
-        "21",
+        "8",
         "18",
-        "-19"
+        "−6"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Polynomials",
-      "question": "For p(x) = 4x^2 + (3)x + -6, find p(-1).",
-      "correct_answer": "-5",
+      "question": "The sum of the zeroes of x² + x − 2 is",
+      "correct_answer": "−1",
       "incorrect_answers": [
-        "-3",
-        "-8",
-        "5"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Polynomials",
-      "question": "For p(x) = 4x^2 + (-3)x + 4, find p(-2).",
-      "correct_answer": "26",
-      "incorrect_answers": [
-        "32",
-        "21",
-        "-26"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Polynomials",
-      "question": "For p(x) = 1x^2 + (-1)x + 4, find p(-2).",
-      "correct_answer": "10",
-      "incorrect_answers": [
-        "14",
-        "8",
-        "-10"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Polynomials",
-      "question": "For p(x) = 2x^2 + (-2)x + 5, find p(-3).",
-      "correct_answer": "29",
-      "incorrect_answers": [
-        "34",
-        "26",
-        "-29"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Polynomials",
-      "question": "For p(x) = 4x^2 + (-1)x + -5, find p(2).",
-      "correct_answer": "9",
-      "incorrect_answers": [
-        "13",
-        "3",
-        "-9"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Polynomials",
-      "question": "For p(x) = 3x^2 + (-1)x + 6, find p(-2).",
-      "correct_answer": "20",
-      "incorrect_answers": [
-        "22",
-        "14",
-        "-20"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Polynomials",
-      "question": "For p(x) = 5x^2 + (2)x + -2, find p(-1).",
-      "correct_answer": "1",
-      "incorrect_answers": [
-        "6",
-        "-2",
-        "-1"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Polynomials",
-      "question": "For p(x) = 5x^2 + (0)x + -3, find p(4).",
-      "correct_answer": "77",
-      "incorrect_answers": [
-        "80",
-        "76",
-        "-77"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Polynomials",
-      "question": "For p(x) = 2x^2 + (-3)x + -4, find p(-1).",
-      "correct_answer": "1",
-      "incorrect_answers": [
-        "5",
-        "0",
-        "-1"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Polynomials",
-      "question": "For p(x) = 5x^2 + (2)x + 2, find p(-2).",
-      "correct_answer": "18",
-      "incorrect_answers": [
-        "23",
-        "13",
-        "-18"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Polynomials",
-      "question": "For p(x) = 1x^2 + (0)x + 4, find p(3).",
-      "correct_answer": "13",
-      "incorrect_answers": [
-        "14",
-        "9",
-        "-13"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Polynomials",
-      "question": "For p(x) = 4x^2 + (1)x + -2, find p(-3).",
-      "correct_answer": "31",
-      "incorrect_answers": [
-        "32",
-        "28",
-        "-31"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Polynomials",
-      "question": "For p(x) = 5x^2 + (-3)x + -5, find p(2).",
-      "correct_answer": "9",
-      "incorrect_answers": [
-        "10",
-        "5",
-        "-9"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Polynomials",
-      "question": "For p(x) = 3x^2 + (0)x + 3, find p(3).",
-      "correct_answer": "30",
-      "incorrect_answers": [
-        "34",
-        "24",
-        "-30"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Polynomials",
-      "question": "For p(x) = 1x^2 + (0)x + 2, find p(4).",
-      "correct_answer": "18",
-      "incorrect_answers": [
-        "24",
-        "15",
-        "-18"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Polynomials",
-      "question": "For p(x) = 1x^2 + (-2)x + 5, find p(-3).",
-      "correct_answer": "20",
-      "incorrect_answers": [
-        "23",
-        "15",
-        "-20"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Polynomials",
-      "question": "For p(x) = 2x^2 + (1)x + -1, find p(3).",
-      "correct_answer": "20",
-      "incorrect_answers": [
-        "22",
-        "14",
-        "-20"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Polynomials",
-      "question": "For p(x) = 5x^2 + (3)x + 4, find p(1).",
-      "correct_answer": "12",
-      "incorrect_answers": [
-        "14",
-        "6",
-        "-12"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Polynomials",
-      "question": "For p(x) = 5x^2 + (-4)x + -4, find p(1).",
-      "correct_answer": "-3",
-      "incorrect_answers": [
-        "0",
-        "-9",
-        "3"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Polynomials",
-      "question": "For p(x) = 1x^2 + (-3)x + -3, find p(-3).",
-      "correct_answer": "15",
-      "incorrect_answers": [
-        "21",
-        "12",
-        "-15"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Polynomials",
-      "question": "For p(x) = 3x^2 + (-1)x + -4, find p(1).",
-      "correct_answer": "-2",
-      "incorrect_answers": [
-        "3",
-        "-3",
+        "1",
+        "−2",
         "2"
       ]
     },
@@ -1012,192 +232,84 @@
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Polynomials",
-      "question": "For p(x) = 2x^2 + (-2)x + 3, find p(-2).",
-      "correct_answer": "15",
-      "incorrect_answers": [
-        "17",
-        "10",
-        "-15"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Polynomials",
-      "question": "For p(x) = 3x^2 + (2)x + -5, find p(3).",
-      "correct_answer": "28",
-      "incorrect_answers": [
-        "31",
-        "25",
-        "-28"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Polynomials",
-      "question": "For p(x) = 4x^2 + (5)x + -5, find p(4).",
-      "correct_answer": "79",
-      "incorrect_answers": [
-        "82",
-        "73",
-        "-79"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Polynomials",
-      "question": "For p(x) = 2x^2 + (-4)x + -1, find p(2).",
-      "correct_answer": "-1",
-      "incorrect_answers": [
-        "5",
-        "-3",
-        "1"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Polynomials",
-      "question": "For p(x) = 4x^2 + (4)x + -1, find p(-3).",
-      "correct_answer": "23",
-      "incorrect_answers": [
-        "24",
-        "19",
-        "-23"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Polynomials",
-      "question": "For p(x) = 3x^2 + (4)x + -5, find p(0).",
-      "correct_answer": "-5",
-      "incorrect_answers": [
-        "-3",
-        "-7",
-        "5"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Polynomials",
-      "question": "For p(x) = 1x^2 + (-1)x + 2, find p(-2).",
-      "correct_answer": "8",
-      "incorrect_answers": [
-        "14",
-        "4",
-        "-8"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Polynomials",
-      "question": "For p(x) = 5x^2 + (1)x + 1, find p(1).",
-      "correct_answer": "7",
-      "incorrect_answers": [
-        "10",
-        "2",
-        "-7"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Polynomials",
-      "question": "For p(x) = 4x^2 + (0)x + -4, find p(1).",
-      "correct_answer": "0",
+      "question": "The sum of the zeroes of x² + 2x − 35 is",
+      "correct_answer": "−2",
       "incorrect_answers": [
         "2",
-        "-5",
-        "Distractor 3"
+        "−35",
+        "35"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Polynomials",
-      "question": "For p(x) = 4x^2 + (4)x + -5, find p(-2).",
-      "correct_answer": "3",
+      "question": "The product of the zeroes of x² − 6x − 7 is",
+      "correct_answer": "−7",
       "incorrect_answers": [
         "7",
-        "0",
-        "-3"
+        "6",
+        "−6"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Polynomials",
-      "question": "For p(x) = 3x^2 + (5)x + -3, find p(1).",
-      "correct_answer": "5",
+      "question": "The product of the zeroes of x² + 3x − 18 is",
+      "correct_answer": "−18",
       "incorrect_answers": [
-        "8",
-        "3",
-        "-5"
+        "18",
+        "−3",
+        "3"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Polynomials",
-      "question": "For p(x) = 3x^2 + (4)x + -5, find p(-3).",
+      "question": "The sum of the zeroes of x² + 7x + 6 is",
+      "correct_answer": "−7",
+      "incorrect_answers": [
+        "7",
+        "6",
+        "−6"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Polynomials",
+      "question": "If p(x) = x² + 6x − 7, then p(3) is",
+      "correct_answer": "20",
+      "incorrect_answers": [
+        "22",
+        "−16",
+        "−20"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Polynomials",
+      "question": "If p(x) = 2x² − x − 5, then p(−1) is",
+      "correct_answer": "−2",
+      "incorrect_answers": [
+        "0",
+        "−4",
+        "2"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Polynomials",
+      "question": "If p(x) = x² + x − 2, then p(3) is",
       "correct_answer": "10",
       "incorrect_answers": [
-        "14",
-        "6",
-        "-10"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Polynomials",
-      "question": "For p(x) = 1x^2 + (-3)x + -1, find p(0).",
-      "correct_answer": "-1",
-      "incorrect_answers": [
-        "1",
-        "-7",
-        "Distractor 3"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Polynomials",
-      "question": "For p(x) = 1x^2 + (5)x + 0, find p(4).",
-      "correct_answer": "36",
-      "incorrect_answers": [
-        "41",
-        "32",
-        "-36"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Polynomials",
-      "question": "For p(x) = 3x^2 + (-2)x + 3, find p(1).",
-      "correct_answer": "4",
-      "incorrect_answers": [
-        "10",
-        "-2",
-        "-4"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Polynomials",
-      "question": "For p(x) = 1x^2 + (4)x + -5, find p(2).",
-      "correct_answer": "7",
-      "incorrect_answers": [
-        "13",
-        "2",
-        "-7"
+        "12",
+        "4",
+        "−10"
       ]
     }
   ]

@@ -1,0 +1,544 @@
+{
+  "results": [
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Life Processes",
+      "question": "The green pigment that traps light in plants is",
+      "correct_answer": "chlorophyll",
+      "incorrect_answers": [
+        "carotene",
+        "haemoglobin",
+        "xanthophyll only"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Life Processes",
+      "question": "The enzyme present in saliva is",
+      "correct_answer": "salivary amylase",
+      "incorrect_answers": [
+        "pepsin",
+        "lipase",
+        "trypsin"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Life Processes",
+      "question": "The main products of photosynthesis are glucose and",
+      "correct_answer": "oxygen",
+      "incorrect_answers": [
+        "nitrogen",
+        "carbon dioxide",
+        "hydrogen"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Life Processes",
+      "question": "Bile juice is produced by the",
+      "correct_answer": "liver",
+      "incorrect_answers": [
+        "stomach",
+        "pancreas",
+        "small intestine"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Life Processes",
+      "question": "Deficiency of vitamin C causes",
+      "correct_answer": "scurvy",
+      "incorrect_answers": [
+        "rickets",
+        "night blindness",
+        "beriberi"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Life Processes",
+      "question": "Most digested food is absorbed in the",
+      "correct_answer": "small intestine",
+      "incorrect_answers": [
+        "stomach",
+        "oesophagus",
+        "large intestine"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Life Processes",
+      "question": "The light reaction of photosynthesis takes place in the",
+      "correct_answer": "grana of the chloroplast",
+      "incorrect_answers": [
+        "mitochondria",
+        "cell wall",
+        "nucleus"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Life Processes",
+      "question": "Exchange of gases in the lungs takes place in the",
+      "correct_answer": "alveoli",
+      "incorrect_answers": [
+        "trachea",
+        "bronchi",
+        "larynx"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Life Processes",
+      "question": "The powerhouse of the cell is the",
+      "correct_answer": "mitochondrion",
+      "incorrect_answers": [
+        "chloroplast",
+        "nucleus",
+        "ribosome"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Life Processes",
+      "question": "Anaerobic respiration in human muscles produces",
+      "correct_answer": "lactic acid",
+      "incorrect_answers": [
+        "ethanol",
+        "oxygen",
+        "citric acid"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Life Processes",
+      "question": "Yeast respiring without oxygen produces ethanol and",
+      "correct_answer": "carbon dioxide",
+      "incorrect_answers": [
+        "oxygen",
+        "lactic acid",
+        "water only"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Life Processes",
+      "question": "The flap that stops food from entering the windpipe is the",
+      "correct_answer": "epiglottis",
+      "incorrect_answers": [
+        "tongue",
+        "diaphragm",
+        "uvula of the ear"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Life Processes",
+      "question": "The energy currency of the cell is",
+      "correct_answer": "ATP",
+      "incorrect_answers": [
+        "DNA",
+        "RNA",
+        "NADP alone"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Life Processes",
+      "question": "Exchange of gases in leaves takes place mainly through",
+      "correct_answer": "stomata",
+      "incorrect_answers": [
+        "root hairs",
+        "xylem",
+        "petals"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Life Processes",
+      "question": "Fish breathe through their",
+      "correct_answer": "gills",
+      "incorrect_answers": [
+        "lungs",
+        "skin only",
+        "spiracles"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Life Processes",
+      "question": "The gas that turns lime water milky is",
+      "correct_answer": "carbon dioxide",
+      "incorrect_answers": [
+        "oxygen",
+        "nitrogen",
+        "hydrogen"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Life Processes",
+      "question": "The human heart has",
+      "correct_answer": "four chambers",
+      "incorrect_answers": [
+        "two chambers",
+        "three chambers",
+        "five chambers"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Life Processes",
+      "question": "Blood vessels that carry blood away from the heart are",
+      "correct_answer": "arteries",
+      "incorrect_answers": [
+        "veins",
+        "valves",
+        "venules"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Life Processes",
+      "question": "The pulmonary vein carries",
+      "correct_answer": "oxygenated blood to the heart",
+      "incorrect_answers": [
+        "deoxygenated blood to the lungs",
+        "oxygenated blood to the kidneys",
+        "deoxygenated blood to the heart"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Life Processes",
+      "question": "The instrument used to measure blood pressure is the",
+      "correct_answer": "sphygmomanometer",
+      "incorrect_answers": [
+        "stethoscope",
+        "thermometer",
+        "barometer"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Life Processes",
+      "question": "The normal blood pressure of a healthy adult is about",
+      "correct_answer": "120/80 mm Hg",
+      "incorrect_answers": [
+        "80/120 mm Hg",
+        "180/100 mm Hg",
+        "60/40 mm Hg"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Life Processes",
+      "question": "Blood cells that help in clotting are",
+      "correct_answer": "platelets",
+      "incorrect_answers": [
+        "red blood cells",
+        "lymphocytes",
+        "monocytes"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Life Processes",
+      "question": "Water is carried up a plant through the",
+      "correct_answer": "xylem",
+      "incorrect_answers": [
+        "phloem",
+        "cortex",
+        "pith"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Life Processes",
+      "question": "Food made in the leaves is carried through the",
+      "correct_answer": "phloem",
+      "incorrect_answers": [
+        "xylem",
+        "stomata",
+        "root hairs"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Life Processes",
+      "question": "The largest artery in the human body is the",
+      "correct_answer": "aorta",
+      "incorrect_answers": [
+        "pulmonary artery",
+        "renal artery",
+        "coronary artery"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Life Processes",
+      "question": "Loss of water vapour from the leaves is called",
+      "correct_answer": "transpiration",
+      "incorrect_answers": [
+        "respiration",
+        "translocation",
+        "germination"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Life Processes",
+      "question": "The structural and functional unit of the kidney is the",
+      "correct_answer": "nephron",
+      "incorrect_answers": [
+        "neuron",
+        "alveolus",
+        "villus"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Life Processes",
+      "question": "The main nitrogenous waste in human urine is",
+      "correct_answer": "urea",
+      "incorrect_answers": [
+        "starch",
+        "glucose",
+        "glycogen"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Life Processes",
+      "question": "Urine is stored in the",
+      "correct_answer": "urinary bladder",
+      "incorrect_answers": [
+        "ureter",
+        "kidney",
+        "urethra"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Life Processes",
+      "question": "The tube that carries urine from the kidney to the bladder is the",
+      "correct_answer": "ureter",
+      "incorrect_answers": [
+        "urethra",
+        "renal artery",
+        "nephridium"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Life Processes",
+      "question": "Removing waste from the blood with an artificial kidney is called",
+      "correct_answer": "dialysis",
+      "incorrect_answers": [
+        "transfusion",
+        "digestion",
+        "diffusion"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Life Processes",
+      "question": "ATP stands for",
+      "correct_answer": "Adenosine triphosphate",
+      "incorrect_answers": [
+        "Adenine tripeptide",
+        "Adenosine tetraphosphate",
+        "Amino triphosphate"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Life Processes",
+      "question": "Energy from food is stored in animals in the form of",
+      "correct_answer": "glycogen",
+      "incorrect_answers": [
+        "cellulose",
+        "starch",
+        "lignin"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Life Processes",
+      "question": "Carbohydrates are stored in plants as",
+      "correct_answer": "starch",
+      "incorrect_answers": [
+        "glycogen",
+        "cellulose sap",
+        "protein"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Life Processes",
+      "question": "The digestive juice that has no digestive enzymes is",
+      "correct_answer": "bile",
+      "incorrect_answers": [
+        "saliva",
+        "gastric juice",
+        "pancreatic juice"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Life Processes",
+      "question": "The cells that open and close stomata are",
+      "correct_answer": "guard cells",
+      "incorrect_answers": [
+        "companion cells",
+        "root hair cells",
+        "sieve cells"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Life Processes",
+      "question": "Which animal breathes through its moist skin?",
+      "correct_answer": "Earthworm",
+      "incorrect_answers": [
+        "Fish",
+        "Cockroach",
+        "Lizard"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Life Processes",
+      "question": "Amoeba shows which type of nutrition?",
+      "correct_answer": "Holozoic",
+      "incorrect_answers": [
+        "Autotrophic",
+        "Parasitic",
+        "Saprophytic"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Life Processes",
+      "question": "Milk of magnesia relieves acidity because it is",
+      "correct_answer": "a base that neutralises acid",
+      "incorrect_answers": [
+        "an acid",
+        "a digestive enzyme",
+        "a sugar"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Life Processes",
+      "question": "Digestive enzymes are chemically",
+      "correct_answer": "proteins (biological catalysts)",
+      "incorrect_answers": [
+        "fats",
+        "minerals",
+        "vitamins"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Life Processes",
+      "question": "Muscle cramps after a sprint are caused by the build-up of",
+      "correct_answer": "lactic acid",
+      "incorrect_answers": [
+        "ethanol",
+        "urea",
+        "bile"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Life Processes",
+      "question": "Goats have a longer small intestine than tigers because",
+      "correct_answer": "cellulose takes longer to digest",
+      "incorrect_answers": [
+        "they eat meat",
+        "they drink less water",
+        "they are smaller"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Life Processes",
+      "question": "Villi and alveoli are similar because both",
+      "correct_answer": "increase the surface area",
+      "incorrect_answers": [
+        "make enzymes",
+        "filter urine",
+        "pump blood"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Life Processes",
+      "question": "Fermentation by yeast produces",
+      "correct_answer": "ethanol and carbon dioxide",
+      "incorrect_answers": [
+        "lactic acid only",
+        "oxygen and water",
+        "glucose and oxygen"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Life Processes",
+      "question": "Potassium hydroxide (KOH) is used in the photosynthesis experiment to",
+      "correct_answer": "absorb carbon dioxide",
+      "incorrect_answers": [
+        "absorb oxygen",
+        "give water",
+        "test for starch"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,268 @@
+{
+  "results": [
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Carbon and its Compounds",
+      "question": "The property by which carbon atoms join to form long chains is",
+      "correct_answer": "catenation",
+      "incorrect_answers": [
+        "allotropy",
+        "isomerism",
+        "polymerisation"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Carbon and its Compounds",
+      "question": "The hardest natural allotrope of carbon is",
+      "correct_answer": "diamond",
+      "incorrect_answers": [
+        "graphite",
+        "fullerene",
+        "coal"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Carbon and its Compounds",
+      "question": "Which allotrope of carbon conducts electricity well?",
+      "correct_answer": "Graphite",
+      "incorrect_answers": [
+        "Diamond",
+        "Fullerene (C₆₀)",
+        "Coal"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Carbon and its Compounds",
+      "question": "The general formula of alkanes is",
+      "correct_answer": "CₙH₂ₙ₊₂",
+      "incorrect_answers": [
+        "CₙH₂ₙ",
+        "CₙH₂ₙ₋₂",
+        "CₙHₙ"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Carbon and its Compounds",
+      "question": "The functional group in alcohols is",
+      "correct_answer": "−OH",
+      "incorrect_answers": [
+        "−CHO",
+        "−COOH",
+        "−CO−"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Carbon and its Compounds",
+      "question": "The common name of ethanoic acid is",
+      "correct_answer": "acetic acid",
+      "incorrect_answers": [
+        "formic acid",
+        "citric acid",
+        "lactic acid"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Carbon and its Compounds",
+      "question": "The reaction between an alcohol and a carboxylic acid gives",
+      "correct_answer": "an ester",
+      "incorrect_answers": [
+        "an alkane",
+        "an aldehyde",
+        "a ketone"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Carbon and its Compounds",
+      "question": "Compounds with the same molecular formula but different structures are called",
+      "correct_answer": "isomers",
+      "incorrect_answers": [
+        "isotopes",
+        "allotropes",
+        "polymers"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Carbon and its Compounds",
+      "question": "The simplest hydrocarbon is",
+      "correct_answer": "methane",
+      "incorrect_answers": [
+        "ethane",
+        "ethene",
+        "benzene"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Carbon and its Compounds",
+      "question": "Making soap from oil or fat and an alkali is called",
+      "correct_answer": "saponification",
+      "incorrect_answers": [
+        "esterification",
+        "fermentation",
+        "hydrogenation"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Carbon and its Compounds",
+      "question": "The general formula of alkenes is",
+      "correct_answer": "CₙH₂ₙ",
+      "incorrect_answers": [
+        "CₙH₂ₙ₊₂",
+        "CₙH₂ₙ₋₂",
+        "CₙH₂ₙ₊₁"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Carbon and its Compounds",
+      "question": "The functional group present in propanal is",
+      "correct_answer": "aldehyde",
+      "incorrect_answers": [
+        "alcohol",
+        "ketone",
+        "carboxylic acid"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Carbon and its Compounds",
+      "question": "Which hydrocarbon undergoes addition reactions?",
+      "correct_answer": "C₃H₆",
+      "incorrect_answers": [
+        "CH₄",
+        "C₂H₆",
+        "C₃H₈"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Carbon and its Compounds",
+      "question": "The IUPAC name of CH₃CH₂OH is",
+      "correct_answer": "ethanol",
+      "incorrect_answers": [
+        "methanol",
+        "ethanal",
+        "ethanoic acid"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Carbon and its Compounds",
+      "question": "The gas released when sodium is added to ethanol is",
+      "correct_answer": "H₂",
+      "incorrect_answers": [
+        "O₂",
+        "CO₂",
+        "CH₄"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Carbon and its Compounds",
+      "question": "Which pair belongs to the same homologous series?",
+      "correct_answer": "C₂H₆ and C₃H₈",
+      "incorrect_answers": [
+        "CH₄ and C₂H₄",
+        "C₂H₂ and C₃H₆",
+        "CH₃OH and HCHO"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Carbon and its Compounds",
+      "question": "A hydrocarbon with four carbon and ten hydrogen atoms is",
+      "correct_answer": "butane",
+      "incorrect_answers": [
+        "propane",
+        "pentane",
+        "butene"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Carbon and its Compounds",
+      "question": "The bond between the carbon atoms in ethene is a",
+      "correct_answer": "double bond",
+      "incorrect_answers": [
+        "single bond",
+        "triple bond",
+        "ionic bond"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Carbon and its Compounds",
+      "question": "The number of covalent bonds in ethane (C₂H₆) is",
+      "correct_answer": "7",
+      "incorrect_answers": [
+        "6",
+        "8",
+        "9"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Carbon and its Compounds",
+      "question": "A 5–8% solution of acetic acid in water is called",
+      "correct_answer": "vinegar",
+      "incorrect_answers": [
+        "alcohol",
+        "soap solution",
+        "lime water"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Carbon and its Compounds",
+      "question": "The catalyst used in the hydrogenation of vegetable oils is",
+      "correct_answer": "nickel",
+      "incorrect_answers": [
+        "iron",
+        "zinc",
+        "sodium"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Carbon and its Compounds",
+      "question": "Which of these is NOT an allotrope of carbon?",
+      "correct_answer": "Methane",
+      "incorrect_answers": [
+        "Diamond",
+        "Graphite",
+        "Fullerene"
+      ]
+    }
+  ]
+}

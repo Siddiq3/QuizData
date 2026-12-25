@@ -1,0 +1,124 @@
+{
+  "results": [
+    {
+      "name": "Hindi",
+      "subject": "Hindi",
+      "chapter": "क्रिया, काल और मुहावरे",
+      "question": "'राम खेल रहा है।' वाक्य किस काल में है?",
+      "correct_answer": "वर्तमान काल",
+      "incorrect_answers": [
+        "भूतकाल",
+        "भविष्यत काल",
+        "कोई काल नहीं"
+      ]
+    },
+    {
+      "name": "Hindi",
+      "subject": "Hindi",
+      "chapter": "क्रिया, काल और मुहावरे",
+      "question": "'सीता कल दिल्ली जाएगी।' वाक्य किस काल में है?",
+      "correct_answer": "भविष्यत काल",
+      "incorrect_answers": [
+        "भूतकाल",
+        "वर्तमान काल",
+        "कोई काल नहीं"
+      ]
+    },
+    {
+      "name": "Hindi",
+      "subject": "Hindi",
+      "chapter": "क्रिया, काल और मुहावरे",
+      "question": "'बच्चों ने गीत गाया।' वाक्य किस काल में है?",
+      "correct_answer": "भूतकाल",
+      "incorrect_answers": [
+        "वर्तमान काल",
+        "भविष्यत काल",
+        "कोई काल नहीं"
+      ]
+    },
+    {
+      "name": "Hindi",
+      "subject": "Hindi",
+      "chapter": "क्रिया, काल और मुहावरे",
+      "question": "'सुंदर फूल' में विशेषण कौन-सा है?",
+      "correct_answer": "सुंदर",
+      "incorrect_answers": [
+        "फूल",
+        "दोनों शब्द",
+        "कोई नहीं"
+      ]
+    },
+    {
+      "name": "Hindi",
+      "subject": "Hindi",
+      "chapter": "क्रिया, काल और मुहावरे",
+      "question": "'वह धीरे चलता है।' वाक्य में क्रिया-विशेषण कौन-सा है?",
+      "correct_answer": "धीरे",
+      "incorrect_answers": [
+        "वह",
+        "चलता",
+        "है"
+      ]
+    },
+    {
+      "name": "Hindi",
+      "subject": "Hindi",
+      "chapter": "क्रिया, काल और मुहावरे",
+      "question": "'मैं, तुम, वह' क्या हैं?",
+      "correct_answer": "सर्वनाम",
+      "incorrect_answers": [
+        "संज्ञा",
+        "विशेषण",
+        "क्रिया"
+      ]
+    },
+    {
+      "name": "Hindi",
+      "subject": "Hindi",
+      "chapter": "क्रिया, काल और मुहावरे",
+      "question": "'आँखों का तारा' मुहावरे का अर्थ क्या है?",
+      "correct_answer": "बहुत प्यारा",
+      "incorrect_answers": [
+        "बहुत दूर",
+        "बहुत चमकीला",
+        "आँख का रोग"
+      ]
+    },
+    {
+      "name": "Hindi",
+      "subject": "Hindi",
+      "chapter": "क्रिया, काल और मुहावरे",
+      "question": "'नौ दो ग्यारह होना' मुहावरे का अर्थ क्या है?",
+      "correct_answer": "भाग जाना",
+      "incorrect_answers": [
+        "हिसाब करना",
+        "इकट्ठा होना",
+        "थक जाना"
+      ]
+    },
+    {
+      "name": "Hindi",
+      "subject": "Hindi",
+      "chapter": "क्रिया, काल और मुहावरे",
+      "question": "'ईद का चाँद होना' मुहावरे का अर्थ क्या है?",
+      "correct_answer": "बहुत दिनों बाद दिखाई देना",
+      "incorrect_answers": [
+        "रोज़ मिलना",
+        "बहुत सुंदर होना",
+        "त्योहार मनाना"
+      ]
+    },
+    {
+      "name": "Hindi",
+      "subject": "Hindi",
+      "chapter": "क्रिया, काल और मुहावरे",
+      "question": "'कमर कसना' मुहावरे का अर्थ क्या है?",
+      "correct_answer": "तैयार होना",
+      "incorrect_answers": [
+        "दर्द होना",
+        "कपड़े पहनना",
+        "हार मानना"
+      ]
+    }
+  ]
+}

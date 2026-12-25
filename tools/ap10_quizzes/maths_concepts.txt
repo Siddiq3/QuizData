@@ -1,0 +1,118 @@
+# Real Numbers
+The prime factorisation of 72 is|2³ × 3²|2² × 3²|2³ × 3³|2 × 3³
+The prime factorisation of 120 is|2³ × 3 × 5|2² × 3² × 5|2 × 3² × 5|2 × 3 × 5²
+If p = ab² and q = a²b, where a and b are primes, then HCF(p, q) is|ab|a|b|a²b²
+If HCF(336, 54) = 6, then LCM(336, 54) is|3024|2024|1012|1512
+If HCF(x, 18) = 2 and LCM(x, 18) = 36, then x is|4|2|5|7
+If n is a natural number, 8ⁿ cannot end with the digit|0|2|4|8
+If a and b are co-prime, their HCF is|1|a|b|ab
+If p is prime and p divides a², then p also divides|a|a + 1|2p|p²
+Which of these is a composite number?|4 × 5 + 6 × 7|6² + 1|2 × 3 × 4 − 1|101
+Which of these is an irrational number?|√5|√16|0.75|3/7
+# Polynomials
+The general form of a quadratic polynomial is (a ≠ 0)|ax² + bx + c|ax + b|ax³ + bx² + cx + d|a/x + b
+The graph of a quadratic polynomial is a|parabola|straight line|circle|triangle
+The graph of a linear polynomial is a|straight line|parabola|circle|curve that never meets the axes
+A cubic polynomial can have at most how many zeroes?|3|2|1|4
+Which polynomial has zeroes whose sum is 0?|x² − 9|x² − 3x|x² + 5x + 6|x² + 2x + 1
+Which polynomial has zeroes whose product is 0?|x² − 4x|x² − 4|x² + 4|x² − 5x + 6
+# Pair of Linear Equations in Two Variables
+Which line is parallel to 2x + 3y − 6 = 0?|4x + 6y − 5 = 0|3x + 2y − 6 = 0|2x − 3y − 6 = 0|4x + 6y − 12 = 0
+Which line coincides with 5x − 6y + 7 = 0?|10x − 12y + 14 = 0|10x − 12y + 7 = 0|5x + 6y + 7 = 0|6x − 5y + 7 = 0
+The equations x + y = 5 and 2x + 2y = 19 have|no solution|one solution|two solutions|infinitely many solutions
+A pair of equations with at least one solution is called|consistent|inconsistent|parallel|quadratic
+The line parallel to x − 5y − 18 = 0 that passes through the origin is|x − 5y = 0|5x − y = 0|x + 5y = 0|x − 5y = 18
+Five pens and 12 pencils cost ₹110. The equation is|5x + 12y = 110|12x + 5y = 110 − x|5x − 12y = 110|17xy = 110
+# Quadratic Equations
+A quadratic equation has equal roots when its discriminant is|0|positive|negative|1
+If the discriminant is negative, the equation has|no real roots|equal real roots|two different real roots|one real root
+The quadratic equation with roots 1 and 2 is|x² − 3x + 2 = 0|x² + 3x + 2 = 0|x² − 2x + 1 = 0|x² − x + 2 = 0
+Which equation has roots that are additive inverses of each other?|x² − 16 = 0|x² − 4x = 0|x² + 4x + 4 = 0|x² − 5x + 6 = 0
+Which equation has no real roots?|x² + x + 1 = 0|x² − 4 = 0|x² − 2x + 1 = 0|x² − 5x + 6 = 0
+# Arithmetic Progressions
+A school gives 50 notebooks on day 1 and 10 more each day than the day before. On day 10 it gives|140|150|130|100
+If every term of an AP is increased by 5, the common difference|stays the same|increases by 5|decreases by 5|becomes 5 times
+If x, y, z are in AP, then|x + z = 2y|x + y = 2z|y + z = 2x|y = x + z
+A student plants 5 trees in week 1 and 2 more each week. The AP is|5, 7, 9, 11, ...|5, 10, 20, 40, ...|2, 4, 6, 8, ...|5, 6, 8, 11, ...
+Weekly saving grows by ₹50. If the first amount is ₹150 instead of ₹100, the nth week's saving is|₹50 more|₹50 less|₹100 more|unchanged
+# Triangles
+All circles are|similar|congruent|equal in area|neither similar nor congruent
+Which triangles are always similar?|Equilateral triangles|Isosceles triangles|Scalene triangles|Right triangles
+If △ABC ~ △PQR and ∠A = 100°, then ∠Q + ∠R is|80°|100°|180°|90°
+In △ABC, DE ∥ BC, AD = 1.5 cm, BD = 3 cm and AE = 1 cm. EC is|2 cm|3 cm|4 cm|2.5 cm
+In two similar polygons, the corresponding angles are|equal|proportional only|supplementary|always 90°
+Which figures are NOT always similar?|Rhombuses|Squares|Circles|Equilateral triangles
+# Coordinate Geometry
+The distance of the point (3, 4) from the origin is|5|7|4|25
+Every point on the y-axis has x-coordinate|0|1|equal to y|−1
+The coordinates of the origin are|(0, 0)|(1, 1)|(0, 1)|(1, 0)
+The distance of the point (−6, 8) from the x-axis is|8|6|10|2
+# Introduction to Trigonometry
+The value of sin 60° × cos 30° is|3/4|0|1|√3/4
+sin²θ + cos²θ is equal to|1|0|2|tan²θ
+sec²θ − tan²θ is equal to|1|0|−1|2
+1 + cot²θ is equal to|cosec²θ|sec²θ|tan²θ|sin²θ
+If sec θ = 2 cos θ and θ is acute, then θ is|45°|60°|30°|90°
+If sec θ − tan θ = 1/3, then sec θ + tan θ is|3|1/3|2/3|1
+If 4 tan θ = 3 and θ is acute, then 5 sin θ is|3|4|5|15
+cot θ + tan θ is equal to|sec θ cosec θ|sin θ cos θ|1|2 tan θ
+cosec²θ + sec²θ is equal to|cosec²θ sec²θ|sin²θ cos²θ|1|2
+The value of sin 30° is|1/2|√3/2|1|1/√2
+The value of tan 45° is|1|0|√3|1/√3
+The value of cos 60° is|1/2|√3/2|0|1/√2
+The value of tan 60° is|√3|1/√3|1|2
+# Applications of Trigonometry
+A ramp makes 10° with the ground and reaches 1 m high. To find its length, use|sin θ|cos θ|tan θ|cot θ
+The distance from a building and the angle of elevation are known. To find its height, use|tan θ|sin θ|cos θ|cosec θ
+A pilot looks down at a person. The angle with the horizontal line is the angle of|depression|elevation|incidence|rotation
+A pole's shadow is equal to its height. The Sun's angle of elevation is|45°|30°|60°|90°
+A slide is 3 m high and makes 30° with the ground. Its length is|6 m|4 m|5 m|3 m
+Which value is NOT possible for an acute angle θ?|sin θ = 4/3|sin θ = 3/4|tan θ = 4/3|cos θ = 1/2
+From 15 m away, the angle of elevation of a tree's top is 45°. The tree's height is|15 m|45 m|30 m|25 m
+# Circles
+The angle between a tangent and the radius at the point of contact is|90°|60°|45°|180°
+A line that cuts a circle at two points is a|secant|tangent|radius|normal
+The number of tangents from a point outside a circle is|2|1|0|infinitely many
+The number of tangents from a point inside a circle is|0|1|2|4
+Tangents drawn at the ends of a diameter are|parallel|perpendicular|intersecting|equal to the radius
+The lengths of the two tangents from an external point are|equal|unequal|in the ratio 1 : 2|always zero
+# Areas Related to Circles
+The area of a sector of angle θ in a circle of radius r is|(θ/360) × πr²|(θ/360) × 2πr|(θ/180) × πr²|(θ/180) × 2πr
+The length of an arc of angle θ in a circle of radius r is|(θ/360) × 2πr|(θ/360) × πr²|(θ/180) × 2πr|(θ/90) × πr
+A sector of angle 90° is what part of the circle?|1/4|1/2|3/4|2/3
+The area of a circle inscribed in a square of side 14 cm is (π = 22/7)|154 cm²|196 cm²|44 cm²|616 cm²
+The area of a circular garden of radius 7 m is (π = 22/7)|154 m²|44 m²|22 m²|288 m²
+# Surface Areas and Volumes
+A cylindrical pencil sharpened at one end is a combination of|a cone and a cylinder|a hemisphere and a cylinder|two cylinders|a cone and a sphere
+A gilli (in gilli-danda) is a combination of|two cones and a cylinder|two cylinders|a cone and a cylinder|two spheres
+The volume of a cube is 125 m³. Its side is|5 m|6 m|12 m|25 m
+The total surface area of a cylinder is|2πr(r + h)|πr(r + h)|2πrh|πr²h
+The volume of a sphere of radius r is|(4/3)πr³|(2/3)πr³|4πr²|(1/3)πr³
+The volume of a hemisphere of radius r is|(2/3)πr³|(4/3)πr³|3πr²|(1/3)πr³
+When a solid is melted into another shape, its volume|stays the same|increases|decreases|doubles
+The volume of a cuboid is 440 cm³ and its base area is 88 cm². Its height is|5 cm|4 cm|6 cm|7 cm
+The volumes of two spheres are in the ratio 27 : 64. Their surface areas are in the ratio|9 : 16|3 : 4|27 : 64|4 : 3
+Each side of a cube is increased by 100%. Its volume increases by|700%|100%|300%|800%
+The volume of a cylinder is 448π cm³ and its height is 7 cm. Its radius is|8 cm|64 cm|7 cm|16 cm
+A cylinder, cone and hemisphere have equal bases and heights. Their volumes are in the ratio|3 : 1 : 2|1 : 2 : 3|3 : 2 : 1|2 : 1 : 3
+Two cylinders have radii 2 : 3 and heights 5 : 3. Their volumes are in the ratio|20 : 27|10 : 9|4 : 9|27 : 20
+The total surface area of a cone of radius r and slant height l is|πr(r + l)|πrl|2πr(r + l)|πr(r + 2l)
+# Statistics
+The value that occurs most often in data is the|mode|mean|median|range
+The mid-value of the class 10-20 is|15|10|20|30
+The middle value of data arranged in order is the|median|mean|mode|range
+The class with the highest frequency is the|modal class|median class|first class|cumulative class
+# Probability
+Of 200 riders, 160 wear helmets. The probability that a rider is NOT wearing one is|1/5|4/5|1/4|3/5
+In 100 bottles, 8 are defective. The probability of getting a good bottle is|0.92|0.08|0.80|0.12
+There are 20 neem, 18 banyan and 12 peepal saplings. The probability that one is NOT neem is|3/5|2/5|9/25|6/25
+Which can never be a probability?|−0.5|0.85|3/4|0
+Cards are numbered 1 to 30. The probability of drawing a prime number is|1/3|2/5|1/2|3/10
+In a group of 15 boys and 10 girls, the probability of choosing a girl is|2/5|3/5|2/3|1/2
+Discs are numbered 1 to 90. The probability of a perfect square is|1/10|1/9|3/10|1/90
+Two coins are tossed. The probability of at least one head is|3/4|1/4|1/2|1
+The probability of drawing a red face card from 52 cards is|3/26|3/13|1/13|1/26
+The probability that a non-leap year has 53 Sundays is|1/7|2/7|53/365|7/365
+A die is thrown. The probability of a number less than or equal to 4 is|2/3|1/2|1/3|5/6
+In a deck of cards, the probability of a red spade is|0|1/4|1/2|1/26
+An arrow can point to 1 to 8. The probability of a number greater than 5 is|3/8|5/8|1/2|1/4

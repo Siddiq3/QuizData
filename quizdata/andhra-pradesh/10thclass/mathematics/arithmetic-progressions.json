@@ -1,0 +1,304 @@
+{
+  "results": [
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Arithmetic Progressions",
+      "question": "A school gives 50 notebooks on day 1 and 10 more each day than the day before. On day 10 it gives",
+      "correct_answer": "140",
+      "incorrect_answers": [
+        "150",
+        "130",
+        "100"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Arithmetic Progressions",
+      "question": "If every term of an AP is increased by 5, the common difference",
+      "correct_answer": "stays the same",
+      "incorrect_answers": [
+        "increases by 5",
+        "decreases by 5",
+        "becomes 5 times"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Arithmetic Progressions",
+      "question": "If x, y, z are in AP, then",
+      "correct_answer": "x + z = 2y",
+      "incorrect_answers": [
+        "x + y = 2z",
+        "y + z = 2x",
+        "y = x + z"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Arithmetic Progressions",
+      "question": "A student plants 5 trees in week 1 and 2 more each week. The AP is",
+      "correct_answer": "5, 7, 9, 11, ...",
+      "incorrect_answers": [
+        "5, 10, 20, 40, ...",
+        "2, 4, 6, 8, ...",
+        "5, 6, 8, 11, ..."
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Arithmetic Progressions",
+      "question": "Weekly saving grows by ₹50. If the first amount is ₹150 instead of ₹100, the nth week's saving is",
+      "correct_answer": "₹50 more",
+      "incorrect_answers": [
+        "₹50 less",
+        "₹100 more",
+        "unchanged"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Arithmetic Progressions",
+      "question": "The sum of the first 13 terms of the AP 2, 6, 10, ... is",
+      "correct_answer": "338",
+      "incorrect_answers": [
+        "342",
+        "336",
+        "50"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Arithmetic Progressions",
+      "question": "The sum of the first 60 natural numbers is",
+      "correct_answer": "1830",
+      "incorrect_answers": [
+        "1890",
+        "3600",
+        "1770"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Arithmetic Progressions",
+      "question": "The sum of the first 14 terms of the AP 5, 7, 9, ... is",
+      "correct_answer": "252",
+      "incorrect_answers": [
+        "254",
+        "247",
+        "31"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Arithmetic Progressions",
+      "question": "The 23rd term of the AP 15, 23, 31, ... is",
+      "correct_answer": "191",
+      "incorrect_answers": [
+        "199",
+        "183",
+        "200"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Arithmetic Progressions",
+      "question": "The sum of the first 57 natural numbers is",
+      "correct_answer": "1653",
+      "incorrect_answers": [
+        "1710",
+        "3249",
+        "1596"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Arithmetic Progressions",
+      "question": "The sum of the first 6 terms of the AP 5, 11, 17, ... is",
+      "correct_answer": "120",
+      "incorrect_answers": [
+        "126",
+        "115",
+        "35"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Arithmetic Progressions",
+      "question": "The sum of the first 12 terms of the AP 3, 9, 15, ... is",
+      "correct_answer": "432",
+      "incorrect_answers": [
+        "438",
+        "429",
+        "69"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Arithmetic Progressions",
+      "question": "The sum of the first 12 terms of the AP 9, 14, 19, ... is",
+      "correct_answer": "438",
+      "incorrect_answers": [
+        "443",
+        "429",
+        "64"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Arithmetic Progressions",
+      "question": "The sum of the first 11 terms of the AP 8, 14, 20, ... is",
+      "correct_answer": "418",
+      "incorrect_answers": [
+        "424",
+        "410",
+        "68"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Arithmetic Progressions",
+      "question": "The sum of the first 15 terms of the AP 6, 11, 16, ... is",
+      "correct_answer": "615",
+      "incorrect_answers": [
+        "620",
+        "609",
+        "76"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Arithmetic Progressions",
+      "question": "The sum of the first 16 natural numbers is",
+      "correct_answer": "136",
+      "incorrect_answers": [
+        "152",
+        "256",
+        "120"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Arithmetic Progressions",
+      "question": "The sum of the first 46 natural numbers is",
+      "correct_answer": "1081",
+      "incorrect_answers": [
+        "1127",
+        "2116",
+        "1035"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Arithmetic Progressions",
+      "question": "The 8th term of the AP 1, 5, 9, ... is",
+      "correct_answer": "29",
+      "incorrect_answers": [
+        "33",
+        "25",
+        "34"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Arithmetic Progressions",
+      "question": "The 13th term of the AP 11, 17, 23, ... is",
+      "correct_answer": "83",
+      "incorrect_answers": [
+        "89",
+        "77",
+        "90"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Arithmetic Progressions",
+      "question": "The sum of the first 47 natural numbers is",
+      "correct_answer": "1128",
+      "incorrect_answers": [
+        "1175",
+        "2209",
+        "1081"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Arithmetic Progressions",
+      "question": "The sum of the first 53 natural numbers is",
+      "correct_answer": "1431",
+      "incorrect_answers": [
+        "1484",
+        "2809",
+        "1378"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Arithmetic Progressions",
+      "question": "The sum of the first 45 natural numbers is",
+      "correct_answer": "1035",
+      "incorrect_answers": [
+        "1080",
+        "2025",
+        "990"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Arithmetic Progressions",
+      "question": "The 25th term of the AP 14, 16, 18, ... is",
+      "correct_answer": "62",
+      "incorrect_answers": [
+        "64",
+        "60",
+        "65"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Arithmetic Progressions",
+      "question": "The sum of the first 49 natural numbers is",
+      "correct_answer": "1225",
+      "incorrect_answers": [
+        "1274",
+        "2401",
+        "1176"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Arithmetic Progressions",
+      "question": "The sum of the first 19 natural numbers is",
+      "correct_answer": "190",
+      "incorrect_answers": [
+        "209",
+        "361",
+        "171"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "results": [
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Magnetic Effects of Electric Current",
+      "question": "Who first showed that a current-carrying wire deflects a compass needle?",
+      "correct_answer": "Oersted",
+      "incorrect_answers": [
+        "Faraday",
+        "Ohm",
+        "Lenz"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Magnetic Effects of Electric Current",
+      "question": "A device that converts electrical energy into mechanical energy is",
+      "correct_answer": "an electric motor",
+      "incorrect_answers": [
+        "a generator",
+        "a battery",
+        "a voltmeter"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Magnetic Effects of Electric Current",
+      "question": "Outside a bar magnet, magnetic field lines go from the",
+      "correct_answer": "north pole to the south pole",
+      "incorrect_answers": [
+        "south pole to the north pole",
+        "centre to the ends",
+        "south pole to the centre"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Magnetic Effects of Electric Current",
+      "question": "Two magnetic field lines never",
+      "correct_answer": "cross each other",
+      "incorrect_answers": [
+        "form closed loops",
+        "come close together",
+        "exist around a wire"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Magnetic Effects of Electric Current",
+      "question": "The magnetic field inside a long solenoid carrying current is",
+      "correct_answer": "uniform",
+      "incorrect_answers": [
+        "zero",
+        "circular",
+        "different at every point"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Magnetic Effects of Electric Current",
+      "question": "The direction of the magnetic field around a straight wire is found by the",
+      "correct_answer": "right-hand thumb rule",
+      "incorrect_answers": [
+        "Fleming's left-hand rule",
+        "Ohm's law",
+        "law of reflection"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Magnetic Effects of Electric Current",
+      "question": "The direction of force on a current-carrying conductor in a magnetic field is found by",
+      "correct_answer": "Fleming's left-hand rule",
+      "incorrect_answers": [
+        "right-hand thumb rule",
+        "Joule's law",
+        "Snell's law"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Magnetic Effects of Electric Current",
+      "question": "In Fleming's left-hand rule, the thumb shows the direction of",
+      "correct_answer": "force (motion)",
+      "incorrect_answers": [
+        "current",
+        "magnetic field",
+        "voltage"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Magnetic Effects of Electric Current",
+      "question": "A safety device that melts when too much current flows is a",
+      "correct_answer": "fuse",
+      "incorrect_answers": [
+        "switch",
+        "rheostat",
+        "socket"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Magnetic Effects of Electric Current",
+      "question": "The colour of the live wire's insulation in household circuits is usually",
+      "correct_answer": "red",
+      "incorrect_answers": [
+        "black",
+        "green",
+        "white"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Magnetic Effects of Electric Current",
+      "question": "The colour of the earth wire's insulation is usually",
+      "correct_answer": "green",
+      "incorrect_answers": [
+        "red",
+        "black",
+        "yellow only"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Magnetic Effects of Electric Current",
+      "question": "The frequency of AC supply in India is",
+      "correct_answer": "50 Hz",
+      "incorrect_answers": [
+        "60 Hz",
+        "100 Hz",
+        "220 Hz"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Magnetic Effects of Electric Current",
+      "question": "The household supply voltage in India is about",
+      "correct_answer": "220 V",
+      "incorrect_answers": [
+        "110 V",
+        "440 V",
+        "50 V"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Magnetic Effects of Electric Current",
+      "question": "A short circuit happens when the live wire touches the",
+      "correct_answer": "neutral wire",
+      "incorrect_answers": [
+        "switch",
+        "bulb glass",
+        "plastic socket"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Magnetic Effects of Electric Current",
+      "question": "A magnet made by passing current through a coil around soft iron is an",
+      "correct_answer": "electromagnet",
+      "incorrect_answers": [
+        "permanent magnet",
+        "ammeter",
+        "insulator"
+      ]
+    }
+  ]
+}

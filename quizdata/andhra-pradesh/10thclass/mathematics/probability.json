@@ -4,767 +4,239 @@
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Probability",
-      "question": "If total outcomes are 20 and favourable outcomes are 17, probability is:",
-      "correct_answer": "17/20",
+      "question": "Of 200 riders, 160 wear helmets. The probability that a rider is NOT wearing one is",
+      "correct_answer": "1/5",
       "incorrect_answers": [
-        "20/17",
-        "18/20",
-        "17/21"
+        "4/5",
+        "1/4",
+        "3/5"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Probability",
-      "question": "If total outcomes are 20 and favourable outcomes are 10, probability is:",
-      "correct_answer": "10/20",
+      "question": "In 100 bottles, 8 are defective. The probability of getting a good bottle is",
+      "correct_answer": "0.92",
       "incorrect_answers": [
-        "20/10",
-        "11/20",
-        "10/21"
+        "0.08",
+        "0.80",
+        "0.12"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Probability",
-      "question": "If total outcomes are 9 and favourable outcomes are 5, probability is:",
-      "correct_answer": "5/9",
+      "question": "There are 20 neem, 18 banyan and 12 peepal saplings. The probability that one is NOT neem is",
+      "correct_answer": "3/5",
       "incorrect_answers": [
-        "9/5",
-        "6/9",
-        "5/10"
+        "2/5",
+        "9/25",
+        "6/25"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Probability",
-      "question": "If total outcomes are 9 and favourable outcomes are 7, probability is:",
-      "correct_answer": "7/9",
+      "question": "Which can never be a probability?",
+      "correct_answer": "−0.5",
       "incorrect_answers": [
-        "9/7",
-        "8/9",
-        "7/10"
+        "0.85",
+        "3/4",
+        "0"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Probability",
-      "question": "If total outcomes are 7 and favourable outcomes are 6, probability is:",
-      "correct_answer": "6/7",
+      "question": "Cards are numbered 1 to 30. The probability of drawing a prime number is",
+      "correct_answer": "1/3",
       "incorrect_answers": [
-        "7/6",
-        "7/7",
-        "6/8"
+        "2/5",
+        "1/2",
+        "3/10"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Probability",
-      "question": "If total outcomes are 6 and favourable outcomes are 5, probability is:",
-      "correct_answer": "5/6",
+      "question": "In a group of 15 boys and 10 girls, the probability of choosing a girl is",
+      "correct_answer": "2/5",
       "incorrect_answers": [
-        "6/5",
-        "6/6",
-        "5/7"
+        "3/5",
+        "2/3",
+        "1/2"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Probability",
-      "question": "If total outcomes are 17 and favourable outcomes are 6, probability is:",
-      "correct_answer": "6/17",
+      "question": "Discs are numbered 1 to 90. The probability of a perfect square is",
+      "correct_answer": "1/10",
       "incorrect_answers": [
-        "17/6",
-        "7/17",
-        "6/18"
+        "1/9",
+        "3/10",
+        "1/90"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Probability",
-      "question": "If total outcomes are 19 and favourable outcomes are 16, probability is:",
-      "correct_answer": "16/19",
+      "question": "Two coins are tossed. The probability of at least one head is",
+      "correct_answer": "3/4",
       "incorrect_answers": [
-        "19/16",
-        "17/19",
-        "16/20"
+        "1/4",
+        "1/2",
+        "1"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Probability",
-      "question": "If total outcomes are 8 and favourable outcomes are 6, probability is:",
-      "correct_answer": "6/8",
+      "question": "The probability of drawing a red face card from 52 cards is",
+      "correct_answer": "3/26",
       "incorrect_answers": [
-        "8/6",
-        "7/8",
-        "6/9"
+        "3/13",
+        "1/13",
+        "1/26"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Probability",
-      "question": "If total outcomes are 20 and favourable outcomes are 8, probability is:",
-      "correct_answer": "8/20",
-      "incorrect_answers": [
-        "20/8",
-        "9/20",
-        "8/21"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Probability",
-      "question": "If total outcomes are 10 and favourable outcomes are 4, probability is:",
-      "correct_answer": "4/10",
-      "incorrect_answers": [
-        "10/4",
-        "5/10",
-        "4/11"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Probability",
-      "question": "If total outcomes are 13 and favourable outcomes are 6, probability is:",
-      "correct_answer": "6/13",
-      "incorrect_answers": [
-        "13/6",
-        "7/13",
-        "6/14"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Probability",
-      "question": "If total outcomes are 18 and favourable outcomes are 5, probability is:",
-      "correct_answer": "5/18",
-      "incorrect_answers": [
-        "18/5",
-        "6/18",
-        "5/19"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Probability",
-      "question": "If total outcomes are 17 and favourable outcomes are 3, probability is:",
-      "correct_answer": "3/17",
-      "incorrect_answers": [
-        "17/3",
-        "4/17",
-        "3/18"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Probability",
-      "question": "If total outcomes are 19 and favourable outcomes are 11, probability is:",
-      "correct_answer": "11/19",
-      "incorrect_answers": [
-        "19/11",
-        "12/19",
-        "11/20"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Probability",
-      "question": "If total outcomes are 13 and favourable outcomes are 12, probability is:",
-      "correct_answer": "12/13",
-      "incorrect_answers": [
-        "13/12",
-        "13/13",
-        "12/14"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Probability",
-      "question": "If total outcomes are 18 and favourable outcomes are 1, probability is:",
-      "correct_answer": "1/18",
-      "incorrect_answers": [
-        "18/1",
-        "2/18",
-        "1/19"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Probability",
-      "question": "If total outcomes are 8 and favourable outcomes are 2, probability is:",
-      "correct_answer": "2/8",
-      "incorrect_answers": [
-        "8/2",
-        "3/8",
-        "2/9"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Probability",
-      "question": "If total outcomes are 6 and favourable outcomes are 3, probability is:",
-      "correct_answer": "3/6",
-      "incorrect_answers": [
-        "6/3",
-        "4/6",
-        "3/7"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Probability",
-      "question": "If total outcomes are 18 and favourable outcomes are 11, probability is:",
-      "correct_answer": "11/18",
-      "incorrect_answers": [
-        "18/11",
-        "12/18",
-        "11/19"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Probability",
-      "question": "If total outcomes are 12 and favourable outcomes are 5, probability is:",
-      "correct_answer": "5/12",
-      "incorrect_answers": [
-        "12/5",
-        "6/12",
-        "5/13"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Probability",
-      "question": "If total outcomes are 19 and favourable outcomes are 13, probability is:",
-      "correct_answer": "13/19",
-      "incorrect_answers": [
-        "19/13",
-        "14/19",
-        "13/20"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Probability",
-      "question": "If total outcomes are 12 and favourable outcomes are 3, probability is:",
-      "correct_answer": "3/12",
-      "incorrect_answers": [
-        "12/3",
-        "4/12",
-        "3/13"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Probability",
-      "question": "If total outcomes are 11 and favourable outcomes are 4, probability is:",
-      "correct_answer": "4/11",
-      "incorrect_answers": [
-        "11/4",
-        "5/11",
-        "4/12"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Probability",
-      "question": "If total outcomes are 17 and favourable outcomes are 15, probability is:",
-      "correct_answer": "15/17",
-      "incorrect_answers": [
-        "17/15",
-        "16/17",
-        "15/18"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Probability",
-      "question": "If total outcomes are 9 and favourable outcomes are 4, probability is:",
-      "correct_answer": "4/9",
-      "incorrect_answers": [
-        "9/4",
-        "5/9",
-        "4/10"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Probability",
-      "question": "If total outcomes are 17 and favourable outcomes are 4, probability is:",
-      "correct_answer": "4/17",
-      "incorrect_answers": [
-        "17/4",
-        "5/17",
-        "4/18"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Probability",
-      "question": "If total outcomes are 19 and favourable outcomes are 2, probability is:",
-      "correct_answer": "2/19",
-      "incorrect_answers": [
-        "19/2",
-        "3/19",
-        "2/20"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Probability",
-      "question": "If total outcomes are 11 and favourable outcomes are 7, probability is:",
-      "correct_answer": "7/11",
-      "incorrect_answers": [
-        "11/7",
-        "8/11",
-        "7/12"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Probability",
-      "question": "If total outcomes are 15 and favourable outcomes are 3, probability is:",
-      "correct_answer": "3/15",
-      "incorrect_answers": [
-        "15/3",
-        "4/15",
-        "3/16"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Probability",
-      "question": "If total outcomes are 10 and favourable outcomes are 3, probability is:",
-      "correct_answer": "3/10",
-      "incorrect_answers": [
-        "10/3",
-        "4/10",
-        "3/11"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Probability",
-      "question": "If total outcomes are 7 and favourable outcomes are 2, probability is:",
-      "correct_answer": "2/7",
-      "incorrect_answers": [
-        "7/2",
-        "3/7",
-        "2/8"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Probability",
-      "question": "If total outcomes are 14 and favourable outcomes are 10, probability is:",
-      "correct_answer": "10/14",
-      "incorrect_answers": [
-        "14/10",
-        "11/14",
-        "10/15"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Probability",
-      "question": "If total outcomes are 6 and favourable outcomes are 2, probability is:",
-      "correct_answer": "2/6",
-      "incorrect_answers": [
-        "6/2",
-        "3/6",
-        "2/7"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Probability",
-      "question": "If total outcomes are 7 and favourable outcomes are 3, probability is:",
-      "correct_answer": "3/7",
-      "incorrect_answers": [
-        "7/3",
-        "4/7",
-        "3/8"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Probability",
-      "question": "If total outcomes are 20 and favourable outcomes are 6, probability is:",
-      "correct_answer": "6/20",
-      "incorrect_answers": [
-        "20/6",
-        "7/20",
-        "6/21"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Probability",
-      "question": "If total outcomes are 7 and favourable outcomes are 5, probability is:",
-      "correct_answer": "5/7",
-      "incorrect_answers": [
-        "7/5",
-        "6/7",
-        "5/8"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Probability",
-      "question": "If total outcomes are 15 and favourable outcomes are 10, probability is:",
-      "correct_answer": "10/15",
-      "incorrect_answers": [
-        "15/10",
-        "11/15",
-        "10/16"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Probability",
-      "question": "If total outcomes are 18 and favourable outcomes are 16, probability is:",
-      "correct_answer": "16/18",
-      "incorrect_answers": [
-        "18/16",
-        "17/18",
-        "16/19"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Probability",
-      "question": "If total outcomes are 15 and favourable outcomes are 4, probability is:",
-      "correct_answer": "4/15",
-      "incorrect_answers": [
-        "15/4",
-        "5/15",
-        "4/16"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Probability",
-      "question": "If total outcomes are 7 and favourable outcomes are 1, probability is:",
+      "question": "The probability that a non-leap year has 53 Sundays is",
       "correct_answer": "1/7",
       "incorrect_answers": [
-        "7/1",
         "2/7",
-        "1/8"
+        "53/365",
+        "7/365"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Probability",
-      "question": "If total outcomes are 17 and favourable outcomes are 5, probability is:",
-      "correct_answer": "5/17",
+      "question": "A die is thrown. The probability of a number less than or equal to 4 is",
+      "correct_answer": "2/3",
       "incorrect_answers": [
-        "17/5",
-        "6/17",
-        "5/18"
+        "1/2",
+        "1/3",
+        "5/6"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Probability",
-      "question": "If total outcomes are 20 and favourable outcomes are 4, probability is:",
-      "correct_answer": "4/20",
+      "question": "In a deck of cards, the probability of a red spade is",
+      "correct_answer": "0",
       "incorrect_answers": [
-        "20/4",
-        "5/20",
-        "4/21"
+        "1/4",
+        "1/2",
+        "1/26"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Probability",
-      "question": "If total outcomes are 8 and favourable outcomes are 3, probability is:",
+      "question": "An arrow can point to 1 to 8. The probability of a number greater than 5 is",
       "correct_answer": "3/8",
       "incorrect_answers": [
-        "8/3",
-        "4/8",
-        "3/9"
+        "5/8",
+        "1/2",
+        "1/4"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Probability",
-      "question": "If total outcomes are 13 and favourable outcomes are 3, probability is:",
-      "correct_answer": "3/13",
+      "question": "Two dice are thrown. The probability that the sum is 4 is",
+      "correct_answer": "1/12",
       "incorrect_answers": [
-        "13/3",
-        "4/13",
-        "3/14"
+        "1/9",
+        "1/6",
+        "1/11"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Probability",
-      "question": "If total outcomes are 9 and favourable outcomes are 8, probability is:",
-      "correct_answer": "8/9",
+      "question": "If P(E) = 0.65, then P(not E) is",
+      "correct_answer": "0.35",
       "incorrect_answers": [
-        "9/8",
-        "9/9",
-        "8/10"
+        "1.65",
+        "0.7",
+        "0.40"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Probability",
-      "question": "If total outcomes are 12 and favourable outcomes are 2, probability is:",
-      "correct_answer": "2/12",
-      "incorrect_answers": [
-        "12/2",
-        "3/12",
-        "2/13"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Probability",
-      "question": "If total outcomes are 17 and favourable outcomes are 11, probability is:",
-      "correct_answer": "11/17",
-      "incorrect_answers": [
-        "17/11",
-        "12/17",
-        "11/18"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Probability",
-      "question": "If total outcomes are 7 and favourable outcomes are 4, probability is:",
-      "correct_answer": "4/7",
-      "incorrect_answers": [
-        "7/4",
-        "5/7",
-        "4/8"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Probability",
-      "question": "If total outcomes are 6 and favourable outcomes are 1, probability is:",
-      "correct_answer": "1/6",
-      "incorrect_answers": [
-        "6/1",
-        "2/6",
-        "1/7"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Probability",
-      "question": "If total outcomes are 15 and favourable outcomes are 1, probability is:",
-      "correct_answer": "1/15",
-      "incorrect_answers": [
-        "15/1",
-        "2/15",
-        "1/16"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Probability",
-      "question": "If total outcomes are 20 and favourable outcomes are 15, probability is:",
-      "correct_answer": "15/20",
-      "incorrect_answers": [
-        "20/15",
-        "16/20",
-        "15/21"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Probability",
-      "question": "If total outcomes are 20 and favourable outcomes are 12, probability is:",
-      "correct_answer": "12/20",
-      "incorrect_answers": [
-        "20/12",
-        "13/20",
-        "12/21"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Probability",
-      "question": "If total outcomes are 8 and favourable outcomes are 5, probability is:",
-      "correct_answer": "5/8",
-      "incorrect_answers": [
-        "8/5",
-        "6/8",
-        "5/9"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Probability",
-      "question": "If total outcomes are 9 and favourable outcomes are 6, probability is:",
-      "correct_answer": "6/9",
-      "incorrect_answers": [
-        "9/6",
-        "7/9",
-        "6/10"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Probability",
-      "question": "If total outcomes are 9 and favourable outcomes are 1, probability is:",
+      "question": "Two dice are thrown. The probability that the sum is 9 is",
       "correct_answer": "1/9",
       "incorrect_answers": [
-        "9/1",
+        "5/36",
+        "1/6",
+        "7/36"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Probability",
+      "question": "Two dice are thrown. The probability that the sum is 8 is",
+      "correct_answer": "5/36",
+      "incorrect_answers": [
+        "1/6",
         "2/9",
-        "1/10"
+        "1/15"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Probability",
-      "question": "If total outcomes are 16 and favourable outcomes are 5, probability is:",
-      "correct_answer": "5/16",
+      "question": "Two dice are thrown. The probability that the sum is 7 is",
+      "correct_answer": "1/6",
       "incorrect_answers": [
-        "16/5",
-        "6/16",
-        "5/17"
+        "7/36",
+        "1/12",
+        "1/4"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Probability",
-      "question": "If total outcomes are 12 and favourable outcomes are 8, probability is:",
-      "correct_answer": "8/12",
+      "question": "Two dice are thrown. The probability that the sum is 5 is",
+      "correct_answer": "1/9",
       "incorrect_answers": [
-        "12/8",
-        "9/12",
-        "8/13"
+        "5/36",
+        "1/6",
+        "7/36"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Probability",
-      "question": "If total outcomes are 10 and favourable outcomes are 5, probability is:",
-      "correct_answer": "5/10",
+      "question": "Two dice are thrown. The probability that the sum is 12 is",
+      "correct_answer": "1/36",
       "incorrect_answers": [
-        "10/5",
-        "6/10",
-        "5/11"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Probability",
-      "question": "If total outcomes are 6 and favourable outcomes are 4, probability is:",
-      "correct_answer": "4/6",
-      "incorrect_answers": [
-        "6/4",
-        "5/6",
-        "4/7"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Probability",
-      "question": "If total outcomes are 17 and favourable outcomes are 16, probability is:",
-      "correct_answer": "16/17",
-      "incorrect_answers": [
-        "17/16",
-        "17/17",
-        "16/18"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Probability",
-      "question": "If total outcomes are 13 and favourable outcomes are 8, probability is:",
-      "correct_answer": "8/13",
-      "incorrect_answers": [
-        "13/8",
-        "9/13",
-        "8/14"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Probability",
-      "question": "If total outcomes are 16 and favourable outcomes are 11, probability is:",
-      "correct_answer": "11/16",
-      "incorrect_answers": [
-        "16/11",
-        "12/16",
-        "11/17"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Probability",
-      "question": "If total outcomes are 8 and favourable outcomes are 1, probability is:",
-      "correct_answer": "1/8",
-      "incorrect_answers": [
-        "8/1",
-        "2/8",
+        "1/18",
+        "1/6",
         "1/9"
       ]
     },
@@ -772,432 +244,156 @@
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Probability",
-      "question": "If total outcomes are 15 and favourable outcomes are 14, probability is:",
-      "correct_answer": "14/15",
+      "question": "If P(E) = 0.2, then P(not E) is",
+      "correct_answer": "0.8",
       "incorrect_answers": [
-        "15/14",
-        "15/15",
-        "14/16"
+        "1.2",
+        "0.25",
+        "0.85"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Probability",
-      "question": "If total outcomes are 16 and favourable outcomes are 4, probability is:",
-      "correct_answer": "4/16",
+      "question": "If P(E) = 0.25, then P(not E) is",
+      "correct_answer": "0.75",
       "incorrect_answers": [
-        "16/4",
-        "5/16",
-        "4/17"
+        "1.25",
+        "0.3",
+        "0.80"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Probability",
-      "question": "If total outcomes are 16 and favourable outcomes are 2, probability is:",
-      "correct_answer": "2/16",
+      "question": "Two dice are thrown. The probability that the sum is 2 is",
+      "correct_answer": "1/36",
       "incorrect_answers": [
-        "16/2",
-        "3/16",
-        "2/17"
+        "1/18",
+        "1/6",
+        "1/9"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Probability",
-      "question": "If total outcomes are 11 and favourable outcomes are 6, probability is:",
-      "correct_answer": "6/11",
+      "question": "A bag has 4 red, 8 blue and 6 green balls. The probability of drawing a red ball is",
+      "correct_answer": "2/9",
       "incorrect_answers": [
-        "11/6",
-        "7/11",
-        "6/12"
+        "7/9",
+        "1/4",
+        "5/18"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Probability",
-      "question": "If total outcomes are 14 and favourable outcomes are 2, probability is:",
-      "correct_answer": "2/14",
+      "question": "If P(E) = 0.55, then P(not E) is",
+      "correct_answer": "0.45",
       "incorrect_answers": [
-        "14/2",
-        "3/14",
-        "2/15"
+        "1.55",
+        "0.6",
+        "0.50"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Probability",
-      "question": "If total outcomes are 8 and favourable outcomes are 7, probability is:",
-      "correct_answer": "7/8",
+      "question": "A bag has 5 red, 6 blue and 5 green balls. The probability of drawing a green ball is",
+      "correct_answer": "5/16",
       "incorrect_answers": [
-        "8/7",
-        "8/8",
-        "7/9"
+        "11/16",
+        "1/5",
+        "3/8"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Probability",
-      "question": "If total outcomes are 13 and favourable outcomes are 7, probability is:",
-      "correct_answer": "7/13",
+      "question": "A bag has 8 red, 6 blue and 7 green balls. The probability of drawing a red ball is",
+      "correct_answer": "8/21",
       "incorrect_answers": [
-        "13/7",
-        "8/13",
-        "7/14"
+        "13/21",
+        "1/8",
+        "3/7"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Probability",
-      "question": "If total outcomes are 16 and favourable outcomes are 3, probability is:",
-      "correct_answer": "3/16",
+      "question": "A bag has 5 red, 3 blue and 8 green balls. The probability of drawing a red ball is",
+      "correct_answer": "5/16",
       "incorrect_answers": [
-        "16/3",
-        "4/16",
-        "3/17"
+        "11/16",
+        "1/5",
+        "3/8"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Probability",
-      "question": "If total outcomes are 12 and favourable outcomes are 7, probability is:",
-      "correct_answer": "7/12",
+      "question": "Two dice are thrown. The probability that the sum is 11 is",
+      "correct_answer": "1/18",
       "incorrect_answers": [
-        "12/7",
-        "8/12",
-        "7/13"
+        "1/12",
+        "1/6",
+        "5/36"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Probability",
-      "question": "If total outcomes are 19 and favourable outcomes are 6, probability is:",
-      "correct_answer": "6/19",
+      "question": "Two dice are thrown. The probability that the sum is 3 is",
+      "correct_answer": "1/18",
       "incorrect_answers": [
-        "19/6",
-        "7/19",
-        "6/20"
+        "1/12",
+        "1/6",
+        "5/36"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Probability",
-      "question": "If total outcomes are 12 and favourable outcomes are 6, probability is:",
-      "correct_answer": "6/12",
+      "question": "If P(E) = 0.05, then P(not E) is",
+      "correct_answer": "0.95",
       "incorrect_answers": [
-        "12/6",
-        "7/12",
-        "6/13"
+        "1.05",
+        "0.1",
+        "1.00"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Probability",
-      "question": "If total outcomes are 13 and favourable outcomes are 2, probability is:",
-      "correct_answer": "2/13",
+      "question": "If P(E) = 0.4, then P(not E) is",
+      "correct_answer": "0.6",
       "incorrect_answers": [
-        "13/2",
-        "3/13",
-        "2/14"
+        "1.4",
+        "0.45",
+        "0.65"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Probability",
-      "question": "If total outcomes are 13 and favourable outcomes are 10, probability is:",
-      "correct_answer": "10/13",
+      "question": "A bag has 2 red, 8 blue and 5 green balls. The probability of drawing a green ball is",
+      "correct_answer": "1/3",
       "incorrect_answers": [
-        "13/10",
-        "11/13",
-        "10/14"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Probability",
-      "question": "If total outcomes are 12 and favourable outcomes are 4, probability is:",
-      "correct_answer": "4/12",
-      "incorrect_answers": [
-        "12/4",
-        "5/12",
-        "4/13"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Probability",
-      "question": "If total outcomes are 20 and favourable outcomes are 9, probability is:",
-      "correct_answer": "9/20",
-      "incorrect_answers": [
-        "20/9",
-        "10/20",
-        "9/21"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Probability",
-      "question": "If total outcomes are 15 and favourable outcomes are 13, probability is:",
-      "correct_answer": "13/15",
-      "incorrect_answers": [
-        "15/13",
-        "14/15",
-        "13/16"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Probability",
-      "question": "If total outcomes are 18 and favourable outcomes are 15, probability is:",
-      "correct_answer": "15/18",
-      "incorrect_answers": [
-        "18/15",
-        "16/18",
-        "15/19"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Probability",
-      "question": "If total outcomes are 16 and favourable outcomes are 6, probability is:",
-      "correct_answer": "6/16",
-      "incorrect_answers": [
-        "16/6",
-        "7/16",
-        "6/17"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Probability",
-      "question": "If total outcomes are 14 and favourable outcomes are 9, probability is:",
-      "correct_answer": "9/14",
-      "incorrect_answers": [
-        "14/9",
-        "10/14",
-        "9/15"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Probability",
-      "question": "If total outcomes are 16 and favourable outcomes are 14, probability is:",
-      "correct_answer": "14/16",
-      "incorrect_answers": [
-        "16/14",
-        "15/16",
-        "14/17"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Probability",
-      "question": "If total outcomes are 14 and favourable outcomes are 5, probability is:",
-      "correct_answer": "5/14",
-      "incorrect_answers": [
-        "14/5",
-        "6/14",
-        "5/15"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Probability",
-      "question": "If total outcomes are 16 and favourable outcomes are 9, probability is:",
-      "correct_answer": "9/16",
-      "incorrect_answers": [
-        "16/9",
-        "10/16",
-        "9/17"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Probability",
-      "question": "If total outcomes are 8 and favourable outcomes are 4, probability is:",
-      "correct_answer": "4/8",
-      "incorrect_answers": [
-        "8/4",
-        "5/8",
-        "4/9"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Probability",
-      "question": "If total outcomes are 15 and favourable outcomes are 2, probability is:",
-      "correct_answer": "2/15",
-      "incorrect_answers": [
-        "15/2",
-        "3/15",
-        "2/16"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Probability",
-      "question": "If total outcomes are 17 and favourable outcomes are 9, probability is:",
-      "correct_answer": "9/17",
-      "incorrect_answers": [
-        "17/9",
-        "10/17",
-        "9/18"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Probability",
-      "question": "If total outcomes are 10 and favourable outcomes are 6, probability is:",
-      "correct_answer": "6/10",
-      "incorrect_answers": [
-        "10/6",
-        "7/10",
-        "6/11"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Probability",
-      "question": "If total outcomes are 10 and favourable outcomes are 9, probability is:",
-      "correct_answer": "9/10",
-      "incorrect_answers": [
-        "10/9",
-        "10/10",
-        "9/11"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Probability",
-      "question": "If total outcomes are 16 and favourable outcomes are 1, probability is:",
-      "correct_answer": "1/16",
-      "incorrect_answers": [
-        "16/1",
-        "2/16",
-        "1/17"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Probability",
-      "question": "If total outcomes are 16 and favourable outcomes are 7, probability is:",
-      "correct_answer": "7/16",
-      "incorrect_answers": [
-        "16/7",
-        "8/16",
-        "7/17"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Probability",
-      "question": "If total outcomes are 19 and favourable outcomes are 7, probability is:",
-      "correct_answer": "7/19",
-      "incorrect_answers": [
-        "19/7",
-        "8/19",
-        "7/20"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Probability",
-      "question": "If total outcomes are 11 and favourable outcomes are 9, probability is:",
-      "correct_answer": "9/11",
-      "incorrect_answers": [
-        "11/9",
-        "10/11",
-        "9/12"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Probability",
-      "question": "If total outcomes are 10 and favourable outcomes are 2, probability is:",
-      "correct_answer": "2/10",
-      "incorrect_answers": [
-        "10/2",
-        "3/10",
-        "2/11"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Probability",
-      "question": "If total outcomes are 14 and favourable outcomes are 13, probability is:",
-      "correct_answer": "13/14",
-      "incorrect_answers": [
-        "14/13",
-        "14/14",
-        "13/15"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Probability",
-      "question": "If total outcomes are 13 and favourable outcomes are 1, probability is:",
-      "correct_answer": "1/13",
-      "incorrect_answers": [
-        "13/1",
-        "2/13",
-        "1/14"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Probability",
-      "question": "If total outcomes are 18 and favourable outcomes are 7, probability is:",
-      "correct_answer": "7/18",
-      "incorrect_answers": [
-        "18/7",
-        "8/18",
-        "7/19"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Probability",
-      "question": "If total outcomes are 16 and favourable outcomes are 8, probability is:",
-      "correct_answer": "8/16",
-      "incorrect_answers": [
-        "16/8",
-        "9/16",
-        "8/17"
+        "2/3",
+        "1/5",
+        "2/5"
       ]
     }
   ]

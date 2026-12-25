@@ -1,0 +1,124 @@
+{
+  "results": [
+    {
+      "name": "Hindi",
+      "subject": "Hindi",
+      "chapter": "तत्सम, तद्भव और उपसर्ग, प्रत्यय",
+      "question": "'सूरज' का तत्सम रूप क्या है?",
+      "correct_answer": "सूर्य",
+      "incorrect_answers": [
+        "भानु",
+        "रवि",
+        "दिनकर"
+      ]
+    },
+    {
+      "name": "Hindi",
+      "subject": "Hindi",
+      "chapter": "तत्सम, तद्भव और उपसर्ग, प्रत्यय",
+      "question": "'दूध' का तत्सम रूप क्या है?",
+      "correct_answer": "दुग्ध",
+      "incorrect_answers": [
+        "दही",
+        "दूधिया",
+        "दूधवाला"
+      ]
+    },
+    {
+      "name": "Hindi",
+      "subject": "Hindi",
+      "chapter": "तत्सम, तद्भव और उपसर्ग, प्रत्यय",
+      "question": "'रात' का तत्सम रूप क्या है?",
+      "correct_answer": "रात्रि",
+      "incorrect_answers": [
+        "निशा",
+        "रजनी",
+        "रातें"
+      ]
+    },
+    {
+      "name": "Hindi",
+      "subject": "Hindi",
+      "chapter": "तत्सम, तद्भव और उपसर्ग, प्रत्यय",
+      "question": "'हाथ' का तत्सम रूप क्या है?",
+      "correct_answer": "हस्त",
+      "incorrect_answers": [
+        "हाथी",
+        "हाथों",
+        "हथेली"
+      ]
+    },
+    {
+      "name": "Hindi",
+      "subject": "Hindi",
+      "chapter": "तत्सम, तद्भव और उपसर्ग, प्रत्यय",
+      "question": "'अग्नि' का तद्भव रूप क्या है?",
+      "correct_answer": "आग",
+      "incorrect_answers": [
+        "अनल",
+        "पावक",
+        "ज्वाला"
+      ]
+    },
+    {
+      "name": "Hindi",
+      "subject": "Hindi",
+      "chapter": "तत्सम, तद्भव और उपसर्ग, प्रत्यय",
+      "question": "'गाँव' का तत्सम रूप क्या है?",
+      "correct_answer": "ग्राम",
+      "incorrect_answers": [
+        "नगर",
+        "देहात",
+        "गँवार"
+      ]
+    },
+    {
+      "name": "Hindi",
+      "subject": "Hindi",
+      "chapter": "तत्सम, तद्भव और उपसर्ग, प्रत्यय",
+      "question": "'सपूत' में उपसर्ग क्या है?",
+      "correct_answer": "स",
+      "incorrect_answers": [
+        "सप",
+        "पूत",
+        "त"
+      ]
+    },
+    {
+      "name": "Hindi",
+      "subject": "Hindi",
+      "chapter": "तत्सम, तद्भव और उपसर्ग, प्रत्यय",
+      "question": "'बेईमान' में उपसर्ग क्या है?",
+      "correct_answer": "बे",
+      "incorrect_answers": [
+        "बेई",
+        "मान",
+        "न"
+      ]
+    },
+    {
+      "name": "Hindi",
+      "subject": "Hindi",
+      "chapter": "तत्सम, तद्भव और उपसर्ग, प्रत्यय",
+      "question": "'सफलता' में प्रत्यय क्या है?",
+      "correct_answer": "ता",
+      "incorrect_answers": [
+        "स",
+        "फल",
+        "सफल"
+      ]
+    },
+    {
+      "name": "Hindi",
+      "subject": "Hindi",
+      "chapter": "तत्सम, तद्भव और उपसर्ग, प्रत्यय",
+      "question": "'लिखावट' में प्रत्यय क्या है?",
+      "correct_answer": "आवट",
+      "incorrect_answers": [
+        "लिख",
+        "लि",
+        "वट्ट"
+      ]
+    }
+  ]
+}

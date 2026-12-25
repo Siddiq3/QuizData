@@ -1,0 +1,34 @@
+{
+  "results": [
+    {
+      "subject": "Biological Science",
+      "chapter": "Life Processes",
+      "slug": "life-processes",
+      "file": "life-processes.json"
+    },
+    {
+      "subject": "Biological Science",
+      "chapter": "Control and Coordination",
+      "slug": "control-and-coordination",
+      "file": "control-and-coordination.json"
+    },
+    {
+      "subject": "Biological Science",
+      "chapter": "How do Organisms Reproduce?",
+      "slug": "how-do-organisms-reproduce",
+      "file": "how-do-organisms-reproduce.json"
+    },
+    {
+      "subject": "Biological Science",
+      "chapter": "Heredity",
+      "slug": "heredity",
+      "file": "heredity.json"
+    },
+    {
+      "subject": "Biological Science",
+      "chapter": "Our Environment",
+      "slug": "our-environment",
+      "file": "our-environment.json"
+    }
+  ]
+}

@@ -1,0 +1,244 @@
+{
+  "results": [
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Circles",
+      "question": "The angle between a tangent and the radius at the point of contact is",
+      "correct_answer": "90°",
+      "incorrect_answers": [
+        "60°",
+        "45°",
+        "180°"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Circles",
+      "question": "A line that cuts a circle at two points is a",
+      "correct_answer": "secant",
+      "incorrect_answers": [
+        "tangent",
+        "radius",
+        "normal"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Circles",
+      "question": "The number of tangents from a point outside a circle is",
+      "correct_answer": "2",
+      "incorrect_answers": [
+        "1",
+        "0",
+        "infinitely many"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Circles",
+      "question": "The number of tangents from a point inside a circle is",
+      "correct_answer": "0",
+      "incorrect_answers": [
+        "1",
+        "2",
+        "4"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Circles",
+      "question": "Tangents drawn at the ends of a diameter are",
+      "correct_answer": "parallel",
+      "incorrect_answers": [
+        "perpendicular",
+        "intersecting",
+        "equal to the radius"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Circles",
+      "question": "The lengths of the two tangents from an external point are",
+      "correct_answer": "equal",
+      "incorrect_answers": [
+        "unequal",
+        "in the ratio 1 : 2",
+        "always zero"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Circles",
+      "question": "A point is 30 cm from the centre of a circle of radius 18 cm. The length of the tangent from it is",
+      "correct_answer": "24 cm",
+      "incorrect_answers": [
+        "18 cm",
+        "12 cm",
+        "25 cm"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Circles",
+      "question": "Two tangents from a point meet at an angle of 80°. The angle between the radii to the points of contact is",
+      "correct_answer": "100°",
+      "incorrect_answers": [
+        "80°",
+        "280°",
+        "40°"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Circles",
+      "question": "Two tangents from a point meet at an angle of 40°. The angle between the radii to the points of contact is",
+      "correct_answer": "140°",
+      "incorrect_answers": [
+        "40°",
+        "320°",
+        "20°"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Circles",
+      "question": "A point is 26 cm from the centre of a circle of radius 24 cm. The length of the tangent from it is",
+      "correct_answer": "10 cm",
+      "incorrect_answers": [
+        "24 cm",
+        "2 cm",
+        "11 cm"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Circles",
+      "question": "Two tangents from a point meet at an angle of 50°. The angle between the radii to the points of contact is",
+      "correct_answer": "130°",
+      "incorrect_answers": [
+        "50°",
+        "310°",
+        "25°"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Circles",
+      "question": "A point is 10 cm from the centre of a circle of radius 8 cm. The length of the tangent from it is",
+      "correct_answer": "6 cm",
+      "incorrect_answers": [
+        "8 cm",
+        "2 cm",
+        "7 cm"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Circles",
+      "question": "Two tangents from a point meet at an angle of 70°. The angle between the radii to the points of contact is",
+      "correct_answer": "110°",
+      "incorrect_answers": [
+        "70°",
+        "290°",
+        "35°"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Circles",
+      "question": "Two tangents from a point meet at an angle of 120°. The angle between the radii to the points of contact is",
+      "correct_answer": "60°",
+      "incorrect_answers": [
+        "120°",
+        "240°",
+        "30°"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Circles",
+      "question": "Two tangents from a point meet at an angle of 90°. The angle between the radii to the points of contact is",
+      "correct_answer": "90°",
+      "incorrect_answers": [
+        "45°",
+        "270°",
+        "110°"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Circles",
+      "question": "A point is 26 cm from the centre of a circle of radius 10 cm. The length of the tangent from it is",
+      "correct_answer": "24 cm",
+      "incorrect_answers": [
+        "10 cm",
+        "16 cm",
+        "25 cm"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Circles",
+      "question": "A point is 51 cm from the centre of a circle of radius 24 cm. The length of the tangent from it is",
+      "correct_answer": "45 cm",
+      "incorrect_answers": [
+        "24 cm",
+        "27 cm",
+        "46 cm"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Circles",
+      "question": "A point is 15 cm from the centre of a circle of radius 12 cm. The length of the tangent from it is",
+      "correct_answer": "9 cm",
+      "incorrect_answers": [
+        "12 cm",
+        "3 cm",
+        "10 cm"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Circles",
+      "question": "A point is 5 cm from the centre of a circle of radius 4 cm. The length of the tangent from it is",
+      "correct_answer": "3 cm",
+      "incorrect_answers": [
+        "4 cm",
+        "1 cm",
+        "6 cm"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Circles",
+      "question": "A point is 75 cm from the centre of a circle of radius 21 cm. The length of the tangent from it is",
+      "correct_answer": "72 cm",
+      "incorrect_answers": [
+        "21 cm",
+        "54 cm",
+        "73 cm"
+      ]
+    }
+  ]
+}

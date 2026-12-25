@@ -2,36 +2,6 @@
   "results": [
     {
       "subject": "Social Studies",
-      "chapter": "The Rise of Nationalism in Europe",
-      "slug": "the-rise-of-nationalism-in-europe",
-      "file": "the-rise-of-nationalism-in-europe.json"
-    },
-    {
-      "subject": "Social Studies",
-      "chapter": "Nationalism in India",
-      "slug": "nationalism-in-india",
-      "file": "nationalism-in-india.json"
-    },
-    {
-      "subject": "Social Studies",
-      "chapter": "The Making of a Global World",
-      "slug": "the-making-of-a-global-world",
-      "file": "the-making-of-a-global-world.json"
-    },
-    {
-      "subject": "Social Studies",
-      "chapter": "The Age of Industrialisation",
-      "slug": "the-age-of-industrialisation",
-      "file": "the-age-of-industrialisation.json"
-    },
-    {
-      "subject": "Social Studies",
-      "chapter": "Print Culture and the Modern World",
-      "slug": "print-culture-and-the-modern-world",
-      "file": "print-culture-and-the-modern-world.json"
-    },
-    {
-      "subject": "Social Studies",
       "chapter": "Resources and Development",
       "slug": "resources-and-development",
       "file": "resources-and-development.json"
@@ -74,6 +44,36 @@
     },
     {
       "subject": "Social Studies",
+      "chapter": "The Rise of Nationalism in Europe",
+      "slug": "the-rise-of-nationalism-in-europe",
+      "file": "the-rise-of-nationalism-in-europe.json"
+    },
+    {
+      "subject": "Social Studies",
+      "chapter": "Nationalism in India",
+      "slug": "nationalism-in-india",
+      "file": "nationalism-in-india.json"
+    },
+    {
+      "subject": "Social Studies",
+      "chapter": "The Making of a Global World",
+      "slug": "the-making-of-a-global-world",
+      "file": "the-making-of-a-global-world.json"
+    },
+    {
+      "subject": "Social Studies",
+      "chapter": "The Age of Industrialisation",
+      "slug": "the-age-of-industrialisation",
+      "file": "the-age-of-industrialisation.json"
+    },
+    {
+      "subject": "Social Studies",
+      "chapter": "Print Culture and the Modern World",
+      "slug": "print-culture-and-the-modern-world",
+      "file": "print-culture-and-the-modern-world.json"
+    },
+    {
+      "subject": "Social Studies",
       "chapter": "Power Sharing",
       "slug": "power-sharing",
       "file": "power-sharing.json"
@@ -86,7 +86,7 @@
     },
     {
       "subject": "Social Studies",
-      "chapter": "Gender Religion and Caste",
+      "chapter": "Gender, Religion and Caste",
       "slug": "gender-religion-and-caste",
       "file": "gender-religion-and-caste.json"
     },

@@ -1,0 +1,136 @@
+{
+  "results": [
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Footprints without Feet: Stories",
+      "question": "In 'A Triumph of Surgery', Tricki was",
+      "correct_answer": "a small dog",
+      "incorrect_answers": [
+        "a cat",
+        "a horse",
+        "a parrot"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Footprints without Feet: Stories",
+      "question": "Tricki's owner was",
+      "correct_answer": "Mrs Pumphrey",
+      "incorrect_answers": [
+        "Mrs Hall",
+        "Matilda",
+        "Mrs Loisel"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Footprints without Feet: Stories",
+      "question": "In 'The Thief's Story', the thief called himself",
+      "correct_answer": "Hari Singh",
+      "incorrect_answers": [
+        "Anil",
+        "Horace",
+        "Ausable"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Footprints without Feet: Stories",
+      "question": "In 'The Midnight Visitor', Ausable was a",
+      "correct_answer": "secret agent",
+      "incorrect_answers": [
+        "doctor",
+        "scientist",
+        "thief"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Footprints without Feet: Stories",
+      "question": "In 'A Question of Trust', Horace Danby loved",
+      "correct_answer": "rare, expensive books",
+      "incorrect_answers": [
+        "gold coins",
+        "paintings",
+        "cars"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Footprints without Feet: Stories",
+      "question": "The scientist who became invisible in 'Footprints without Feet' was",
+      "correct_answer": "Griffin",
+      "incorrect_answers": [
+        "Ebright",
+        "Horace",
+        "Max"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Footprints without Feet: Stories",
+      "question": "'The Making of a Scientist' is about",
+      "correct_answer": "Richard Ebright",
+      "incorrect_answers": [
+        "Albert Einstein",
+        "Griffin",
+        "Anil"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Footprints without Feet: Stories",
+      "question": "Matilda lost a",
+      "correct_answer": "necklace",
+      "incorrect_answers": [
+        "ring",
+        "purse",
+        "watch"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Footprints without Feet: Stories",
+      "question": "At the end of 'The Necklace', the lost necklace turned out to be",
+      "correct_answer": "false (imitation)",
+      "incorrect_answers": [
+        "made of gold",
+        "a royal gift",
+        "found in a carriage"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Footprints without Feet: Stories",
+      "question": "In 'Bholi', the teacher helped Bholi become",
+      "correct_answer": "confident",
+      "incorrect_answers": [
+        "rich",
+        "famous",
+        "a singer"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Footprints without Feet: Stories",
+      "question": "Bholi refused to marry",
+      "correct_answer": "Bishamber Nath",
+      "incorrect_answers": [
+        "Ramlal",
+        "Anil",
+        "Horace"
+      ]
+    }
+  ]
+}

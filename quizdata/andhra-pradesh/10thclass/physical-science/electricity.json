@@ -1,0 +1,244 @@
+{
+  "results": [
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Electricity",
+      "question": "The SI unit of electric current is the",
+      "correct_answer": "ampere",
+      "incorrect_answers": [
+        "volt",
+        "ohm",
+        "coulomb"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Electricity",
+      "question": "Which device changes the current in a circuit without changing the battery?",
+      "correct_answer": "Rheostat",
+      "incorrect_answers": [
+        "Ammeter",
+        "Voltmeter",
+        "Galvanometer"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Electricity",
+      "question": "An ammeter is connected in a circuit in",
+      "correct_answer": "series",
+      "incorrect_answers": [
+        "parallel",
+        "either way",
+        "place of the bulb"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Electricity",
+      "question": "Which instrument measures the potential difference across a bulb?",
+      "correct_answer": "Voltmeter",
+      "incorrect_answers": [
+        "Ammeter",
+        "Rheostat",
+        "Fuse"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Electricity",
+      "question": "Electric bulbs are filled with nitrogen and argon because these gases",
+      "correct_answer": "do not react with the hot filament",
+      "incorrect_answers": [
+        "glow brightly",
+        "conduct electricity well",
+        "cool the bulb to freezing"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Electricity",
+      "question": "Ohm's law is valid when the conductor's",
+      "correct_answer": "temperature stays constant",
+      "incorrect_answers": [
+        "length changes",
+        "material changes",
+        "temperature rises quickly"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Electricity",
+      "question": "The SI unit of resistivity is",
+      "correct_answer": "ohm metre",
+      "incorrect_answers": [
+        "ohm",
+        "ohm per metre",
+        "ohm per square metre"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Electricity",
+      "question": "Two 3 Ω resistors must give a resistance less than 2 Ω. They should be connected in",
+      "correct_answer": "parallel",
+      "incorrect_answers": [
+        "series",
+        "a line with a switch",
+        "no combination"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Electricity",
+      "question": "Household appliances are connected in",
+      "correct_answer": "parallel",
+      "incorrect_answers": [
+        "series",
+        "a mixed random way",
+        "series with the fuse only"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Electricity",
+      "question": "The lowest resistance possible with coils of 4 Ω, 8 Ω and 12 Ω is about",
+      "correct_answer": "2.18 Ω",
+      "incorrect_answers": [
+        "24 Ω",
+        "4 Ω",
+        "8 Ω"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Electricity",
+      "question": "Two wires have the same length and material. More current flows through the",
+      "correct_answer": "thicker wire",
+      "incorrect_answers": [
+        "thinner wire",
+        "both equally",
+        "neither wire"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Electricity",
+      "question": "Alloys are used in heating devices because they",
+      "correct_answer": "have high resistivity and do not oxidise easily",
+      "incorrect_answers": [
+        "are cheap and soft",
+        "melt at low temperature",
+        "have zero resistance"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Electricity",
+      "question": "If the voltage across a conductor is doubled at constant temperature, the current",
+      "correct_answer": "doubles",
+      "incorrect_answers": [
+        "halves",
+        "stays the same",
+        "becomes four times"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Electricity",
+      "question": "The potential difference across a 5 Ω resistor carrying 2 A is",
+      "correct_answer": "10 V",
+      "incorrect_answers": [
+        "2.5 V",
+        "7 V",
+        "3 V"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Electricity",
+      "question": "Two resistors of 4 Ω and 8 Ω in series have a resistance of",
+      "correct_answer": "12 Ω",
+      "incorrect_answers": [
+        "2.67 Ω",
+        "32 Ω",
+        "4 Ω"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Electricity",
+      "question": "A 100 W bulb used for 10 hours consumes",
+      "correct_answer": "1 kWh",
+      "incorrect_answers": [
+        "10 kWh",
+        "0.1 kWh",
+        "100 kWh"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Electricity",
+      "question": "The commercial unit of electrical energy is the",
+      "correct_answer": "kilowatt hour",
+      "incorrect_answers": [
+        "watt",
+        "ampere hour",
+        "volt"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Electricity",
+      "question": "The heat produced in a resistor is given by",
+      "correct_answer": "H = I²Rt",
+      "incorrect_answers": [
+        "H = IRt",
+        "H = I/Rt",
+        "H = VR"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Electricity",
+      "question": "The filament of an electric bulb is made of",
+      "correct_answer": "tungsten",
+      "incorrect_answers": [
+        "copper",
+        "aluminium",
+        "nichrome"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Electricity",
+      "question": "One coulomb per second is equal to one",
+      "correct_answer": "ampere",
+      "incorrect_answers": [
+        "volt",
+        "watt",
+        "ohm"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "results": [
+    {
+      "name": "Telugu",
+      "subject": "Telugu",
+      "chapter": "ప్రకృతి - వికృతులు, పర్యాయపదాలు",
+      "question": "'సూర్యుడు' పదానికి పర్యాయపదం ఏది?",
+      "correct_answer": "భానుడు",
+      "incorrect_answers": [
+        "శశి",
+        "అనిలం",
+        "అనలం"
+      ]
+    },
+    {
+      "name": "Telugu",
+      "subject": "Telugu",
+      "chapter": "ప్రకృతి - వికృతులు, పర్యాయపదాలు",
+      "question": "'చంద్రుడు' పదానికి పర్యాయపదం ఏది?",
+      "correct_answer": "శశి",
+      "incorrect_answers": [
+        "రవి",
+        "భానుడు",
+        "ధరణి"
+      ]
+    },
+    {
+      "name": "Telugu",
+      "subject": "Telugu",
+      "chapter": "ప్రకృతి - వికృతులు, పర్యాయపదాలు",
+      "question": "'భూమి' పదానికి పర్యాయపదం ఏది?",
+      "correct_answer": "ధరణి",
+      "incorrect_answers": [
+        "గగనం",
+        "అనిలం",
+        "జలధి"
+      ]
+    },
+    {
+      "name": "Telugu",
+      "subject": "Telugu",
+      "chapter": "ప్రకృతి - వికృతులు, పర్యాయపదాలు",
+      "question": "'ఆకాశం' పదానికి పర్యాయపదం ఏది?",
+      "correct_answer": "గగనం",
+      "incorrect_answers": [
+        "వసుధ",
+        "సాగరం",
+        "అటవి"
+      ]
+    },
+    {
+      "name": "Telugu",
+      "subject": "Telugu",
+      "chapter": "ప్రకృతి - వికృతులు, పర్యాయపదాలు",
+      "question": "'సముద్రం' పదానికి పర్యాయపదం ఏది?",
+      "correct_answer": "జలధి",
+      "incorrect_answers": [
+        "గగనం",
+        "ధరణి",
+        "అనలం"
+      ]
+    },
+    {
+      "name": "Telugu",
+      "subject": "Telugu",
+      "chapter": "ప్రకృతి - వికృతులు, పర్యాయపదాలు",
+      "question": "'పక్షి' పదానికి వికృతి ఏది?",
+      "correct_answer": "పక్కి",
+      "incorrect_answers": [
+        "పక్క",
+        "పచ్చి",
+        "పట్టి"
+      ]
+    },
+    {
+      "name": "Telugu",
+      "subject": "Telugu",
+      "chapter": "ప్రకృతి - వికృతులు, పర్యాయపదాలు",
+      "question": "'భక్తి' పదానికి వికృతి ఏది?",
+      "correct_answer": "బత్తి",
+      "incorrect_answers": [
+        "భత్తి",
+        "బక్కి",
+        "బట్టి"
+      ]
+    },
+    {
+      "name": "Telugu",
+      "subject": "Telugu",
+      "chapter": "ప్రకృతి - వికృతులు, పర్యాయపదాలు",
+      "question": "'రాత్రి' పదానికి వికృతి ఏది?",
+      "correct_answer": "రాతిరి",
+      "incorrect_answers": [
+        "రేతిర",
+        "రాతి",
+        "రతి"
+      ]
+    },
+    {
+      "name": "Telugu",
+      "subject": "Telugu",
+      "chapter": "ప్రకృతి - వికృతులు, పర్యాయపదాలు",
+      "question": "'శ్రీ' పదానికి వికృతి ఏది?",
+      "correct_answer": "సిరి",
+      "incorrect_answers": [
+        "సిరా",
+        "సరి",
+        "చీర"
+      ]
+    },
+    {
+      "name": "Telugu",
+      "subject": "Telugu",
+      "chapter": "ప్రకృతి - వికృతులు, పర్యాయపదాలు",
+      "question": "'ఆశ్చర్యం' పదానికి వికృతి ఏది?",
+      "correct_answer": "అచ్చెరువు",
+      "incorrect_answers": [
+        "ఆచారం",
+        "అచ్చు",
+        "ఆసరా"
+      ]
+    }
+  ]
+}

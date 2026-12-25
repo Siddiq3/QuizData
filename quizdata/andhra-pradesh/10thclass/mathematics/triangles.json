@@ -1,0 +1,316 @@
+{
+  "results": [
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Triangles",
+      "question": "All circles are",
+      "correct_answer": "similar",
+      "incorrect_answers": [
+        "congruent",
+        "equal in area",
+        "neither similar nor congruent"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Triangles",
+      "question": "Which triangles are always similar?",
+      "correct_answer": "Equilateral triangles",
+      "incorrect_answers": [
+        "Isosceles triangles",
+        "Scalene triangles",
+        "Right triangles"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Triangles",
+      "question": "If △ABC ~ △PQR and ∠A = 100°, then ∠Q + ∠R is",
+      "correct_answer": "80°",
+      "incorrect_answers": [
+        "100°",
+        "180°",
+        "90°"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Triangles",
+      "question": "In △ABC, DE ∥ BC, AD = 1.5 cm, BD = 3 cm and AE = 1 cm. EC is",
+      "correct_answer": "2 cm",
+      "incorrect_answers": [
+        "3 cm",
+        "4 cm",
+        "2.5 cm"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Triangles",
+      "question": "In two similar polygons, the corresponding angles are",
+      "correct_answer": "equal",
+      "incorrect_answers": [
+        "proportional only",
+        "supplementary",
+        "always 90°"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Triangles",
+      "question": "Which figures are NOT always similar?",
+      "correct_answer": "Rhombuses",
+      "incorrect_answers": [
+        "Squares",
+        "Circles",
+        "Equilateral triangles"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Triangles",
+      "question": "The legs of a right triangle are 18 cm and 24 cm. Its hypotenuse is",
+      "correct_answer": "30 cm",
+      "incorrect_answers": [
+        "42 cm",
+        "31 cm",
+        "32 cm"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Triangles",
+      "question": "In △ABC, DE ∥ BC. If AD = 3 cm, DB = 9 cm and AE = 3 cm, then EC is",
+      "correct_answer": "9 cm",
+      "incorrect_answers": [
+        "6 cm",
+        "10 cm",
+        "3 cm"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Triangles",
+      "question": "The legs of a right triangle are 9 cm and 12 cm. Its hypotenuse is",
+      "correct_answer": "15 cm",
+      "incorrect_answers": [
+        "21 cm",
+        "16 cm",
+        "17 cm"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Triangles",
+      "question": "The legs of a right triangle are 7 cm and 24 cm. Its hypotenuse is",
+      "correct_answer": "25 cm",
+      "incorrect_answers": [
+        "31 cm",
+        "26 cm",
+        "27 cm"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Triangles",
+      "question": "In △ABC, DE ∥ BC. If AD = 6 cm, DB = 12 cm and AE = 5 cm, then EC is",
+      "correct_answer": "10 cm",
+      "incorrect_answers": [
+        "7 cm",
+        "11 cm",
+        "5 cm"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Triangles",
+      "question": "In △ABC, DE ∥ BC. If AD = 4 cm, DB = 16 cm and AE = 2 cm, then EC is",
+      "correct_answer": "8 cm",
+      "incorrect_answers": [
+        "6 cm",
+        "9 cm",
+        "2 cm"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Triangles",
+      "question": "In △ABC, DE ∥ BC. If AD = 3 cm, DB = 6 cm and AE = 3 cm, then EC is",
+      "correct_answer": "6 cm",
+      "incorrect_answers": [
+        "5 cm",
+        "7 cm",
+        "3 cm"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Triangles",
+      "question": "In △ABC, DE ∥ BC. If AD = 5 cm, DB = 15 cm and AE = 2 cm, then EC is",
+      "correct_answer": "6 cm",
+      "incorrect_answers": [
+        "5 cm",
+        "7 cm",
+        "2 cm"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Triangles",
+      "question": "In △ABC, DE ∥ BC. If AD = 2 cm, DB = 8 cm and AE = 5 cm, then EC is",
+      "correct_answer": "20 cm",
+      "incorrect_answers": [
+        "9 cm",
+        "21 cm",
+        "5 cm"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Triangles",
+      "question": "In △ABC, DE ∥ BC. If AD = 2 cm, DB = 4 cm and AE = 1 cm, then EC is",
+      "correct_answer": "2 cm",
+      "incorrect_answers": [
+        "3 cm",
+        "1 cm",
+        "4 cm"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Triangles",
+      "question": "The legs of a right triangle are 6 cm and 8 cm. Its hypotenuse is",
+      "correct_answer": "10 cm",
+      "incorrect_answers": [
+        "14 cm",
+        "11 cm",
+        "12 cm"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Triangles",
+      "question": "In △ABC, DE ∥ BC. If AD = 6 cm, DB = 18 cm and AE = 2 cm, then EC is",
+      "correct_answer": "6 cm",
+      "incorrect_answers": [
+        "5 cm",
+        "7 cm",
+        "2 cm"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Triangles",
+      "question": "The legs of a right triangle are 10 cm and 24 cm. Its hypotenuse is",
+      "correct_answer": "26 cm",
+      "incorrect_answers": [
+        "34 cm",
+        "27 cm",
+        "28 cm"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Triangles",
+      "question": "The legs of a right triangle are 5 cm and 12 cm. Its hypotenuse is",
+      "correct_answer": "13 cm",
+      "incorrect_answers": [
+        "17 cm",
+        "14 cm",
+        "15 cm"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Triangles",
+      "question": "In △ABC, DE ∥ BC. If AD = 5 cm, DB = 20 cm and AE = 3 cm, then EC is",
+      "correct_answer": "12 cm",
+      "incorrect_answers": [
+        "7 cm",
+        "13 cm",
+        "3 cm"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Triangles",
+      "question": "In △ABC, DE ∥ BC. If AD = 3 cm, DB = 6 cm and AE = 2 cm, then EC is",
+      "correct_answer": "4 cm",
+      "incorrect_answers": [
+        "5 cm",
+        "2 cm",
+        "6 cm"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Triangles",
+      "question": "In △ABC, DE ∥ BC. If AD = 6 cm, DB = 18 cm and AE = 1 cm, then EC is",
+      "correct_answer": "3 cm",
+      "incorrect_answers": [
+        "4 cm",
+        "1 cm",
+        "5 cm"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Triangles",
+      "question": "In △ABC, DE ∥ BC. If AD = 3 cm, DB = 12 cm and AE = 5 cm, then EC is",
+      "correct_answer": "20 cm",
+      "incorrect_answers": [
+        "9 cm",
+        "21 cm",
+        "5 cm"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Triangles",
+      "question": "In △ABC, DE ∥ BC. If AD = 5 cm, DB = 10 cm and AE = 1 cm, then EC is",
+      "correct_answer": "2 cm",
+      "incorrect_answers": [
+        "3 cm",
+        "1 cm",
+        "4 cm"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Triangles",
+      "question": "The legs of a right triangle are 8 cm and 15 cm. Its hypotenuse is",
+      "correct_answer": "17 cm",
+      "incorrect_answers": [
+        "23 cm",
+        "18 cm",
+        "19 cm"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "results": [
+    {
+      "name": "Telugu",
+      "subject": "Telugu",
+      "chapter": "సంధులు",
+      "question": "'రామ + ఆలయం' కలిస్తే ఏమవుతుంది?",
+      "correct_answer": "రామాలయం",
+      "incorrect_answers": [
+        "రామయాలయం",
+        "రామోలయం",
+        "రామేలయం"
+      ]
+    },
+    {
+      "name": "Telugu",
+      "subject": "Telugu",
+      "chapter": "సంధులు",
+      "question": "'రామాలయం' ఏ సంధి?",
+      "correct_answer": "సవర్ణదీర్ఘ సంధి",
+      "incorrect_answers": [
+        "గుణ సంధి",
+        "వృద్ధి సంధి",
+        "యణాదేశ సంధి"
+      ]
+    },
+    {
+      "name": "Telugu",
+      "subject": "Telugu",
+      "chapter": "సంధులు",
+      "question": "'మహేంద్రుడు' ఏ సంధి?",
+      "correct_answer": "గుణ సంధి",
+      "incorrect_answers": [
+        "సవర్ణదీర్ఘ సంధి",
+        "వృద్ధి సంధి",
+        "ఉత్వ సంధి"
+      ]
+    },
+    {
+      "name": "Telugu",
+      "subject": "Telugu",
+      "chapter": "సంధులు",
+      "question": "'ఏకైక' ఏ సంధి?",
+      "correct_answer": "వృద్ధి సంధి",
+      "incorrect_answers": [
+        "గుణ సంధి",
+        "యణాదేశ సంధి",
+        "సవర్ణదీర్ఘ సంధి"
+      ]
+    },
+    {
+      "name": "Telugu",
+      "subject": "Telugu",
+      "chapter": "సంధులు",
+      "question": "'అత్యంత' ఏ సంధి?",
+      "correct_answer": "యణాదేశ సంధి",
+      "incorrect_answers": [
+        "గుణ సంధి",
+        "వృద్ధి సంధి",
+        "అత్వ సంధి"
+      ]
+    },
+    {
+      "name": "Telugu",
+      "subject": "Telugu",
+      "chapter": "సంధులు",
+      "question": "'రాముడు + అతడు = రాముడతడు' ఏ సంధి?",
+      "correct_answer": "ఉత్వ సంధి",
+      "incorrect_answers": [
+        "ఇత్వ సంధి",
+        "గుణ సంధి",
+        "వృద్ధి సంధి"
+      ]
+    },
+    {
+      "name": "Telugu",
+      "subject": "Telugu",
+      "chapter": "సంధులు",
+      "question": "'సూర్య + ఉదయం' కలిస్తే ఏమవుతుంది?",
+      "correct_answer": "సూర్యోదయం",
+      "incorrect_answers": [
+        "సూర్యాదయం",
+        "సూర్యౌదయం",
+        "సూర్యుదయం"
+      ]
+    },
+    {
+      "name": "Telugu",
+      "subject": "Telugu",
+      "chapter": "సంధులు",
+      "question": "గుణ సంధిలో అకారానికి ఉకారం పరమైతే వచ్చే అక్షరం ఏది?",
+      "correct_answer": "ఓ",
+      "incorrect_answers": [
+        "ఏ",
+        "ఐ",
+        "ఔ"
+      ]
+    },
+    {
+      "name": "Telugu",
+      "subject": "Telugu",
+      "chapter": "సంధులు",
+      "question": "యణ్ణులు అని వేటిని అంటారు?",
+      "correct_answer": "య, వ, ర లు",
+      "incorrect_answers": [
+        "క, గ, చ లు",
+        "అ, ఇ, ఉ లు",
+        "ఏ, ఓ, అర్ లు"
+      ]
+    },
+    {
+      "name": "Telugu",
+      "subject": "Telugu",
+      "chapter": "సంధులు",
+      "question": "రెండు అచ్చుల మధ్య జరిగే మార్పును ఏమంటారు?",
+      "correct_answer": "సంధి",
+      "incorrect_answers": [
+        "సమాసం",
+        "ఛందస్సు",
+        "అలంకారం"
+      ]
+    }
+  ]
+}

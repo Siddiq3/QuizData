@@ -1,0 +1,279 @@
+{
+  "results": [
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Grammar: Prepositions",
+      "question": "Choose the right preposition: 'The bus is ... the bus stop.'",
+      "correct_answer": "at",
+      "incorrect_answers": [
+        "in",
+        "on"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Grammar: Prepositions",
+      "question": "Choose the right preposition: 'The woman is walking ... the pavement.'",
+      "correct_answer": "along",
+      "incorrect_answers": [
+        "under",
+        "down"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Grammar: Prepositions",
+      "question": "Choose the right preposition: 'The man is leaning ... the wall.'",
+      "correct_answer": "against",
+      "incorrect_answers": [
+        "across",
+        "along"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Grammar: Prepositions",
+      "question": "Choose the right preposition: 'She always goes to school ... foot.'",
+      "correct_answer": "on",
+      "incorrect_answers": [
+        "by",
+        "with"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Grammar: Prepositions",
+      "question": "Choose the right preposition: 'They came here ... 6.45 train.'",
+      "correct_answer": "by",
+      "incorrect_answers": [
+        "on",
+        "in"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Grammar: Prepositions",
+      "question": "Choose the right preposition: 'He is proud ... his son.'",
+      "correct_answer": "of",
+      "incorrect_answers": [
+        "with",
+        "towards"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Grammar: Prepositions",
+      "question": "Choose the right preposition: 'A bridge has been built ... the river.'",
+      "correct_answer": "across",
+      "incorrect_answers": [
+        "along",
+        "around"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Grammar: Prepositions",
+      "question": "Choose the right preposition: 'He put on his brother’s shirt ... mistake.'",
+      "correct_answer": "by",
+      "incorrect_answers": [
+        "in",
+        "for"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Grammar: Prepositions",
+      "question": "Choose the right preposition: 'It rained ... three days without stopping.'",
+      "correct_answer": "for",
+      "incorrect_answers": [
+        "since",
+        "until"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Grammar: Prepositions",
+      "question": "Choose the right preposition: 'There are some differences ... American English and British English.'",
+      "correct_answer": "between",
+      "incorrect_answers": [
+        "among",
+        "in"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Grammar: Prepositions",
+      "question": "Choose the right preposition: 'Geetanjali was translated ... many languages.'",
+      "correct_answer": "into",
+      "incorrect_answers": [
+        "to",
+        "onto"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Grammar: Prepositions",
+      "question": "Choose the right preposition: 'Sarala speaks Hindi ... English.'",
+      "correct_answer": "besides",
+      "incorrect_answers": [
+        "beside",
+        "between"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Grammar: Prepositions",
+      "question": "Choose the right preposition: 'He has been known ... me since 2016.'",
+      "correct_answer": "to",
+      "incorrect_answers": [
+        "by",
+        "for"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Grammar: Prepositions",
+      "question": "Choose the right preposition: 'We sat in the park ... closing time.'",
+      "correct_answer": "up to",
+      "incorrect_answers": [
+        "though",
+        "onto"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Grammar: Prepositions",
+      "question": "Choose the right preposition: 'Tickets have been on sale ... last Wednesday.'",
+      "correct_answer": "since",
+      "incorrect_answers": [
+        "from",
+        "for"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Grammar: Prepositions",
+      "question": "Choose the right preposition: 'I prefer to travel ... train.'",
+      "correct_answer": "by",
+      "incorrect_answers": [
+        "in",
+        "on"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Grammar: Prepositions",
+      "question": "Choose the right preposition: 'Our flat is ... the third floor of the building.'",
+      "correct_answer": "on",
+      "incorrect_answers": [
+        "at",
+        "in"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Grammar: Prepositions",
+      "question": "Choose the right preposition: 'I prefer tea ... coffee.'",
+      "correct_answer": "to",
+      "incorrect_answers": [
+        "against",
+        "above"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Grammar: Prepositions",
+      "question": "Choose the right preposition: 'I met him ... a function on Sunday.'",
+      "correct_answer": "at",
+      "incorrect_answers": [
+        "on",
+        "in"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Grammar: Prepositions",
+      "question": "Choose the right preposition: 'Coorgi homes have a tradition ... hospitality.'",
+      "correct_answer": "of",
+      "incorrect_answers": [
+        "off",
+        "for"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Grammar: Prepositions",
+      "question": "Choose the right preposition: 'You can’t accuse me ... being lazy.'",
+      "correct_answer": "of",
+      "incorrect_answers": [
+        "for",
+        "on"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Grammar: Prepositions",
+      "question": "Choose the right preposition: 'He divided the money ... three parts.'",
+      "correct_answer": "into",
+      "incorrect_answers": [
+        "in",
+        "for"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Grammar: Prepositions",
+      "question": "Choose the right preposition: 'He apologised to me ... his mistake.'",
+      "correct_answer": "for",
+      "incorrect_answers": [
+        "of",
+        "from"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Grammar: Prepositions",
+      "question": "Choose the right preposition: 'Please look at the description ... the brochure.'",
+      "correct_answer": "in",
+      "incorrect_answers": [
+        "on",
+        "upon"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Grammar: Prepositions",
+      "question": "Choose the right preposition: 'The bakers went away ... the Portuguese.'",
+      "correct_answer": "with",
+      "incorrect_answers": [
+        "to",
+        "by"
+      ]
+    }
+  ]
+}

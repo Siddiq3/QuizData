@@ -1,0 +1,292 @@
+{
+  "results": [
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Our Environment",
+      "question": "Green plants in a food chain are called",
+      "correct_answer": "producers",
+      "incorrect_answers": [
+        "primary consumers",
+        "decomposers",
+        "secondary consumers"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Our Environment",
+      "question": "In a food chain, only about this much energy passes to the next level",
+      "correct_answer": "10%",
+      "incorrect_answers": [
+        "50%",
+        "90%",
+        "1%"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Our Environment",
+      "question": "Bacteria and fungi in an ecosystem act as",
+      "correct_answer": "decomposers",
+      "incorrect_answers": [
+        "producers",
+        "herbivores",
+        "top carnivores"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Our Environment",
+      "question": "A network of connected food chains is called a",
+      "correct_answer": "food web",
+      "incorrect_answers": [
+        "pyramid",
+        "niche",
+        "biome"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Our Environment",
+      "question": "The increase of harmful chemicals at each higher trophic level is",
+      "correct_answer": "biomagnification",
+      "incorrect_answers": [
+        "eutrophication",
+        "decomposition",
+        "photosynthesis"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Our Environment",
+      "question": "In the food chain grass → grasshopper → frog → snake, the frog is a",
+      "correct_answer": "secondary consumer",
+      "incorrect_answers": [
+        "producer",
+        "primary consumer",
+        "decomposer"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Our Environment",
+      "question": "The pyramid of energy is always",
+      "correct_answer": "upright",
+      "incorrect_answers": [
+        "inverted",
+        "spindle-shaped",
+        "irregular"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Our Environment",
+      "question": "The main source of energy in most ecosystems is the",
+      "correct_answer": "Sun",
+      "incorrect_answers": [
+        "soil",
+        "water",
+        "wind"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Our Environment",
+      "question": "Which of these is a non-living (abiotic) factor?",
+      "correct_answer": "Temperature",
+      "incorrect_answers": [
+        "Grass",
+        "Bacteria",
+        "Deer"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Our Environment",
+      "question": "A herbivore in a food chain is a",
+      "correct_answer": "primary consumer",
+      "incorrect_answers": [
+        "producer",
+        "secondary consumer",
+        "tertiary consumer"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Our Environment",
+      "question": "Terrestrial plants capture about what part of the sunlight falling on their leaves?",
+      "correct_answer": "1%",
+      "incorrect_answers": [
+        "10%",
+        "50%",
+        "90%"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Our Environment",
+      "question": "Energy in an ecosystem flows",
+      "correct_answer": "in one direction",
+      "incorrect_answers": [
+        "in a circle",
+        "from consumers to producers",
+        "from decomposers to the Sun"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Our Environment",
+      "question": "CFC stands for",
+      "correct_answer": "Chlorofluorocarbon",
+      "incorrect_answers": [
+        "Carbon fluorochloride",
+        "Chloroform compound",
+        "Calcium fluorocarbon"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Our Environment",
+      "question": "UNEP stands for",
+      "correct_answer": "United Nations Environment Programme",
+      "incorrect_answers": [
+        "United Nations Energy Project",
+        "Universal Nature Environment Plan",
+        "United National Ecology Programme"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Our Environment",
+      "question": "The chemical O₃ is",
+      "correct_answer": "ozone",
+      "incorrect_answers": [
+        "oxygen",
+        "oxide",
+        "hydrogen peroxide"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Our Environment",
+      "question": "Which substance is biodegradable?",
+      "correct_answer": "Cotton",
+      "incorrect_answers": [
+        "Lead",
+        "Plastic",
+        "Mercury"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Our Environment",
+      "question": "Which substance is non-biodegradable?",
+      "correct_answer": "Mercury",
+      "incorrect_answers": [
+        "Cow dung",
+        "Kitchen waste",
+        "Paper"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Our Environment",
+      "question": "The ozone layer protects us from",
+      "correct_answer": "ultraviolet rays",
+      "incorrect_answers": [
+        "infrared rays",
+        "sound waves",
+        "visible light"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Our Environment",
+      "question": "To protect the ozone layer, a technician should recommend refrigerators that are",
+      "correct_answer": "CFC-free",
+      "incorrect_answers": [
+        "filled with ozone",
+        "filled with more CFC",
+        "made of plastic"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Our Environment",
+      "question": "A coffee shop can reduce plastic waste by using",
+      "correct_answer": "clay cups",
+      "incorrect_answers": [
+        "plastic cups",
+        "thermocol plates",
+        "plastic straws"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Our Environment",
+      "question": "Which farming method avoids chemicals building up in the food chain?",
+      "correct_answer": "Organic farming with bio-pesticides",
+      "incorrect_answers": [
+        "Using more synthetic fertiliser",
+        "Spraying at night",
+        "Burning crop residue"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Our Environment",
+      "question": "Continuous paddy cultivation has reduced a farmer's yield. He should",
+      "correct_answer": "change the crop (crop rotation)",
+      "incorrect_answers": [
+        "use more fertiliser",
+        "use more pesticide",
+        "stop ploughing"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Our Environment",
+      "question": "Birds survive when grasshoppers decrease because",
+      "correct_answer": "they can eat other insects in the food web",
+      "incorrect_answers": [
+        "they use solar energy",
+        "decomposers become producers",
+        "energy transfer rises to 100%"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Our Environment",
+      "question": "Kitchen waste is best managed by",
+      "correct_answer": "composting it separately",
+      "incorrect_answers": [
+        "mixing it with plastic",
+        "burning it",
+        "throwing it into drains"
+      ]
+    }
+  ]
+}

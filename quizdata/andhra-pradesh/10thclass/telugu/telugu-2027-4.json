@@ -1,0 +1,64 @@
+{
+  "results": [
+    {
+      "name": "Telugu",
+      "subject": "Telugu",
+      "chapter": "అలంకారాలు",
+      "question": "ఉపమాన, ఉపమేయాలకు పోలిక చెప్పే అలంకారం ఏది?",
+      "correct_answer": "ఉపమాలంకారం",
+      "incorrect_answers": [
+        "రూపకాలంకారం",
+        "అతిశయోక్తి",
+        "శ్లేష"
+      ]
+    },
+    {
+      "name": "Telugu",
+      "subject": "Telugu",
+      "chapter": "అలంకారాలు",
+      "question": "ఉపమాన, ఉపమేయాలకు భేదం లేనట్లు చెప్పే అలంకారం ఏది?",
+      "correct_answer": "రూపకాలంకారం",
+      "incorrect_answers": [
+        "ఉపమాలంకారం",
+        "ఉత్ప్రేక్షాలంకారం",
+        "స్వభావోక్తి"
+      ]
+    },
+    {
+      "name": "Telugu",
+      "subject": "Telugu",
+      "chapter": "అలంకారాలు",
+      "question": "ఉన్నదానిని ఎక్కువ చేసి చెప్పే అలంకారం ఏది?",
+      "correct_answer": "అతిశయోక్తి",
+      "incorrect_answers": [
+        "ఉపమాలంకారం",
+        "స్వభావోక్తి",
+        "యమకం"
+      ]
+    },
+    {
+      "name": "Telugu",
+      "subject": "Telugu",
+      "chapter": "అలంకారాలు",
+      "question": "ఒకే హల్లు పలుమార్లు వచ్చే అలంకారం ఏది?",
+      "correct_answer": "వృత్త్యనుప్రాస",
+      "incorrect_answers": [
+        "ఉపమాలంకారం",
+        "రూపకాలంకారం",
+        "అతిశయోక్తి"
+      ]
+    },
+    {
+      "name": "Telugu",
+      "subject": "Telugu",
+      "chapter": "అలంకారాలు",
+      "question": "వేర్వేరు అర్థాలు వచ్చేలా ఒకే పదాన్ని వాడే అలంకారం ఏది?",
+      "correct_answer": "శ్లేష",
+      "incorrect_answers": [
+        "ఉపమాలంకారం",
+        "స్వభావోక్తి",
+        "అతిశయోక్తి"
+      ]
+    }
+  ]
+}

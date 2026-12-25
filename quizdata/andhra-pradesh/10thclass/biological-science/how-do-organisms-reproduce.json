@@ -1,0 +1,292 @@
+{
+  "results": [
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "How do Organisms Reproduce?",
+      "question": "Hydra reproduces asexually by",
+      "correct_answer": "budding",
+      "incorrect_answers": [
+        "fragmentation",
+        "spore formation",
+        "vegetative propagation"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "How do Organisms Reproduce?",
+      "question": "Amoeba reproduces by",
+      "correct_answer": "binary fission",
+      "incorrect_answers": [
+        "budding",
+        "grafting",
+        "layering"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "How do Organisms Reproduce?",
+      "question": "The male reproductive part of a flower is the",
+      "correct_answer": "stamen",
+      "incorrect_answers": [
+        "pistil",
+        "sepal",
+        "petal"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "How do Organisms Reproduce?",
+      "question": "Transfer of pollen from the anther to the stigma is called",
+      "correct_answer": "pollination",
+      "incorrect_answers": [
+        "fertilisation",
+        "germination",
+        "ovulation"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "How do Organisms Reproduce?",
+      "question": "Fertilisation in humans normally takes place in the",
+      "correct_answer": "fallopian tube",
+      "incorrect_answers": [
+        "uterus",
+        "ovary",
+        "vagina"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "How do Organisms Reproduce?",
+      "question": "The number of chromosomes in a normal human body cell is",
+      "correct_answer": "46",
+      "incorrect_answers": [
+        "23",
+        "44",
+        "48"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "How do Organisms Reproduce?",
+      "question": "The type of cell division that halves the chromosome number is",
+      "correct_answer": "meiosis",
+      "incorrect_answers": [
+        "mitosis",
+        "binary fission",
+        "budding"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "How do Organisms Reproduce?",
+      "question": "After fertilisation, the ovary of a flower develops into the",
+      "correct_answer": "fruit",
+      "incorrect_answers": [
+        "seed",
+        "root",
+        "leaf"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "How do Organisms Reproduce?",
+      "question": "The organ that supplies food and oxygen to the growing foetus is the",
+      "correct_answer": "placenta",
+      "incorrect_answers": [
+        "ovary",
+        "cervix",
+        "oviduct"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "How do Organisms Reproduce?",
+      "question": "HIV stands for",
+      "correct_answer": "Human Immunodeficiency Virus",
+      "incorrect_answers": [
+        "Human Infection Virus",
+        "Human Immunity Vaccine",
+        "Hybrid Immunodeficiency Virus"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "How do Organisms Reproduce?",
+      "question": "AIDS stands for",
+      "correct_answer": "Acquired Immune Deficiency Syndrome",
+      "incorrect_answers": [
+        "Acquired Infection Disease Symptom",
+        "Active Immune Deficiency State",
+        "Auto Immune Disease Syndrome"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "How do Organisms Reproduce?",
+      "question": "DNA stands for",
+      "correct_answer": "Deoxyribonucleic acid",
+      "incorrect_answers": [
+        "Diribonucleic acid",
+        "Deoxyribose amino acid",
+        "Dinitrogen acid"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "How do Organisms Reproduce?",
+      "question": "A large germ cell with stored food is the",
+      "correct_answer": "egg (ovum)",
+      "incorrect_answers": [
+        "sperm",
+        "zygote",
+        "spore"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "How do Organisms Reproduce?",
+      "question": "Which organism reproduces by regeneration?",
+      "correct_answer": "Planaria",
+      "incorrect_answers": [
+        "Mosquito",
+        "Frog",
+        "Snail"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "How do Organisms Reproduce?",
+      "question": "Which organism reproduces by spore formation?",
+      "correct_answer": "Rhizopus",
+      "incorrect_answers": [
+        "Hydra",
+        "Amoeba",
+        "Planaria"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "How do Organisms Reproduce?",
+      "question": "Pollen from a flower lands on the stigma of the same flower. This is",
+      "correct_answer": "self-pollination",
+      "incorrect_answers": [
+        "cross-pollination",
+        "fertilisation",
+        "germination"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "How do Organisms Reproduce?",
+      "question": "The testes produce",
+      "correct_answer": "both sperm and testosterone",
+      "incorrect_answers": [
+        "only sperm",
+        "only testosterone",
+        "sperm and urine"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "How do Organisms Reproduce?",
+      "question": "The testes are located in a sac called the",
+      "correct_answer": "scrotum",
+      "incorrect_answers": [
+        "uterus",
+        "ovary",
+        "placenta"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "How do Organisms Reproduce?",
+      "question": "The surgical contraceptive method for men is",
+      "correct_answer": "vasectomy",
+      "incorrect_answers": [
+        "tubectomy",
+        "copper-T",
+        "oral pill"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "How do Organisms Reproduce?",
+      "question": "The surgical contraceptive method for women is",
+      "correct_answer": "tubectomy",
+      "incorrect_answers": [
+        "vasectomy",
+        "copper-T",
+        "condom"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "How do Organisms Reproduce?",
+      "question": "Ovules are present in which part of a flower?",
+      "correct_answer": "Ovary",
+      "incorrect_answers": [
+        "Anther",
+        "Petal",
+        "Sepal"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "How do Organisms Reproduce?",
+      "question": "The human gestation period is about",
+      "correct_answer": "nine months",
+      "incorrect_answers": [
+        "six months",
+        "twelve months",
+        "three months"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "How do Organisms Reproduce?",
+      "question": "Budding in yeast is best seen when the sugar solution is kept in a",
+      "correct_answer": "warm place",
+      "incorrect_answers": [
+        "refrigerator",
+        "freezer",
+        "vacuum"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "How do Organisms Reproduce?",
+      "question": "A sexually transmitted disease is",
+      "correct_answer": "gonorrhoea",
+      "incorrect_answers": [
+        "malaria",
+        "scurvy",
+        "goitre"
+      ]
+    }
+  ]
+}

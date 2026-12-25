@@ -4,824 +4,104 @@
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 4x + 6y = 52, 5x + 4y = 51. Find x.",
-      "correct_answer": "7",
+      "question": "Which line is parallel to 2x + 3y − 6 = 0?",
+      "correct_answer": "4x + 6y − 5 = 0",
       "incorrect_answers": [
-        "4",
-        "8",
-        "6"
+        "3x + 2y − 6 = 0",
+        "2x − 3y − 6 = 0",
+        "4x + 6y − 12 = 0"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 6x + 4y = 68, 1x + 5y = 46. Find x.",
-      "correct_answer": "6",
+      "question": "Which line coincides with 5x − 6y + 7 = 0?",
+      "correct_answer": "10x − 12y + 14 = 0",
       "incorrect_answers": [
-        "8",
-        "9",
-        "4"
+        "10x − 12y + 7 = 0",
+        "5x + 6y + 7 = 0",
+        "6x − 5y + 7 = 0"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 3x + 2y = 26, 2x + 6y = 22. Find x.",
-      "correct_answer": "8",
+      "question": "The equations x + y = 5 and 2x + 2y = 19 have",
+      "correct_answer": "no solution",
       "incorrect_answers": [
-        "1",
-        "12",
-        "5"
+        "one solution",
+        "two solutions",
+        "infinitely many solutions"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 5x + 3y = 57, 6x + 6y = 78. Find x.",
-      "correct_answer": "9",
+      "question": "A pair of equations with at least one solution is called",
+      "correct_answer": "consistent",
       "incorrect_answers": [
-        "4",
-        "12",
-        "6"
+        "inconsistent",
+        "parallel",
+        "quadratic"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 1x + 5y = 32, 6x + 5y = 67. Find x.",
-      "correct_answer": "7",
+      "question": "The line parallel to x − 5y − 18 = 0 that passes through the origin is",
+      "correct_answer": "x − 5y = 0",
       "incorrect_answers": [
-        "5",
-        "10",
-        "Distractor 3"
+        "5x − y = 0",
+        "x + 5y = 0",
+        "x − 5y = 18"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 1x + 2y = 15, 6x + 6y = 66. Find x.",
-      "correct_answer": "7",
+      "question": "Five pens and 12 pencils cost ₹110. The equation is",
+      "correct_answer": "5x + 12y = 110",
       "incorrect_answers": [
-        "4",
-        "10",
-        "5"
+        "12x + 5y = 110 − x",
+        "5x − 12y = 110",
+        "17xy = 110"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 4x + 1y = 13, 4x + 5y = 17. Find x.",
-      "correct_answer": "3",
+      "question": "The solution of x + y = 5 and x − y = 3 is",
+      "correct_answer": "x = 4, y = 1",
       "incorrect_answers": [
-        "1",
-        "6",
-        "2"
+        "x = 1, y = 4",
+        "x = 5, y = 0",
+        "x = 3, y = 2"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 5x + 6y = 94, 6x + 5y = 93. Find x.",
-      "correct_answer": "8",
+      "question": "2 pens and 1 pencil cost ₹50. One pencil costs ₹30. The cost of one pen is",
+      "correct_answer": "₹10",
       "incorrect_answers": [
-        "9",
-        "12",
-        "6"
+        "₹15",
+        "₹5",
+        "₹20"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 5x + 6y = 26, 2x + 6y = 14. Find x.",
-      "correct_answer": "4",
-      "incorrect_answers": [
-        "1",
-        "7",
-        "Distractor 3"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 2x + 5y = 12, 1x + 5y = 11. Find x.",
-      "correct_answer": "1",
-      "incorrect_answers": [
-        "2",
-        "4",
-        "0"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 3x + 1y = 15, 4x + 6y = 34. Find x.",
-      "correct_answer": "4",
-      "incorrect_answers": [
-        "3",
-        "7",
-        "Distractor 3"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 6x + 4y = 64, 1x + 3y = 20. Find x.",
-      "correct_answer": "8",
-      "incorrect_answers": [
-        "4",
-        "9",
-        "6"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 3x + 5y = 42, 6x + 3y = 42. Find x.",
-      "correct_answer": "4",
-      "incorrect_answers": [
-        "6",
-        "2",
-        "Distractor 3"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 3x + 1y = 17, 4x + 1y = 22. Find x.",
-      "correct_answer": "5",
-      "incorrect_answers": [
-        "2",
-        "7",
-        "3"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 5x + 3y = 34, 5x + 6y = 58. Find x.",
-      "correct_answer": "2",
-      "incorrect_answers": [
-        "8",
-        "5",
-        "0"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 1x + 5y = 38, 3x + 3y = 30. Find x.",
-      "correct_answer": "3",
-      "incorrect_answers": [
-        "7",
-        "2",
-        "Distractor 3"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 1x + 5y = 14, 4x + 2y = 20. Find x.",
-      "correct_answer": "4",
-      "incorrect_answers": [
-        "2",
-        "8",
-        "3"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 3x + 4y = 55, 2x + 5y = 53. Find x.",
-      "correct_answer": "9",
-      "incorrect_answers": [
-        "7",
-        "11",
-        "Distractor 3"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 5x + 4y = 53, 5x + 1y = 47. Find x.",
-      "correct_answer": "9",
-      "incorrect_answers": [
-        "2",
-        "12",
-        "7"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 3x + 2y = 24, 3x + 2y = 24. Find x.",
-      "correct_answer": "6",
-      "incorrect_answers": [
-        "3",
-        "10",
-        "Distractor 3"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 6x + 6y = 60, 1x + 2y = 12. Find x.",
-      "correct_answer": "8",
-      "incorrect_answers": [
-        "2",
-        "11",
-        "6"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 2x + 1y = 23, 1x + 4y = 29. Find x.",
-      "correct_answer": "9",
-      "incorrect_answers": [
-        "5",
-        "12",
-        "7"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 1x + 5y = 12, 1x + 2y = 6. Find x.",
-      "correct_answer": "2",
-      "incorrect_answers": [
-        "5",
-        "1",
-        "Distractor 3"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 5x + 3y = 24, 1x + 1y = 6. Find x.",
-      "correct_answer": "3",
-      "incorrect_answers": [
-        "7",
-        "1",
-        "Distractor 3"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 3x + 3y = 21, 5x + 2y = 23. Find x.",
-      "correct_answer": "3",
-      "incorrect_answers": [
-        "4",
-        "7",
-        "2"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 3x + 4y = 41, 3x + 2y = 25. Find x.",
-      "correct_answer": "3",
-      "incorrect_answers": [
-        "8",
-        "4",
-        "2"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 5x + 6y = 27, 3x + 6y = 21. Find x.",
-      "correct_answer": "3",
-      "incorrect_answers": [
-        "2",
-        "4",
-        "1"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 1x + 4y = 7, 4x + 1y = 13. Find x.",
-      "correct_answer": "3",
-      "incorrect_answers": [
-        "1",
-        "4",
-        "0"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 5x + 5y = 20, 1x + 4y = 7. Find x.",
-      "correct_answer": "3",
-      "incorrect_answers": [
-        "1",
-        "7",
-        "2"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 5x + 6y = 23, 6x + 4y = 18. Find x.",
-      "correct_answer": "1",
-      "incorrect_answers": [
-        "3",
-        "4",
-        "0"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 6x + 2y = 22, 1x + 5y = 41. Find x.",
-      "correct_answer": "1",
-      "incorrect_answers": [
-        "8",
-        "2",
-        "0"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 5x + 3y = 37, 3x + 6y = 60. Find x.",
-      "correct_answer": "2",
-      "incorrect_answers": [
-        "9",
-        "6",
-        "0"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 4x + 6y = 46, 3x + 1y = 10. Find x.",
-      "correct_answer": "1",
-      "incorrect_answers": [
-        "7",
-        "5",
-        "0"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 2x + 4y = 18, 5x + 2y = 29. Find x.",
-      "correct_answer": "5",
-      "incorrect_answers": [
-        "2",
-        "7",
-        "Distractor 3"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 6x + 4y = 58, 4x + 1y = 37. Find x.",
-      "correct_answer": "9",
-      "incorrect_answers": [
-        "1",
-        "10",
-        "6"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 5x + 5y = 35, 5x + 5y = 35. Find x.",
-      "correct_answer": "6",
-      "incorrect_answers": [
-        "1",
-        "10",
-        "5"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 2x + 6y = 18, 6x + 4y = 40. Find x.",
-      "correct_answer": "6",
-      "incorrect_answers": [
-        "1",
-        "9",
-        "4"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 4x + 5y = 53, 1x + 1y = 11. Find x.",
-      "correct_answer": "2",
-      "incorrect_answers": [
-        "9",
-        "3",
-        "0"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 1x + 6y = 50, 1x + 3y = 29. Find x.",
-      "correct_answer": "8",
-      "incorrect_answers": [
-        "7",
-        "11",
-        "6"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 5x + 3y = 27, 5x + 4y = 31. Find x.",
-      "correct_answer": "3",
-      "incorrect_answers": [
-        "4",
-        "6",
-        "0"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 6x + 4y = 56, 4x + 1y = 34. Find x.",
-      "correct_answer": "8",
-      "incorrect_answers": [
-        "2",
-        "12",
-        "7"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 4x + 6y = 60, 1x + 5y = 29. Find x.",
-      "correct_answer": "9",
-      "incorrect_answers": [
-        "4",
-        "10",
-        "8"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 3x + 1y = 28, 6x + 3y = 57. Find x.",
-      "correct_answer": "9",
-      "incorrect_answers": [
-        "1",
-        "11",
-        "6"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 3x + 5y = 32, 2x + 5y = 23. Find x.",
-      "correct_answer": "9",
-      "incorrect_answers": [
-        "1",
-        "12",
-        "6"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 6x + 5y = 59, 5x + 5y = 55. Find x.",
-      "correct_answer": "4",
-      "incorrect_answers": [
-        "7",
-        "8",
-        "3"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 3x + 2y = 39, 6x + 4y = 78. Find x.",
-      "correct_answer": "9",
-      "incorrect_answers": [
-        "6",
-        "10",
-        "7"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 6x + 1y = 11, 2x + 6y = 32. Find x.",
-      "correct_answer": "1",
-      "incorrect_answers": [
-        "5",
-        "2",
-        "0"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 6x + 2y = 60, 4x + 5y = 73. Find x.",
-      "correct_answer": "7",
-      "incorrect_answers": [
-        "9",
-        "4",
-        "Distractor 3"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 6x + 5y = 40, 6x + 3y = 36. Find x.",
-      "correct_answer": "5",
-      "incorrect_answers": [
-        "2",
-        "6",
-        "Distractor 3"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 1x + 3y = 20, 2x + 4y = 30. Find x.",
-      "correct_answer": "5",
-      "incorrect_answers": [
-        "9",
-        "3",
-        "Distractor 3"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 3x + 5y = 43, 5x + 4y = 37. Find x.",
-      "correct_answer": "1",
-      "incorrect_answers": [
-        "8",
-        "5",
-        "0"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 6x + 2y = 50, 2x + 1y = 19. Find x.",
-      "correct_answer": "6",
-      "incorrect_answers": [
-        "7",
-        "9",
-        "3"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 3x + 1y = 30, 1x + 5y = 24. Find x.",
-      "correct_answer": "9",
-      "incorrect_answers": [
-        "3",
-        "12",
-        "6"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 6x + 4y = 24, 3x + 3y = 15. Find x.",
-      "correct_answer": "2",
-      "incorrect_answers": [
-        "3",
-        "5",
-        "0"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 6x + 5y = 63, 1x + 3y = 30. Find x.",
-      "correct_answer": "3",
-      "incorrect_answers": [
-        "9",
-        "5",
-        "2"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 6x + 3y = 48, 6x + 1y = 36. Find x.",
-      "correct_answer": "5",
-      "incorrect_answers": [
-        "6",
-        "9",
-        "3"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 6x + 4y = 42, 4x + 5y = 49. Find x.",
-      "correct_answer": "1",
-      "incorrect_answers": [
-        "9",
-        "2",
-        "0"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 6x + 3y = 60, 1x + 3y = 30. Find x.",
-      "correct_answer": "6",
-      "incorrect_answers": [
-        "8",
-        "10",
-        "5"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 6x + 5y = 65, 5x + 1y = 32. Find x.",
-      "correct_answer": "5",
-      "incorrect_answers": [
-        "7",
-        "2",
-        "Distractor 3"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 5x + 1y = 42, 2x + 2y = 28. Find x.",
-      "correct_answer": "7",
-      "incorrect_answers": [
-        "11",
-        "6",
-        "Distractor 3"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 1x + 1y = 12, 3x + 4y = 45. Find x.",
-      "correct_answer": "3",
-      "incorrect_answers": [
-        "9",
-        "6",
-        "1"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 5x + 6y = 40, 1x + 5y = 27. Find x.",
-      "correct_answer": "2",
-      "incorrect_answers": [
-        "5",
-        "0",
-        "Distractor 3"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 5x + 6y = 11, 4x + 2y = 6. Find x.",
-      "correct_answer": "1",
-      "incorrect_answers": [
-        "4",
-        "0",
-        "Distractor 3"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 4x + 2y = 24, 4x + 4y = 36. Find x.",
-      "correct_answer": "3",
-      "incorrect_answers": [
-        "6",
-        "4",
-        "1"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 2x + 3y = 11, 6x + 6y = 24. Find x.",
-      "correct_answer": "1",
-      "incorrect_answers": [
-        "3",
-        "5",
-        "0"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 2x + 4y = 34, 2x + 4y = 34. Find x.",
-      "correct_answer": "1",
-      "incorrect_answers": [
-        "8",
-        "4",
-        "0"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 3x + 3y = 15, 6x + 5y = 27. Find x.",
-      "correct_answer": "2",
-      "incorrect_answers": [
-        "3",
-        "4",
-        "1"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 3x + 2y = 30, 3x + 3y = 33. Find x.",
-      "correct_answer": "8",
-      "incorrect_answers": [
-        "3",
-        "10",
-        "6"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 1x + 4y = 41, 6x + 3y = 78. Find x.",
-      "correct_answer": "9",
+      "question": "For what value of k do 4x + 6y = 3 and 8x + ky = 7 have no solution?",
+      "correct_answer": "12",
       "incorrect_answers": [
         "8",
         "13",
@@ -832,167 +112,11 @@
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 4x + 4y = 28, 4x + 5y = 31. Find x.",
-      "correct_answer": "4",
-      "incorrect_answers": [
-        "3",
-        "7",
-        "2"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 3x + 2y = 24, 2x + 1y = 15. Find x.",
-      "correct_answer": "6",
-      "incorrect_answers": [
-        "3",
-        "10",
-        "Distractor 3"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 5x + 5y = 45, 1x + 6y = 29. Find x.",
-      "correct_answer": "5",
-      "incorrect_answers": [
-        "4",
-        "7",
-        "2"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 5x + 1y = 29, 4x + 6y = 70. Find x.",
-      "correct_answer": "4",
-      "incorrect_answers": [
-        "9",
-        "8",
-        "1"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 1x + 2y = 15, 4x + 6y = 46. Find x.",
-      "correct_answer": "1",
+      "question": "For what value of k do 2x + 3y = 9 and 8x + ky = 37 have no solution?",
+      "correct_answer": "12",
       "incorrect_answers": [
         "7",
-        "3",
-        "0"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 4x + 1y = 12, 2x + 4y = 20. Find x.",
-      "correct_answer": "2",
-      "incorrect_answers": [
-        "4",
-        "0",
-        "Distractor 3"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 3x + 5y = 51, 4x + 3y = 46. Find x.",
-      "correct_answer": "7",
-      "incorrect_answers": [
-        "6",
-        "8",
-        "5"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 3x + 1y = 6, 6x + 3y = 15. Find x.",
-      "correct_answer": "1",
-      "incorrect_answers": [
-        "3",
-        "5",
-        "0"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 6x + 4y = 18, 3x + 6y = 21. Find x.",
-      "correct_answer": "1",
-      "incorrect_answers": [
-        "3",
-        "2",
-        "0"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 4x + 5y = 39, 4x + 6y = 42. Find x.",
-      "correct_answer": "6",
-      "incorrect_answers": [
-        "3",
-        "9",
-        "Distractor 3"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 3x + 1y = 9, 5x + 3y = 23. Find x.",
-      "correct_answer": "1",
-      "incorrect_answers": [
-        "6",
-        "3",
-        "0"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 2x + 4y = 42, 5x + 1y = 42. Find x.",
-      "correct_answer": "7",
-      "incorrect_answers": [
-        "10",
-        "5",
-        "Distractor 3"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 1x + 5y = 21, 6x + 6y = 30. Find x.",
-      "correct_answer": "1",
-      "incorrect_answers": [
-        "4",
-        "0",
-        "Distractor 3"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 6x + 4y = 28, 1x + 4y = 8. Find x.",
-      "correct_answer": "4",
-      "incorrect_answers": [
-        "1",
-        "5",
+        "13",
         "3"
       ]
     },
@@ -1000,35 +124,23 @@
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 4x + 5y = 46, 1x + 4y = 17. Find x.",
-      "correct_answer": "9",
+      "question": "4 pens and 1 pencil cost ₹95. One pencil costs ₹15. The cost of one pen is",
+      "correct_answer": "₹20",
       "incorrect_answers": [
-        "2",
-        "13",
-        "8"
+        "₹25",
+        "₹15",
+        "₹30"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 5x + 6y = 47, 5x + 3y = 26. Find x.",
-      "correct_answer": "1",
+      "question": "For what value of k do 4x + 7y = 5 and 16x + ky = 21 have no solution?",
+      "correct_answer": "28",
       "incorrect_answers": [
-        "7",
-        "2",
-        "0"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 4x + 1y = 42, 4x + 4y = 60. Find x.",
-      "correct_answer": "9",
-      "incorrect_answers": [
-        "6",
-        "13",
+        "11",
+        "29",
         "7"
       ]
     },
@@ -1036,168 +148,168 @@
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 1x + 1y = 10, 5x + 6y = 54. Find x.",
-      "correct_answer": "6",
+      "question": "The solution of x + y = 5 and x − y = −1 is",
+      "correct_answer": "x = 2, y = 3",
       "incorrect_answers": [
-        "4",
-        "7",
-        "5"
+        "x = 3, y = 2",
+        "x = 1, y = 4",
+        "x = 5, y = 2"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 2x + 4y = 42, 5x + 1y = 24. Find x.",
-      "correct_answer": "3",
+      "question": "3 pens and 2 pencils cost ₹110. One pencil costs ₹25. The cost of one pen is",
+      "correct_answer": "₹20",
       "incorrect_answers": [
-        "9",
-        "4",
-        "0"
+        "₹25",
+        "₹15",
+        "₹30"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 3x + 2y = 17, 3x + 2y = 17. Find x.",
-      "correct_answer": "3",
+      "question": "2 pens and 1 pencil cost ₹105. One pencil costs ₹45. The cost of one pen is",
+      "correct_answer": "₹30",
       "incorrect_answers": [
-        "4",
-        "7",
-        "2"
+        "₹35",
+        "₹25",
+        "₹40"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 6x + 4y = 40, 6x + 2y = 32. Find x.",
-      "correct_answer": "4",
-      "incorrect_answers": [
-        "5",
-        "3",
-        "Distractor 3"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 6x + 2y = 38, 3x + 5y = 47. Find x.",
-      "correct_answer": "4",
-      "incorrect_answers": [
-        "7",
-        "5",
-        "3"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 1x + 2y = 11, 6x + 5y = 45. Find x.",
-      "correct_answer": "5",
-      "incorrect_answers": [
-        "3",
-        "8",
-        "4"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 4x + 6y = 16, 1x + 5y = 11. Find x.",
-      "correct_answer": "1",
-      "incorrect_answers": [
-        "2",
-        "3",
-        "0"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 4x + 4y = 32, 1x + 3y = 20. Find x.",
-      "correct_answer": "2",
-      "incorrect_answers": [
-        "6",
-        "0",
-        "Distractor 3"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 2x + 2y = 14, 3x + 6y = 39. Find x.",
-      "correct_answer": "1",
-      "incorrect_answers": [
-        "6",
-        "3",
-        "0"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 1x + 6y = 45, 5x + 6y = 81. Find x.",
-      "correct_answer": "9",
-      "incorrect_answers": [
-        "6",
-        "12",
-        "7"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 2x + 5y = 12, 5x + 4y = 13. Find x.",
-      "correct_answer": "1",
-      "incorrect_answers": [
-        "2",
-        "5",
-        "0"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 4x + 4y = 44, 3x + 1y = 19. Find x.",
-      "correct_answer": "4",
-      "incorrect_answers": [
-        "7",
-        "3",
-        "Distractor 3"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 5x + 2y = 49, 3x + 6y = 63. Find x.",
-      "correct_answer": "7",
-      "incorrect_answers": [
-        "8",
-        "4",
-        "Distractor 3"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Pair of Linear Equations in Two Variables",
-      "question": "Solve: 5x + 2y = 52, 5x + 6y = 76. Find x.",
+      "question": "For what value of k do 2x + 2y = 8 and 8x + ky = 33 have no solution?",
       "correct_answer": "8",
       "incorrect_answers": [
         "6",
         "9",
-        "Distractor 3"
+        "2"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Pair of Linear Equations in Two Variables",
+      "question": "3 pens and 2 pencils cost ₹100. One pencil costs ₹5. The cost of one pen is",
+      "correct_answer": "₹30",
+      "incorrect_answers": [
+        "₹35",
+        "₹25",
+        "₹40"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Pair of Linear Equations in Two Variables",
+      "question": "The solution of x + y = 4 and x − y = −2 is",
+      "correct_answer": "x = 1, y = 3",
+      "incorrect_answers": [
+        "x = 3, y = 1",
+        "x = 2, y = 2",
+        "x = 0, y = 4"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Pair of Linear Equations in Two Variables",
+      "question": "3 pens and 1 pencil cost ₹115. One pencil costs ₹40. The cost of one pen is",
+      "correct_answer": "₹25",
+      "incorrect_answers": [
+        "₹30",
+        "₹20",
+        "₹35"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Pair of Linear Equations in Two Variables",
+      "question": "The solution of x + y = 3 and x − y = −1 is",
+      "correct_answer": "x = 1, y = 2",
+      "incorrect_answers": [
+        "x = 2, y = 1",
+        "x = 0, y = 3",
+        "x = 3, y = 1"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Pair of Linear Equations in Two Variables",
+      "question": "4 pens and 2 pencils cost ₹190. One pencil costs ₹35. The cost of one pen is",
+      "correct_answer": "₹30",
+      "incorrect_answers": [
+        "₹35",
+        "₹25",
+        "₹40"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Pair of Linear Equations in Two Variables",
+      "question": "The solution of x + y = 10 and x − y = 0 is",
+      "correct_answer": "x = 5, y = 5",
+      "incorrect_answers": [
+        "x = 6, y = 4",
+        "x = 4, y = 6",
+        "x = 10, y = 5"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Pair of Linear Equations in Two Variables",
+      "question": "The solution of x + y = 4 and x − y = 0 is",
+      "correct_answer": "x = 2, y = 2",
+      "incorrect_answers": [
+        "x = 3, y = 1",
+        "x = 1, y = 3",
+        "x = 4, y = 2"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Pair of Linear Equations in Two Variables",
+      "question": "2 pens and 2 pencils cost ₹90. One pencil costs ₹15. The cost of one pen is",
+      "correct_answer": "₹30",
+      "incorrect_answers": [
+        "₹35",
+        "₹25",
+        "₹40"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Pair of Linear Equations in Two Variables",
+      "question": "For what value of k do 5x + 6y = 7 and 20x + ky = 29 have no solution?",
+      "correct_answer": "24",
+      "incorrect_answers": [
+        "10",
+        "25",
+        "6"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Pair of Linear Equations in Two Variables",
+      "question": "For what value of k do 2x + 5y = 8 and 8x + ky = 33 have no solution?",
+      "correct_answer": "20",
+      "incorrect_answers": [
+        "9",
+        "21",
+        "5"
       ]
     }
   ]

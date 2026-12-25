@@ -1,0 +1,124 @@
+{
+  "results": [
+    {
+      "name": "Telugu",
+      "subject": "Telugu",
+      "chapter": "ఛందస్సు",
+      "question": "ఉత్పలమాల పద్యంలో వచ్చే గణాలు ఏవి?",
+      "correct_answer": "భ ర న భ భ ర వ",
+      "incorrect_answers": [
+        "న జ భ జ జ జ ర",
+        "స భ ర న మ య వ",
+        "మ స జ స త త గ"
+      ]
+    },
+    {
+      "name": "Telugu",
+      "subject": "Telugu",
+      "chapter": "ఛందస్సు",
+      "question": "చంపకమాల పద్యంలో వచ్చే గణాలు ఏవి?",
+      "correct_answer": "న జ భ జ జ జ ర",
+      "incorrect_answers": [
+        "భ ర న భ భ ర వ",
+        "మ స జ స త త గ",
+        "స భ ర న మ య వ"
+      ]
+    },
+    {
+      "name": "Telugu",
+      "subject": "Telugu",
+      "chapter": "ఛందస్సు",
+      "question": "శార్దూల పద్యంలో వచ్చే గణాలు ఏవి?",
+      "correct_answer": "మ స జ స త త గ",
+      "incorrect_answers": [
+        "న జ భ జ జ జ ర",
+        "భ ర న భ భ ర వ",
+        "స భ ర న మ య వ"
+      ]
+    },
+    {
+      "name": "Telugu",
+      "subject": "Telugu",
+      "chapter": "ఛందస్సు",
+      "question": "మత్తేభ పద్యంలో వచ్చే గణాలు ఏవి?",
+      "correct_answer": "స భ ర న మ య వ",
+      "incorrect_answers": [
+        "మ స జ స త త గ",
+        "భ ర న భ భ ర వ",
+        "న జ భ జ జ జ ర"
+      ]
+    },
+    {
+      "name": "Telugu",
+      "subject": "Telugu",
+      "chapter": "ఛందస్సు",
+      "question": "చంపకమాల పద్యపాదంలో ఎన్ని అక్షరాలు ఉంటాయి?",
+      "correct_answer": "21",
+      "incorrect_answers": [
+        "20",
+        "19",
+        "22"
+      ]
+    },
+    {
+      "name": "Telugu",
+      "subject": "Telugu",
+      "chapter": "ఛందస్సు",
+      "question": "ఉత్పలమాల పద్యపాదంలో యతిస్థానం ఎన్నవ అక్షరం?",
+      "correct_answer": "10",
+      "incorrect_answers": [
+        "11",
+        "13",
+        "14"
+      ]
+    },
+    {
+      "name": "Telugu",
+      "subject": "Telugu",
+      "chapter": "ఛందస్సు",
+      "question": "మూడు గురువులు ఉండే గణం ఏది?",
+      "correct_answer": "మ గణం",
+      "incorrect_answers": [
+        "న గణం",
+        "భ గణం",
+        "స గణం"
+      ]
+    },
+    {
+      "name": "Telugu",
+      "subject": "Telugu",
+      "chapter": "ఛందస్సు",
+      "question": "మూడు లఘువులు ఉండే గణం ఏది?",
+      "correct_answer": "న గణం",
+      "incorrect_answers": [
+        "మ గణం",
+        "య గణం",
+        "ర గణం"
+      ]
+    },
+    {
+      "name": "Telugu",
+      "subject": "Telugu",
+      "chapter": "ఛందస్సు",
+      "question": "పద్యపాదంలో రెండో అక్షరాన్ని ఏమంటారు?",
+      "correct_answer": "ప్రాస",
+      "incorrect_answers": [
+        "యతి",
+        "గణం",
+        "లఘువు"
+      ]
+    },
+    {
+      "name": "Telugu",
+      "subject": "Telugu",
+      "chapter": "ఛందస్సు",
+      "question": "శార్దూల పద్యపాదంలో యతిస్థానం ఎన్నవ అక్షరం?",
+      "correct_answer": "13",
+      "incorrect_answers": [
+        "10",
+        "11",
+        "14"
+      ]
+    }
+  ]
+}

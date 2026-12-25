@@ -1,0 +1,124 @@
+{
+  "results": [
+    {
+      "name": "Telugu",
+      "subject": "Telugu",
+      "chapter": "సమాసాలు",
+      "question": "'తల్లిదండ్రులు' ఏ సమాసం?",
+      "correct_answer": "ద్వంద్వ సమాసం",
+      "incorrect_answers": [
+        "ద్విగు సమాసం",
+        "బహువ్రీహి సమాసం",
+        "నఞ్ తత్పురుష సమాసం"
+      ]
+    },
+    {
+      "name": "Telugu",
+      "subject": "Telugu",
+      "chapter": "సమాసాలు",
+      "question": "'నాలుగు వేదాలు' ఏ సమాసం?",
+      "correct_answer": "ద్విగు సమాసం",
+      "incorrect_answers": [
+        "ద్వంద్వ సమాసం",
+        "రూపక సమాసం",
+        "బహువ్రీహి సమాసం"
+      ]
+    },
+    {
+      "name": "Telugu",
+      "subject": "Telugu",
+      "chapter": "సమాసాలు",
+      "question": "'అసత్యం' ఏ సమాసం?",
+      "correct_answer": "నఞ్ తత్పురుష సమాసం",
+      "incorrect_answers": [
+        "ద్విగు సమాసం",
+        "ద్వంద్వ సమాసం",
+        "రూపక సమాసం"
+      ]
+    },
+    {
+      "name": "Telugu",
+      "subject": "Telugu",
+      "chapter": "సమాసాలు",
+      "question": "'రాజు యొక్క భటుడు' అనే విగ్రహవాక్యం ఏ సమాసానిది?",
+      "correct_answer": "షష్ఠీ తత్పురుష సమాసం",
+      "incorrect_answers": [
+        "ద్వితీయా తత్పురుష సమాసం",
+        "ద్విగు సమాసం",
+        "ద్వంద్వ సమాసం"
+      ]
+    },
+    {
+      "name": "Telugu",
+      "subject": "Telugu",
+      "chapter": "సమాసాలు",
+      "question": "'జ్ఞానజ్యోతి' (జ్ఞానమనెడి జ్యోతి) ఏ సమాసం?",
+      "correct_answer": "రూపక సమాసం",
+      "incorrect_answers": [
+        "ద్వంద్వ సమాసం",
+        "ద్విగు సమాసం",
+        "నఞ్ తత్పురుష సమాసం"
+      ]
+    },
+    {
+      "name": "Telugu",
+      "subject": "Telugu",
+      "chapter": "సమాసాలు",
+      "question": "'చక్రపాణి' (చక్రం పాణియందు కలవాడు) ఏ సమాసం?",
+      "correct_answer": "బహువ్రీహి సమాసం",
+      "incorrect_answers": [
+        "ద్విగు సమాసం",
+        "ద్వంద్వ సమాసం",
+        "రూపక సమాసం"
+      ]
+    },
+    {
+      "name": "Telugu",
+      "subject": "Telugu",
+      "chapter": "సమాసాలు",
+      "question": "'నల్లకలువ' ఏ సమాసం?",
+      "correct_answer": "విశేషణ పూర్వపద కర్మధారయ సమాసం",
+      "incorrect_answers": [
+        "ద్వంద్వ సమాసం",
+        "ద్విగు సమాసం",
+        "బహువ్రీహి సమాసం"
+      ]
+    },
+    {
+      "name": "Telugu",
+      "subject": "Telugu",
+      "chapter": "సమాసాలు",
+      "question": "ద్విగు సమాసంలో పూర్వపదం ఏమై ఉంటుంది?",
+      "correct_answer": "సంఖ్యావాచకం",
+      "incorrect_answers": [
+        "క్రియాపదం",
+        "సర్వనామం",
+        "అవ్యయం"
+      ]
+    },
+    {
+      "name": "Telugu",
+      "subject": "Telugu",
+      "chapter": "సమాసాలు",
+      "question": "ద్వంద్వ సమాసంలో ఏ పదాలకు ప్రాధాన్యం ఉంటుంది?",
+      "correct_answer": "రెండు పదాలకు",
+      "incorrect_answers": [
+        "పూర్వపదానికి మాత్రమే",
+        "ఉత్తరపదానికి మాత్రమే",
+        "ఏ పదానికీ ఉండదు"
+      ]
+    },
+    {
+      "name": "Telugu",
+      "subject": "Telugu",
+      "chapter": "సమాసాలు",
+      "question": "'దొంగ వలన భయం' ఏ తత్పురుష సమాసం?",
+      "correct_answer": "పంచమీ తత్పురుష",
+      "incorrect_answers": [
+        "షష్ఠీ తత్పురుష",
+        "ద్వితీయా తత్పురుష",
+        "సప్తమీ తత్పురుష"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,292 @@
+{
+  "results": [
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Control and Coordination",
+      "question": "The structural and functional unit of the nervous system is the",
+      "correct_answer": "neuron",
+      "incorrect_answers": [
+        "nephron",
+        "axon hillock",
+        "synapse"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Control and Coordination",
+      "question": "The junction between two neurons is called a",
+      "correct_answer": "synapse",
+      "incorrect_answers": [
+        "node",
+        "cyton",
+        "dendrite"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Control and Coordination",
+      "question": "The largest part of the human brain is the",
+      "correct_answer": "cerebrum",
+      "incorrect_answers": [
+        "cerebellum",
+        "medulla oblongata",
+        "midbrain"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Control and Coordination",
+      "question": "The part of the brain that maintains body balance is the",
+      "correct_answer": "cerebellum",
+      "incorrect_answers": [
+        "cerebrum",
+        "medulla oblongata",
+        "hypothalamus"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Control and Coordination",
+      "question": "The hormone that controls the blood sugar level is",
+      "correct_answer": "insulin",
+      "incorrect_answers": [
+        "thyroxine",
+        "adrenaline",
+        "testosterone"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Control and Coordination",
+      "question": "The hormone released in an emergency is",
+      "correct_answer": "adrenaline",
+      "incorrect_answers": [
+        "insulin",
+        "oestrogen",
+        "growth hormone"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Control and Coordination",
+      "question": "The gland called the 'master gland' is the",
+      "correct_answer": "pituitary",
+      "incorrect_answers": [
+        "thyroid",
+        "pancreas",
+        "adrenal"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Control and Coordination",
+      "question": "Growth of a shoot towards light is called",
+      "correct_answer": "phototropism",
+      "incorrect_answers": [
+        "geotropism",
+        "hydrotropism",
+        "thigmotropism"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Control and Coordination",
+      "question": "Which plant hormone helps fruits to ripen?",
+      "correct_answer": "Ethylene",
+      "incorrect_answers": [
+        "Auxin",
+        "Abscisic acid only",
+        "Cytokinin"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Control and Coordination",
+      "question": "Reflex actions are mainly controlled by the",
+      "correct_answer": "spinal cord",
+      "incorrect_answers": [
+        "cerebrum",
+        "heart",
+        "pancreas"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Control and Coordination",
+      "question": "Which part of the brain controls blood pressure, salivation and vomiting?",
+      "correct_answer": "Medulla",
+      "incorrect_answers": [
+        "Cerebellum",
+        "Cerebrum",
+        "Pituitary"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Control and Coordination",
+      "question": "Which part of the brain is responsible for thinking and reasoning?",
+      "correct_answer": "Cerebrum",
+      "incorrect_answers": [
+        "Cerebellum",
+        "Medulla",
+        "Spinal cord"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Control and Coordination",
+      "question": "Which plant hormone inhibits growth?",
+      "correct_answer": "Abscisic acid",
+      "incorrect_answers": [
+        "Auxin",
+        "Gibberellin",
+        "Cytokinin"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Control and Coordination",
+      "question": "A shoot bends towards light mainly because of",
+      "correct_answer": "auxin",
+      "incorrect_answers": [
+        "abscisic acid",
+        "cytokinin",
+        "ethylene"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Control and Coordination",
+      "question": "A climber coils around a stick in response to",
+      "correct_answer": "touch",
+      "incorrect_answers": [
+        "light",
+        "water",
+        "gravity"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Control and Coordination",
+      "question": "Tapping below the knee cap tests a",
+      "correct_answer": "reflex action",
+      "incorrect_answers": [
+        "voluntary action",
+        "hormonal response",
+        "digestive process"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Control and Coordination",
+      "question": "The central nervous system consists of the",
+      "correct_answer": "brain and spinal cord",
+      "incorrect_answers": [
+        "cranial and spinal nerves",
+        "brain and nerves",
+        "spinal cord and muscles"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Control and Coordination",
+      "question": "The peripheral nervous system consists of",
+      "correct_answer": "cranial and spinal nerves",
+      "incorrect_answers": [
+        "brain and spinal cord",
+        "cerebrum and cerebellum",
+        "glands and hormones"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Control and Coordination",
+      "question": "Lack of growth hormone in childhood leads to",
+      "correct_answer": "dwarfism",
+      "incorrect_answers": [
+        "gigantism",
+        "goitre",
+        "diabetes"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Control and Coordination",
+      "question": "Oestrogen is secreted by the",
+      "correct_answer": "ovary",
+      "incorrect_answers": [
+        "uterus",
+        "fallopian tube",
+        "testis"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Control and Coordination",
+      "question": "The male sex hormone is",
+      "correct_answer": "testosterone",
+      "incorrect_answers": [
+        "oestrogen",
+        "progesterone",
+        "insulin"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Control and Coordination",
+      "question": "Movement of a plant part in response to a chemical is",
+      "correct_answer": "chemotropism",
+      "incorrect_answers": [
+        "phototropism",
+        "geotropism",
+        "hydrotropism"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Control and Coordination",
+      "question": "In a reflex arc: receptor → sensory neuron → X → motor neuron → effector, X is the",
+      "correct_answer": "spinal cord",
+      "incorrect_answers": [
+        "muscle",
+        "gland",
+        "skin"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Control and Coordination",
+      "question": "Low insulin leads to",
+      "correct_answer": "diabetes",
+      "incorrect_answers": [
+        "goitre",
+        "dwarfism",
+        "scurvy"
+      ]
+    }
+  ]
+}

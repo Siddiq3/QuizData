@@ -4,1200 +4,156 @@
       "name": "Social Studies",
       "subject": "Social Studies",
       "chapter": "Resources and Development",
-      "question": "In \"Resources and Development\", which statement is most accurate about resource planning?",
-      "correct_answer": "Resource Planning is central when assumptions are stated clearly and checked against context.",
+      "question": "The author of the book 'Small is Beautiful' is",
+      "correct_answer": "E.F. Schumacher",
       "incorrect_answers": [
-        "Human Development can replace all chapter logic without assumptions.",
-        "Resource Conservation is valid only if core conditions are ignored.",
-        "Resources And Development Inference is a memory cue, not a defensible explanation."
+        "Mahatma Gandhi",
+        "Rachel Carson",
+        "Amartya Sen"
       ]
     },
     {
       "name": "Social Studies",
       "subject": "Social Studies",
       "chapter": "Resources and Development",
-      "question": "A learner applies sustainable use in a new problem from \"Resources and Development\". What is the best first step?",
-      "correct_answer": "Define conditions, apply sustainable use stepwise, and verify the conclusion with evidence.",
+      "question": "The first International Earth Summit (1992) was held at",
+      "correct_answer": "Rio de Janeiro",
       "incorrect_answers": [
-        "Start from human development and skip checking constraints.",
-        "Use resource planning as a shortcut and avoid interpretation.",
-        "Pick Resources and Development by intuition and finalise without verification."
+        "New York",
+        "Kyoto",
+        "Geneva"
       ]
     },
     {
       "name": "Social Studies",
       "subject": "Social Studies",
       "chapter": "Resources and Development",
-      "question": "Which option shows a valid example of land degradation in \"Resources and Development\"?",
-      "correct_answer": "An example where land degradation is used with correct assumptions and justified reasoning.",
+      "question": "The main cause of land degradation in Punjab is",
+      "correct_answer": "over-irrigation",
       "incorrect_answers": [
-        "An example where sustainability is used without relevance to chapter context.",
-        "An example where Resources and Development inference is memorised but not applied logically.",
-        "An example where resource planning is stated without evidence."
+        "mining",
+        "overgrazing",
+        "deforestation"
       ]
     },
     {
       "name": "Social Studies",
       "subject": "Social Studies",
       "chapter": "Resources and Development",
-      "question": "Choose the most defensible correction for this claim in \"Resources and Development\": \"resource conservation works without constraints.\"",
-      "correct_answer": "Resource Conservation works only when chapter-specific constraints and definitions are satisfied.",
+      "question": "Land degradation in Gujarat and Rajasthan is mainly caused by",
+      "correct_answer": "overgrazing",
       "incorrect_answers": [
-        "Land Degradation removes the need for all constraints in every case.",
-        "Sustainability is always equivalent to resource conservation, regardless of context.",
-        "Sustainable Use is enough even when data contradict the claim."
+        "over-irrigation",
+        "mining",
+        "snow"
       ]
     },
     {
       "name": "Social Studies",
       "subject": "Social Studies",
       "chapter": "Resources and Development",
-      "question": "Assertion-Reason in \"Resources and Development\": Assertion: income indicators is useful. Reason: It must still be validated. Pick the correct option.",
-      "correct_answer": "Both Assertion and Reason are true, and the Reason correctly supports the Assertion.",
+      "question": "Soil that is ideal for growing cotton is",
+      "correct_answer": "black soil",
       "incorrect_answers": [
-        "Both are true, but the Reason does not explain the Assertion.",
-        "Assertion is true, but Reason is false.",
-        "Assertion is false, but Reason is true."
+        "laterite soil",
+        "desert soil",
+        "mountain soil"
       ]
     },
     {
       "name": "Social Studies",
       "subject": "Social Studies",
       "chapter": "Resources and Development",
-      "question": "In \"Resources and Development\", which mismatch is incorrect?",
-      "correct_answer": "Human Development - applied with definitions, constraints, and evidence.",
+      "question": "Soils that develop on crystalline igneous rocks are",
+      "correct_answer": "red soils",
       "incorrect_answers": [
-        "Resource Conservation - applied without confirming assumptions.",
-        "Income Indicators - interpreted against contradictory data.",
-        "Equity - concluded before checking consistency."
+        "black soils",
+        "alluvial soils",
+        "desert soils"
       ]
     },
     {
       "name": "Social Studies",
       "subject": "Social Studies",
       "chapter": "Resources and Development",
-      "question": "Which interpretation is strongest when equity and chapter evidence appear to conflict?",
-      "correct_answer": "Re-examine assumptions, validate data quality, and reconcile using chapter principles.",
+      "question": "New alluvial soil is called",
+      "correct_answer": "Khadar",
       "incorrect_answers": [
-        "Retain the first answer and ignore conflicting evidence.",
-        "Discard chapter logic and choose the shortest statement.",
-        "Treat all options as equivalent without analysis."
+        "Bhangar",
+        "Terai",
+        "Regur"
       ]
     },
     {
       "name": "Social Studies",
       "subject": "Social Studies",
       "chapter": "Resources and Development",
-      "question": "Which inference is most rigorous for sustainability in \"Resources and Development\"?",
-      "correct_answer": "The inference that links sustainability to evidence, limits, and justified conclusion.",
+      "question": "Old alluvial soil is called",
+      "correct_answer": "Bhangar",
       "incorrect_answers": [
-        "An inference that substitutes resource conservation without checking relevance.",
-        "An inference that cites human development but skips logical steps.",
-        "An inference that repeats Resources and Development inference without interpretation."
+        "Khadar",
+        "Bhabar",
+        "Laterite"
       ]
     },
     {
       "name": "Social Studies",
       "subject": "Social Studies",
       "chapter": "Resources and Development",
-      "question": "In \"Resources and Development\", which statement is most accurate about Resources and Development?",
-      "correct_answer": "Resources And Development is central when assumptions are stated clearly and checked against context.",
+      "question": "Terrace cultivation is practised in",
+      "correct_answer": "Uttarakhand",
       "incorrect_answers": [
-        "Resources And Development Application can replace all chapter logic without assumptions.",
-        "Equity is valid only if core conditions are ignored.",
-        "Human Development is a memory cue, not a defensible explanation."
+        "Punjab",
+        "Haryana",
+        "the plains of Uttar Pradesh"
       ]
     },
     {
       "name": "Social Studies",
       "subject": "Social Studies",
       "chapter": "Resources and Development",
-      "question": "A learner applies Resources and Development framework in a new problem from \"Resources and Development\". What is the best first step?",
-      "correct_answer": "Define conditions, apply Resources and Development framework stepwise, and verify the conclusion with evidence.",
+      "question": "The Latin word 'later', from which laterite comes, means",
+      "correct_answer": "brick",
       "incorrect_answers": [
-        "Start from Resources and Development inference and skip checking constraints.",
-        "Use Resources and Development application as a shortcut and avoid interpretation.",
-        "Pick human development by intuition and finalise without verification."
+        "stone",
+        "soil",
+        "rock"
       ]
     },
     {
       "name": "Social Studies",
       "subject": "Social Studies",
       "chapter": "Resources and Development",
-      "question": "Which option shows a valid example of Resources and Development application in \"Resources and Development\"?",
-      "correct_answer": "An example where Resources and Development application is used with correct assumptions and justified reasoning.",
+      "question": "Which of these is the odd one out?",
+      "correct_answer": "Metal",
       "incorrect_answers": [
-        "An example where resource planning is used without relevance to chapter context.",
-        "An example where equity is memorised but not applied logically.",
-        "An example where Resources and Development framework is stated without evidence."
+        "Wind",
+        "Water",
+        "Solar energy"
       ]
     },
     {
       "name": "Social Studies",
       "subject": "Social Studies",
       "chapter": "Resources and Development",
-      "question": "Choose the most defensible correction for this claim in \"Resources and Development\": \"Resources and Development inference works without constraints.\"",
-      "correct_answer": "Resources And Development Inference works only when chapter-specific constraints and definitions are satisfied.",
+      "question": "The National Forest Policy (1952) said forests should cover",
+      "correct_answer": "33% of the land",
       "incorrect_answers": [
-        "Human Development removes the need for all constraints in every case.",
-        "Resources And Development Application is always equivalent to Resources and Development inference, regardless of context.",
-        "Income Indicators is enough even when data contradict the claim."
+        "10% of the land",
+        "50% of the land",
+        "75% of the land"
       ]
     },
     {
       "name": "Social Studies",
       "subject": "Social Studies",
       "chapter": "Resources and Development",
-      "question": "Assertion-Reason in \"Resources and Development\": Assertion: resource planning is useful. Reason: It must still be validated. Pick the correct option.",
-      "correct_answer": "Both Assertion and Reason are true, and the Reason correctly supports the Assertion.",
+      "question": "UNCED stands for",
+      "correct_answer": "United Nations Conference on Environment and Development",
       "incorrect_answers": [
-        "Both are true, but the Reason does not explain the Assertion.",
-        "Assertion is true, but Reason is false.",
-        "Assertion is false, but Reason is true."
-      ]
-    },
-    {
-      "name": "Social Studies",
-      "subject": "Social Studies",
-      "chapter": "Resources and Development",
-      "question": "Which interpretation is strongest when land degradation and chapter evidence appear to conflict?",
-      "correct_answer": "Re-examine assumptions, validate data quality, and reconcile using chapter principles.",
-      "incorrect_answers": [
-        "Retain the first answer and ignore conflicting evidence.",
-        "Discard chapter logic and choose the shortest statement.",
-        "Treat all options as equivalent without analysis."
-      ]
-    },
-    {
-      "name": "Social Studies",
-      "subject": "Social Studies",
-      "chapter": "Resources and Development",
-      "question": "Which inference is most rigorous for resource conservation in \"Resources and Development\"?",
-      "correct_answer": "The inference that links resource conservation to evidence, limits, and justified conclusion.",
-      "incorrect_answers": [
-        "An inference that substitutes sustainability without checking relevance.",
-        "An inference that cites Resources and Development application but skips logical steps.",
-        "An inference that repeats human development without interpretation."
-      ]
-    },
-    {
-      "name": "Social Studies",
-      "subject": "Social Studies",
-      "chapter": "Resources and Development",
-      "question": "In \"Resources and Development\", which statement is most accurate about income indicators?",
-      "correct_answer": "Income Indicators is central when assumptions are stated clearly and checked against context.",
-      "incorrect_answers": [
-        "Sustainable Use can replace all chapter logic without assumptions.",
-        "Sustainability is valid only if core conditions are ignored.",
-        "Land Degradation is a memory cue, not a defensible explanation."
-      ]
-    },
-    {
-      "name": "Social Studies",
-      "subject": "Social Studies",
-      "chapter": "Resources and Development",
-      "question": "A learner applies human development in a new problem from \"Resources and Development\". What is the best first step?",
-      "correct_answer": "Define conditions, apply human development stepwise, and verify the conclusion with evidence.",
-      "incorrect_answers": [
-        "Start from sustainability and skip checking constraints.",
-        "Use Resources and Development inference as a shortcut and avoid interpretation.",
-        "Pick Resources and Development by intuition and finalise without verification."
-      ]
-    },
-    {
-      "name": "Social Studies",
-      "subject": "Social Studies",
-      "chapter": "Resources and Development",
-      "question": "Which option shows a valid example of equity in \"Resources and Development\"?",
-      "correct_answer": "An example where equity is used with correct assumptions and justified reasoning.",
-      "incorrect_answers": [
-        "An example where resource planning is used without relevance to chapter context.",
-        "An example where resource conservation is memorised but not applied logically.",
-        "An example where Resources and Development application is stated without evidence."
-      ]
-    },
-    {
-      "name": "Social Studies",
-      "subject": "Social Studies",
-      "chapter": "Resources and Development",
-      "question": "Choose the most defensible correction for this claim in \"Resources and Development\": \"sustainability works without constraints.\"",
-      "correct_answer": "Sustainability works only when chapter-specific constraints and definitions are satisfied.",
-      "incorrect_answers": [
-        "Resources And Development Inference removes the need for all constraints in every case.",
-        "Income Indicators is always equivalent to sustainability, regardless of context.",
-        "Equity is enough even when data contradict the claim."
-      ]
-    },
-    {
-      "name": "Social Studies",
-      "subject": "Social Studies",
-      "chapter": "Resources and Development",
-      "question": "Assertion-Reason in \"Resources and Development\": Assertion: Resources and Development is useful. Reason: It must still be validated. Pick the correct option.",
-      "correct_answer": "Both Assertion and Reason are true, and the Reason correctly supports the Assertion.",
-      "incorrect_answers": [
-        "Both are true, but the Reason does not explain the Assertion.",
-        "Assertion is true, but Reason is false.",
-        "Assertion is false, but Reason is true."
-      ]
-    },
-    {
-      "name": "Social Studies",
-      "subject": "Social Studies",
-      "chapter": "Resources and Development",
-      "question": "Which interpretation is strongest when Resources and Development application and chapter evidence appear to conflict?",
-      "correct_answer": "Re-examine assumptions, validate data quality, and reconcile using chapter principles.",
-      "incorrect_answers": [
-        "Retain the first answer and ignore conflicting evidence.",
-        "Discard chapter logic and choose the shortest statement.",
-        "Treat all options as equivalent without analysis."
-      ]
-    },
-    {
-      "name": "Social Studies",
-      "subject": "Social Studies",
-      "chapter": "Resources and Development",
-      "question": "Which inference is most rigorous for Resources and Development inference in \"Resources and Development\"?",
-      "correct_answer": "The inference that links Resources and Development inference to evidence, limits, and justified conclusion.",
-      "incorrect_answers": [
-        "An inference that substitutes Resources and Development application without checking relevance.",
-        "An inference that cites resource conservation but skips logical steps.",
-        "An inference that repeats resource planning without interpretation."
-      ]
-    },
-    {
-      "name": "Social Studies",
-      "subject": "Social Studies",
-      "chapter": "Resources and Development",
-      "question": "In \"Resources and Development\", which response applies Resources and Development application using correct assumptions, evidence, and verification? (Practice Set 23)",
-      "correct_answer": "Apply Resources and Development application stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Social Studies",
-      "subject": "Social Studies",
-      "chapter": "Resources and Development",
-      "question": "In \"Resources and Development\", which response applies Resources and Development inference using correct assumptions, evidence, and verification? (Practice Set 24)",
-      "correct_answer": "Apply Resources and Development inference stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Social Studies",
-      "subject": "Social Studies",
-      "chapter": "Resources and Development",
-      "question": "In \"Resources and Development\", which response applies resource planning using correct assumptions, evidence, and verification? (Practice Set 25)",
-      "correct_answer": "Apply resource planning stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Social Studies",
-      "subject": "Social Studies",
-      "chapter": "Resources and Development",
-      "question": "In \"Resources and Development\", which response applies sustainable use using correct assumptions, evidence, and verification? (Practice Set 26)",
-      "correct_answer": "Apply sustainable use stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Social Studies",
-      "subject": "Social Studies",
-      "chapter": "Resources and Development",
-      "question": "In \"Resources and Development\", which response applies land degradation using correct assumptions, evidence, and verification? (Practice Set 27)",
-      "correct_answer": "Apply land degradation stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Social Studies",
-      "subject": "Social Studies",
-      "chapter": "Resources and Development",
-      "question": "In \"Resources and Development\", which response applies resource conservation using correct assumptions, evidence, and verification? (Practice Set 28)",
-      "correct_answer": "Apply resource conservation stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Social Studies",
-      "subject": "Social Studies",
-      "chapter": "Resources and Development",
-      "question": "In \"Resources and Development\", which response applies income indicators using correct assumptions, evidence, and verification? (Practice Set 29)",
-      "correct_answer": "Apply income indicators stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Social Studies",
-      "subject": "Social Studies",
-      "chapter": "Resources and Development",
-      "question": "In \"Resources and Development\", which response applies human development using correct assumptions, evidence, and verification? (Practice Set 30)",
-      "correct_answer": "Apply human development stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Social Studies",
-      "subject": "Social Studies",
-      "chapter": "Resources and Development",
-      "question": "In \"Resources and Development\", which response applies equity using correct assumptions, evidence, and verification? (Practice Set 31)",
-      "correct_answer": "Apply equity stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Social Studies",
-      "subject": "Social Studies",
-      "chapter": "Resources and Development",
-      "question": "In \"Resources and Development\", which response applies sustainability using correct assumptions, evidence, and verification? (Practice Set 32)",
-      "correct_answer": "Apply sustainability stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Social Studies",
-      "subject": "Social Studies",
-      "chapter": "Resources and Development",
-      "question": "In \"Resources and Development\", which response applies Resources and Development using correct assumptions, evidence, and verification? (Practice Set 33)",
-      "correct_answer": "Apply Resources and Development stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Social Studies",
-      "subject": "Social Studies",
-      "chapter": "Resources and Development",
-      "question": "In \"Resources and Development\", which response applies Resources and Development framework using correct assumptions, evidence, and verification? (Practice Set 34)",
-      "correct_answer": "Apply Resources and Development framework stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Social Studies",
-      "subject": "Social Studies",
-      "chapter": "Resources and Development",
-      "question": "In \"Resources and Development\", which response applies Resources and Development application using correct assumptions, evidence, and verification? (Practice Set 35)",
-      "correct_answer": "Apply Resources and Development application stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Social Studies",
-      "subject": "Social Studies",
-      "chapter": "Resources and Development",
-      "question": "In \"Resources and Development\", which response applies Resources and Development inference using correct assumptions, evidence, and verification? (Practice Set 36)",
-      "correct_answer": "Apply Resources and Development inference stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Social Studies",
-      "subject": "Social Studies",
-      "chapter": "Resources and Development",
-      "question": "In \"Resources and Development\", which response applies resource planning using correct assumptions, evidence, and verification? (Practice Set 37)",
-      "correct_answer": "Apply resource planning stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Social Studies",
-      "subject": "Social Studies",
-      "chapter": "Resources and Development",
-      "question": "In \"Resources and Development\", which response applies sustainable use using correct assumptions, evidence, and verification? (Practice Set 38)",
-      "correct_answer": "Apply sustainable use stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Social Studies",
-      "subject": "Social Studies",
-      "chapter": "Resources and Development",
-      "question": "In \"Resources and Development\", which response applies land degradation using correct assumptions, evidence, and verification? (Practice Set 39)",
-      "correct_answer": "Apply land degradation stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Social Studies",
-      "subject": "Social Studies",
-      "chapter": "Resources and Development",
-      "question": "In \"Resources and Development\", which response applies resource conservation using correct assumptions, evidence, and verification? (Practice Set 40)",
-      "correct_answer": "Apply resource conservation stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Social Studies",
-      "subject": "Social Studies",
-      "chapter": "Resources and Development",
-      "question": "In \"Resources and Development\", which response applies income indicators using correct assumptions, evidence, and verification? (Practice Set 41)",
-      "correct_answer": "Apply income indicators stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Social Studies",
-      "subject": "Social Studies",
-      "chapter": "Resources and Development",
-      "question": "In \"Resources and Development\", which response applies human development using correct assumptions, evidence, and verification? (Practice Set 42)",
-      "correct_answer": "Apply human development stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Social Studies",
-      "subject": "Social Studies",
-      "chapter": "Resources and Development",
-      "question": "In \"Resources and Development\", which response applies equity using correct assumptions, evidence, and verification? (Practice Set 43)",
-      "correct_answer": "Apply equity stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Social Studies",
-      "subject": "Social Studies",
-      "chapter": "Resources and Development",
-      "question": "In \"Resources and Development\", which response applies sustainability using correct assumptions, evidence, and verification? (Practice Set 44)",
-      "correct_answer": "Apply sustainability stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Social Studies",
-      "subject": "Social Studies",
-      "chapter": "Resources and Development",
-      "question": "In \"Resources and Development\", which response applies Resources and Development using correct assumptions, evidence, and verification? (Practice Set 45)",
-      "correct_answer": "Apply Resources and Development stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Social Studies",
-      "subject": "Social Studies",
-      "chapter": "Resources and Development",
-      "question": "In \"Resources and Development\", which response applies Resources and Development framework using correct assumptions, evidence, and verification? (Practice Set 46)",
-      "correct_answer": "Apply Resources and Development framework stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Social Studies",
-      "subject": "Social Studies",
-      "chapter": "Resources and Development",
-      "question": "In \"Resources and Development\", which response applies Resources and Development application using correct assumptions, evidence, and verification? (Practice Set 47)",
-      "correct_answer": "Apply Resources and Development application stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Social Studies",
-      "subject": "Social Studies",
-      "chapter": "Resources and Development",
-      "question": "In \"Resources and Development\", which response applies Resources and Development inference using correct assumptions, evidence, and verification? (Practice Set 48)",
-      "correct_answer": "Apply Resources and Development inference stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Social Studies",
-      "subject": "Social Studies",
-      "chapter": "Resources and Development",
-      "question": "In \"Resources and Development\", which response applies resource planning using correct assumptions, evidence, and verification? (Practice Set 49)",
-      "correct_answer": "Apply resource planning stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Social Studies",
-      "subject": "Social Studies",
-      "chapter": "Resources and Development",
-      "question": "In \"Resources and Development\", which response applies sustainable use using correct assumptions, evidence, and verification? (Practice Set 50)",
-      "correct_answer": "Apply sustainable use stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Social Studies",
-      "subject": "Social Studies",
-      "chapter": "Resources and Development",
-      "question": "In \"Resources and Development\", which response applies land degradation using correct assumptions, evidence, and verification? (Practice Set 51)",
-      "correct_answer": "Apply land degradation stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Social Studies",
-      "subject": "Social Studies",
-      "chapter": "Resources and Development",
-      "question": "In \"Resources and Development\", which response applies resource conservation using correct assumptions, evidence, and verification? (Practice Set 52)",
-      "correct_answer": "Apply resource conservation stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Social Studies",
-      "subject": "Social Studies",
-      "chapter": "Resources and Development",
-      "question": "In \"Resources and Development\", which response applies income indicators using correct assumptions, evidence, and verification? (Practice Set 53)",
-      "correct_answer": "Apply income indicators stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Social Studies",
-      "subject": "Social Studies",
-      "chapter": "Resources and Development",
-      "question": "In \"Resources and Development\", which response applies human development using correct assumptions, evidence, and verification? (Practice Set 54)",
-      "correct_answer": "Apply human development stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Social Studies",
-      "subject": "Social Studies",
-      "chapter": "Resources and Development",
-      "question": "In \"Resources and Development\", which response applies equity using correct assumptions, evidence, and verification? (Practice Set 55)",
-      "correct_answer": "Apply equity stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Social Studies",
-      "subject": "Social Studies",
-      "chapter": "Resources and Development",
-      "question": "In \"Resources and Development\", which response applies sustainability using correct assumptions, evidence, and verification? (Practice Set 56)",
-      "correct_answer": "Apply sustainability stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Social Studies",
-      "subject": "Social Studies",
-      "chapter": "Resources and Development",
-      "question": "In \"Resources and Development\", which response applies Resources and Development using correct assumptions, evidence, and verification? (Practice Set 57)",
-      "correct_answer": "Apply Resources and Development stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Social Studies",
-      "subject": "Social Studies",
-      "chapter": "Resources and Development",
-      "question": "In \"Resources and Development\", which response applies Resources and Development framework using correct assumptions, evidence, and verification? (Practice Set 58)",
-      "correct_answer": "Apply Resources and Development framework stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Social Studies",
-      "subject": "Social Studies",
-      "chapter": "Resources and Development",
-      "question": "In \"Resources and Development\", which response applies Resources and Development application using correct assumptions, evidence, and verification? (Practice Set 59)",
-      "correct_answer": "Apply Resources and Development application stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Social Studies",
-      "subject": "Social Studies",
-      "chapter": "Resources and Development",
-      "question": "In \"Resources and Development\", which response applies Resources and Development inference using correct assumptions, evidence, and verification? (Practice Set 60)",
-      "correct_answer": "Apply Resources and Development inference stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Social Studies",
-      "subject": "Social Studies",
-      "chapter": "Resources and Development",
-      "question": "In \"Resources and Development\", which response applies resource planning using correct assumptions, evidence, and verification? (Practice Set 61)",
-      "correct_answer": "Apply resource planning stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Social Studies",
-      "subject": "Social Studies",
-      "chapter": "Resources and Development",
-      "question": "In \"Resources and Development\", which response applies sustainable use using correct assumptions, evidence, and verification? (Practice Set 62)",
-      "correct_answer": "Apply sustainable use stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Social Studies",
-      "subject": "Social Studies",
-      "chapter": "Resources and Development",
-      "question": "In \"Resources and Development\", which response applies land degradation using correct assumptions, evidence, and verification? (Practice Set 63)",
-      "correct_answer": "Apply land degradation stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Social Studies",
-      "subject": "Social Studies",
-      "chapter": "Resources and Development",
-      "question": "In \"Resources and Development\", which response applies resource conservation using correct assumptions, evidence, and verification? (Practice Set 64)",
-      "correct_answer": "Apply resource conservation stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Social Studies",
-      "subject": "Social Studies",
-      "chapter": "Resources and Development",
-      "question": "In \"Resources and Development\", which response applies income indicators using correct assumptions, evidence, and verification? (Practice Set 65)",
-      "correct_answer": "Apply income indicators stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Social Studies",
-      "subject": "Social Studies",
-      "chapter": "Resources and Development",
-      "question": "In \"Resources and Development\", which response applies human development using correct assumptions, evidence, and verification? (Practice Set 66)",
-      "correct_answer": "Apply human development stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Social Studies",
-      "subject": "Social Studies",
-      "chapter": "Resources and Development",
-      "question": "In \"Resources and Development\", which response applies equity using correct assumptions, evidence, and verification? (Practice Set 67)",
-      "correct_answer": "Apply equity stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Social Studies",
-      "subject": "Social Studies",
-      "chapter": "Resources and Development",
-      "question": "In \"Resources and Development\", which response applies sustainability using correct assumptions, evidence, and verification? (Practice Set 68)",
-      "correct_answer": "Apply sustainability stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Social Studies",
-      "subject": "Social Studies",
-      "chapter": "Resources and Development",
-      "question": "In \"Resources and Development\", which response applies Resources and Development using correct assumptions, evidence, and verification? (Practice Set 69)",
-      "correct_answer": "Apply Resources and Development stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Social Studies",
-      "subject": "Social Studies",
-      "chapter": "Resources and Development",
-      "question": "In \"Resources and Development\", which response applies Resources and Development framework using correct assumptions, evidence, and verification? (Practice Set 70)",
-      "correct_answer": "Apply Resources and Development framework stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Social Studies",
-      "subject": "Social Studies",
-      "chapter": "Resources and Development",
-      "question": "In \"Resources and Development\", which response applies Resources and Development application using correct assumptions, evidence, and verification? (Practice Set 71)",
-      "correct_answer": "Apply Resources and Development application stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Social Studies",
-      "subject": "Social Studies",
-      "chapter": "Resources and Development",
-      "question": "In \"Resources and Development\", which response applies Resources and Development inference using correct assumptions, evidence, and verification? (Practice Set 72)",
-      "correct_answer": "Apply Resources and Development inference stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Social Studies",
-      "subject": "Social Studies",
-      "chapter": "Resources and Development",
-      "question": "In \"Resources and Development\", which response applies resource planning using correct assumptions, evidence, and verification? (Practice Set 73)",
-      "correct_answer": "Apply resource planning stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Social Studies",
-      "subject": "Social Studies",
-      "chapter": "Resources and Development",
-      "question": "In \"Resources and Development\", which response applies sustainable use using correct assumptions, evidence, and verification? (Practice Set 74)",
-      "correct_answer": "Apply sustainable use stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Social Studies",
-      "subject": "Social Studies",
-      "chapter": "Resources and Development",
-      "question": "In \"Resources and Development\", which response applies land degradation using correct assumptions, evidence, and verification? (Practice Set 75)",
-      "correct_answer": "Apply land degradation stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Social Studies",
-      "subject": "Social Studies",
-      "chapter": "Resources and Development",
-      "question": "In \"Resources and Development\", which response applies resource conservation using correct assumptions, evidence, and verification? (Practice Set 76)",
-      "correct_answer": "Apply resource conservation stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Social Studies",
-      "subject": "Social Studies",
-      "chapter": "Resources and Development",
-      "question": "In \"Resources and Development\", which response applies income indicators using correct assumptions, evidence, and verification? (Practice Set 77)",
-      "correct_answer": "Apply income indicators stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Social Studies",
-      "subject": "Social Studies",
-      "chapter": "Resources and Development",
-      "question": "In \"Resources and Development\", which response applies human development using correct assumptions, evidence, and verification? (Practice Set 78)",
-      "correct_answer": "Apply human development stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Social Studies",
-      "subject": "Social Studies",
-      "chapter": "Resources and Development",
-      "question": "In \"Resources and Development\", which response applies equity using correct assumptions, evidence, and verification? (Practice Set 79)",
-      "correct_answer": "Apply equity stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Social Studies",
-      "subject": "Social Studies",
-      "chapter": "Resources and Development",
-      "question": "In \"Resources and Development\", which response applies sustainability using correct assumptions, evidence, and verification? (Practice Set 80)",
-      "correct_answer": "Apply sustainability stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Social Studies",
-      "subject": "Social Studies",
-      "chapter": "Resources and Development",
-      "question": "In \"Resources and Development\", which response applies Resources and Development using correct assumptions, evidence, and verification? (Practice Set 81)",
-      "correct_answer": "Apply Resources and Development stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Social Studies",
-      "subject": "Social Studies",
-      "chapter": "Resources and Development",
-      "question": "In \"Resources and Development\", which response applies Resources and Development framework using correct assumptions, evidence, and verification? (Practice Set 82)",
-      "correct_answer": "Apply Resources and Development framework stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Social Studies",
-      "subject": "Social Studies",
-      "chapter": "Resources and Development",
-      "question": "In \"Resources and Development\", which response applies Resources and Development application using correct assumptions, evidence, and verification? (Practice Set 83)",
-      "correct_answer": "Apply Resources and Development application stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Social Studies",
-      "subject": "Social Studies",
-      "chapter": "Resources and Development",
-      "question": "In \"Resources and Development\", which response applies Resources and Development inference using correct assumptions, evidence, and verification? (Practice Set 84)",
-      "correct_answer": "Apply Resources and Development inference stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Social Studies",
-      "subject": "Social Studies",
-      "chapter": "Resources and Development",
-      "question": "In \"Resources and Development\", which response applies resource planning using correct assumptions, evidence, and verification? (Practice Set 85)",
-      "correct_answer": "Apply resource planning stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Social Studies",
-      "subject": "Social Studies",
-      "chapter": "Resources and Development",
-      "question": "In \"Resources and Development\", which response applies sustainable use using correct assumptions, evidence, and verification? (Practice Set 86)",
-      "correct_answer": "Apply sustainable use stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Social Studies",
-      "subject": "Social Studies",
-      "chapter": "Resources and Development",
-      "question": "In \"Resources and Development\", which response applies land degradation using correct assumptions, evidence, and verification? (Practice Set 87)",
-      "correct_answer": "Apply land degradation stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Social Studies",
-      "subject": "Social Studies",
-      "chapter": "Resources and Development",
-      "question": "In \"Resources and Development\", which response applies resource conservation using correct assumptions, evidence, and verification? (Practice Set 88)",
-      "correct_answer": "Apply resource conservation stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Social Studies",
-      "subject": "Social Studies",
-      "chapter": "Resources and Development",
-      "question": "In \"Resources and Development\", which response applies income indicators using correct assumptions, evidence, and verification? (Practice Set 89)",
-      "correct_answer": "Apply income indicators stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Social Studies",
-      "subject": "Social Studies",
-      "chapter": "Resources and Development",
-      "question": "In \"Resources and Development\", which response applies human development using correct assumptions, evidence, and verification? (Practice Set 90)",
-      "correct_answer": "Apply human development stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Social Studies",
-      "subject": "Social Studies",
-      "chapter": "Resources and Development",
-      "question": "In \"Resources and Development\", which response applies equity using correct assumptions, evidence, and verification? (Practice Set 91)",
-      "correct_answer": "Apply equity stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Social Studies",
-      "subject": "Social Studies",
-      "chapter": "Resources and Development",
-      "question": "In \"Resources and Development\", which response applies sustainability using correct assumptions, evidence, and verification? (Practice Set 92)",
-      "correct_answer": "Apply sustainability stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Social Studies",
-      "subject": "Social Studies",
-      "chapter": "Resources and Development",
-      "question": "In \"Resources and Development\", which response applies Resources and Development using correct assumptions, evidence, and verification? (Practice Set 93)",
-      "correct_answer": "Apply Resources and Development stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Social Studies",
-      "subject": "Social Studies",
-      "chapter": "Resources and Development",
-      "question": "In \"Resources and Development\", which response applies Resources and Development framework using correct assumptions, evidence, and verification? (Practice Set 94)",
-      "correct_answer": "Apply Resources and Development framework stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Social Studies",
-      "subject": "Social Studies",
-      "chapter": "Resources and Development",
-      "question": "In \"Resources and Development\", which response applies Resources and Development application using correct assumptions, evidence, and verification? (Practice Set 95)",
-      "correct_answer": "Apply Resources and Development application stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Social Studies",
-      "subject": "Social Studies",
-      "chapter": "Resources and Development",
-      "question": "In \"Resources and Development\", which response applies Resources and Development inference using correct assumptions, evidence, and verification? (Practice Set 96)",
-      "correct_answer": "Apply Resources and Development inference stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Social Studies",
-      "subject": "Social Studies",
-      "chapter": "Resources and Development",
-      "question": "In \"Resources and Development\", which response applies resource planning using correct assumptions, evidence, and verification? (Practice Set 97)",
-      "correct_answer": "Apply resource planning stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Social Studies",
-      "subject": "Social Studies",
-      "chapter": "Resources and Development",
-      "question": "In \"Resources and Development\", which response applies sustainable use using correct assumptions, evidence, and verification? (Practice Set 98)",
-      "correct_answer": "Apply sustainable use stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Social Studies",
-      "subject": "Social Studies",
-      "chapter": "Resources and Development",
-      "question": "In \"Resources and Development\", which response applies land degradation using correct assumptions, evidence, and verification? (Practice Set 99)",
-      "correct_answer": "Apply land degradation stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Social Studies",
-      "subject": "Social Studies",
-      "chapter": "Resources and Development",
-      "question": "In \"Resources and Development\", which response applies resource conservation using correct assumptions, evidence, and verification? (Practice Set 100)",
-      "correct_answer": "Apply resource conservation stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "United Nations Council for Energy and Development",
+        "Union of Nations for Clean Earth Development",
+        "United Nations Centre for Economic Development"
       ]
     }
   ]
