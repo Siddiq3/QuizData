@@ -1,0 +1,124 @@
+{
+  "results": [
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Bank Transactions",
+      "question": "The central bank of India is the",
+      "correct_answer": "Reserve Bank of India",
+      "incorrect_answers": [
+        "State Bank of India",
+        "Canara Bank",
+        "World Bank"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Bank Transactions",
+      "question": "The Reserve Bank of India started working in",
+      "correct_answer": "1935",
+      "incorrect_answers": [
+        "1947",
+        "1949",
+        "1969"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Bank Transactions",
+      "question": "The account most suitable for a businessman is the",
+      "correct_answer": "current account",
+      "incorrect_answers": [
+        "savings account",
+        "recurring deposit account",
+        "term deposit account"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Bank Transactions",
+      "question": "The account most suitable for a salaried person or student is the",
+      "correct_answer": "savings account",
+      "incorrect_answers": [
+        "current account",
+        "overdraft account",
+        "loan account"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Bank Transactions",
+      "question": "Money kept in a bank for a fixed period is a",
+      "correct_answer": "term deposit",
+      "incorrect_answers": [
+        "current account",
+        "overdraft",
+        "cheque"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Bank Transactions",
+      "question": "Depositing a fixed amount every month is a feature of the",
+      "correct_answer": "recurring deposit account",
+      "incorrect_answers": [
+        "current account",
+        "savings account",
+        "loan account"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Bank Transactions",
+      "question": "In 1969 the government nationalised",
+      "correct_answer": "14 banks",
+      "incorrect_answers": [
+        "6 banks",
+        "27 banks",
+        "4 banks"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Bank Transactions",
+      "question": "The abbreviation ATM stands for",
+      "correct_answer": "Automated Teller Machine",
+      "incorrect_answers": [
+        "Any Time Money",
+        "Automatic Transfer Mode",
+        "All Time Machine"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Bank Transactions",
+      "question": "Which is a function of banks?",
+      "correct_answer": "Accepting deposits",
+      "incorrect_answers": [
+        "Making laws",
+        "Conducting elections",
+        "Collecting crops"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Bank Transactions",
+      "question": "Giving loans by banks is mainly for earning",
+      "correct_answer": "interest",
+      "incorrect_answers": [
+        "rent",
+        "wages",
+        "tax"
+      ]
+    }
+  ]
+}

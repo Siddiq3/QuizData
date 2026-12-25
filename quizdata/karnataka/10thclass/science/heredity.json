@@ -1,0 +1,220 @@
+{
+  "results": [
+    {
+      "name": "Science",
+      "subject": "Science",
+      "chapter": "Heredity",
+      "question": "The father of genetics is",
+      "correct_answer": "Gregor Mendel",
+      "incorrect_answers": [
+        "Charles Darwin",
+        "Robert Hooke",
+        "Louis Pasteur"
+      ]
+    },
+    {
+      "name": "Science",
+      "subject": "Science",
+      "chapter": "Heredity",
+      "question": "Mendel did his experiments on",
+      "correct_answer": "pea plants",
+      "incorrect_answers": [
+        "bean plants",
+        "wheat plants",
+        "fruit flies"
+      ]
+    },
+    {
+      "name": "Science",
+      "subject": "Science",
+      "chapter": "Heredity",
+      "question": "The phenotypic ratio of a monohybrid cross in F₂ is",
+      "correct_answer": "3 : 1",
+      "incorrect_answers": [
+        "1 : 2 : 1",
+        "9 : 3 : 3 : 1",
+        "1 : 1"
+      ]
+    },
+    {
+      "name": "Science",
+      "subject": "Science",
+      "chapter": "Heredity",
+      "question": "The genotypic ratio of a monohybrid cross in F₂ is",
+      "correct_answer": "1 : 2 : 1",
+      "incorrect_answers": [
+        "3 : 1",
+        "9 : 3 : 3 : 1",
+        "2 : 1"
+      ]
+    },
+    {
+      "name": "Science",
+      "subject": "Science",
+      "chapter": "Heredity",
+      "question": "The phenotypic ratio of a dihybrid cross in F₂ is",
+      "correct_answer": "9 : 3 : 3 : 1",
+      "incorrect_answers": [
+        "3 : 1",
+        "1 : 2 : 1",
+        "1 : 1 : 1 : 1"
+      ]
+    },
+    {
+      "name": "Science",
+      "subject": "Science",
+      "chapter": "Heredity",
+      "question": "RRYY is crossed with rryy. The F₁ plants are",
+      "correct_answer": "RrYy",
+      "incorrect_answers": [
+        "RRYY",
+        "RRyy",
+        "rrYY"
+      ]
+    },
+    {
+      "name": "Science",
+      "subject": "Science",
+      "chapter": "Heredity",
+      "question": "A human egg contains",
+      "correct_answer": "22 + X",
+      "incorrect_answers": [
+        "22 + Y",
+        "22 + XX",
+        "44 + X"
+      ]
+    },
+    {
+      "name": "Science",
+      "subject": "Science",
+      "chapter": "Heredity",
+      "question": "A human sperm contains",
+      "correct_answer": "22 + X or 22 + Y",
+      "incorrect_answers": [
+        "only 22 + X",
+        "22 + XY",
+        "44 + Y"
+      ]
+    },
+    {
+      "name": "Science",
+      "subject": "Science",
+      "chapter": "Heredity",
+      "question": "A sperm carrying a Y chromosome fertilises an egg. The child will be",
+      "correct_answer": "a boy",
+      "incorrect_answers": [
+        "a girl",
+        "either",
+        "twins"
+      ]
+    },
+    {
+      "name": "Science",
+      "subject": "Science",
+      "chapter": "Heredity",
+      "question": "In 'Tt', the recessive allele is",
+      "correct_answer": "t",
+      "incorrect_answers": [
+        "T",
+        "both",
+        "neither"
+      ]
+    },
+    {
+      "name": "Science",
+      "subject": "Science",
+      "chapter": "Heredity",
+      "question": "In 'RrYy', the dominant alleles are",
+      "correct_answer": "R and Y",
+      "incorrect_answers": [
+        "r and y",
+        "R and r",
+        "Y and y"
+      ]
+    },
+    {
+      "name": "Science",
+      "subject": "Science",
+      "chapter": "Heredity",
+      "question": "Successful variations are produced most by",
+      "correct_answer": "sexual reproduction",
+      "incorrect_answers": [
+        "budding",
+        "binary fission",
+        "fragmentation"
+      ]
+    },
+    {
+      "name": "Science",
+      "subject": "Science",
+      "chapter": "Heredity",
+      "question": "In which animal does temperature decide the sex of the young?",
+      "correct_answer": "Some reptiles such as turtles",
+      "incorrect_answers": [
+        "Human beings",
+        "Cows",
+        "Peacocks"
+      ]
+    },
+    {
+      "name": "Science",
+      "subject": "Science",
+      "chapter": "Heredity",
+      "question": "The information for making proteins in a cell is in the",
+      "correct_answer": "DNA",
+      "incorrect_answers": [
+        "cell wall",
+        "vacuole",
+        "cytoplasm"
+      ]
+    },
+    {
+      "name": "Science",
+      "subject": "Science",
+      "chapter": "Heredity",
+      "question": "Differences among individuals of the same species are called",
+      "correct_answer": "variations",
+      "incorrect_answers": [
+        "fossils",
+        "clones",
+        "mutagens"
+      ]
+    },
+    {
+      "name": "Science",
+      "subject": "Science",
+      "chapter": "Heredity",
+      "question": "The sex chromosomes of a human female are",
+      "correct_answer": "XX",
+      "incorrect_answers": [
+        "XY",
+        "XO",
+        "YY"
+      ]
+    },
+    {
+      "name": "Science",
+      "subject": "Science",
+      "chapter": "Heredity",
+      "question": "A free ear lobe and an attached ear lobe are examples of",
+      "correct_answer": "variations",
+      "incorrect_answers": [
+        "diseases",
+        "hormones",
+        "reflexes"
+      ]
+    },
+    {
+      "name": "Science",
+      "subject": "Science",
+      "chapter": "Heredity",
+      "question": "The physical appearance of an organism is its",
+      "correct_answer": "phenotype",
+      "incorrect_answers": [
+        "genotype",
+        "allele",
+        "gamete"
+      ]
+    }
+  ]
+}

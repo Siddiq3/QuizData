@@ -1,0 +1,100 @@
+{
+  "results": [
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Public Administration - An Introduction",
+      "question": "The Father of Public Administration is",
+      "correct_answer": "Woodrow Wilson",
+      "incorrect_answers": [
+        "Luther Gulick",
+        "Aristotle",
+        "Max Weber"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Public Administration - An Introduction",
+      "question": "Members of the Union Public Service Commission are appointed by the",
+      "correct_answer": "President",
+      "incorrect_answers": [
+        "Prime Minister",
+        "Chief Justice",
+        "Speaker"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Public Administration - An Introduction",
+      "question": "Members of the State Public Service Commission are appointed by the",
+      "correct_answer": "Governor",
+      "incorrect_answers": [
+        "Chief Minister",
+        "High Court",
+        "Speaker"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Public Administration - An Introduction",
+      "question": "The Union Public Service Commission conducts exams for",
+      "correct_answer": "A and B posts of the Union Government",
+      "incorrect_answers": [
+        "village panchayat members",
+        "members of parliament",
+        "private company posts"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Public Administration - An Introduction",
+      "question": "The abbreviation KPSC stands for",
+      "correct_answer": "Karnataka Public Service Commission",
+      "incorrect_answers": [
+        "Karnataka Police Service Council",
+        "Karnataka Public School Committee",
+        "Karnataka Primary Service Centre"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Public Administration - An Introduction",
+      "question": "The Constitution provides for Public Service Commissions under Article",
+      "correct_answer": "315",
+      "incorrect_answers": [
+        "17",
+        "21A",
+        "370"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Public Administration - An Introduction",
+      "question": "Which of these is an All India Service?",
+      "correct_answer": "Indian Administrative Service",
+      "incorrect_answers": [
+        "Karnataka Administrative Service",
+        "Gram Panchayat service",
+        "State Police constable service"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Public Administration - An Introduction",
+      "question": "The main function of the UPSC is",
+      "correct_answer": "recruitment",
+      "incorrect_answers": [
+        "making laws",
+        "collecting taxes",
+        "giving justice"
+      ]
+    }
+  ]
+}

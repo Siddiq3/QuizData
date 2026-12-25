@@ -1,0 +1,100 @@
+{
+  "results": [
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Social Stratification",
+      "question": "The Article of our Constitution that prohibits untouchability is",
+      "correct_answer": "Article 17",
+      "incorrect_answers": [
+        "Article 24",
+        "Article 42",
+        "Article 30"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Social Stratification",
+      "question": "The Untouchability (Offences) Act came in",
+      "correct_answer": "1955",
+      "incorrect_answers": [
+        "1950",
+        "1976",
+        "1989"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Social Stratification",
+      "question": "In 1976 the Untouchability Act was renamed the",
+      "correct_answer": "Protection of Civil Rights Act",
+      "incorrect_answers": [
+        "Right to Education Act",
+        "Dowry Prohibition Act",
+        "Consumer Protection Act"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Social Stratification",
+      "question": "Jyotirao Phule started his movement against untouchability in",
+      "correct_answer": "Maharashtra",
+      "incorrect_answers": [
+        "Karnataka",
+        "Kerala",
+        "Tamil Nadu"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Social Stratification",
+      "question": "Dividing people into higher and lower groups is called",
+      "correct_answer": "social stratification",
+      "incorrect_answers": [
+        "social mobility",
+        "socialisation",
+        "cooperation"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Social Stratification",
+      "question": "Social stratification can be based on",
+      "correct_answer": "income, education and caste",
+      "incorrect_answers": [
+        "height and weight",
+        "rainfall",
+        "names of villages"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Social Stratification",
+      "question": "'Untouchability is the worst expression of the caste system' was the view of",
+      "correct_answer": "Gandhiji",
+      "incorrect_answers": [
+        "Macaulay",
+        "Curzon",
+        "Dyer"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Social Stratification",
+      "question": "Unequal treatment of a person because of caste or gender is",
+      "correct_answer": "discrimination",
+      "incorrect_answers": [
+        "equality",
+        "cooperation",
+        "justice"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "results": [
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Seasons",
+      "question": "India has a",
+      "correct_answer": "tropical monsoon climate",
+      "incorrect_answers": [
+        "polar climate",
+        "Mediterranean climate",
+        "desert climate everywhere"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Seasons",
+      "question": "The April-May rain in Karnataka caused by local heat and convection is called",
+      "correct_answer": "coffee blossoms",
+      "incorrect_answers": [
+        "andhis",
+        "kalabaisakhi",
+        "loo"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Seasons",
+      "question": "Pre-monsoon rain in West Bengal is called",
+      "correct_answer": "Kalabaisakhi",
+      "incorrect_answers": [
+        "mango showers",
+        "andhis",
+        "coffee blossoms"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Seasons",
+      "question": "Which place gets the highest rainfall in India?",
+      "correct_answer": "Mawsynram",
+      "incorrect_answers": [
+        "Jaisalmer",
+        "Agumbe",
+        "Mumbai"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Seasons",
+      "question": "The place with very low rainfall in India is",
+      "correct_answer": "Ruyli in Jaisalmer",
+      "incorrect_answers": [
+        "Mawsynram",
+        "Agumbe",
+        "Cherrapunji"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Seasons",
+      "question": "The south-west monsoon season is from",
+      "correct_answer": "June to September",
+      "incorrect_answers": [
+        "December to February",
+        "March to May",
+        "October to November"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Seasons",
+      "question": "The season of the retreating monsoon is",
+      "correct_answer": "October to November",
+      "incorrect_answers": [
+        "June to September",
+        "March to May",
+        "December to February"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Seasons",
+      "question": "Most of India's rain comes from the",
+      "correct_answer": "south-west monsoon",
+      "incorrect_answers": [
+        "north-east trade winds in summer",
+        "western cyclones",
+        "land breeze"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Seasons",
+      "question": "The hot local wind of the northern plains is the",
+      "correct_answer": "loo",
+      "incorrect_answers": [
+        "chinook",
+        "mistral",
+        "sirocco"
+      ]
+    }
+  ]
+}

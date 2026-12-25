@@ -1,0 +1,184 @@
+{
+  "results": [
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Grammar: Question Tags, If Clauses and Functions",
+      "question": "'He is a good player, ...?' The correct question tag is",
+      "correct_answer": "isn't he",
+      "incorrect_answers": [
+        "is he",
+        "doesn't he",
+        "wasn't he"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Grammar: Question Tags, If Clauses and Functions",
+      "question": "'She can't swim, ...?' The correct question tag is",
+      "correct_answer": "can she",
+      "incorrect_answers": [
+        "can't she",
+        "does she",
+        "could she"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Grammar: Question Tags, If Clauses and Functions",
+      "question": "'They finished the work, ...?' The correct question tag is",
+      "correct_answer": "didn't they",
+      "incorrect_answers": [
+        "did they",
+        "don't they",
+        "haven't they"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Grammar: Question Tags, If Clauses and Functions",
+      "question": "'Smita sings well, ...?' The correct question tag is",
+      "correct_answer": "doesn't she",
+      "incorrect_answers": [
+        "isn't she",
+        "does she",
+        "didn't she"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Grammar: Question Tags, If Clauses and Functions",
+      "question": "'You have seen the film, ...?' The correct question tag is",
+      "correct_answer": "haven't you",
+      "incorrect_answers": [
+        "have you",
+        "didn't you",
+        "don't you"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Grammar: Question Tags, If Clauses and Functions",
+      "question": "'If it rains, we ... at home.'",
+      "correct_answer": "will stay",
+      "incorrect_answers": [
+        "would stay",
+        "stayed",
+        "would have stayed"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Grammar: Question Tags, If Clauses and Functions",
+      "question": "'If I were a bird, I ... in the sky.'",
+      "correct_answer": "would fly",
+      "incorrect_answers": [
+        "will fly",
+        "fly",
+        "flew"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Grammar: Question Tags, If Clauses and Functions",
+      "question": "'If you had worked hard, you ... passed.'",
+      "correct_answer": "would have",
+      "incorrect_answers": [
+        "will have",
+        "have",
+        "had"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Grammar: Question Tags, If Clauses and Functions",
+      "question": "'If she ... early, she would have caught the bus.'",
+      "correct_answer": "had come",
+      "incorrect_answers": [
+        "comes",
+        "came",
+        "has come"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Grammar: Question Tags, If Clauses and Functions",
+      "question": "'Could you lend me your pen, please?' The language function is",
+      "correct_answer": "making a request",
+      "incorrect_answers": [
+        "giving an order",
+        "giving advice",
+        "making a complaint"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Grammar: Question Tags, If Clauses and Functions",
+      "question": "'You had better see a doctor.' The language function is",
+      "correct_answer": "giving advice",
+      "incorrect_answers": [
+        "asking permission",
+        "making a request",
+        "congratulating"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Grammar: Question Tags, If Clauses and Functions",
+      "question": "'May I come in, sir?' The language function is",
+      "correct_answer": "seeking permission",
+      "incorrect_answers": [
+        "giving directions",
+        "offering help",
+        "refusing"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Grammar: Question Tags, If Clauses and Functions",
+      "question": "'Shall I carry your bag?' The language function is",
+      "correct_answer": "offering help",
+      "incorrect_answers": [
+        "giving an order",
+        "expressing regret",
+        "complaining"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Grammar: Question Tags, If Clauses and Functions",
+      "question": "'I'm sorry for coming late.' The language function is",
+      "correct_answer": "apologising",
+      "incorrect_answers": [
+        "congratulating",
+        "suggesting",
+        "ordering"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Grammar: Question Tags, If Clauses and Functions",
+      "question": "Which word is an infinitive in 'He wants to join the army'?",
+      "correct_answer": "to join",
+      "incorrect_answers": [
+        "wants",
+        "army",
+        "he"
+      ]
+    }
+  ]
+}

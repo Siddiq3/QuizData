@@ -1,0 +1,124 @@
+{
+  "results": [
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Forest Resources",
+      "question": "Mangrove forests are found in",
+      "correct_answer": "river deltas and coasts",
+      "incorrect_answers": [
+        "desert areas",
+        "high mountains",
+        "dry plateaus"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Forest Resources",
+      "question": "The Sundarbans mangrove forest is in the delta of the",
+      "correct_answer": "Ganga",
+      "incorrect_answers": [
+        "Krishna",
+        "Kaveri",
+        "Narmada"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Forest Resources",
+      "question": "Monsoon forests are also called",
+      "correct_answer": "deciduous forests",
+      "incorrect_answers": [
+        "evergreen forests",
+        "alpine forests",
+        "mangroves"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Forest Resources",
+      "question": "Teak and sandalwood are common trees of the",
+      "correct_answer": "deciduous forests",
+      "incorrect_answers": [
+        "mangrove forests",
+        "desert vegetation",
+        "alpine forests"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Forest Resources",
+      "question": "The first national park of India is",
+      "correct_answer": "Jim Corbett",
+      "incorrect_answers": [
+        "Bandipur",
+        "Kaziranga",
+        "Gir"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Forest Resources",
+      "question": "Project Tiger was started in",
+      "correct_answer": "1973",
+      "incorrect_answers": [
+        "1950",
+        "1986",
+        "2006"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Forest Resources",
+      "question": "Bandipur National Park is in",
+      "correct_answer": "Karnataka",
+      "incorrect_answers": [
+        "Kerala",
+        "Assam",
+        "Gujarat"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Forest Resources",
+      "question": "Trees with needle-shaped leaves are found in the",
+      "correct_answer": "Himalayan alpine forests",
+      "incorrect_answers": [
+        "mangrove forests",
+        "deciduous forests",
+        "desert vegetation"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Forest Resources",
+      "question": "Which is a method of conserving forests?",
+      "correct_answer": "Planting saplings",
+      "incorrect_answers": [
+        "Illegal cutting of trees",
+        "Grazing animals in forests",
+        "Forest fires"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Forest Resources",
+      "question": "Kaziranga is famous for the",
+      "correct_answer": "one-horned rhinoceros",
+      "incorrect_answers": [
+        "lion",
+        "snow leopard",
+        "camel"
+      ]
+    }
+  ]
+}

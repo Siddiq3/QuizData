@@ -1,0 +1,136 @@
+{
+  "results": [
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "World Wars and India's Role",
+      "question": "The First World War began in",
+      "correct_answer": "1914",
+      "incorrect_answers": [
+        "1918",
+        "1939",
+        "1929"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "World Wars and India's Role",
+      "question": "The immediate cause of the First World War was the murder of",
+      "correct_answer": "Archduke Francis Ferdinand",
+      "incorrect_answers": [
+        "Lenin",
+        "Tsar Nicholas II",
+        "Bismarck"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "World Wars and India's Role",
+      "question": "The treaty signed with Germany after the First World War was",
+      "correct_answer": "Versailles",
+      "incorrect_answers": [
+        "Salbai",
+        "Madras",
+        "Lahore"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "World Wars and India's Role",
+      "question": "The Socialist revolution of 1917 took place in",
+      "correct_answer": "Russia",
+      "incorrect_answers": [
+        "Japan",
+        "Britain",
+        "France"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "World Wars and India's Role",
+      "question": "The Russian Revolution of October 1917 was led by",
+      "correct_answer": "Lenin",
+      "incorrect_answers": [
+        "Stalin",
+        "Hitler",
+        "Mussolini"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "World Wars and India's Role",
+      "question": "Fascism in Italy was led by",
+      "correct_answer": "Mussolini",
+      "incorrect_answers": [
+        "Hitler",
+        "Lenin",
+        "Churchill"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "World Wars and India's Role",
+      "question": "The outfit 'Brown Shirts' was organised by",
+      "correct_answer": "Hitler",
+      "incorrect_answers": [
+        "Mussolini",
+        "Lenin",
+        "Roosevelt"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "World Wars and India's Role",
+      "question": "The Great Economic Depression began in",
+      "correct_answer": "1929",
+      "incorrect_answers": [
+        "1914",
+        "1939",
+        "1945"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "World Wars and India's Role",
+      "question": "The Second World War began when Germany attacked",
+      "correct_answer": "Poland",
+      "incorrect_answers": [
+        "France",
+        "Britain",
+        "Italy"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "World Wars and India's Role",
+      "question": "Japan entered into war with the USA by attacking",
+      "correct_answer": "Pearl Harbour",
+      "incorrect_answers": [
+        "Hiroshima",
+        "London",
+        "Berlin"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "World Wars and India's Role",
+      "question": "Atom bombs were dropped in 1945 on",
+      "correct_answer": "Hiroshima and Nagasaki",
+      "incorrect_answers": [
+        "Tokyo and Osaka",
+        "Berlin and Rome",
+        "Kyoto and Kobe"
+      ]
+    }
+  ]
+}

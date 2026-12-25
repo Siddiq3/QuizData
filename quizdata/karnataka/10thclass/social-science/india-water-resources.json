@@ -1,0 +1,124 @@
+{
+  "results": [
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Water Resources",
+      "question": "The Hirakud project is built across the river",
+      "correct_answer": "Mahanadi",
+      "incorrect_answers": [
+        "Sutlej",
+        "Kosi",
+        "Krishna"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Water Resources",
+      "question": "The Bhakra Nangal project is built across the river",
+      "correct_answer": "Sutlej",
+      "incorrect_answers": [
+        "Mahanadi",
+        "Damodar",
+        "Tungabhadra"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Water Resources",
+      "question": "The river called the 'Sorrow of Bengal' was the",
+      "correct_answer": "Damodar",
+      "incorrect_answers": [
+        "Kosi",
+        "Mahanadi",
+        "Krishna"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Water Resources",
+      "question": "The river called the 'Sorrow of Bihar' is the",
+      "correct_answer": "Kosi",
+      "incorrect_answers": [
+        "Damodar",
+        "Godavari",
+        "Kaveri"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Water Resources",
+      "question": "The reservoir of the Tungabhadra dam is called",
+      "correct_answer": "Pampa Sagar",
+      "incorrect_answers": [
+        "Gobind Sagar",
+        "Krishnaraja Sagar",
+        "Nagarjuna Sagar"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Water Resources",
+      "question": "The reservoir of the Bhakra dam is called",
+      "correct_answer": "Gobind Sagar",
+      "incorrect_answers": [
+        "Pampa Sagar",
+        "Hirakud",
+        "Almatti"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Water Resources",
+      "question": "The Upper Krishna project has a dam at",
+      "correct_answer": "Almatti",
+      "incorrect_answers": [
+        "Hirakud",
+        "Nangal",
+        "Kota"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Water Resources",
+      "question": "The longest dam in India is",
+      "correct_answer": "Hirakud",
+      "incorrect_answers": [
+        "Bhakra",
+        "Almatti",
+        "Krishnaraja Sagar"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Water Resources",
+      "question": "Supplying water to crops by artificial means is",
+      "correct_answer": "irrigation",
+      "incorrect_answers": [
+        "erosion",
+        "evaporation",
+        "navigation"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Water Resources",
+      "question": "A project built for irrigation, power, flood control and more is a",
+      "correct_answer": "multipurpose river valley project",
+      "incorrect_answers": [
+        "tank project",
+        "well project",
+        "lift pump"
+      ]
+    }
+  ]
+}

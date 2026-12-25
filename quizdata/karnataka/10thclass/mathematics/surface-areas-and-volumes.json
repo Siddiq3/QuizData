@@ -1,0 +1,412 @@
+{
+  "results": [
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Surface Areas and Volumes",
+      "question": "A cylindrical pencil sharpened at one end is a combination of",
+      "correct_answer": "a cone and a cylinder",
+      "incorrect_answers": [
+        "a hemisphere and a cylinder",
+        "two cylinders",
+        "a cone and a sphere"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Surface Areas and Volumes",
+      "question": "A gilli (in gilli-danda) is a combination of",
+      "correct_answer": "two cones and a cylinder",
+      "incorrect_answers": [
+        "two cylinders",
+        "a cone and a cylinder",
+        "two spheres"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Surface Areas and Volumes",
+      "question": "The volume of a cube is 125 m³. Its side is",
+      "correct_answer": "5 m",
+      "incorrect_answers": [
+        "6 m",
+        "12 m",
+        "25 m"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Surface Areas and Volumes",
+      "question": "The total surface area of a cylinder is",
+      "correct_answer": "2πr(r + h)",
+      "incorrect_answers": [
+        "πr(r + h)",
+        "2πrh",
+        "πr²h"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Surface Areas and Volumes",
+      "question": "The volume of a sphere of radius r is",
+      "correct_answer": "(4/3)πr³",
+      "incorrect_answers": [
+        "(2/3)πr³",
+        "4πr²",
+        "(1/3)πr³"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Surface Areas and Volumes",
+      "question": "The volume of a hemisphere of radius r is",
+      "correct_answer": "(2/3)πr³",
+      "incorrect_answers": [
+        "(4/3)πr³",
+        "3πr²",
+        "(1/3)πr³"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Surface Areas and Volumes",
+      "question": "When a solid is melted into another shape, its volume",
+      "correct_answer": "stays the same",
+      "incorrect_answers": [
+        "increases",
+        "decreases",
+        "doubles"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Surface Areas and Volumes",
+      "question": "The volume of a cuboid is 440 cm³ and its base area is 88 cm². Its height is",
+      "correct_answer": "5 cm",
+      "incorrect_answers": [
+        "4 cm",
+        "6 cm",
+        "7 cm"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Surface Areas and Volumes",
+      "question": "The volumes of two spheres are in the ratio 27 : 64. Their surface areas are in the ratio",
+      "correct_answer": "9 : 16",
+      "incorrect_answers": [
+        "3 : 4",
+        "27 : 64",
+        "4 : 3"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Surface Areas and Volumes",
+      "question": "Each side of a cube is increased by 100%. Its volume increases by",
+      "correct_answer": "700%",
+      "incorrect_answers": [
+        "100%",
+        "300%",
+        "800%"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Surface Areas and Volumes",
+      "question": "The volume of a cylinder is 448π cm³ and its height is 7 cm. Its radius is",
+      "correct_answer": "8 cm",
+      "incorrect_answers": [
+        "64 cm",
+        "7 cm",
+        "16 cm"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Surface Areas and Volumes",
+      "question": "A cylinder, cone and hemisphere have equal bases and heights. Their volumes are in the ratio",
+      "correct_answer": "3 : 1 : 2",
+      "incorrect_answers": [
+        "1 : 2 : 3",
+        "3 : 2 : 1",
+        "2 : 1 : 3"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Surface Areas and Volumes",
+      "question": "Two cylinders have radii 2 : 3 and heights 5 : 3. Their volumes are in the ratio",
+      "correct_answer": "20 : 27",
+      "incorrect_answers": [
+        "10 : 9",
+        "4 : 9",
+        "27 : 20"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Surface Areas and Volumes",
+      "question": "The total surface area of a cone of radius r and slant height l is",
+      "correct_answer": "πr(r + l)",
+      "incorrect_answers": [
+        "πrl",
+        "2πr(r + l)",
+        "πr(r + 2l)"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Surface Areas and Volumes",
+      "question": "The volume of a cylinder of radius 7 cm and height 18 cm is (π = 22/7)",
+      "correct_answer": "2772 cm³",
+      "incorrect_answers": [
+        "792 cm³",
+        "5544 cm³",
+        "2898 cm³"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Surface Areas and Volumes",
+      "question": "The total surface area of a cube of side 14 cm is",
+      "correct_answer": "1176 cm²",
+      "incorrect_answers": [
+        "784 cm²",
+        "1182 cm²",
+        "2352 cm²"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Surface Areas and Volumes",
+      "question": "The surface area of a sphere of radius 7 cm is (π = 22/7)",
+      "correct_answer": "616 cm²",
+      "incorrect_answers": [
+        "308 cm²",
+        "462 cm²",
+        "154 cm²"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Surface Areas and Volumes",
+      "question": "A cone has radius 18 cm and height 24 cm. Its slant height is",
+      "correct_answer": "30 cm",
+      "incorrect_answers": [
+        "42 cm",
+        "31 cm",
+        "33 cm"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Surface Areas and Volumes",
+      "question": "The surface area of a sphere of radius 14 cm is (π = 22/7)",
+      "correct_answer": "2464 cm²",
+      "incorrect_answers": [
+        "1232 cm²",
+        "1848 cm²",
+        "616 cm²"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Surface Areas and Volumes",
+      "question": "The volume of a cylinder of radius 28 cm and height 3 cm is (π = 22/7)",
+      "correct_answer": "7392 cm³",
+      "incorrect_answers": [
+        "528 cm³",
+        "14784 cm³",
+        "7476 cm³"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Surface Areas and Volumes",
+      "question": "The volume of a cylinder of radius 14 cm and height 13 cm is (π = 22/7)",
+      "correct_answer": "8008 cm³",
+      "incorrect_answers": [
+        "1144 cm³",
+        "16016 cm³",
+        "8190 cm³"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Surface Areas and Volumes",
+      "question": "The total surface area of a cube of side 13 cm is",
+      "correct_answer": "1014 cm²",
+      "incorrect_answers": [
+        "676 cm²",
+        "1020 cm²",
+        "2028 cm²"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Surface Areas and Volumes",
+      "question": "The volume of a cylinder of radius 7 cm and height 12 cm is (π = 22/7)",
+      "correct_answer": "1848 cm³",
+      "incorrect_answers": [
+        "528 cm³",
+        "3696 cm³",
+        "1932 cm³"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Surface Areas and Volumes",
+      "question": "The volume of a cylinder of radius 21 cm and height 6 cm is (π = 22/7)",
+      "correct_answer": "8316 cm³",
+      "incorrect_answers": [
+        "792 cm³",
+        "16632 cm³",
+        "8442 cm³"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Surface Areas and Volumes",
+      "question": "The surface area of a sphere of radius 21 cm is (π = 22/7)",
+      "correct_answer": "5544 cm²",
+      "incorrect_answers": [
+        "2772 cm²",
+        "4158 cm²",
+        "1386 cm²"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Surface Areas and Volumes",
+      "question": "The volume of a cone of radius 14 cm and height 18 cm is (π = 22/7)",
+      "correct_answer": "3696 cm³",
+      "incorrect_answers": [
+        "11088 cm³",
+        "7392 cm³",
+        "3718 cm³"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Surface Areas and Volumes",
+      "question": "The volume of a cone of radius 7 cm and height 18 cm is (π = 22/7)",
+      "correct_answer": "924 cm³",
+      "incorrect_answers": [
+        "2772 cm³",
+        "1848 cm³",
+        "946 cm³"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Surface Areas and Volumes",
+      "question": "A cone has radius 21 cm and height 72 cm. Its slant height is",
+      "correct_answer": "75 cm",
+      "incorrect_answers": [
+        "93 cm",
+        "76 cm",
+        "78 cm"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Surface Areas and Volumes",
+      "question": "A cone has radius 27 cm and height 36 cm. Its slant height is",
+      "correct_answer": "45 cm",
+      "incorrect_answers": [
+        "63 cm",
+        "46 cm",
+        "48 cm"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Surface Areas and Volumes",
+      "question": "The volume of a cylinder of radius 28 cm and height 14 cm is (π = 22/7)",
+      "correct_answer": "34496 cm³",
+      "incorrect_answers": [
+        "2464 cm³",
+        "68992 cm³",
+        "34888 cm³"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Surface Areas and Volumes",
+      "question": "The total surface area of a cube of side 3 cm is",
+      "correct_answer": "54 cm²",
+      "incorrect_answers": [
+        "36 cm²",
+        "60 cm²",
+        "108 cm²"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Surface Areas and Volumes",
+      "question": "A cone has radius 10 cm and height 24 cm. Its slant height is",
+      "correct_answer": "26 cm",
+      "incorrect_answers": [
+        "34 cm",
+        "27 cm",
+        "29 cm"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Surface Areas and Volumes",
+      "question": "The volume of a cone of radius 7 cm and height 6 cm is (π = 22/7)",
+      "correct_answer": "308 cm³",
+      "incorrect_answers": [
+        "924 cm³",
+        "616 cm³",
+        "330 cm³"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Surface Areas and Volumes",
+      "question": "The volume of a cylinder of radius 21 cm and height 14 cm is (π = 22/7)",
+      "correct_answer": "19404 cm³",
+      "incorrect_answers": [
+        "1848 cm³",
+        "38808 cm³",
+        "19698 cm³"
+      ]
+    }
+  ]
+}

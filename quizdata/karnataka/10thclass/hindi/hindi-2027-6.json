@@ -1,0 +1,124 @@
+{
+  "results": [
+    {
+      "name": "Hindi",
+      "subject": "Hindi",
+      "chapter": "संधि और समास",
+      "question": "'विद्या + आलय' का संधि रूप क्या है?",
+      "correct_answer": "विद्यालय",
+      "incorrect_answers": [
+        "विद्योलय",
+        "विद्येलय",
+        "विद्यायालय"
+      ]
+    },
+    {
+      "name": "Hindi",
+      "subject": "Hindi",
+      "chapter": "संधि और समास",
+      "question": "'विद्यालय' में कौन-सी संधि है?",
+      "correct_answer": "दीर्घ संधि",
+      "incorrect_answers": [
+        "गुण संधि",
+        "वृद्धि संधि",
+        "यण संधि"
+      ]
+    },
+    {
+      "name": "Hindi",
+      "subject": "Hindi",
+      "chapter": "संधि और समास",
+      "question": "'महोत्सव' में कौन-सी संधि है?",
+      "correct_answer": "गुण संधि",
+      "incorrect_answers": [
+        "दीर्घ संधि",
+        "यण संधि",
+        "वृद्धि संधि"
+      ]
+    },
+    {
+      "name": "Hindi",
+      "subject": "Hindi",
+      "chapter": "संधि और समास",
+      "question": "'सदैव' में कौन-सी संधि है?",
+      "correct_answer": "वृद्धि संधि",
+      "incorrect_answers": [
+        "गुण संधि",
+        "दीर्घ संधि",
+        "यण संधि"
+      ]
+    },
+    {
+      "name": "Hindi",
+      "subject": "Hindi",
+      "chapter": "संधि और समास",
+      "question": "'अत्यधिक' में कौन-सी संधि है?",
+      "correct_answer": "यण संधि",
+      "incorrect_answers": [
+        "दीर्घ संधि",
+        "गुण संधि",
+        "वृद्धि संधि"
+      ]
+    },
+    {
+      "name": "Hindi",
+      "subject": "Hindi",
+      "chapter": "संधि और समास",
+      "question": "'माता-पिता' में कौन-सा समास है?",
+      "correct_answer": "द्वंद्व समास",
+      "incorrect_answers": [
+        "द्विगु समास",
+        "बहुव्रीहि समास",
+        "अव्ययीभाव समास"
+      ]
+    },
+    {
+      "name": "Hindi",
+      "subject": "Hindi",
+      "chapter": "संधि और समास",
+      "question": "'चौराहा' में कौन-सा समास है?",
+      "correct_answer": "द्विगु समास",
+      "incorrect_answers": [
+        "द्वंद्व समास",
+        "तत्पुरुष समास",
+        "अव्ययीभाव समास"
+      ]
+    },
+    {
+      "name": "Hindi",
+      "subject": "Hindi",
+      "chapter": "संधि और समास",
+      "question": "'राजकुमार' (राजा का कुमार) में कौन-सा समास है?",
+      "correct_answer": "तत्पुरुष समास",
+      "incorrect_answers": [
+        "द्विगु समास",
+        "द्वंद्व समास",
+        "अव्ययीभाव समास"
+      ]
+    },
+    {
+      "name": "Hindi",
+      "subject": "Hindi",
+      "chapter": "संधि और समास",
+      "question": "'प्रतिदिन' में कौन-सा समास है?",
+      "correct_answer": "अव्ययीभाव समास",
+      "incorrect_answers": [
+        "द्विगु समास",
+        "द्वंद्व समास",
+        "कर्मधारय समास"
+      ]
+    },
+    {
+      "name": "Hindi",
+      "subject": "Hindi",
+      "chapter": "संधि और समास",
+      "question": "'नीलकमल' में कौन-सा समास है?",
+      "correct_answer": "कर्मधारय समास",
+      "incorrect_answers": [
+        "द्वंद्व समास",
+        "द्विगु समास",
+        "अव्ययीभाव समास"
+      ]
+    }
+  ]
+}

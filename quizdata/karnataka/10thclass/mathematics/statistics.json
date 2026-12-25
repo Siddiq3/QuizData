@@ -4,227 +4,83 @@
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Statistics",
-      "question": "Find mean of data [11, 7, 17, 12, 1].",
-      "correct_answer": "9.6",
+      "question": "The value that occurs most often in data is the",
+      "correct_answer": "mode",
+      "incorrect_answers": [
+        "mean",
+        "median",
+        "range"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Statistics",
+      "question": "The mid-value of the class 10-20 is",
+      "correct_answer": "15",
       "incorrect_answers": [
         "10",
-        "9.2",
-        "17"
+        "20",
+        "30"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Statistics",
-      "question": "Find mean of data [5, 19, 10, 17, 1].",
-      "correct_answer": "10.4",
+      "question": "The middle value of data arranged in order is the",
+      "correct_answer": "median",
       "incorrect_answers": [
-        "10.8",
-        "10",
-        "19"
+        "mean",
+        "mode",
+        "range"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Statistics",
-      "question": "Find mean of data [7, 7, 12, 8, 12].",
-      "correct_answer": "9.2",
+      "question": "The class with the highest frequency is the",
+      "correct_answer": "modal class",
       "incorrect_answers": [
-        "9.6",
-        "8.8",
-        "12"
+        "median class",
+        "first class",
+        "cumulative class"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Statistics",
-      "question": "Find mean of data [12, 17, 3, 13, 8].",
-      "correct_answer": "10.6",
-      "incorrect_answers": [
-        "11",
-        "10.2",
-        "17"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Statistics",
-      "question": "Find mean of data [7, 3, 17, 20, 12].",
-      "correct_answer": "11.8",
-      "incorrect_answers": [
-        "12.2",
-        "11.4",
-        "20"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Statistics",
-      "question": "Find mean of data [10, 10, 8, 10, 15].",
-      "correct_answer": "10.6",
-      "incorrect_answers": [
-        "11",
-        "10.2",
-        "15"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Statistics",
-      "question": "Find mean of data [14, 20, 10, 14, 19].",
-      "correct_answer": "15.4",
-      "incorrect_answers": [
-        "15.8",
-        "15",
-        "20"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Statistics",
-      "question": "Find mean of data [8, 9, 12, 9, 11].",
-      "correct_answer": "9.8",
-      "incorrect_answers": [
-        "10.2",
-        "9.4",
-        "12"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Statistics",
-      "question": "Find mean of data [4, 17, 4, 17, 19].",
-      "correct_answer": "12.2",
-      "incorrect_answers": [
-        "12.6",
-        "11.8",
-        "19"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Statistics",
-      "question": "Find mean of data [16, 15, 11, 17, 14].",
-      "correct_answer": "14.6",
-      "incorrect_answers": [
-        "15",
-        "14.2",
-        "17"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Statistics",
-      "question": "Find mean of data [12, 17, 2, 7, 14].",
-      "correct_answer": "10.4",
-      "incorrect_answers": [
-        "10.8",
-        "10",
-        "17"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Statistics",
-      "question": "Find mean of data [9, 16, 2, 13, 5].",
-      "correct_answer": "9",
-      "incorrect_answers": [
-        "9.4",
-        "8.6",
-        "16"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Statistics",
-      "question": "Find mean of data [4, 10, 20, 4, 4].",
-      "correct_answer": "8.4",
-      "incorrect_answers": [
-        "8.8",
-        "8",
-        "20"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Statistics",
-      "question": "Find mean of data [15, 12, 9, 8, 4].",
-      "correct_answer": "9.6",
-      "incorrect_answers": [
-        "10",
-        "9.2",
-        "15"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Statistics",
-      "question": "Find mean of data [3, 4, 17, 18, 14].",
-      "correct_answer": "11.2",
-      "incorrect_answers": [
-        "11.6",
-        "10.8",
-        "18"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Statistics",
-      "question": "Find mean of data [12, 7, 19, 7, 11].",
-      "correct_answer": "11.2",
-      "incorrect_answers": [
-        "11.6",
-        "10.8",
-        "19"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Statistics",
-      "question": "Find mean of data [19, 13, 17, 10, 12].",
-      "correct_answer": "14.2",
-      "incorrect_answers": [
-        "14.6",
-        "13.8",
-        "19"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Statistics",
-      "question": "Find mean of data [9, 8, 5, 20, 18].",
+      "question": "The median of 12, 26, 8, 9, 33, 30, 3 is",
       "correct_answer": "12",
       "incorrect_answers": [
-        "12.4",
-        "11.6",
-        "20"
+        "9",
+        "26",
+        "33"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Statistics",
-      "question": "Find mean of data [13, 4, 19, 10, 9].",
-      "correct_answer": "11",
+      "question": "If the mean is 13 and the median is 30, the mode by the empirical formula (Mode = 3 Median − 2 Mean) is",
+      "correct_answer": "64",
       "incorrect_answers": [
-        "11.4",
-        "10.6",
+        "−21",
+        "43",
+        "116"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Statistics",
+      "question": "The median of 35, 25, 18, 19, 30 is",
+      "correct_answer": "25",
+      "incorrect_answers": [
+        "18",
+        "30",
         "19"
       ]
     },
@@ -232,35 +88,23 @@
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Statistics",
-      "question": "Find mean of data [11, 3, 18, 18, 13].",
-      "correct_answer": "12.6",
+      "question": "The median of 15, 24, 11, 17, 28 is",
+      "correct_answer": "17",
+      "incorrect_answers": [
+        "11",
+        "24",
+        "15"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Statistics",
+      "question": "The mode of 13, 9, 4, 19, 4, 4 is",
+      "correct_answer": "4",
       "incorrect_answers": [
         "13",
-        "12.2",
-        "18"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Statistics",
-      "question": "Find mean of data [5, 12, 1, 10, 16].",
-      "correct_answer": "8.8",
-      "incorrect_answers": [
-        "9.2",
-        "8.4",
-        "16"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Statistics",
-      "question": "Find mean of data [4, 7, 8, 7, 9].",
-      "correct_answer": "7",
-      "incorrect_answers": [
-        "7.4",
-        "6.6",
+        "19",
         "9"
       ]
     },
@@ -268,95 +112,35 @@
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Statistics",
-      "question": "Find mean of data [9, 12, 7, 12, 17].",
-      "correct_answer": "11.4",
+      "question": "The mean of 2, 7, 20, 19 is",
+      "correct_answer": "12",
       "incorrect_answers": [
-        "11.8",
+        "13",
         "11",
-        "17"
+        "48"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Statistics",
-      "question": "Find mean of data [4, 4, 19, 5, 14].",
-      "correct_answer": "9.2",
+      "question": "If the mean is 30 and the median is 16, the mode by the empirical formula (Mode = 3 Median − 2 Mean) is",
+      "correct_answer": "−12",
       "incorrect_answers": [
-        "9.6",
-        "8.8",
-        "19"
+        "58",
+        "46",
+        "108"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Statistics",
-      "question": "Find mean of data [16, 18, 1, 15, 11].",
-      "correct_answer": "12.2",
+      "question": "The median of 23, 16, 2, 19, 34 is",
+      "correct_answer": "19",
       "incorrect_answers": [
-        "12.6",
-        "11.8",
-        "18"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Statistics",
-      "question": "Find mean of data [20, 1, 11, 13, 7].",
-      "correct_answer": "10.4",
-      "incorrect_answers": [
-        "10.8",
-        "10",
-        "20"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Statistics",
-      "question": "Find mean of data [18, 7, 16, 3, 5].",
-      "correct_answer": "9.8",
-      "incorrect_answers": [
-        "10.2",
-        "9.4",
-        "18"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Statistics",
-      "question": "Find mean of data [2, 4, 13, 8, 17].",
-      "correct_answer": "8.8",
-      "incorrect_answers": [
-        "9.2",
-        "8.4",
-        "17"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Statistics",
-      "question": "Find mean of data [7, 15, 13, 9, 17].",
-      "correct_answer": "12.2",
-      "incorrect_answers": [
-        "12.6",
-        "11.8",
-        "17"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Statistics",
-      "question": "Find mean of data [16, 9, 8, 4, 3].",
-      "correct_answer": "8",
-      "incorrect_answers": [
-        "8.4",
-        "7.6",
+        "2",
+        "23",
         "16"
       ]
     },
@@ -364,59 +148,11 @@
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Statistics",
-      "question": "Find mean of data [16, 8, 8, 4, 6].",
-      "correct_answer": "8.4",
+      "question": "The median of 13, 23, 37, 4, 29 is",
+      "correct_answer": "23",
       "incorrect_answers": [
-        "8.8",
-        "8",
-        "16"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Statistics",
-      "question": "Find mean of data [14, 8, 1, 13, 15].",
-      "correct_answer": "10.2",
-      "incorrect_answers": [
-        "10.6",
-        "9.8",
-        "15"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Statistics",
-      "question": "Find mean of data [9, 17, 18, 7, 3].",
-      "correct_answer": "10.8",
-      "incorrect_answers": [
-        "11.2",
-        "10.4",
-        "18"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Statistics",
-      "question": "Find mean of data [16, 1, 2, 15, 19].",
-      "correct_answer": "10.6",
-      "incorrect_answers": [
-        "11",
-        "10.2",
-        "19"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Statistics",
-      "question": "Find mean of data [6, 4, 13, 11, 1].",
-      "correct_answer": "7",
-      "incorrect_answers": [
-        "7.4",
-        "6.6",
+        "37",
+        "29",
         "13"
       ]
     },
@@ -424,780 +160,132 @@
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Statistics",
-      "question": "Find mean of data [16, 11, 20, 3, 20].",
-      "correct_answer": "14",
+      "question": "The mean of 16, 15, 17, 20 is",
+      "correct_answer": "17",
       "incorrect_answers": [
-        "14.4",
-        "13.6",
-        "20"
+        "18",
+        "16",
+        "68"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Statistics",
-      "question": "Find mean of data [11, 7, 19, 4, 20].",
-      "correct_answer": "12.2",
+      "question": "If the mean is 20 and the median is 32, the mode by the empirical formula (Mode = 3 Median − 2 Mean) is",
+      "correct_answer": "56",
       "incorrect_answers": [
-        "12.6",
-        "11.8",
-        "20"
+        "−4",
+        "52",
+        "136"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Statistics",
-      "question": "Find mean of data [16, 4, 9, 2, 9].",
-      "correct_answer": "8",
-      "incorrect_answers": [
-        "8.4",
-        "7.6",
-        "16"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Statistics",
-      "question": "Find mean of data [12, 9, 18, 14, 19].",
-      "correct_answer": "14.4",
-      "incorrect_answers": [
-        "14.8",
-        "14",
-        "19"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Statistics",
-      "question": "Find mean of data [10, 3, 2, 10, 4].",
-      "correct_answer": "5.8",
-      "incorrect_answers": [
-        "6.2",
-        "5.4",
-        "10"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Statistics",
-      "question": "Find mean of data [13, 10, 19, 11, 11].",
-      "correct_answer": "12.8",
-      "incorrect_answers": [
-        "13.2",
-        "12.4",
-        "19"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Statistics",
-      "question": "Find mean of data [1, 1, 14, 1, 14].",
-      "correct_answer": "6.2",
-      "incorrect_answers": [
-        "6.6",
-        "5.8",
-        "14"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Statistics",
-      "question": "Find mean of data [5, 20, 4, 14, 20].",
-      "correct_answer": "12.6",
-      "incorrect_answers": [
-        "13",
-        "12.2",
-        "20"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Statistics",
-      "question": "Find mean of data [7, 5, 5, 14, 1].",
-      "correct_answer": "6.4",
-      "incorrect_answers": [
-        "6.8",
-        "6",
-        "14"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Statistics",
-      "question": "Find mean of data [15, 2, 12, 8, 20].",
-      "correct_answer": "11.4",
-      "incorrect_answers": [
-        "11.8",
-        "11",
-        "20"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Statistics",
-      "question": "Find mean of data [3, 18, 15, 4, 7].",
-      "correct_answer": "9.4",
-      "incorrect_answers": [
-        "9.8",
-        "9",
-        "18"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Statistics",
-      "question": "Find mean of data [17, 12, 1, 15, 20].",
-      "correct_answer": "13",
-      "incorrect_answers": [
-        "13.4",
-        "12.6",
-        "20"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Statistics",
-      "question": "Find mean of data [15, 11, 14, 7, 6].",
-      "correct_answer": "10.6",
-      "incorrect_answers": [
-        "11",
-        "10.2",
-        "15"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Statistics",
-      "question": "Find mean of data [4, 6, 16, 20, 2].",
-      "correct_answer": "9.6",
-      "incorrect_answers": [
-        "10",
-        "9.2",
-        "20"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Statistics",
-      "question": "Find mean of data [8, 1, 3, 11, 17].",
-      "correct_answer": "8",
-      "incorrect_answers": [
-        "8.4",
-        "7.6",
-        "17"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Statistics",
-      "question": "Find mean of data [3, 8, 11, 13, 20].",
-      "correct_answer": "11",
-      "incorrect_answers": [
-        "11.4",
-        "10.6",
-        "20"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Statistics",
-      "question": "Find mean of data [17, 11, 14, 11, 12].",
-      "correct_answer": "13",
-      "incorrect_answers": [
-        "13.4",
-        "12.6",
-        "17"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Statistics",
-      "question": "Find mean of data [12, 11, 3, 12, 19].",
-      "correct_answer": "11.4",
-      "incorrect_answers": [
-        "11.8",
-        "11",
-        "19"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Statistics",
-      "question": "Find mean of data [5, 16, 16, 9, 5].",
-      "correct_answer": "10.2",
-      "incorrect_answers": [
-        "10.6",
-        "9.8",
-        "16"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Statistics",
-      "question": "Find mean of data [20, 4, 3, 12, 17].",
-      "correct_answer": "11.2",
-      "incorrect_answers": [
-        "11.6",
-        "10.8",
-        "20"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Statistics",
-      "question": "Find mean of data [13, 18, 10, 10, 18].",
-      "correct_answer": "13.8",
-      "incorrect_answers": [
-        "14.2",
-        "13.4",
-        "18"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Statistics",
-      "question": "Find mean of data [9, 9, 12, 7, 1].",
-      "correct_answer": "7.6",
-      "incorrect_answers": [
-        "8",
-        "7.2",
-        "12"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Statistics",
-      "question": "Find mean of data [17, 20, 4, 7, 12].",
-      "correct_answer": "12",
-      "incorrect_answers": [
-        "12.4",
-        "11.6",
-        "20"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Statistics",
-      "question": "Find mean of data [8, 7, 18, 17, 10].",
-      "correct_answer": "12",
-      "incorrect_answers": [
-        "12.4",
-        "11.6",
-        "18"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Statistics",
-      "question": "Find mean of data [6, 15, 15, 19, 4].",
-      "correct_answer": "11.8",
-      "incorrect_answers": [
-        "12.2",
-        "11.4",
-        "19"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Statistics",
-      "question": "Find mean of data [9, 14, 1, 12, 4].",
-      "correct_answer": "8",
-      "incorrect_answers": [
-        "8.4",
-        "7.6",
-        "14"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Statistics",
-      "question": "Find mean of data [15, 11, 1, 17, 17].",
-      "correct_answer": "12.2",
-      "incorrect_answers": [
-        "12.6",
-        "11.8",
-        "17"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Statistics",
-      "question": "Find mean of data [7, 17, 17, 4, 13].",
-      "correct_answer": "11.6",
-      "incorrect_answers": [
-        "12",
-        "11.2",
-        "17"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Statistics",
-      "question": "Find mean of data [16, 5, 5, 18, 17].",
-      "correct_answer": "12.2",
-      "incorrect_answers": [
-        "12.6",
-        "11.8",
-        "18"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Statistics",
-      "question": "Find mean of data [14, 14, 8, 4, 6].",
-      "correct_answer": "9.2",
-      "incorrect_answers": [
-        "9.6",
-        "8.8",
-        "14"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Statistics",
-      "question": "Find mean of data [10, 15, 2, 1, 4].",
-      "correct_answer": "6.4",
-      "incorrect_answers": [
-        "6.8",
-        "6",
-        "15"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Statistics",
-      "question": "Find mean of data [20, 5, 10, 9, 18].",
-      "correct_answer": "12.4",
-      "incorrect_answers": [
-        "12.8",
-        "12",
-        "20"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Statistics",
-      "question": "Find mean of data [5, 5, 11, 20, 5].",
-      "correct_answer": "9.2",
-      "incorrect_answers": [
-        "9.6",
-        "8.8",
-        "20"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Statistics",
-      "question": "Find mean of data [4, 1, 3, 9, 6].",
-      "correct_answer": "4.6",
-      "incorrect_answers": [
-        "5",
-        "4.2",
-        "9"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Statistics",
-      "question": "Find mean of data [18, 14, 14, 9, 4].",
-      "correct_answer": "11.8",
-      "incorrect_answers": [
-        "12.2",
-        "11.4",
-        "18"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Statistics",
-      "question": "Find mean of data [3, 5, 9, 9, 6].",
-      "correct_answer": "6.4",
-      "incorrect_answers": [
-        "6.8",
-        "6",
-        "9"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Statistics",
-      "question": "Find mean of data [5, 7, 13, 16, 15].",
-      "correct_answer": "11.2",
-      "incorrect_answers": [
-        "11.6",
-        "10.8",
-        "16"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Statistics",
-      "question": "Find mean of data [15, 11, 1, 13, 16].",
-      "correct_answer": "11.2",
-      "incorrect_answers": [
-        "11.6",
-        "10.8",
-        "16"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Statistics",
-      "question": "Find mean of data [7, 20, 2, 10, 13].",
-      "correct_answer": "10.4",
-      "incorrect_answers": [
-        "10.8",
-        "10",
-        "20"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Statistics",
-      "question": "Find mean of data [9, 12, 16, 1, 2].",
-      "correct_answer": "8",
-      "incorrect_answers": [
-        "8.4",
-        "7.6",
-        "16"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Statistics",
-      "question": "Find mean of data [9, 1, 5, 15, 9].",
-      "correct_answer": "7.8",
-      "incorrect_answers": [
-        "8.2",
-        "7.4",
-        "15"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Statistics",
-      "question": "Find mean of data [4, 18, 5, 19, 8].",
-      "correct_answer": "10.8",
-      "incorrect_answers": [
-        "11.2",
-        "10.4",
-        "19"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Statistics",
-      "question": "Find mean of data [14, 10, 18, 13, 16].",
-      "correct_answer": "14.2",
-      "incorrect_answers": [
-        "14.6",
-        "13.8",
-        "18"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Statistics",
-      "question": "Find mean of data [7, 19, 4, 5, 11].",
-      "correct_answer": "9.2",
-      "incorrect_answers": [
-        "9.6",
-        "8.8",
-        "19"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Statistics",
-      "question": "Find mean of data [18, 5, 10, 7, 16].",
-      "correct_answer": "11.2",
-      "incorrect_answers": [
-        "11.6",
-        "10.8",
-        "18"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Statistics",
-      "question": "Find mean of data [2, 9, 4, 11, 17].",
-      "correct_answer": "8.6",
-      "incorrect_answers": [
-        "9",
-        "8.2",
-        "17"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Statistics",
-      "question": "Find mean of data [10, 19, 19, 11, 7].",
-      "correct_answer": "13.2",
-      "incorrect_answers": [
-        "13.6",
-        "12.8",
-        "19"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Statistics",
-      "question": "Find mean of data [20, 16, 13, 5, 18].",
-      "correct_answer": "14.4",
-      "incorrect_answers": [
-        "14.8",
-        "14",
-        "20"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Statistics",
-      "question": "Find mean of data [15, 11, 12, 12, 15].",
-      "correct_answer": "13",
-      "incorrect_answers": [
-        "13.4",
-        "12.6",
-        "15"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Statistics",
-      "question": "Find mean of data [8, 13, 15, 10, 1].",
-      "correct_answer": "9.4",
-      "incorrect_answers": [
-        "9.8",
-        "9",
-        "15"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Statistics",
-      "question": "Find mean of data [15, 4, 3, 14, 19].",
-      "correct_answer": "11",
-      "incorrect_answers": [
-        "11.4",
-        "10.6",
-        "19"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Statistics",
-      "question": "Find mean of data [18, 3, 20, 7, 3].",
-      "correct_answer": "10.2",
-      "incorrect_answers": [
-        "10.6",
-        "9.8",
-        "20"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Statistics",
-      "question": "Find mean of data [4, 7, 6, 15, 8].",
-      "correct_answer": "8",
-      "incorrect_answers": [
-        "8.4",
-        "7.6",
-        "15"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Statistics",
-      "question": "Find mean of data [10, 5, 10, 14, 19].",
-      "correct_answer": "11.6",
-      "incorrect_answers": [
-        "12",
-        "11.2",
-        "19"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Statistics",
-      "question": "Find mean of data [17, 14, 4, 6, 9].",
-      "correct_answer": "10",
-      "incorrect_answers": [
-        "10.4",
-        "9.6",
-        "17"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Statistics",
-      "question": "Find mean of data [17, 9, 12, 17, 8].",
-      "correct_answer": "12.6",
-      "incorrect_answers": [
-        "13",
-        "12.2",
-        "17"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Statistics",
-      "question": "Find mean of data [12, 17, 11, 17, 15].",
-      "correct_answer": "14.4",
-      "incorrect_answers": [
-        "14.8",
-        "14",
-        "17"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Statistics",
-      "question": "Find mean of data [10, 17, 1, 10, 9].",
-      "correct_answer": "9.4",
-      "incorrect_answers": [
-        "9.8",
-        "9",
-        "17"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Statistics",
-      "question": "Find mean of data [13, 8, 12, 8, 20].",
-      "correct_answer": "12.2",
-      "incorrect_answers": [
-        "12.6",
-        "11.8",
-        "20"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Statistics",
-      "question": "Find mean of data [1, 4, 20, 3, 13].",
-      "correct_answer": "8.2",
-      "incorrect_answers": [
-        "8.6",
-        "7.8",
-        "20"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Statistics",
-      "question": "Find mean of data [16, 17, 16, 20, 8].",
-      "correct_answer": "15.4",
-      "incorrect_answers": [
-        "15.8",
-        "15",
-        "20"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Statistics",
-      "question": "Find mean of data [17, 1, 18, 19, 15].",
-      "correct_answer": "14",
-      "incorrect_answers": [
-        "14.4",
-        "13.6",
-        "19"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Statistics",
-      "question": "Find mean of data [12, 20, 2, 9, 2].",
+      "question": "The mean of 14, 8, 13, 8, 2, 9 is",
       "correct_answer": "9",
       "incorrect_answers": [
-        "9.4",
-        "8.6",
-        "20"
+        "10",
+        "8",
+        "54"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Statistics",
-      "question": "Find mean of data [14, 13, 4, 16, 19].",
-      "correct_answer": "13.2",
+      "question": "The mean of 15, 10, 19, 10, 6 is",
+      "correct_answer": "12",
       "incorrect_answers": [
-        "13.6",
-        "12.8",
-        "19"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Statistics",
-      "question": "Find mean of data [6, 7, 19, 2, 19].",
-      "correct_answer": "10.6",
-      "incorrect_answers": [
+        "13",
         "11",
-        "10.2",
-        "19"
+        "60"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Statistics",
+      "question": "The mode of 18, 28, 18, 27, 18, 15 is",
+      "correct_answer": "18",
+      "incorrect_answers": [
+        "28",
+        "15",
+        "27"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Statistics",
+      "question": "The median of 6, 31, 3, 21, 29 is",
+      "correct_answer": "21",
+      "incorrect_answers": [
+        "3",
+        "29",
+        "6"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Statistics",
+      "question": "The mean of 8, 20, 10, 17, 9, 8 is",
+      "correct_answer": "12",
+      "incorrect_answers": [
+        "13",
+        "11",
+        "72"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Statistics",
+      "question": "The mean of 7, 19, 5, 17, 15, 9 is",
+      "correct_answer": "12",
+      "incorrect_answers": [
+        "13",
+        "11",
+        "72"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Statistics",
+      "question": "The mean of 11, 8, 11, 4, 11 is",
+      "correct_answer": "9",
+      "incorrect_answers": [
+        "10",
+        "8",
+        "45"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Statistics",
+      "question": "The mode of 24, 13, 13, 13, 28, 9 is",
+      "correct_answer": "13",
+      "incorrect_answers": [
+        "28",
+        "9",
+        "24"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Statistics",
+      "question": "The mean of 9, 8, 19, 12 is",
+      "correct_answer": "12",
+      "incorrect_answers": [
+        "13",
+        "11",
+        "48"
       ]
     }
   ]

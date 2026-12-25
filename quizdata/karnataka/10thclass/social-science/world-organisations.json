@@ -1,0 +1,148 @@
+{
+  "results": [
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "World Organisations",
+      "question": "The United Nations was founded on",
+      "correct_answer": "24 October 1945",
+      "incorrect_answers": [
+        "10 December 1948",
+        "15 August 1947",
+        "1 January 1995"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "World Organisations",
+      "question": "The headquarters of the United Nations is in",
+      "correct_answer": "New York",
+      "incorrect_answers": [
+        "Geneva",
+        "The Hague",
+        "Washington"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "World Organisations",
+      "question": "The term 'United Nations' was coined by",
+      "correct_answer": "Franklin D. Roosevelt",
+      "incorrect_answers": [
+        "Winston Churchill",
+        "Joseph Stalin",
+        "Woodrow Wilson"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "World Organisations",
+      "question": "The International Court of Justice is at",
+      "correct_answer": "The Hague",
+      "incorrect_answers": [
+        "New York",
+        "Paris",
+        "Rome"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "World Organisations",
+      "question": "The number of permanent members in the Security Council is",
+      "correct_answer": "5",
+      "incorrect_answers": [
+        "10",
+        "15",
+        "9"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "World Organisations",
+      "question": "The total number of members in the Security Council is",
+      "correct_answer": "15",
+      "incorrect_answers": [
+        "5",
+        "10",
+        "54"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "World Organisations",
+      "question": "The headquarters of the World Health Organization is in",
+      "correct_answer": "Geneva",
+      "incorrect_answers": [
+        "Rome",
+        "Paris",
+        "New York"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "World Organisations",
+      "question": "The headquarters of UNESCO is in",
+      "correct_answer": "Paris",
+      "incorrect_answers": [
+        "Geneva",
+        "Rome",
+        "London"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "World Organisations",
+      "question": "The Food and Agriculture Organization works for",
+      "correct_answer": "freedom from hunger",
+      "incorrect_answers": [
+        "control of weapons",
+        "world trade rules",
+        "space research"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "World Organisations",
+      "question": "The World Trade Organization was started in",
+      "correct_answer": "1995",
+      "incorrect_answers": [
+        "1945",
+        "1948",
+        "1985"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "World Organisations",
+      "question": "SAARC was formed in",
+      "correct_answer": "1985",
+      "incorrect_answers": [
+        "1945",
+        "1967",
+        "1995"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "World Organisations",
+      "question": "The term of a judge of the International Court of Justice is",
+      "correct_answer": "9 years",
+      "incorrect_answers": [
+        "5 years",
+        "6 years",
+        "15 years"
+      ]
+    }
+  ]
+}

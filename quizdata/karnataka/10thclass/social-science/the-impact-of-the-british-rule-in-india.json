@@ -1,0 +1,136 @@
+{
+  "results": [
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "The Impact of the British Rule in India",
+      "question": "The civil service in British India was reformed by",
+      "correct_answer": "Lord Cornwallis",
+      "incorrect_answers": [
+        "Lord Wellesley",
+        "Lord Dalhousie",
+        "Lord Curzon"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "The Impact of the British Rule in India",
+      "question": "The Permanent Zamindari system was introduced in Bengal in",
+      "correct_answer": "1793",
+      "incorrect_answers": [
+        "1757",
+        "1835",
+        "1858"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "The Impact of the British Rule in India",
+      "question": "The Ryotwari system was developed by",
+      "correct_answer": "Alexander Read and Thomas Munro",
+      "incorrect_answers": [
+        "Clive and Hastings",
+        "Bird and Thomason",
+        "Hume and Besant"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "The Impact of the British Rule in India",
+      "question": "The word 'Mahal' in the Mahalwari system means",
+      "correct_answer": "taluk",
+      "incorrect_answers": [
+        "palace",
+        "farmer",
+        "tax collector"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "The Impact of the British Rule in India",
+      "question": "Under the Ryotwari system, land tax was paid directly by the",
+      "correct_answer": "farmer",
+      "incorrect_answers": [
+        "zamindar",
+        "priest",
+        "merchant"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "The Impact of the British Rule in India",
+      "question": "English education in India was strongly supported by the 1835 Minute of",
+      "correct_answer": "Macaulay",
+      "incorrect_answers": [
+        "Munro",
+        "Dyer",
+        "Hume"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "The Impact of the British Rule in India",
+      "question": "The Supreme Court at Calcutta was set up under the",
+      "correct_answer": "Regulating Act, 1773",
+      "incorrect_answers": [
+        "Pitt's India Act, 1784",
+        "Act of 1909",
+        "Act of 1935"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "The Impact of the British Rule in India",
+      "question": "Separate electorates for Muslims were introduced by the Act of",
+      "correct_answer": "1909",
+      "incorrect_answers": [
+        "1858",
+        "1919",
+        "1935"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "The Impact of the British Rule in India",
+      "question": "Dyarchy in the provinces was introduced by the Act of",
+      "correct_answer": "1919",
+      "incorrect_answers": [
+        "1909",
+        "1935",
+        "1892"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "The Impact of the British Rule in India",
+      "question": "The first Governor-General of Bengal was",
+      "correct_answer": "Warren Hastings",
+      "incorrect_answers": [
+        "Robert Clive",
+        "Lord Canning",
+        "Lord Mountbatten"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "The Impact of the British Rule in India",
+      "question": "The rule of the East India Company ended by the Act of",
+      "correct_answer": "1858",
+      "incorrect_answers": [
+        "1784",
+        "1833",
+        "1935"
+      ]
+    }
+  ]
+}

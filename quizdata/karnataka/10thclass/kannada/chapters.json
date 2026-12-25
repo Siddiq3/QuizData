@@ -2,75 +2,57 @@
   "results": [
     {
       "subject": "Kannada",
-      "chapter": "ಉನ್ನತ ಗದ್ಯ ವಿಶ್ಲೇಷಣೆ",
-      "slug": "unnata-gadya-vishleshhane",
-      "file": "unnata-gadya-vishleshhane.json"
+      "chapter": "ಗದ್ಯ ಪಾಠಗಳು - ಭಾಗ 1",
+      "slug": "kannada-2027-1",
+      "file": "kannada-2027-1.json"
     },
     {
       "subject": "Kannada",
-      "chapter": "ಉನ್ನತ ಪದ್ಯ ವಿಶ್ಲೇಷಣೆ",
-      "slug": "unnata-padya-vishleshhane",
-      "file": "unnata-padya-vishleshhane.json"
+      "chapter": "ಗದ್ಯ ಪಾಠಗಳು - ಭಾಗ 2",
+      "slug": "kannada-2027-2",
+      "file": "kannada-2027-2.json"
     },
     {
       "subject": "Kannada",
-      "chapter": "ವ್ಯಾಕರಣ ಮತ್ತು ಭಾಷಾ ಬಳಕೆ",
-      "slug": "vyakarana-mattu-bhaasha-balake",
-      "file": "vyakarana-mattu-bhaasha-balake.json"
+      "chapter": "ಪದ್ಯ ಪಾಠಗಳು - ಹೊಸಗನ್ನಡ",
+      "slug": "kannada-2027-3",
+      "file": "kannada-2027-3.json"
     },
     {
       "subject": "Kannada",
-      "chapter": "ಪದಸಂಪತ್ತು ಮತ್ತು ಬಳಕೆ",
-      "slug": "pada-sampattu-mattu-balake",
-      "file": "pada-sampattu-mattu-balake.json"
+      "chapter": "ಪದ್ಯ ಪಾಠಗಳು - ಹಳಗನ್ನಡ ಮತ್ತು ನಡುಗನ್ನಡ",
+      "slug": "kannada-2027-4",
+      "file": "kannada-2027-4.json"
     },
     {
       "subject": "Kannada",
-      "chapter": "ಗಾದೆಗಳು ಮತ್ತು ನುಡಿಗಟ್ಟುಗಳು",
-      "slug": "gaadegalu-mattu-nudigattugalu",
-      "file": "gaadegalu-mattu-nudigattugalu.json"
+      "chapter": "ಪಠ್ಯಪೂರಕ ಅಧ್ಯಯನ",
+      "slug": "kannada-2027-5",
+      "file": "kannada-2027-5.json"
     },
     {
       "subject": "Kannada",
-      "chapter": "ಅನುಚ್ಛೇದ ಬರವಣಿಗೆ",
-      "slug": "anuchchedha-baravanige",
-      "file": "anuchchedha-baravanige.json"
+      "chapter": "ವ್ಯಾಕರಣ: ಸಂಧಿಗಳು",
+      "slug": "kannada-2027-6",
+      "file": "kannada-2027-6.json"
     },
     {
       "subject": "Kannada",
-      "chapter": "ಪತ್ರ ಮತ್ತು ಸೂಚನೆ ಬರವಣಿಗೆ",
-      "slug": "patra-mattu-soochane-baravanige",
-      "file": "patra-mattu-soochane-baravanige.json"
+      "chapter": "ವ್ಯಾಕರಣ: ಸಮಾಸಗಳು",
+      "slug": "kannada-2027-7",
+      "file": "kannada-2027-7.json"
     },
     {
       "subject": "Kannada",
-      "chapter": "ಸಂವಾದ ಬರವಣಿಗೆ",
-      "slug": "samvaada-baravanige",
-      "file": "samvaada-baravanige.json"
+      "chapter": "ವ್ಯಾಕರಣ: ಛಂದಸ್ಸು ಮತ್ತು ಅಲಂಕಾರ",
+      "slug": "kannada-2027-8",
+      "file": "kannada-2027-8.json"
     },
     {
       "subject": "Kannada",
-      "chapter": "ಅನುವಾದ ಕೌಶಲ್ಯ",
-      "slug": "anuvaada-kaushalya",
-      "file": "anuvaada-kaushalya.json"
-    },
-    {
-      "subject": "Kannada",
-      "chapter": "ವಾಚನ ಗ್ರಹಿಕೆ ಮತ್ತು ವಿಶ್ಲೇಷಣೆ",
-      "slug": "vaachana-grahike-mattu-vishleshhane",
-      "file": "vaachana-grahike-mattu-vishleshhane.json"
-    },
-    {
-      "subject": "Kannada",
-      "chapter": "ಸೃಜನಾತ್ಮಕ ಬರವಣಿಗೆ",
-      "slug": "srujanatmaka-baravanige",
-      "file": "srujanatmaka-baravanige.json"
-    },
-    {
-      "subject": "Kannada",
-      "chapter": "ಸಮಗ್ರ ಕನ್ನಡ ಅಭ್ಯಾಸ",
-      "slug": "samagra-kannada-abhyasa",
-      "file": "samagra-kannada-abhyasa.json"
+      "chapter": "ಪದಸಂಪತ್ತು: ತದ್ಭವ, ವಿರುದ್ಧ ಪದ ಮತ್ತು ಗಾದೆಗಳು",
+      "slug": "kannada-2027-9",
+      "file": "kannada-2027-9.json"
     }
   ]
 }

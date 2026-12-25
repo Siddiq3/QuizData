@@ -1,0 +1,124 @@
+{
+  "results": [
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "The Advent of Europeans to India",
+      "question": "The Ottoman Turks captured Constantinople in",
+      "correct_answer": "1453",
+      "incorrect_answers": [
+        "1498",
+        "1510",
+        "1600"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "The Advent of Europeans to India",
+      "question": "The sea route from Europe to India was discovered by",
+      "correct_answer": "Vasco da Gama",
+      "incorrect_answers": [
+        "Columbus",
+        "Magellan",
+        "Albuquerque"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "The Advent of Europeans to India",
+      "question": "Vasco da Gama reached Kappad, near Calicut, in",
+      "correct_answer": "1498",
+      "incorrect_answers": [
+        "1453",
+        "1510",
+        "1602"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "The Advent of Europeans to India",
+      "question": "The 'Blue Water Policy' was introduced by",
+      "correct_answer": "Francisco de Almeida",
+      "incorrect_answers": [
+        "Albuquerque",
+        "Dupleix",
+        "Robert Clive"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "The Advent of Europeans to India",
+      "question": "The Portuguese viceroy who captured Goa in 1510 was",
+      "correct_answer": "Albuquerque",
+      "incorrect_answers": [
+        "Almeida",
+        "Vasco da Gama",
+        "Count de Lally"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "The Advent of Europeans to India",
+      "question": "The capital of the French in India was",
+      "correct_answer": "Pondicherry",
+      "incorrect_answers": [
+        "Goa",
+        "Calcutta",
+        "Surat"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "The Advent of Europeans to India",
+      "question": "The Battle of Plassey was fought in",
+      "correct_answer": "1757",
+      "incorrect_answers": [
+        "1764",
+        "1760",
+        "1799"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "The Advent of Europeans to India",
+      "question": "The Battle of Buxar was fought in",
+      "correct_answer": "1764",
+      "incorrect_answers": [
+        "1757",
+        "1773",
+        "1784"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "The Advent of Europeans to India",
+      "question": "The dual government system in Bengal was introduced by",
+      "correct_answer": "Robert Clive",
+      "incorrect_answers": [
+        "Warren Hastings",
+        "Lord Cornwallis",
+        "Lord Dalhousie"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "The Advent of Europeans to India",
+      "question": "In the Battle of Wandiwash (1760) the English defeated the",
+      "correct_answer": "French",
+      "incorrect_answers": [
+        "Dutch",
+        "Portuguese",
+        "Danes"
+      ]
+    }
+  ]
+}

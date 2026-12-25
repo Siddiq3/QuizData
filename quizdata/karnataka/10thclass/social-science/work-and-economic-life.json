@@ -1,0 +1,112 @@
+{
+  "results": [
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Work and Economic Life",
+      "question": "Dividing work among people according to skill is called",
+      "correct_answer": "division of labour",
+      "incorrect_answers": [
+        "unpaid labour",
+        "unemployment",
+        "strike"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Work and Economic Life",
+      "question": "Division of labour leads to",
+      "correct_answer": "specialisation",
+      "incorrect_answers": [
+        "illiteracy",
+        "slavery",
+        "untouchability"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Work and Economic Life",
+      "question": "Work done without getting wages is",
+      "correct_answer": "unpaid labour",
+      "incorrect_answers": [
+        "organised labour",
+        "skilled labour",
+        "division of labour"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Work and Economic Life",
+      "question": "Household work done by a mother in her own home is an example of",
+      "correct_answer": "unpaid labour",
+      "incorrect_answers": [
+        "paid labour",
+        "organised labour",
+        "child labour"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Work and Economic Life",
+      "question": "A person who is able and willing to work but gets no job is",
+      "correct_answer": "unemployed",
+      "incorrect_answers": [
+        "retired",
+        "self-employed",
+        "an apprentice"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Work and Economic Life",
+      "question": "Work in a government office belongs to the",
+      "correct_answer": "organised sector",
+      "incorrect_answers": [
+        "unorganised sector",
+        "household sector",
+        "barter sector"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Work and Economic Life",
+      "question": "Which worker belongs to the unorganised sector?",
+      "correct_answer": "Street vendor",
+      "incorrect_answers": [
+        "Bank officer",
+        "Government teacher",
+        "Railway clerk"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Work and Economic Life",
+      "question": "Different wages for men and women for the same work is",
+      "correct_answer": "labour discrimination",
+      "incorrect_answers": [
+        "division of labour",
+        "specialisation",
+        "equal pay"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Work and Economic Life",
+      "question": "Unemployment often leads to",
+      "correct_answer": "poverty",
+      "incorrect_answers": [
+        "higher savings",
+        "more exports",
+        "better health"
+      ]
+    }
+  ]
+}

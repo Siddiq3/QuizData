@@ -1,0 +1,124 @@
+{
+  "results": [
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Transport and Communication",
+      "question": "The Golden Quadrilateral connects",
+      "correct_answer": "Delhi, Mumbai, Chennai and Kolkata",
+      "incorrect_answers": [
+        "Bengaluru, Mysuru, Hubballi and Mangaluru",
+        "Delhi, Agra, Kanpur and Patna",
+        "Goa, Kochi, Surat and Puri"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Transport and Communication",
+      "question": "The first railway line in India (1853) ran between",
+      "correct_answer": "Bombay and Thane",
+      "incorrect_answers": [
+        "Delhi and Agra",
+        "Madras and Arcot",
+        "Calcutta and Raniganj"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Transport and Communication",
+      "question": "The Nhava Sheva port was built to",
+      "correct_answer": "reduce the pressure on Mumbai port",
+      "incorrect_answers": [
+        "replace Chennai port",
+        "serve only fishermen",
+        "export coffee from Mangaluru"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Transport and Communication",
+      "question": "The major port of Karnataka is",
+      "correct_answer": "New Mangalore",
+      "incorrect_answers": [
+        "Kandla",
+        "Paradip",
+        "Kochi"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Transport and Communication",
+      "question": "Which port is a tidal port in Gujarat?",
+      "correct_answer": "Kandla",
+      "incorrect_answers": [
+        "Haldia",
+        "Tuticorin",
+        "Paradip"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Transport and Communication",
+      "question": "The abbreviation GPS stands for",
+      "correct_answer": "Global Positioning System",
+      "incorrect_answers": [
+        "General Postal Service",
+        "Global Power Supply",
+        "Geographical Position Survey"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Transport and Communication",
+      "question": "Roads built near the borders are managed by the",
+      "correct_answer": "Border Roads Organisation",
+      "incorrect_answers": [
+        "Gram Panchayat",
+        "Zilla Panchayat",
+        "Municipal Corporation"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Transport and Communication",
+      "question": "Collecting information about the earth from satellites is",
+      "correct_answer": "remote sensing",
+      "incorrect_answers": [
+        "radio broadcast",
+        "postal service",
+        "telegraph"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Transport and Communication",
+      "question": "Kempegowda International Airport is in",
+      "correct_answer": "Bengaluru",
+      "incorrect_answers": [
+        "Mysuru",
+        "Mangaluru",
+        "Belagavi"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Transport and Communication",
+      "question": "Which means of transport is best for heavy goods over long distances on land?",
+      "correct_answer": "Railway",
+      "incorrect_answers": [
+        "Bicycle",
+        "Airway",
+        "Ropeway"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "results": [
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Major Industries",
+      "question": "The Tata iron and steel plant is at",
+      "correct_answer": "Jamshedpur",
+      "incorrect_answers": [
+        "Bhadravathi",
+        "Burnpur",
+        "Rourkela"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Major Industries",
+      "question": "The Visvesvaraya iron and steel plant is at",
+      "correct_answer": "Bhadravathi",
+      "incorrect_answers": [
+        "Ballari",
+        "Mysuru",
+        "Jamshedpur"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Major Industries",
+      "question": "The city called the 'Manchester of India' for cotton textiles is",
+      "correct_answer": "Mumbai",
+      "incorrect_answers": [
+        "Bengaluru",
+        "Delhi",
+        "Kochi"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Major Industries",
+      "question": "The city called the 'Silicon Valley of India' is",
+      "correct_answer": "Bengaluru",
+      "incorrect_answers": [
+        "Mumbai",
+        "Kolkata",
+        "Jamshedpur"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Major Industries",
+      "question": "The raw material of the sugar industry is",
+      "correct_answer": "sugarcane",
+      "incorrect_answers": [
+        "cotton",
+        "bauxite",
+        "jute"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Major Industries",
+      "question": "The raw material of the aluminium industry is",
+      "correct_answer": "bauxite",
+      "incorrect_answers": [
+        "iron ore",
+        "mica",
+        "manganese"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Major Industries",
+      "question": "Software Technology Parks were set up to",
+      "correct_answer": "encourage the software industry",
+      "incorrect_answers": [
+        "store food grains",
+        "train farmers",
+        "build ships"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Major Industries",
+      "question": "Which is an agro-based industry?",
+      "correct_answer": "Cotton textile industry",
+      "incorrect_answers": [
+        "Iron and steel industry",
+        "Cement industry",
+        "Aluminium industry"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Major Industries",
+      "question": "The Bhilai steel plant is in",
+      "correct_answer": "Chhattisgarh",
+      "incorrect_answers": [
+        "Odisha",
+        "Karnataka",
+        "West Bengal"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Major Industries",
+      "question": "Which factor does NOT help in locating an industry?",
+      "correct_answer": "Lack of transport",
+      "incorrect_answers": [
+        "Raw materials",
+        "Power supply",
+        "Market"
+      ]
+    }
+  ]
+}

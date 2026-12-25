@@ -1,0 +1,100 @@
+{
+  "results": [
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Prose: A Hero",
+      "question": "The author of 'A Hero' is",
+      "correct_answer": "R.K. Narayan",
+      "incorrect_answers": [
+        "Ruskin Bond",
+        "Deven Kanal",
+        "Shashi Deshpande"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Prose: A Hero",
+      "question": "The newspaper report was about the bravery of a",
+      "correct_answer": "village boy who faced a tiger",
+      "incorrect_answers": [
+        "policeman who caught a thief",
+        "soldier who won a war",
+        "teacher who saved a child"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Prose: A Hero",
+      "question": "Swami's father challenged him to sleep alone in the",
+      "correct_answer": "office room",
+      "incorrect_answers": [
+        "kitchen",
+        "school",
+        "garden"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Prose: A Hero",
+      "question": "Swami usually slept beside his",
+      "correct_answer": "granny",
+      "incorrect_answers": [
+        "father",
+        "brother",
+        "friend"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Prose: A Hero",
+      "question": "Swami bit the leg of a",
+      "correct_answer": "burglar",
+      "incorrect_answers": [
+        "tiger",
+        "policeman",
+        "ghost"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Prose: A Hero",
+      "question": "What did Swami think the moving figure was?",
+      "correct_answer": "A devil",
+      "incorrect_answers": [
+        "His father",
+        "A cat",
+        "His teacher"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Prose: A Hero",
+      "question": "Which job did the Inspector want Swami to join?",
+      "correct_answer": "The police",
+      "incorrect_answers": [
+        "The army",
+        "The railways",
+        "The post office"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Prose: A Hero",
+      "question": "'A Hero' shows that courage is",
+      "correct_answer": "more important than strength and age",
+      "incorrect_answers": [
+        "only for grown men",
+        "a gift of rich people",
+        "useless without weapons"
+      ]
+    }
+  ]
+}

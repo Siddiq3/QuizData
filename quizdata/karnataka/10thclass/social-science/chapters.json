@@ -2,135 +2,201 @@
   "results": [
     {
       "subject": "Social Science",
-      "chapter": "The Rise of Nationalism in Europe",
-      "slug": "the-rise-of-nationalism-in-europe",
-      "file": "the-rise-of-nationalism-in-europe.json"
+      "chapter": "The Advent of Europeans to India",
+      "slug": "the-advent-of-europeans-to-india",
+      "file": "the-advent-of-europeans-to-india.json"
     },
     {
       "subject": "Social Science",
-      "chapter": "Nationalism in India",
-      "slug": "nationalism-in-india",
-      "file": "nationalism-in-india.json"
+      "chapter": "The Extension of the British Rule",
+      "slug": "the-extension-of-the-british-rule",
+      "file": "the-extension-of-the-british-rule.json"
     },
     {
       "subject": "Social Science",
-      "chapter": "The Making of a Global World",
-      "slug": "the-making-of-a-global-world",
-      "file": "the-making-of-a-global-world.json"
+      "chapter": "The Impact of the British Rule in India",
+      "slug": "the-impact-of-the-british-rule-in-india",
+      "file": "the-impact-of-the-british-rule-in-india.json"
     },
     {
       "subject": "Social Science",
-      "chapter": "The Age of Industrialisation",
-      "slug": "the-age-of-industrialisation",
-      "file": "the-age-of-industrialisation.json"
+      "chapter": "Opposition to British Rule in Karnataka and Wodeyars of Mysore",
+      "slug": "opposition-to-british-rule-in-karnataka-and-wodeyars-of-mysore",
+      "file": "opposition-to-british-rule-in-karnataka-and-wodeyars-of-mysore.json"
     },
     {
       "subject": "Social Science",
-      "chapter": "Print Culture and the Modern World",
-      "slug": "print-culture-and-the-modern-world",
-      "file": "print-culture-and-the-modern-world.json"
+      "chapter": "Social and Religious Reform Movements",
+      "slug": "social-and-religious-reform-movements",
+      "file": "social-and-religious-reform-movements.json"
     },
     {
       "subject": "Social Science",
-      "chapter": "Resources and Development",
-      "slug": "resources-and-development",
-      "file": "resources-and-development.json"
+      "chapter": "The First War of Indian Independence (1857)",
+      "slug": "the-first-war-of-indian-independence-1857",
+      "file": "the-first-war-of-indian-independence-1857.json"
     },
     {
       "subject": "Social Science",
-      "chapter": "Forest and Wildlife Resources",
-      "slug": "forest-and-wildlife-resources",
-      "file": "forest-and-wildlife-resources.json"
+      "chapter": "The Freedom Struggle",
+      "slug": "the-freedom-struggle",
+      "file": "the-freedom-struggle.json"
     },
     {
       "subject": "Social Science",
-      "chapter": "Water Resources",
-      "slug": "water-resources",
-      "file": "water-resources.json"
+      "chapter": "India After Independence",
+      "slug": "india-after-independence",
+      "file": "india-after-independence.json"
     },
     {
       "subject": "Social Science",
-      "chapter": "Agriculture",
-      "slug": "agriculture",
-      "file": "agriculture.json"
+      "chapter": "World Wars and India's Role",
+      "slug": "world-wars-and-indias-role",
+      "file": "world-wars-and-indias-role.json"
     },
     {
       "subject": "Social Science",
-      "chapter": "Minerals and Energy Resources",
-      "slug": "minerals-and-energy-resources",
-      "file": "minerals-and-energy-resources.json"
+      "chapter": "Public Administration - An Introduction",
+      "slug": "public-administration-an-introduction",
+      "file": "public-administration-an-introduction.json"
     },
     {
       "subject": "Social Science",
-      "chapter": "Manufacturing Industries",
-      "slug": "manufacturing-industries",
-      "file": "manufacturing-industries.json"
+      "chapter": "Challenges of India and Their Remedies",
+      "slug": "challenges-of-india-and-their-remedies",
+      "file": "challenges-of-india-and-their-remedies.json"
     },
     {
       "subject": "Social Science",
-      "chapter": "Lifelines of National Economy",
-      "slug": "lifelines-of-national-economy",
-      "file": "lifelines-of-national-economy.json"
+      "chapter": "India's Foreign Policy and Global Challenges",
+      "slug": "indias-foreign-policy-and-global-challenges",
+      "file": "indias-foreign-policy-and-global-challenges.json"
     },
     {
       "subject": "Social Science",
-      "chapter": "Power Sharing",
-      "slug": "power-sharing",
-      "file": "power-sharing.json"
+      "chapter": "World Organisations",
+      "slug": "world-organisations",
+      "file": "world-organisations.json"
     },
     {
       "subject": "Social Science",
-      "chapter": "Federalism",
-      "slug": "federalism",
-      "file": "federalism.json"
+      "chapter": "Social Stratification",
+      "slug": "social-stratification",
+      "file": "social-stratification.json"
     },
     {
       "subject": "Social Science",
-      "chapter": "Gender Religion and Caste",
-      "slug": "gender-religion-and-caste",
-      "file": "gender-religion-and-caste.json"
+      "chapter": "Work and Economic Life",
+      "slug": "work-and-economic-life",
+      "file": "work-and-economic-life.json"
     },
     {
       "subject": "Social Science",
-      "chapter": "Political Parties",
-      "slug": "political-parties",
-      "file": "political-parties.json"
+      "chapter": "Collective Behaviour and Protests",
+      "slug": "collective-behaviour-and-protests",
+      "file": "collective-behaviour-and-protests.json"
     },
     {
       "subject": "Social Science",
-      "chapter": "Outcomes of Democracy",
-      "slug": "outcomes-of-democracy",
-      "file": "outcomes-of-democracy.json"
+      "chapter": "Social Challenges",
+      "slug": "social-challenges",
+      "file": "social-challenges.json"
     },
     {
       "subject": "Social Science",
-      "chapter": "Development",
-      "slug": "development",
-      "file": "development.json"
+      "chapter": "India - Geographical Position and Physical Features",
+      "slug": "india-geographical-position-and-physical-features",
+      "file": "india-geographical-position-and-physical-features.json"
     },
     {
       "subject": "Social Science",
-      "chapter": "Sectors of the Indian Economy",
-      "slug": "sectors-of-the-indian-economy",
-      "file": "sectors-of-the-indian-economy.json"
+      "chapter": "India - Seasons",
+      "slug": "india-seasons",
+      "file": "india-seasons.json"
     },
     {
       "subject": "Social Science",
-      "chapter": "Money and Credit",
-      "slug": "money-and-credit",
-      "file": "money-and-credit.json"
+      "chapter": "India - Soils",
+      "slug": "india-soils",
+      "file": "india-soils.json"
     },
     {
       "subject": "Social Science",
-      "chapter": "Globalisation and the Indian Economy",
-      "slug": "globalisation-and-the-indian-economy",
-      "file": "globalisation-and-the-indian-economy.json"
+      "chapter": "India - Forest Resources",
+      "slug": "india-forest-resources",
+      "file": "india-forest-resources.json"
     },
     {
       "subject": "Social Science",
-      "chapter": "Consumer Rights",
-      "slug": "consumer-rights",
-      "file": "consumer-rights.json"
+      "chapter": "India - Water Resources",
+      "slug": "india-water-resources",
+      "file": "india-water-resources.json"
+    },
+    {
+      "subject": "Social Science",
+      "chapter": "India - Land Use and Agriculture",
+      "slug": "india-land-use-and-agriculture",
+      "file": "india-land-use-and-agriculture.json"
+    },
+    {
+      "subject": "Social Science",
+      "chapter": "India - Mineral and Power Resources",
+      "slug": "india-mineral-and-power-resources",
+      "file": "india-mineral-and-power-resources.json"
+    },
+    {
+      "subject": "Social Science",
+      "chapter": "India - Transport and Communication",
+      "slug": "india-transport-and-communication",
+      "file": "india-transport-and-communication.json"
+    },
+    {
+      "subject": "Social Science",
+      "chapter": "India - Major Industries",
+      "slug": "india-major-industries",
+      "file": "india-major-industries.json"
+    },
+    {
+      "subject": "Social Science",
+      "chapter": "India - Natural Disasters",
+      "slug": "india-natural-disasters",
+      "file": "india-natural-disasters.json"
+    },
+    {
+      "subject": "Social Science",
+      "chapter": "Economy and Government",
+      "slug": "economy-and-government",
+      "file": "economy-and-government.json"
+    },
+    {
+      "subject": "Social Science",
+      "chapter": "Rural Development",
+      "slug": "rural-development",
+      "file": "rural-development.json"
+    },
+    {
+      "subject": "Social Science",
+      "chapter": "Public Finance and Budget",
+      "slug": "public-finance-and-budget",
+      "file": "public-finance-and-budget.json"
+    },
+    {
+      "subject": "Social Science",
+      "chapter": "Bank Transactions",
+      "slug": "bank-transactions",
+      "file": "bank-transactions.json"
+    },
+    {
+      "subject": "Social Science",
+      "chapter": "Entrepreneurship",
+      "slug": "entrepreneurship",
+      "file": "entrepreneurship.json"
+    },
+    {
+      "subject": "Social Science",
+      "chapter": "Consumer Education and Protection",
+      "slug": "consumer-education-and-protection",
+      "file": "consumer-education-and-protection.json"
     }
   ]
 }

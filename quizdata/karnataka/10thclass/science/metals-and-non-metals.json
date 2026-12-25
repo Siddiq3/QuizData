@@ -3,1201 +3,277 @@
     {
       "name": "Science",
       "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "In \"Metals and Non Metals\", which statement is most accurate about reactivity series?",
-      "correct_answer": "Reactivity Series is central when assumptions are stated clearly and checked against context.",
+      "chapter": "Metals and Non-metals",
+      "question": "The hardest natural substance is",
+      "correct_answer": "diamond",
       "incorrect_answers": [
-        "Metals And Non Metals Framework can replace all chapter logic without assumptions.",
-        "Alloying is valid only if core conditions are ignored.",
-        "Metals And Non Metals is a memory cue, not a defensible explanation."
+        "iron",
+        "graphite",
+        "gold"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "A learner applies electrolytic refining in a new problem from \"Metals and Non Metals\". What is the best first step?",
-      "correct_answer": "Define conditions, apply electrolytic refining stepwise, and verify the conclusion with evidence.",
+      "chapter": "Metals and Non-metals",
+      "question": "The best conductor of electricity among metals is",
+      "correct_answer": "silver",
       "incorrect_answers": [
-        "Start from Metals and Non Metals and skip checking constraints.",
-        "Use electron gain as a shortcut and avoid interpretation.",
-        "Pick reactivity series by intuition and finalise without verification."
+        "copper",
+        "aluminium",
+        "iron"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "Which option shows a valid example of alloying in \"Metals and Non Metals\"?",
-      "correct_answer": "An example where alloying is used with correct assumptions and justified reasoning.",
+      "chapter": "Metals and Non-metals",
+      "question": "The non-metal that is liquid at room temperature is",
+      "correct_answer": "bromine",
       "incorrect_answers": [
-        "An example where reactivity series is used without relevance to chapter context.",
-        "An example where electrolytic refining is memorised but not applied logically.",
-        "An example where covalent bonding is stated without evidence."
+        "iodine",
+        "sulphur",
+        "phosphorus"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "Choose the most defensible correction for this claim in \"Metals and Non Metals\": \"corrosion works without constraints.\"",
-      "correct_answer": "Corrosion works only when chapter-specific constraints and definitions are satisfied.",
+      "chapter": "Metals and Non-metals",
+      "question": "The metal that is liquid at room temperature is",
+      "correct_answer": "mercury",
       "incorrect_answers": [
-        "Electron Gain removes the need for all constraints in every case.",
-        "Non-Metal Oxides is always equivalent to corrosion, regardless of context.",
-        "Allotropy is enough even when data contradict the claim."
+        "sodium",
+        "lead",
+        "zinc"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "Assertion-Reason in \"Metals and Non Metals\": Assertion: covalent bonding is useful. Reason: It must still be validated. Pick the correct option.",
-      "correct_answer": "Both Assertion and Reason are true, and the Reason correctly supports the Assertion.",
+      "chapter": "Metals and Non-metals",
+      "question": "The metal coated on iron in galvanisation is",
+      "correct_answer": "zinc",
       "incorrect_answers": [
-        "Both are true, but the Reason does not explain the Assertion.",
-        "Assertion is true, but Reason is false.",
-        "Assertion is false, but Reason is true."
+        "tin",
+        "copper",
+        "silver"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "In \"Metals and Non Metals\", which mismatch is incorrect?",
-      "correct_answer": "Allotropy - applied with definitions, constraints, and evidence.",
+      "chapter": "Metals and Non-metals",
+      "question": "Which metal can be cut with a knife?",
+      "correct_answer": "Sodium",
       "incorrect_answers": [
-        "Metals And Non Metals Application - applied without confirming assumptions.",
-        "Metals And Non Metals Inference - interpreted against contradictory data.",
-        "Electron Gain - concluded before checking consistency."
+        "Iron",
+        "Copper",
+        "Aluminium"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "Which interpretation is strongest when non-metal oxides and chapter evidence appear to conflict?",
-      "correct_answer": "Re-examine assumptions, validate data quality, and reconcile using chapter principles.",
+      "chapter": "Metals and Non-metals",
+      "question": "Heating sulphide ores in the presence of air is called",
+      "correct_answer": "roasting",
       "incorrect_answers": [
-        "Retain the first answer and ignore conflicting evidence.",
-        "Discard chapter logic and choose the shortest statement.",
-        "Treat all options as equivalent without analysis."
+        "calcination",
+        "refining",
+        "smelting"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "Which inference is most rigorous for electron gain in \"Metals and Non Metals\"?",
-      "correct_answer": "The inference that links electron gain to evidence, limits, and justified conclusion.",
+      "chapter": "Metals and Non-metals",
+      "question": "Bauxite is an ore of",
+      "correct_answer": "aluminium",
       "incorrect_answers": [
-        "An inference that substitutes allotropy without checking relevance.",
-        "An inference that cites Metals and Non Metals inference but skips logical steps.",
-        "An inference that repeats Metals and Non Metals without interpretation."
+        "iron",
+        "mercury",
+        "zinc"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "In \"Metals and Non Metals\", which statement is most accurate about Metals and Non Metals?",
-      "correct_answer": "Metals And Non Metals is central when assumptions are stated clearly and checked against context.",
+      "chapter": "Metals and Non-metals",
+      "question": "Brass is an alloy of",
+      "correct_answer": "copper and zinc",
       "incorrect_answers": [
-        "Corrosion can replace all chapter logic without assumptions.",
-        "Allotropy is valid only if core conditions are ignored.",
-        "Metals And Non Metals Application is a memory cue, not a defensible explanation."
+        "copper and tin",
+        "lead and tin",
+        "iron and carbon"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "A learner applies Metals and Non Metals framework in a new problem from \"Metals and Non Metals\". What is the best first step?",
-      "correct_answer": "Define conditions, apply Metals and Non Metals framework stepwise, and verify the conclusion with evidence.",
+      "chapter": "Metals and Non-metals",
+      "question": "Which ore contains mercury?",
+      "correct_answer": "Cinnabar",
       "incorrect_answers": [
-        "Start from corrosion and skip checking constraints.",
-        "Use alloying as a shortcut and avoid interpretation.",
-        "Pick reactivity series by intuition and finalise without verification."
+        "Bauxite",
+        "Calamine",
+        "Haematite"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "Which option shows a valid example of Metals and Non Metals application in \"Metals and Non Metals\"?",
-      "correct_answer": "An example where Metals and Non Metals application is used with correct assumptions and justified reasoning.",
+      "chapter": "Metals and Non-metals",
+      "question": "The formula of cinnabar is",
+      "correct_answer": "HgS",
       "incorrect_answers": [
-        "An example where covalent bonding is used without relevance to chapter context.",
-        "An example where Metals and Non Metals inference is memorised but not applied logically.",
-        "An example where allotropy is stated without evidence."
+        "HgS₂",
+        "HgSO₄",
+        "HgO"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "Choose the most defensible correction for this claim in \"Metals and Non Metals\": \"Metals and Non Metals inference works without constraints.\"",
-      "correct_answer": "Metals And Non Metals Inference works only when chapter-specific constraints and definitions are satisfied.",
+      "chapter": "Metals and Non-metals",
+      "question": "Which metal is extracted by electrolysis of its molten ore?",
+      "correct_answer": "Aluminium",
       "incorrect_answers": [
-        "Alloying removes the need for all constraints in every case.",
-        "Metals And Non Metals Framework is always equivalent to Metals and Non Metals inference, regardless of context.",
-        "Corrosion is enough even when data contradict the claim."
+        "Copper",
+        "Iron",
+        "Zinc"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "Assertion-Reason in \"Metals and Non Metals\": Assertion: reactivity series is useful. Reason: It must still be validated. Pick the correct option.",
-      "correct_answer": "Both Assertion and Reason are true, and the Reason correctly supports the Assertion.",
+      "chapter": "Metals and Non-metals",
+      "question": "Which material should be used for electrical wires?",
+      "correct_answer": "Copper",
       "incorrect_answers": [
-        "Both are true, but the Reason does not explain the Assertion.",
-        "Assertion is true, but Reason is false.",
-        "Assertion is false, but Reason is true."
+        "Sulphur",
+        "Phosphorus",
+        "Iodine"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "Which interpretation is strongest when alloying and chapter evidence appear to conflict?",
-      "correct_answer": "Re-examine assumptions, validate data quality, and reconcile using chapter principles.",
+      "chapter": "Metals and Non-metals",
+      "question": "Sodium is stored in kerosene because it",
+      "correct_answer": "reacts vigorously with air and water",
       "incorrect_answers": [
-        "Retain the first answer and ignore conflicting evidence.",
-        "Discard chapter logic and choose the shortest statement.",
-        "Treat all options as equivalent without analysis."
+        "is very heavy",
+        "is a poor conductor",
+        "melts in water only"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "Which inference is most rigorous for corrosion in \"Metals and Non Metals\"?",
-      "correct_answer": "The inference that links corrosion to evidence, limits, and justified conclusion.",
+      "chapter": "Metals and Non-metals",
+      "question": "Which non-metal conducts electricity?",
+      "correct_answer": "Graphite",
       "incorrect_answers": [
-        "An inference that substitutes Metals and Non Metals inference without checking relevance.",
-        "An inference that cites covalent bonding but skips logical steps.",
-        "An inference that repeats Metals and Non Metals application without interpretation."
+        "Sulphur",
+        "Bromine",
+        "Phosphorus"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "In \"Metals and Non Metals\", which statement is most accurate about covalent bonding?",
-      "correct_answer": "Covalent Bonding is central when assumptions are stated clearly and checked against context.",
+      "chapter": "Metals and Non-metals",
+      "question": "Which reaction is possible?",
+      "correct_answer": "Zinc displaces copper from copper sulphate",
       "incorrect_answers": [
-        "Electrolytic Refining can replace all chapter logic without assumptions.",
-        "Metals And Non Metals is valid only if core conditions are ignored.",
-        "Reactivity Series is a memory cue, not a defensible explanation."
+        "Copper displaces zinc from zinc sulphate",
+        "Silver displaces copper from copper sulphate",
+        "Copper displaces iron from iron sulphate"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "A learner applies allotropy in a new problem from \"Metals and Non Metals\". What is the best first step?",
-      "correct_answer": "Define conditions, apply allotropy stepwise, and verify the conclusion with evidence.",
+      "chapter": "Metals and Non-metals",
+      "question": "Oxides that react with both acids and bases are called",
+      "correct_answer": "amphoteric oxides",
       "incorrect_answers": [
-        "Start from reactivity series and skip checking constraints.",
-        "Use alloying as a shortcut and avoid interpretation.",
-        "Pick covalent bonding by intuition and finalise without verification."
+        "neutral oxides",
+        "acidic oxides",
+        "peroxides"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "Which option shows a valid example of non-metal oxides in \"Metals and Non Metals\"?",
-      "correct_answer": "An example where non-metal oxides is used with correct assumptions and justified reasoning.",
+      "chapter": "Metals and Non-metals",
+      "question": "Which pair of metals is found free in nature?",
+      "correct_answer": "Gold and platinum",
       "incorrect_answers": [
-        "An example where Metals and Non Metals framework is used without relevance to chapter context.",
-        "An example where alloying is memorised but not applied logically.",
-        "An example where Metals and Non Metals application is stated without evidence."
+        "Sodium and potassium",
+        "Iron and zinc",
+        "Calcium and magnesium"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "Choose the most defensible correction for this claim in \"Metals and Non Metals\": \"electron gain works without constraints.\"",
-      "correct_answer": "Electron Gain works only when chapter-specific constraints and definitions are satisfied.",
+      "chapter": "Metals and Non-metals",
+      "question": "Solder, used for joining electrical wires, is an alloy of",
+      "correct_answer": "lead and tin",
       "incorrect_answers": [
-        "Alloying removes the need for all constraints in every case.",
-        "Allotropy is always equivalent to electron gain, regardless of context.",
-        "Electrolytic Refining is enough even when data contradict the claim."
+        "copper and zinc",
+        "iron and carbon",
+        "copper and tin"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "Assertion-Reason in \"Metals and Non Metals\": Assertion: Metals and Non Metals is useful. Reason: It must still be validated. Pick the correct option.",
-      "correct_answer": "Both Assertion and Reason are true, and the Reason correctly supports the Assertion.",
+      "chapter": "Metals and Non-metals",
+      "question": "Which metal does NOT react with water?",
+      "correct_answer": "Gold",
       "incorrect_answers": [
-        "Both are true, but the Reason does not explain the Assertion.",
-        "Assertion is true, but Reason is false.",
-        "Assertion is false, but Reason is true."
+        "Sodium",
+        "Potassium",
+        "Calcium"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "Which interpretation is strongest when Metals and Non Metals application and chapter evidence appear to conflict?",
-      "correct_answer": "Re-examine assumptions, validate data quality, and reconcile using chapter principles.",
+      "chapter": "Metals and Non-metals",
+      "question": "Which properties are useful for making jewellery?",
+      "correct_answer": "Lustre, malleability and low reactivity",
       "incorrect_answers": [
-        "Retain the first answer and ignore conflicting evidence.",
-        "Discard chapter logic and choose the shortest statement.",
-        "Treat all options as equivalent without analysis."
+        "High reactivity and dullness",
+        "Solubility in water",
+        "Brittleness and low lustre"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "Which inference is most rigorous for Metals and Non Metals inference in \"Metals and Non Metals\"?",
-      "correct_answer": "The inference that links Metals and Non Metals inference to evidence, limits, and justified conclusion.",
+      "chapter": "Metals and Non-metals",
+      "question": "The property that lets metals be drawn into wires is",
+      "correct_answer": "ductility",
       "incorrect_answers": [
-        "An inference that substitutes reactivity series without checking relevance.",
-        "An inference that cites Metals and Non Metals framework but skips logical steps.",
-        "An inference that repeats electrolytic refining without interpretation."
+        "malleability",
+        "sonority",
+        "lustre"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "In \"Metals and Non Metals\", which response applies Metals and Non Metals application using correct assumptions, evidence, and verification? (Practice Set 23)",
-      "correct_answer": "Apply Metals and Non Metals application stepwise, validate constraints, and justify with chapter context.",
+      "chapter": "Metals and Non-metals",
+      "question": "Which non-metal is an essential plant nutrient used in fertilisers?",
+      "correct_answer": "Nitrogen",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "In \"Metals and Non Metals\", which response applies Metals and Non Metals inference using correct assumptions, evidence, and verification? (Practice Set 24)",
-      "correct_answer": "Apply Metals and Non Metals inference stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "In \"Metals and Non Metals\", which response applies reactivity series using correct assumptions, evidence, and verification? (Practice Set 25)",
-      "correct_answer": "Apply reactivity series stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "In \"Metals and Non Metals\", which response applies electrolytic refining using correct assumptions, evidence, and verification? (Practice Set 26)",
-      "correct_answer": "Apply electrolytic refining stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "In \"Metals and Non Metals\", which response applies alloying using correct assumptions, evidence, and verification? (Practice Set 27)",
-      "correct_answer": "Apply alloying stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "In \"Metals and Non Metals\", which response applies corrosion using correct assumptions, evidence, and verification? (Practice Set 28)",
-      "correct_answer": "Apply corrosion stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "In \"Metals and Non Metals\", which response applies covalent bonding using correct assumptions, evidence, and verification? (Practice Set 29)",
-      "correct_answer": "Apply covalent bonding stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "In \"Metals and Non Metals\", which response applies allotropy using correct assumptions, evidence, and verification? (Practice Set 30)",
-      "correct_answer": "Apply allotropy stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "In \"Metals and Non Metals\", which response applies non-metal oxides using correct assumptions, evidence, and verification? (Practice Set 31)",
-      "correct_answer": "Apply non-metal oxides stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "In \"Metals and Non Metals\", which response applies electron gain using correct assumptions, evidence, and verification? (Practice Set 32)",
-      "correct_answer": "Apply electron gain stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "In \"Metals and Non Metals\", which response applies Metals and Non Metals using correct assumptions, evidence, and verification? (Practice Set 33)",
-      "correct_answer": "Apply Metals and Non Metals stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "In \"Metals and Non Metals\", which response applies Metals and Non Metals framework using correct assumptions, evidence, and verification? (Practice Set 34)",
-      "correct_answer": "Apply Metals and Non Metals framework stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "In \"Metals and Non Metals\", which response applies Metals and Non Metals application using correct assumptions, evidence, and verification? (Practice Set 35)",
-      "correct_answer": "Apply Metals and Non Metals application stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "In \"Metals and Non Metals\", which response applies Metals and Non Metals inference using correct assumptions, evidence, and verification? (Practice Set 36)",
-      "correct_answer": "Apply Metals and Non Metals inference stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "In \"Metals and Non Metals\", which response applies reactivity series using correct assumptions, evidence, and verification? (Practice Set 37)",
-      "correct_answer": "Apply reactivity series stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "In \"Metals and Non Metals\", which response applies electrolytic refining using correct assumptions, evidence, and verification? (Practice Set 38)",
-      "correct_answer": "Apply electrolytic refining stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "In \"Metals and Non Metals\", which response applies alloying using correct assumptions, evidence, and verification? (Practice Set 39)",
-      "correct_answer": "Apply alloying stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "In \"Metals and Non Metals\", which response applies corrosion using correct assumptions, evidence, and verification? (Practice Set 40)",
-      "correct_answer": "Apply corrosion stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "In \"Metals and Non Metals\", which response applies covalent bonding using correct assumptions, evidence, and verification? (Practice Set 41)",
-      "correct_answer": "Apply covalent bonding stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "In \"Metals and Non Metals\", which response applies allotropy using correct assumptions, evidence, and verification? (Practice Set 42)",
-      "correct_answer": "Apply allotropy stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "In \"Metals and Non Metals\", which response applies non-metal oxides using correct assumptions, evidence, and verification? (Practice Set 43)",
-      "correct_answer": "Apply non-metal oxides stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "In \"Metals and Non Metals\", which response applies electron gain using correct assumptions, evidence, and verification? (Practice Set 44)",
-      "correct_answer": "Apply electron gain stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "In \"Metals and Non Metals\", which response applies Metals and Non Metals using correct assumptions, evidence, and verification? (Practice Set 45)",
-      "correct_answer": "Apply Metals and Non Metals stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "In \"Metals and Non Metals\", which response applies Metals and Non Metals framework using correct assumptions, evidence, and verification? (Practice Set 46)",
-      "correct_answer": "Apply Metals and Non Metals framework stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "In \"Metals and Non Metals\", which response applies Metals and Non Metals application using correct assumptions, evidence, and verification? (Practice Set 47)",
-      "correct_answer": "Apply Metals and Non Metals application stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "In \"Metals and Non Metals\", which response applies Metals and Non Metals inference using correct assumptions, evidence, and verification? (Practice Set 48)",
-      "correct_answer": "Apply Metals and Non Metals inference stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "In \"Metals and Non Metals\", which response applies reactivity series using correct assumptions, evidence, and verification? (Practice Set 49)",
-      "correct_answer": "Apply reactivity series stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "In \"Metals and Non Metals\", which response applies electrolytic refining using correct assumptions, evidence, and verification? (Practice Set 50)",
-      "correct_answer": "Apply electrolytic refining stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "In \"Metals and Non Metals\", which response applies alloying using correct assumptions, evidence, and verification? (Practice Set 51)",
-      "correct_answer": "Apply alloying stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "In \"Metals and Non Metals\", which response applies corrosion using correct assumptions, evidence, and verification? (Practice Set 52)",
-      "correct_answer": "Apply corrosion stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "In \"Metals and Non Metals\", which response applies covalent bonding using correct assumptions, evidence, and verification? (Practice Set 53)",
-      "correct_answer": "Apply covalent bonding stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "In \"Metals and Non Metals\", which response applies allotropy using correct assumptions, evidence, and verification? (Practice Set 54)",
-      "correct_answer": "Apply allotropy stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "In \"Metals and Non Metals\", which response applies non-metal oxides using correct assumptions, evidence, and verification? (Practice Set 55)",
-      "correct_answer": "Apply non-metal oxides stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "In \"Metals and Non Metals\", which response applies electron gain using correct assumptions, evidence, and verification? (Practice Set 56)",
-      "correct_answer": "Apply electron gain stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "In \"Metals and Non Metals\", which response applies Metals and Non Metals using correct assumptions, evidence, and verification? (Practice Set 57)",
-      "correct_answer": "Apply Metals and Non Metals stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "In \"Metals and Non Metals\", which response applies Metals and Non Metals framework using correct assumptions, evidence, and verification? (Practice Set 58)",
-      "correct_answer": "Apply Metals and Non Metals framework stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "In \"Metals and Non Metals\", which response applies Metals and Non Metals application using correct assumptions, evidence, and verification? (Practice Set 59)",
-      "correct_answer": "Apply Metals and Non Metals application stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "In \"Metals and Non Metals\", which response applies Metals and Non Metals inference using correct assumptions, evidence, and verification? (Practice Set 60)",
-      "correct_answer": "Apply Metals and Non Metals inference stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "In \"Metals and Non Metals\", which response applies reactivity series using correct assumptions, evidence, and verification? (Practice Set 61)",
-      "correct_answer": "Apply reactivity series stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "In \"Metals and Non Metals\", which response applies electrolytic refining using correct assumptions, evidence, and verification? (Practice Set 62)",
-      "correct_answer": "Apply electrolytic refining stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "In \"Metals and Non Metals\", which response applies alloying using correct assumptions, evidence, and verification? (Practice Set 63)",
-      "correct_answer": "Apply alloying stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "In \"Metals and Non Metals\", which response applies corrosion using correct assumptions, evidence, and verification? (Practice Set 64)",
-      "correct_answer": "Apply corrosion stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "In \"Metals and Non Metals\", which response applies covalent bonding using correct assumptions, evidence, and verification? (Practice Set 65)",
-      "correct_answer": "Apply covalent bonding stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "In \"Metals and Non Metals\", which response applies allotropy using correct assumptions, evidence, and verification? (Practice Set 66)",
-      "correct_answer": "Apply allotropy stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "In \"Metals and Non Metals\", which response applies non-metal oxides using correct assumptions, evidence, and verification? (Practice Set 67)",
-      "correct_answer": "Apply non-metal oxides stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "In \"Metals and Non Metals\", which response applies electron gain using correct assumptions, evidence, and verification? (Practice Set 68)",
-      "correct_answer": "Apply electron gain stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "In \"Metals and Non Metals\", which response applies Metals and Non Metals using correct assumptions, evidence, and verification? (Practice Set 69)",
-      "correct_answer": "Apply Metals and Non Metals stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "In \"Metals and Non Metals\", which response applies Metals and Non Metals framework using correct assumptions, evidence, and verification? (Practice Set 70)",
-      "correct_answer": "Apply Metals and Non Metals framework stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "In \"Metals and Non Metals\", which response applies Metals and Non Metals application using correct assumptions, evidence, and verification? (Practice Set 71)",
-      "correct_answer": "Apply Metals and Non Metals application stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "In \"Metals and Non Metals\", which response applies Metals and Non Metals inference using correct assumptions, evidence, and verification? (Practice Set 72)",
-      "correct_answer": "Apply Metals and Non Metals inference stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "In \"Metals and Non Metals\", which response applies reactivity series using correct assumptions, evidence, and verification? (Practice Set 73)",
-      "correct_answer": "Apply reactivity series stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "In \"Metals and Non Metals\", which response applies electrolytic refining using correct assumptions, evidence, and verification? (Practice Set 74)",
-      "correct_answer": "Apply electrolytic refining stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "In \"Metals and Non Metals\", which response applies alloying using correct assumptions, evidence, and verification? (Practice Set 75)",
-      "correct_answer": "Apply alloying stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "In \"Metals and Non Metals\", which response applies corrosion using correct assumptions, evidence, and verification? (Practice Set 76)",
-      "correct_answer": "Apply corrosion stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "In \"Metals and Non Metals\", which response applies covalent bonding using correct assumptions, evidence, and verification? (Practice Set 77)",
-      "correct_answer": "Apply covalent bonding stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "In \"Metals and Non Metals\", which response applies allotropy using correct assumptions, evidence, and verification? (Practice Set 78)",
-      "correct_answer": "Apply allotropy stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "In \"Metals and Non Metals\", which response applies non-metal oxides using correct assumptions, evidence, and verification? (Practice Set 79)",
-      "correct_answer": "Apply non-metal oxides stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "In \"Metals and Non Metals\", which response applies electron gain using correct assumptions, evidence, and verification? (Practice Set 80)",
-      "correct_answer": "Apply electron gain stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "In \"Metals and Non Metals\", which response applies Metals and Non Metals using correct assumptions, evidence, and verification? (Practice Set 81)",
-      "correct_answer": "Apply Metals and Non Metals stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "In \"Metals and Non Metals\", which response applies Metals and Non Metals framework using correct assumptions, evidence, and verification? (Practice Set 82)",
-      "correct_answer": "Apply Metals and Non Metals framework stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "In \"Metals and Non Metals\", which response applies Metals and Non Metals application using correct assumptions, evidence, and verification? (Practice Set 83)",
-      "correct_answer": "Apply Metals and Non Metals application stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "In \"Metals and Non Metals\", which response applies Metals and Non Metals inference using correct assumptions, evidence, and verification? (Practice Set 84)",
-      "correct_answer": "Apply Metals and Non Metals inference stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "In \"Metals and Non Metals\", which response applies reactivity series using correct assumptions, evidence, and verification? (Practice Set 85)",
-      "correct_answer": "Apply reactivity series stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "In \"Metals and Non Metals\", which response applies electrolytic refining using correct assumptions, evidence, and verification? (Practice Set 86)",
-      "correct_answer": "Apply electrolytic refining stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "In \"Metals and Non Metals\", which response applies alloying using correct assumptions, evidence, and verification? (Practice Set 87)",
-      "correct_answer": "Apply alloying stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "In \"Metals and Non Metals\", which response applies corrosion using correct assumptions, evidence, and verification? (Practice Set 88)",
-      "correct_answer": "Apply corrosion stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "In \"Metals and Non Metals\", which response applies covalent bonding using correct assumptions, evidence, and verification? (Practice Set 89)",
-      "correct_answer": "Apply covalent bonding stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "In \"Metals and Non Metals\", which response applies allotropy using correct assumptions, evidence, and verification? (Practice Set 90)",
-      "correct_answer": "Apply allotropy stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "In \"Metals and Non Metals\", which response applies non-metal oxides using correct assumptions, evidence, and verification? (Practice Set 91)",
-      "correct_answer": "Apply non-metal oxides stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "In \"Metals and Non Metals\", which response applies electron gain using correct assumptions, evidence, and verification? (Practice Set 92)",
-      "correct_answer": "Apply electron gain stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "In \"Metals and Non Metals\", which response applies Metals and Non Metals using correct assumptions, evidence, and verification? (Practice Set 93)",
-      "correct_answer": "Apply Metals and Non Metals stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "In \"Metals and Non Metals\", which response applies Metals and Non Metals framework using correct assumptions, evidence, and verification? (Practice Set 94)",
-      "correct_answer": "Apply Metals and Non Metals framework stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "In \"Metals and Non Metals\", which response applies Metals and Non Metals application using correct assumptions, evidence, and verification? (Practice Set 95)",
-      "correct_answer": "Apply Metals and Non Metals application stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "In \"Metals and Non Metals\", which response applies Metals and Non Metals inference using correct assumptions, evidence, and verification? (Practice Set 96)",
-      "correct_answer": "Apply Metals and Non Metals inference stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "In \"Metals and Non Metals\", which response applies reactivity series using correct assumptions, evidence, and verification? (Practice Set 97)",
-      "correct_answer": "Apply reactivity series stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "In \"Metals and Non Metals\", which response applies electrolytic refining using correct assumptions, evidence, and verification? (Practice Set 98)",
-      "correct_answer": "Apply electrolytic refining stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "In \"Metals and Non Metals\", which response applies alloying using correct assumptions, evidence, and verification? (Practice Set 99)",
-      "correct_answer": "Apply alloying stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Metals and Non Metals",
-      "question": "In \"Metals and Non Metals\", which response applies corrosion using correct assumptions, evidence, and verification? (Practice Set 100)",
-      "correct_answer": "Apply corrosion stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "Helium",
+        "Neon",
+        "Argon"
       ]
     }
   ]

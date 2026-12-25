@@ -1,0 +1,124 @@
+{
+  "results": [
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India's Foreign Policy and Global Challenges",
+      "question": "The architect of India's foreign policy is",
+      "correct_answer": "Jawaharlal Nehru",
+      "incorrect_answers": [
+        "Sardar Patel",
+        "B.R. Ambedkar",
+        "C. Rajagopalachari"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India's Foreign Policy and Global Challenges",
+      "question": "The Panchsheel principles were signed in 1954 by India and",
+      "correct_answer": "China",
+      "incorrect_answers": [
+        "Pakistan",
+        "Russia",
+        "Nepal"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India's Foreign Policy and Global Challenges",
+      "question": "The Prime Ministers who signed Panchsheel were Nehru and",
+      "correct_answer": "Zhou Enlai",
+      "incorrect_answers": [
+        "Ayub Khan",
+        "Stalin",
+        "Roosevelt"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India's Foreign Policy and Global Challenges",
+      "question": "Not joining any power bloc is called",
+      "correct_answer": "non-alignment",
+      "incorrect_answers": [
+        "imperialism",
+        "colonialism",
+        "apartheid"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India's Foreign Policy and Global Challenges",
+      "question": "Apartheid means",
+      "correct_answer": "racial discrimination",
+      "incorrect_answers": [
+        "control of weapons",
+        "friendly trade",
+        "world peace"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India's Foreign Policy and Global Challenges",
+      "question": "The leader who fought against apartheid in South Africa was",
+      "correct_answer": "Nelson Mandela",
+      "incorrect_answers": [
+        "Nasser",
+        "Tito",
+        "Roosevelt"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India's Foreign Policy and Global Challenges",
+      "question": "Human Rights Day is observed on",
+      "correct_answer": "10 December",
+      "incorrect_answers": [
+        "24 October",
+        "15 March",
+        "8 March"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India's Foreign Policy and Global Challenges",
+      "question": "Reducing or removing weapons is called",
+      "correct_answer": "disarmament",
+      "incorrect_answers": [
+        "colonialism",
+        "alignment",
+        "globalisation"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India's Foreign Policy and Global Challenges",
+      "question": "The Article of our Constitution that supports world peace is",
+      "correct_answer": "Article 51",
+      "incorrect_answers": [
+        "Article 17",
+        "Article 24",
+        "Article 370"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India's Foreign Policy and Global Challenges",
+      "question": "Which is NOT a principle of India's foreign policy?",
+      "correct_answer": "Support for imperialism",
+      "incorrect_answers": [
+        "Non-alignment",
+        "World peace",
+        "Opposition to apartheid"
+      ]
+    }
+  ]
+}

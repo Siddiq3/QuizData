@@ -1,0 +1,112 @@
+{
+  "results": [
+    {
+      "name": "Kannada",
+      "subject": "Kannada",
+      "chapter": "ವ್ಯಾಕರಣ: ಸಮಾಸಗಳು",
+      "question": "'ಅರಮನೆ' ಪದ ಯಾವ ಸಮಾಸಕ್ಕೆ ಉದಾಹರಣೆ?",
+      "correct_answer": "ತತ್ಪುರುಷ ಸಮಾಸ",
+      "incorrect_answers": [
+        "ದ್ವಿಗು ಸಮಾಸ",
+        "ದ್ವಂದ್ವ ಸಮಾಸ",
+        "ಬಹುವ್ರೀಹಿ ಸಮಾಸ"
+      ]
+    },
+    {
+      "name": "Kannada",
+      "subject": "Kannada",
+      "chapter": "ವ್ಯಾಕರಣ: ಸಮಾಸಗಳು",
+      "question": "'ಹೆಮ್ಮರ' ಪದ ಯಾವ ಸಮಾಸಕ್ಕೆ ಉದಾಹರಣೆ?",
+      "correct_answer": "ಕರ್ಮಧಾರಯ ಸಮಾಸ",
+      "incorrect_answers": [
+        "ದ್ವಿಗು ಸಮಾಸ",
+        "ಅಂಶಿ ಸಮಾಸ",
+        "ಕ್ರಿಯಾ ಸಮಾಸ"
+      ]
+    },
+    {
+      "name": "Kannada",
+      "subject": "Kannada",
+      "chapter": "ವ್ಯಾಕರಣ: ಸಮಾಸಗಳು",
+      "question": "'ಇಮ್ಮಡಿ' ಪದ ಯಾವ ಸಮಾಸಕ್ಕೆ ಉದಾಹರಣೆ?",
+      "correct_answer": "ದ್ವಿಗು ಸಮಾಸ",
+      "incorrect_answers": [
+        "ದ್ವಂದ್ವ ಸಮಾಸ",
+        "ಗಮಕ ಸಮಾಸ",
+        "ಅಂಶಿ ಸಮಾಸ"
+      ]
+    },
+    {
+      "name": "Kannada",
+      "subject": "Kannada",
+      "chapter": "ವ್ಯಾಕರಣ: ಸಮಾಸಗಳು",
+      "question": "'ಮುಕ್ಕಣ್ಣ' ಪದ ಯಾವ ಸಮಾಸಕ್ಕೆ ಉದಾಹರಣೆ?",
+      "correct_answer": "ಬಹುವ್ರೀಹಿ ಸಮಾಸ",
+      "incorrect_answers": [
+        "ಕರ್ಮಧಾರಯ ಸಮಾಸ",
+        "ದ್ವಂದ್ವ ಸಮಾಸ",
+        "ಕ್ರಿಯಾ ಸಮಾಸ"
+      ]
+    },
+    {
+      "name": "Kannada",
+      "subject": "Kannada",
+      "chapter": "ವ್ಯಾಕರಣ: ಸಮಾಸಗಳು",
+      "question": "'ಅಂಗೈ' ಪದ ಯಾವ ಸಮಾಸಕ್ಕೆ ಉದಾಹರಣೆ?",
+      "correct_answer": "ಅಂಶಿ ಸಮಾಸ",
+      "incorrect_answers": [
+        "ದ್ವಿಗು ಸಮಾಸ",
+        "ಗಮಕ ಸಮಾಸ",
+        "ದ್ವಂದ್ವ ಸಮಾಸ"
+      ]
+    },
+    {
+      "name": "Kannada",
+      "subject": "Kannada",
+      "chapter": "ವ್ಯಾಕರಣ: ಸಮಾಸಗಳು",
+      "question": "'ಗಿಡಮರಗಳು' ಪದ ಯಾವ ಸಮಾಸಕ್ಕೆ ಉದಾಹರಣೆ?",
+      "correct_answer": "ದ್ವಂದ್ವ ಸಮಾಸ",
+      "incorrect_answers": [
+        "ತತ್ಪುರುಷ ಸಮಾಸ",
+        "ಕ್ರಿಯಾ ಸಮಾಸ",
+        "ಅಂಶಿ ಸಮಾಸ"
+      ]
+    },
+    {
+      "name": "Kannada",
+      "subject": "Kannada",
+      "chapter": "ವ್ಯಾಕರಣ: ಸಮಾಸಗಳು",
+      "question": "'ಕಣ್ತೆರೆ' ಪದ ಯಾವ ಸಮಾಸಕ್ಕೆ ಉದಾಹರಣೆ?",
+      "correct_answer": "ಕ್ರಿಯಾ ಸಮಾಸ",
+      "incorrect_answers": [
+        "ದ್ವಂದ್ವ ಸಮಾಸ",
+        "ದ್ವಿಗು ಸಮಾಸ",
+        "ಬಹುವ್ರೀಹಿ ಸಮಾಸ"
+      ]
+    },
+    {
+      "name": "Kannada",
+      "subject": "Kannada",
+      "chapter": "ವ್ಯಾಕರಣ: ಸಮಾಸಗಳು",
+      "question": "'ಆ ಮನೆ' ಯಾವ ಸಮಾಸಕ್ಕೆ ಉದಾಹರಣೆ?",
+      "correct_answer": "ಗಮಕ ಸಮಾಸ",
+      "incorrect_answers": [
+        "ಅಂಶಿ ಸಮಾಸ",
+        "ದ್ವಂದ್ವ ಸಮಾಸ",
+        "ಕ್ರಿಯಾ ಸಮಾಸ"
+      ]
+    },
+    {
+      "name": "Kannada",
+      "subject": "Kannada",
+      "chapter": "ವ್ಯಾಕರಣ: ಸಮಾಸಗಳು",
+      "question": "ಪೂರ್ವಪದವು ಸಂಖ್ಯಾವಾಚಕವಾಗಿರುವ ಸಮಾಸ ಯಾವುದು?",
+      "correct_answer": "ದ್ವಿಗು ಸಮಾಸ",
+      "incorrect_answers": [
+        "ಅಂಶಿ ಸಮಾಸ",
+        "ಗಮಕ ಸಮಾಸ",
+        "ಕ್ರಿಯಾ ಸಮಾಸ"
+      ]
+    }
+  ]
+}

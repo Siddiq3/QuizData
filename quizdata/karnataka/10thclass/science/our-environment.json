@@ -4,1200 +4,288 @@
       "name": "Science",
       "subject": "Science",
       "chapter": "Our Environment",
-      "question": "In \"Our Environment\", which statement is most accurate about ecosystem?",
-      "correct_answer": "Ecosystem is central when assumptions are stated clearly and checked against context.",
+      "question": "Green plants in a food chain are called",
+      "correct_answer": "producers",
       "incorrect_answers": [
-        "Our Environment Framework can replace all chapter logic without assumptions.",
-        "Resource Cycling is valid only if core conditions are ignored.",
-        "Biodegradable Waste is a memory cue, not a defensible explanation."
+        "primary consumers",
+        "decomposers",
+        "secondary consumers"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
       "chapter": "Our Environment",
-      "question": "A learner applies food chain in a new problem from \"Our Environment\". What is the best first step?",
-      "correct_answer": "Define conditions, apply food chain stepwise, and verify the conclusion with evidence.",
+      "question": "In a food chain, only about this much energy passes to the next level",
+      "correct_answer": "10%",
       "incorrect_answers": [
-        "Start from biodegradable waste and skip checking constraints.",
-        "Use Our Environment inference as a shortcut and avoid interpretation.",
-        "Pick Our Environment framework by intuition and finalise without verification."
+        "50%",
+        "90%",
+        "1%"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
       "chapter": "Our Environment",
-      "question": "Which option shows a valid example of biodegradable waste in \"Our Environment\"?",
-      "correct_answer": "An example where biodegradable waste is used with correct assumptions and justified reasoning.",
+      "question": "Bacteria and fungi in an ecosystem act as",
+      "correct_answer": "decomposers",
       "incorrect_answers": [
-        "An example where Our Environment inference is used without relevance to chapter context.",
-        "An example where Our Environment is memorised but not applied logically.",
-        "An example where resource cycling is stated without evidence."
+        "producers",
+        "herbivores",
+        "top carnivores"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
       "chapter": "Our Environment",
-      "question": "Choose the most defensible correction for this claim in \"Our Environment\": \"resource cycling works without constraints.\"",
-      "correct_answer": "Resource Cycling works only when chapter-specific constraints and definitions are satisfied.",
+      "question": "A network of connected food chains is called a",
+      "correct_answer": "food web",
       "incorrect_answers": [
-        "Our Environment removes the need for all constraints in every case.",
-        "Biodegradable Waste is always equivalent to resource cycling, regardless of context.",
-        "Our Environment Application is enough even when data contradict the claim."
+        "pyramid",
+        "niche",
+        "biome"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
       "chapter": "Our Environment",
-      "question": "Assertion-Reason in \"Our Environment\": Assertion: Our Environment is useful. Reason: It must still be validated. Pick the correct option.",
-      "correct_answer": "Both Assertion and Reason are true, and the Reason correctly supports the Assertion.",
+      "question": "The increase of harmful chemicals at each higher trophic level is",
+      "correct_answer": "biomagnification",
       "incorrect_answers": [
-        "Both are true, but the Reason does not explain the Assertion.",
-        "Assertion is true, but Reason is false.",
-        "Assertion is false, but Reason is true."
+        "eutrophication",
+        "decomposition",
+        "photosynthesis"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
       "chapter": "Our Environment",
-      "question": "In \"Our Environment\", which mismatch is incorrect?",
-      "correct_answer": "Our Environment Framework - applied with definitions, constraints, and evidence.",
+      "question": "In the food chain grass → grasshopper → frog → snake, the frog is a",
+      "correct_answer": "secondary consumer",
       "incorrect_answers": [
-        "Our Environment - applied without confirming assumptions.",
-        "Resource Cycling - interpreted against contradictory data.",
-        "Ecosystem - concluded before checking consistency."
+        "producer",
+        "primary consumer",
+        "decomposer"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
       "chapter": "Our Environment",
-      "question": "Which interpretation is strongest when Our Environment application and chapter evidence appear to conflict?",
-      "correct_answer": "Re-examine assumptions, validate data quality, and reconcile using chapter principles.",
+      "question": "The pyramid of energy is always",
+      "correct_answer": "upright",
       "incorrect_answers": [
-        "Retain the first answer and ignore conflicting evidence.",
-        "Discard chapter logic and choose the shortest statement.",
-        "Treat all options as equivalent without analysis."
+        "inverted",
+        "spindle-shaped",
+        "irregular"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
       "chapter": "Our Environment",
-      "question": "Which inference is most rigorous for Our Environment inference in \"Our Environment\"?",
-      "correct_answer": "The inference that links Our Environment inference to evidence, limits, and justified conclusion.",
+      "question": "The main source of energy in most ecosystems is the",
+      "correct_answer": "Sun",
       "incorrect_answers": [
-        "An inference that substitutes Our Environment without checking relevance.",
-        "An inference that cites resource cycling but skips logical steps.",
-        "An inference that repeats Our Environment application without interpretation."
+        "soil",
+        "water",
+        "wind"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
       "chapter": "Our Environment",
-      "question": "In \"Our Environment\", which response applies ecosystem using correct assumptions, evidence, and verification? (Practice Set 9)",
-      "correct_answer": "Apply ecosystem stepwise, validate constraints, and justify with chapter context.",
+      "question": "Which of these is a non-living (abiotic) factor?",
+      "correct_answer": "Temperature",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "Grass",
+        "Bacteria",
+        "Deer"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
       "chapter": "Our Environment",
-      "question": "In \"Our Environment\", which response applies food chain using correct assumptions, evidence, and verification? (Practice Set 10)",
-      "correct_answer": "Apply food chain stepwise, validate constraints, and justify with chapter context.",
+      "question": "A herbivore in a food chain is a",
+      "correct_answer": "primary consumer",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "producer",
+        "secondary consumer",
+        "tertiary consumer"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
       "chapter": "Our Environment",
-      "question": "In \"Our Environment\", which response applies biodegradable waste using correct assumptions, evidence, and verification? (Practice Set 11)",
-      "correct_answer": "Apply biodegradable waste stepwise, validate constraints, and justify with chapter context.",
+      "question": "Terrestrial plants capture about what part of the sunlight falling on their leaves?",
+      "correct_answer": "1%",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "10%",
+        "50%",
+        "90%"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
       "chapter": "Our Environment",
-      "question": "In \"Our Environment\", which response applies resource cycling using correct assumptions, evidence, and verification? (Practice Set 12)",
-      "correct_answer": "Apply resource cycling stepwise, validate constraints, and justify with chapter context.",
+      "question": "Energy in an ecosystem flows",
+      "correct_answer": "in one direction",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "in a circle",
+        "from consumers to producers",
+        "from decomposers to the Sun"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
       "chapter": "Our Environment",
-      "question": "In \"Our Environment\", which response applies Our Environment using correct assumptions, evidence, and verification? (Practice Set 13)",
-      "correct_answer": "Apply Our Environment stepwise, validate constraints, and justify with chapter context.",
+      "question": "CFC stands for",
+      "correct_answer": "Chlorofluorocarbon",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "Carbon fluorochloride",
+        "Chloroform compound",
+        "Calcium fluorocarbon"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
       "chapter": "Our Environment",
-      "question": "In \"Our Environment\", which response applies Our Environment framework using correct assumptions, evidence, and verification? (Practice Set 14)",
-      "correct_answer": "Apply Our Environment framework stepwise, validate constraints, and justify with chapter context.",
+      "question": "UNEP stands for",
+      "correct_answer": "United Nations Environment Programme",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "United Nations Energy Project",
+        "Universal Nature Environment Plan",
+        "United National Ecology Programme"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
       "chapter": "Our Environment",
-      "question": "In \"Our Environment\", which response applies Our Environment application using correct assumptions, evidence, and verification? (Practice Set 15)",
-      "correct_answer": "Apply Our Environment application stepwise, validate constraints, and justify with chapter context.",
+      "question": "The chemical O₃ is",
+      "correct_answer": "ozone",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "oxygen",
+        "oxide",
+        "hydrogen peroxide"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
       "chapter": "Our Environment",
-      "question": "In \"Our Environment\", which response applies Our Environment inference using correct assumptions, evidence, and verification? (Practice Set 16)",
-      "correct_answer": "Apply Our Environment inference stepwise, validate constraints, and justify with chapter context.",
+      "question": "Which substance is biodegradable?",
+      "correct_answer": "Cotton",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "Lead",
+        "Plastic",
+        "Mercury"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
       "chapter": "Our Environment",
-      "question": "In \"Our Environment\", which response applies ecosystem using correct assumptions, evidence, and verification? (Practice Set 17)",
-      "correct_answer": "Apply ecosystem stepwise, validate constraints, and justify with chapter context.",
+      "question": "Which substance is non-biodegradable?",
+      "correct_answer": "Mercury",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "Cow dung",
+        "Kitchen waste",
+        "Paper"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
       "chapter": "Our Environment",
-      "question": "In \"Our Environment\", which response applies food chain using correct assumptions, evidence, and verification? (Practice Set 18)",
-      "correct_answer": "Apply food chain stepwise, validate constraints, and justify with chapter context.",
+      "question": "The ozone layer protects us from",
+      "correct_answer": "ultraviolet rays",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "infrared rays",
+        "sound waves",
+        "visible light"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
       "chapter": "Our Environment",
-      "question": "In \"Our Environment\", which response applies biodegradable waste using correct assumptions, evidence, and verification? (Practice Set 19)",
-      "correct_answer": "Apply biodegradable waste stepwise, validate constraints, and justify with chapter context.",
+      "question": "To protect the ozone layer, a technician should recommend refrigerators that are",
+      "correct_answer": "CFC-free",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "filled with ozone",
+        "filled with more CFC",
+        "made of plastic"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
       "chapter": "Our Environment",
-      "question": "In \"Our Environment\", which response applies resource cycling using correct assumptions, evidence, and verification? (Practice Set 20)",
-      "correct_answer": "Apply resource cycling stepwise, validate constraints, and justify with chapter context.",
+      "question": "A coffee shop can reduce plastic waste by using",
+      "correct_answer": "clay cups",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "plastic cups",
+        "thermocol plates",
+        "plastic straws"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
       "chapter": "Our Environment",
-      "question": "In \"Our Environment\", which response applies Our Environment using correct assumptions, evidence, and verification? (Practice Set 21)",
-      "correct_answer": "Apply Our Environment stepwise, validate constraints, and justify with chapter context.",
+      "question": "Which farming method avoids chemicals building up in the food chain?",
+      "correct_answer": "Organic farming with bio-pesticides",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "Using more synthetic fertiliser",
+        "Spraying at night",
+        "Burning crop residue"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
       "chapter": "Our Environment",
-      "question": "In \"Our Environment\", which response applies Our Environment framework using correct assumptions, evidence, and verification? (Practice Set 22)",
-      "correct_answer": "Apply Our Environment framework stepwise, validate constraints, and justify with chapter context.",
+      "question": "Continuous paddy cultivation has reduced a farmer's yield. He should",
+      "correct_answer": "change the crop (crop rotation)",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "use more fertiliser",
+        "use more pesticide",
+        "stop ploughing"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
       "chapter": "Our Environment",
-      "question": "In \"Our Environment\", which response applies Our Environment application using correct assumptions, evidence, and verification? (Practice Set 23)",
-      "correct_answer": "Apply Our Environment application stepwise, validate constraints, and justify with chapter context.",
+      "question": "Birds survive when grasshoppers decrease because",
+      "correct_answer": "they can eat other insects in the food web",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "they use solar energy",
+        "decomposers become producers",
+        "energy transfer rises to 100%"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
       "chapter": "Our Environment",
-      "question": "In \"Our Environment\", which response applies Our Environment inference using correct assumptions, evidence, and verification? (Practice Set 24)",
-      "correct_answer": "Apply Our Environment inference stepwise, validate constraints, and justify with chapter context.",
+      "question": "Kitchen waste is best managed by",
+      "correct_answer": "composting it separately",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Our Environment",
-      "question": "In \"Our Environment\", which response applies ecosystem using correct assumptions, evidence, and verification? (Practice Set 25)",
-      "correct_answer": "Apply ecosystem stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Our Environment",
-      "question": "In \"Our Environment\", which response applies food chain using correct assumptions, evidence, and verification? (Practice Set 26)",
-      "correct_answer": "Apply food chain stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Our Environment",
-      "question": "In \"Our Environment\", which response applies biodegradable waste using correct assumptions, evidence, and verification? (Practice Set 27)",
-      "correct_answer": "Apply biodegradable waste stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Our Environment",
-      "question": "In \"Our Environment\", which response applies resource cycling using correct assumptions, evidence, and verification? (Practice Set 28)",
-      "correct_answer": "Apply resource cycling stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Our Environment",
-      "question": "In \"Our Environment\", which response applies Our Environment using correct assumptions, evidence, and verification? (Practice Set 29)",
-      "correct_answer": "Apply Our Environment stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Our Environment",
-      "question": "In \"Our Environment\", which response applies Our Environment framework using correct assumptions, evidence, and verification? (Practice Set 30)",
-      "correct_answer": "Apply Our Environment framework stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Our Environment",
-      "question": "In \"Our Environment\", which response applies Our Environment application using correct assumptions, evidence, and verification? (Practice Set 31)",
-      "correct_answer": "Apply Our Environment application stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Our Environment",
-      "question": "In \"Our Environment\", which response applies Our Environment inference using correct assumptions, evidence, and verification? (Practice Set 32)",
-      "correct_answer": "Apply Our Environment inference stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Our Environment",
-      "question": "In \"Our Environment\", which response applies ecosystem using correct assumptions, evidence, and verification? (Practice Set 33)",
-      "correct_answer": "Apply ecosystem stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Our Environment",
-      "question": "In \"Our Environment\", which response applies food chain using correct assumptions, evidence, and verification? (Practice Set 34)",
-      "correct_answer": "Apply food chain stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Our Environment",
-      "question": "In \"Our Environment\", which response applies biodegradable waste using correct assumptions, evidence, and verification? (Practice Set 35)",
-      "correct_answer": "Apply biodegradable waste stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Our Environment",
-      "question": "In \"Our Environment\", which response applies resource cycling using correct assumptions, evidence, and verification? (Practice Set 36)",
-      "correct_answer": "Apply resource cycling stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Our Environment",
-      "question": "In \"Our Environment\", which response applies Our Environment using correct assumptions, evidence, and verification? (Practice Set 37)",
-      "correct_answer": "Apply Our Environment stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Our Environment",
-      "question": "In \"Our Environment\", which response applies Our Environment framework using correct assumptions, evidence, and verification? (Practice Set 38)",
-      "correct_answer": "Apply Our Environment framework stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Our Environment",
-      "question": "In \"Our Environment\", which response applies Our Environment application using correct assumptions, evidence, and verification? (Practice Set 39)",
-      "correct_answer": "Apply Our Environment application stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Our Environment",
-      "question": "In \"Our Environment\", which response applies Our Environment inference using correct assumptions, evidence, and verification? (Practice Set 40)",
-      "correct_answer": "Apply Our Environment inference stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Our Environment",
-      "question": "In \"Our Environment\", which response applies ecosystem using correct assumptions, evidence, and verification? (Practice Set 41)",
-      "correct_answer": "Apply ecosystem stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Our Environment",
-      "question": "In \"Our Environment\", which response applies food chain using correct assumptions, evidence, and verification? (Practice Set 42)",
-      "correct_answer": "Apply food chain stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Our Environment",
-      "question": "In \"Our Environment\", which response applies biodegradable waste using correct assumptions, evidence, and verification? (Practice Set 43)",
-      "correct_answer": "Apply biodegradable waste stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Our Environment",
-      "question": "In \"Our Environment\", which response applies resource cycling using correct assumptions, evidence, and verification? (Practice Set 44)",
-      "correct_answer": "Apply resource cycling stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Our Environment",
-      "question": "In \"Our Environment\", which response applies Our Environment using correct assumptions, evidence, and verification? (Practice Set 45)",
-      "correct_answer": "Apply Our Environment stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Our Environment",
-      "question": "In \"Our Environment\", which response applies Our Environment framework using correct assumptions, evidence, and verification? (Practice Set 46)",
-      "correct_answer": "Apply Our Environment framework stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Our Environment",
-      "question": "In \"Our Environment\", which response applies Our Environment application using correct assumptions, evidence, and verification? (Practice Set 47)",
-      "correct_answer": "Apply Our Environment application stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Our Environment",
-      "question": "In \"Our Environment\", which response applies Our Environment inference using correct assumptions, evidence, and verification? (Practice Set 48)",
-      "correct_answer": "Apply Our Environment inference stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Our Environment",
-      "question": "In \"Our Environment\", which response applies ecosystem using correct assumptions, evidence, and verification? (Practice Set 49)",
-      "correct_answer": "Apply ecosystem stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Our Environment",
-      "question": "In \"Our Environment\", which response applies food chain using correct assumptions, evidence, and verification? (Practice Set 50)",
-      "correct_answer": "Apply food chain stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Our Environment",
-      "question": "In \"Our Environment\", which response applies biodegradable waste using correct assumptions, evidence, and verification? (Practice Set 51)",
-      "correct_answer": "Apply biodegradable waste stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Our Environment",
-      "question": "In \"Our Environment\", which response applies resource cycling using correct assumptions, evidence, and verification? (Practice Set 52)",
-      "correct_answer": "Apply resource cycling stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Our Environment",
-      "question": "In \"Our Environment\", which response applies Our Environment using correct assumptions, evidence, and verification? (Practice Set 53)",
-      "correct_answer": "Apply Our Environment stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Our Environment",
-      "question": "In \"Our Environment\", which response applies Our Environment framework using correct assumptions, evidence, and verification? (Practice Set 54)",
-      "correct_answer": "Apply Our Environment framework stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Our Environment",
-      "question": "In \"Our Environment\", which response applies Our Environment application using correct assumptions, evidence, and verification? (Practice Set 55)",
-      "correct_answer": "Apply Our Environment application stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Our Environment",
-      "question": "In \"Our Environment\", which response applies Our Environment inference using correct assumptions, evidence, and verification? (Practice Set 56)",
-      "correct_answer": "Apply Our Environment inference stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Our Environment",
-      "question": "In \"Our Environment\", which response applies ecosystem using correct assumptions, evidence, and verification? (Practice Set 57)",
-      "correct_answer": "Apply ecosystem stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Our Environment",
-      "question": "In \"Our Environment\", which response applies food chain using correct assumptions, evidence, and verification? (Practice Set 58)",
-      "correct_answer": "Apply food chain stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Our Environment",
-      "question": "In \"Our Environment\", which response applies biodegradable waste using correct assumptions, evidence, and verification? (Practice Set 59)",
-      "correct_answer": "Apply biodegradable waste stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Our Environment",
-      "question": "In \"Our Environment\", which response applies resource cycling using correct assumptions, evidence, and verification? (Practice Set 60)",
-      "correct_answer": "Apply resource cycling stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Our Environment",
-      "question": "In \"Our Environment\", which response applies Our Environment using correct assumptions, evidence, and verification? (Practice Set 61)",
-      "correct_answer": "Apply Our Environment stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Our Environment",
-      "question": "In \"Our Environment\", which response applies Our Environment framework using correct assumptions, evidence, and verification? (Practice Set 62)",
-      "correct_answer": "Apply Our Environment framework stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Our Environment",
-      "question": "In \"Our Environment\", which response applies Our Environment application using correct assumptions, evidence, and verification? (Practice Set 63)",
-      "correct_answer": "Apply Our Environment application stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Our Environment",
-      "question": "In \"Our Environment\", which response applies Our Environment inference using correct assumptions, evidence, and verification? (Practice Set 64)",
-      "correct_answer": "Apply Our Environment inference stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Our Environment",
-      "question": "In \"Our Environment\", which response applies ecosystem using correct assumptions, evidence, and verification? (Practice Set 65)",
-      "correct_answer": "Apply ecosystem stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Our Environment",
-      "question": "In \"Our Environment\", which response applies food chain using correct assumptions, evidence, and verification? (Practice Set 66)",
-      "correct_answer": "Apply food chain stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Our Environment",
-      "question": "In \"Our Environment\", which response applies biodegradable waste using correct assumptions, evidence, and verification? (Practice Set 67)",
-      "correct_answer": "Apply biodegradable waste stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Our Environment",
-      "question": "In \"Our Environment\", which response applies resource cycling using correct assumptions, evidence, and verification? (Practice Set 68)",
-      "correct_answer": "Apply resource cycling stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Our Environment",
-      "question": "In \"Our Environment\", which response applies Our Environment using correct assumptions, evidence, and verification? (Practice Set 69)",
-      "correct_answer": "Apply Our Environment stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Our Environment",
-      "question": "In \"Our Environment\", which response applies Our Environment framework using correct assumptions, evidence, and verification? (Practice Set 70)",
-      "correct_answer": "Apply Our Environment framework stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Our Environment",
-      "question": "In \"Our Environment\", which response applies Our Environment application using correct assumptions, evidence, and verification? (Practice Set 71)",
-      "correct_answer": "Apply Our Environment application stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Our Environment",
-      "question": "In \"Our Environment\", which response applies Our Environment inference using correct assumptions, evidence, and verification? (Practice Set 72)",
-      "correct_answer": "Apply Our Environment inference stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Our Environment",
-      "question": "In \"Our Environment\", which response applies ecosystem using correct assumptions, evidence, and verification? (Practice Set 73)",
-      "correct_answer": "Apply ecosystem stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Our Environment",
-      "question": "In \"Our Environment\", which response applies food chain using correct assumptions, evidence, and verification? (Practice Set 74)",
-      "correct_answer": "Apply food chain stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Our Environment",
-      "question": "In \"Our Environment\", which response applies biodegradable waste using correct assumptions, evidence, and verification? (Practice Set 75)",
-      "correct_answer": "Apply biodegradable waste stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Our Environment",
-      "question": "In \"Our Environment\", which response applies resource cycling using correct assumptions, evidence, and verification? (Practice Set 76)",
-      "correct_answer": "Apply resource cycling stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Our Environment",
-      "question": "In \"Our Environment\", which response applies Our Environment using correct assumptions, evidence, and verification? (Practice Set 77)",
-      "correct_answer": "Apply Our Environment stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Our Environment",
-      "question": "In \"Our Environment\", which response applies Our Environment framework using correct assumptions, evidence, and verification? (Practice Set 78)",
-      "correct_answer": "Apply Our Environment framework stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Our Environment",
-      "question": "In \"Our Environment\", which response applies Our Environment application using correct assumptions, evidence, and verification? (Practice Set 79)",
-      "correct_answer": "Apply Our Environment application stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Our Environment",
-      "question": "In \"Our Environment\", which response applies Our Environment inference using correct assumptions, evidence, and verification? (Practice Set 80)",
-      "correct_answer": "Apply Our Environment inference stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Our Environment",
-      "question": "In \"Our Environment\", which response applies ecosystem using correct assumptions, evidence, and verification? (Practice Set 81)",
-      "correct_answer": "Apply ecosystem stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Our Environment",
-      "question": "In \"Our Environment\", which response applies food chain using correct assumptions, evidence, and verification? (Practice Set 82)",
-      "correct_answer": "Apply food chain stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Our Environment",
-      "question": "In \"Our Environment\", which response applies biodegradable waste using correct assumptions, evidence, and verification? (Practice Set 83)",
-      "correct_answer": "Apply biodegradable waste stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Our Environment",
-      "question": "In \"Our Environment\", which response applies resource cycling using correct assumptions, evidence, and verification? (Practice Set 84)",
-      "correct_answer": "Apply resource cycling stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Our Environment",
-      "question": "In \"Our Environment\", which response applies Our Environment using correct assumptions, evidence, and verification? (Practice Set 85)",
-      "correct_answer": "Apply Our Environment stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Our Environment",
-      "question": "In \"Our Environment\", which response applies Our Environment framework using correct assumptions, evidence, and verification? (Practice Set 86)",
-      "correct_answer": "Apply Our Environment framework stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Our Environment",
-      "question": "In \"Our Environment\", which response applies Our Environment application using correct assumptions, evidence, and verification? (Practice Set 87)",
-      "correct_answer": "Apply Our Environment application stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Our Environment",
-      "question": "In \"Our Environment\", which response applies Our Environment inference using correct assumptions, evidence, and verification? (Practice Set 88)",
-      "correct_answer": "Apply Our Environment inference stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Our Environment",
-      "question": "In \"Our Environment\", which response applies ecosystem using correct assumptions, evidence, and verification? (Practice Set 89)",
-      "correct_answer": "Apply ecosystem stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Our Environment",
-      "question": "In \"Our Environment\", which response applies food chain using correct assumptions, evidence, and verification? (Practice Set 90)",
-      "correct_answer": "Apply food chain stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Our Environment",
-      "question": "In \"Our Environment\", which response applies biodegradable waste using correct assumptions, evidence, and verification? (Practice Set 91)",
-      "correct_answer": "Apply biodegradable waste stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Our Environment",
-      "question": "In \"Our Environment\", which response applies resource cycling using correct assumptions, evidence, and verification? (Practice Set 92)",
-      "correct_answer": "Apply resource cycling stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Our Environment",
-      "question": "In \"Our Environment\", which response applies Our Environment using correct assumptions, evidence, and verification? (Practice Set 93)",
-      "correct_answer": "Apply Our Environment stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Our Environment",
-      "question": "In \"Our Environment\", which response applies Our Environment framework using correct assumptions, evidence, and verification? (Practice Set 94)",
-      "correct_answer": "Apply Our Environment framework stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Our Environment",
-      "question": "In \"Our Environment\", which response applies Our Environment application using correct assumptions, evidence, and verification? (Practice Set 95)",
-      "correct_answer": "Apply Our Environment application stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Our Environment",
-      "question": "In \"Our Environment\", which response applies Our Environment inference using correct assumptions, evidence, and verification? (Practice Set 96)",
-      "correct_answer": "Apply Our Environment inference stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Our Environment",
-      "question": "In \"Our Environment\", which response applies ecosystem using correct assumptions, evidence, and verification? (Practice Set 97)",
-      "correct_answer": "Apply ecosystem stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Our Environment",
-      "question": "In \"Our Environment\", which response applies food chain using correct assumptions, evidence, and verification? (Practice Set 98)",
-      "correct_answer": "Apply food chain stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Our Environment",
-      "question": "In \"Our Environment\", which response applies biodegradable waste using correct assumptions, evidence, and verification? (Practice Set 99)",
-      "correct_answer": "Apply biodegradable waste stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Our Environment",
-      "question": "In \"Our Environment\", which response applies resource cycling using correct assumptions, evidence, and verification? (Practice Set 100)",
-      "correct_answer": "Apply resource cycling stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "mixing it with plastic",
+        "burning it",
+        "throwing it into drains"
       ]
     }
   ]

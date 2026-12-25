@@ -1,0 +1,184 @@
+{
+  "results": [
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Areas Related to Circles",
+      "question": "The area of a sector of angle θ in a circle of radius r is",
+      "correct_answer": "(θ/360) × πr²",
+      "incorrect_answers": [
+        "(θ/360) × 2πr",
+        "(θ/180) × πr²",
+        "(θ/180) × 2πr"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Areas Related to Circles",
+      "question": "The length of an arc of angle θ in a circle of radius r is",
+      "correct_answer": "(θ/360) × 2πr",
+      "incorrect_answers": [
+        "(θ/360) × πr²",
+        "(θ/180) × 2πr",
+        "(θ/90) × πr"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Areas Related to Circles",
+      "question": "A sector of angle 90° is what part of the circle?",
+      "correct_answer": "1/4",
+      "incorrect_answers": [
+        "1/2",
+        "3/4",
+        "2/3"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Areas Related to Circles",
+      "question": "The area of a circle inscribed in a square of side 14 cm is (π = 22/7)",
+      "correct_answer": "154 cm²",
+      "incorrect_answers": [
+        "196 cm²",
+        "44 cm²",
+        "616 cm²"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Areas Related to Circles",
+      "question": "The area of a circular garden of radius 7 m is (π = 22/7)",
+      "correct_answer": "154 m²",
+      "incorrect_answers": [
+        "44 m²",
+        "22 m²",
+        "288 m²"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Areas Related to Circles",
+      "question": "The area of a sector of radius 14 cm and angle 360° is (take π = 22/7)",
+      "correct_answer": "616 cm²",
+      "incorrect_answers": [
+        "1232 cm²",
+        "308 cm²",
+        "630 cm²"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Areas Related to Circles",
+      "question": "The area of a sector of radius 7 cm and angle 60° is (take π = 22/7)",
+      "correct_answer": "25.67 cm²",
+      "incorrect_answers": [
+        "51.33 cm²",
+        "12.83 cm²",
+        "32.67 cm²"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Areas Related to Circles",
+      "question": "The area of a sector of radius 28 cm and angle 90° is (take π = 22/7)",
+      "correct_answer": "616 cm²",
+      "incorrect_answers": [
+        "1232 cm²",
+        "308 cm²",
+        "644 cm²"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Areas Related to Circles",
+      "question": "The area of a sector of radius 14 cm and angle 180° is (take π = 22/7)",
+      "correct_answer": "308 cm²",
+      "incorrect_answers": [
+        "616 cm²",
+        "154 cm²",
+        "322 cm²"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Areas Related to Circles",
+      "question": "The area of a sector of radius 14 cm and angle 90° is (take π = 22/7)",
+      "correct_answer": "154 cm²",
+      "incorrect_answers": [
+        "308 cm²",
+        "77 cm²",
+        "168 cm²"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Areas Related to Circles",
+      "question": "The area of a sector of radius 21 cm and angle 90° is (take π = 22/7)",
+      "correct_answer": "346.50 cm²",
+      "incorrect_answers": [
+        "693 cm²",
+        "173.25 cm²",
+        "367.50 cm²"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Areas Related to Circles",
+      "question": "The area of a sector of radius 14 cm and angle 120° is (take π = 22/7)",
+      "correct_answer": "205.33 cm²",
+      "incorrect_answers": [
+        "410.67 cm²",
+        "102.67 cm²",
+        "219.33 cm²"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Areas Related to Circles",
+      "question": "The area of a sector of radius 21 cm and angle 120° is (take π = 22/7)",
+      "correct_answer": "462 cm²",
+      "incorrect_answers": [
+        "924 cm²",
+        "231 cm²",
+        "483 cm²"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Areas Related to Circles",
+      "question": "The area of a sector of radius 7 cm and angle 180° is (take π = 22/7)",
+      "correct_answer": "77 cm²",
+      "incorrect_answers": [
+        "154 cm²",
+        "38.50 cm²",
+        "84 cm²"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Areas Related to Circles",
+      "question": "The area of a sector of radius 14 cm and angle 60° is (take π = 22/7)",
+      "correct_answer": "102.67 cm²",
+      "incorrect_answers": [
+        "205.33 cm²",
+        "51.33 cm²",
+        "116.67 cm²"
+      ]
+    }
+  ]
+}

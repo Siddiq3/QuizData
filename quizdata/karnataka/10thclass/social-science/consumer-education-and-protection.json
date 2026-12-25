@@ -1,0 +1,124 @@
+{
+  "results": [
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Consumer Education and Protection",
+      "question": "National Consumer Day is observed in India on",
+      "correct_answer": "24 December",
+      "incorrect_answers": [
+        "15 March",
+        "10 December",
+        "24 October"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Consumer Education and Protection",
+      "question": "World Consumer Rights Day is observed on",
+      "correct_answer": "15 March",
+      "incorrect_answers": [
+        "24 December",
+        "5 June",
+        "8 March"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Consumer Education and Protection",
+      "question": "The first Consumer Protection Act in India was passed in",
+      "correct_answer": "1986",
+      "incorrect_answers": [
+        "1961",
+        "2005",
+        "1947"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Consumer Education and Protection",
+      "question": "Consumer rights were first declared in the USA in 1962 by",
+      "correct_answer": "John F. Kennedy",
+      "incorrect_answers": [
+        "Franklin D. Roosevelt",
+        "Abraham Lincoln",
+        "Woodrow Wilson"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Consumer Education and Protection",
+      "question": "A person who buys goods or services for his own use is a",
+      "correct_answer": "consumer",
+      "incorrect_answers": [
+        "producer",
+        "trader",
+        "broker"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Consumer Education and Protection",
+      "question": "The mark that shows the purity of gold is",
+      "correct_answer": "Hallmark",
+      "incorrect_answers": [
+        "AGMARK",
+        "ISI",
+        "FSSAI"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Consumer Education and Protection",
+      "question": "The mark given to agricultural products is",
+      "correct_answer": "AGMARK",
+      "incorrect_answers": [
+        "Hallmark",
+        "ISI",
+        "Woolmark"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Consumer Education and Protection",
+      "question": "Which is a right of consumers?",
+      "correct_answer": "Right to safety",
+      "incorrect_answers": [
+        "Right to cheat",
+        "Right to hoard goods",
+        "Right to avoid paying"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Consumer Education and Protection",
+      "question": "To file a consumer complaint, the buyer should keep the",
+      "correct_answer": "bill or receipt",
+      "incorrect_answers": [
+        "shop's licence",
+        "seller's photo",
+        "bank locker key"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Consumer Education and Protection",
+      "question": "The maximum price at which a packed item can be sold is the",
+      "correct_answer": "MRP",
+      "incorrect_answers": [
+        "GST",
+        "EMI",
+        "PIN"
+      ]
+    }
+  ]
+}

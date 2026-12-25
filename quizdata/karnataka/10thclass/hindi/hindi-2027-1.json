@@ -1,0 +1,148 @@
+{
+  "results": [
+    {
+      "name": "Hindi",
+      "subject": "Hindi",
+      "chapter": "पद्य भाग",
+      "question": "'मातृभूमि' कविता के कवि कौन हैं?",
+      "correct_answer": "भगवतीचरण वर्मा",
+      "incorrect_answers": [
+        "सूरदास",
+        "तुलसीदास",
+        "सोहनलाल द्विवेदी"
+      ]
+    },
+    {
+      "name": "Hindi",
+      "subject": "Hindi",
+      "chapter": "पद्य भाग",
+      "question": "कवि ने मातृभूमि को किसकी जननी कहा है?",
+      "correct_answer": "अमरों की",
+      "incorrect_answers": [
+        "पर्वतों की",
+        "नदियों की",
+        "राजाओं की"
+      ]
+    },
+    {
+      "name": "Hindi",
+      "subject": "Hindi",
+      "chapter": "पद्य भाग",
+      "question": "'अभिनव मनुष्य' कविता के कवि कौन हैं?",
+      "correct_answer": "रामधारी सिंह 'दिनकर'",
+      "incorrect_answers": [
+        "सियारामशरण गुप्त",
+        "भगवतीचरण वर्मा",
+        "सूरदास"
+      ]
+    },
+    {
+      "name": "Hindi",
+      "subject": "Hindi",
+      "chapter": "पद्य भाग",
+      "question": "'तुलसी के दोहे' पाठ के कवि कौन हैं?",
+      "correct_answer": "तुलसीदास",
+      "incorrect_answers": [
+        "कबीरदास",
+        "सूरदास",
+        "रहीम"
+      ]
+    },
+    {
+      "name": "Hindi",
+      "subject": "Hindi",
+      "chapter": "पद्य भाग",
+      "question": "तुलसीदास ने धर्म का मूल किसे माना है?",
+      "correct_answer": "दया",
+      "incorrect_answers": [
+        "धन",
+        "अभिमान",
+        "बल"
+      ]
+    },
+    {
+      "name": "Hindi",
+      "subject": "Hindi",
+      "chapter": "पद्य भाग",
+      "question": "तुलसीदास ने पाप का मूल किसे माना है?",
+      "correct_answer": "अभिमान",
+      "incorrect_answers": [
+        "दया",
+        "विवेक",
+        "साहस"
+      ]
+    },
+    {
+      "name": "Hindi",
+      "subject": "Hindi",
+      "chapter": "पद्य भाग",
+      "question": "तुलसीदास के अनुसार मुखिया को किसके समान होना चाहिए?",
+      "correct_answer": "मुख के",
+      "incorrect_answers": [
+        "हाथ के",
+        "आँख के",
+        "कान के"
+      ]
+    },
+    {
+      "name": "Hindi",
+      "subject": "Hindi",
+      "chapter": "पद्य भाग",
+      "question": "'समय की पहचान' कविता के कवि कौन हैं?",
+      "correct_answer": "सियारामशरण गुप्त",
+      "incorrect_answers": [
+        "दिनकर",
+        "सोहनलाल द्विवेदी",
+        "तुलसीदास"
+      ]
+    },
+    {
+      "name": "Hindi",
+      "subject": "Hindi",
+      "chapter": "पद्य भाग",
+      "question": "'सूर-श्याम' पद के कवि कौन हैं?",
+      "correct_answer": "सूरदास",
+      "incorrect_answers": [
+        "तुलसीदास",
+        "मीराबाई",
+        "कबीरदास"
+      ]
+    },
+    {
+      "name": "Hindi",
+      "subject": "Hindi",
+      "chapter": "पद्य भाग",
+      "question": "'सूर-श्याम' पद में कृष्ण किससे शिकायत करते हैं?",
+      "correct_answer": "यशोदा से",
+      "incorrect_answers": [
+        "नंद से",
+        "राधा से",
+        "बलराम से"
+      ]
+    },
+    {
+      "name": "Hindi",
+      "subject": "Hindi",
+      "chapter": "पद्य भाग",
+      "question": "'सूर-श्याम' पद में कृष्ण को कौन चिढ़ाता है?",
+      "correct_answer": "बलराम",
+      "incorrect_answers": [
+        "नंद",
+        "सुदामा",
+        "कंस"
+      ]
+    },
+    {
+      "name": "Hindi",
+      "subject": "Hindi",
+      "chapter": "पद्य भाग",
+      "question": "'कोशिश करनेवालों की कभी हार नहीं होती' पाठ में किस छोटे जीव का उदाहरण दिया गया है?",
+      "correct_answer": "चींटी",
+      "incorrect_answers": [
+        "मक्खी",
+        "तितली",
+        "गिलहरी"
+      ]
+    }
+  ]
+}

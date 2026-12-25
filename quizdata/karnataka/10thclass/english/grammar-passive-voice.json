@@ -1,0 +1,124 @@
+{
+  "results": [
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Grammar: Passive Voice",
+      "question": "Passive of 'The pilot saw the clouds':",
+      "correct_answer": "The clouds were seen by the pilot.",
+      "incorrect_answers": [
+        "The clouds was seen by the pilot.",
+        "The clouds are seen by the pilot.",
+        "The clouds have seen the pilot."
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Grammar: Passive Voice",
+      "question": "Passive of 'Shah Jahan built the Taj Mahal':",
+      "correct_answer": "The Taj Mahal was built by Shah Jahan.",
+      "incorrect_answers": [
+        "The Taj Mahal is built by Shah Jahan.",
+        "The Taj Mahal has built by Shah Jahan.",
+        "The Taj Mahal were built by Shah Jahan."
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Grammar: Passive Voice",
+      "question": "Passive of 'The principal has signed the documents':",
+      "correct_answer": "The documents have been signed by the principal.",
+      "incorrect_answers": [
+        "The documents has been signed by the principal.",
+        "The documents were signed by the principal.",
+        "The documents are being signed by the principal."
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Grammar: Passive Voice",
+      "question": "Passive of 'They are repairing the roads':",
+      "correct_answer": "The roads are being repaired by them.",
+      "incorrect_answers": [
+        "The roads were being repaired by them.",
+        "The roads are repaired by them.",
+        "The roads have been repaired by them."
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Grammar: Passive Voice",
+      "question": "Passive of 'Valli is flying a kite':",
+      "correct_answer": "A kite is being flown by Valli.",
+      "incorrect_answers": [
+        "A kite was being flown by Valli.",
+        "A kite is flown by Valli.",
+        "A kite has been flown by Valli."
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Grammar: Passive Voice",
+      "question": "Passive of 'I will do it':",
+      "correct_answer": "It will be done by me.",
+      "incorrect_answers": [
+        "It will done by me.",
+        "It would be done by me.",
+        "It is done by me."
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Grammar: Passive Voice",
+      "question": "Passive of 'He checked the map':",
+      "correct_answer": "The map was checked by him.",
+      "incorrect_answers": [
+        "The map is checked by him.",
+        "The map were checked by him.",
+        "The map has checked by him."
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Grammar: Passive Voice",
+      "question": "Passive of 'Who wrote the letter?':",
+      "correct_answer": "By whom was the letter written?",
+      "incorrect_answers": [
+        "By whom is the letter written?",
+        "Who was written the letter?",
+        "By whom the letter wrote?"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Grammar: Passive Voice",
+      "question": "Passive of 'The female Anopheles mosquito transmits malaria':",
+      "correct_answer": "Malaria is transmitted by the female Anopheles mosquito.",
+      "incorrect_answers": [
+        "Malaria was transmitted by the female Anopheles mosquito.",
+        "Malaria is being transmitted by the female Anopheles mosquito.",
+        "Malaria has transmitted the female Anopheles mosquito."
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Grammar: Passive Voice",
+      "question": "Passive of 'The woman was preparing supper':",
+      "correct_answer": "Supper was being prepared by the woman.",
+      "incorrect_answers": [
+        "Supper is being prepared by the woman.",
+        "Supper was prepared by the woman.",
+        "Supper had been prepared by the woman."
+      ]
+    }
+  ]
+}

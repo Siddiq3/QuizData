@@ -1,0 +1,112 @@
+{
+  "results": [
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Economy and Government",
+      "question": "The Planning Commission was replaced in 2015 by",
+      "correct_answer": "NITI Aayog",
+      "incorrect_answers": [
+        "Finance Commission",
+        "RBI",
+        "SEBI"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Economy and Government",
+      "question": "The chairperson of NITI Aayog is the",
+      "correct_answer": "Prime Minister",
+      "incorrect_answers": [
+        "President",
+        "Finance Minister",
+        "RBI Governor"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Economy and Government",
+      "question": "The First Five Year Plan began in",
+      "correct_answer": "1951",
+      "incorrect_answers": [
+        "1947",
+        "1969",
+        "1991"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Economy and Government",
+      "question": "The Father of the Green Revolution in India is",
+      "correct_answer": "M.S. Swaminathan",
+      "incorrect_answers": [
+        "Verghese Kurien",
+        "Norman Borlaug",
+        "M. Visvesvaraya"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Economy and Government",
+      "question": "The Green Revolution mainly increased the production of",
+      "correct_answer": "food grains",
+      "incorrect_answers": [
+        "milk",
+        "fish",
+        "flowers"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Economy and Government",
+      "question": "New economic policy with liberalisation and privatisation began in",
+      "correct_answer": "1991",
+      "incorrect_answers": [
+        "1951",
+        "1969",
+        "2015"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Economy and Government",
+      "question": "Transfer of government companies to private owners is",
+      "correct_answer": "privatisation",
+      "incorrect_answers": [
+        "nationalisation",
+        "planning",
+        "taxation"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Economy and Government",
+      "question": "NITI Aayog promotes",
+      "correct_answer": "cooperative federalism",
+      "incorrect_answers": [
+        "dictatorship",
+        "colonial trade",
+        "the zamindari system"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Economy and Government",
+      "question": "The White Revolution is linked with",
+      "correct_answer": "milk production",
+      "incorrect_answers": [
+        "cotton production",
+        "egg production",
+        "salt production"
+      ]
+    }
+  ]
+}

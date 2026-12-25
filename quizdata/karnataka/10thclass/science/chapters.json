@@ -8,55 +8,25 @@
     },
     {
       "subject": "Science",
-      "chapter": "Acids Bases and Salts",
+      "chapter": "Acids, Bases and Salts",
       "slug": "acids-bases-and-salts",
       "file": "acids-bases-and-salts.json"
     },
     {
       "subject": "Science",
-      "chapter": "Metals and Non Metals",
+      "chapter": "Metals and Non-metals",
       "slug": "metals-and-non-metals",
       "file": "metals-and-non-metals.json"
     },
     {
       "subject": "Science",
-      "chapter": "Carbon and Its Compounds",
+      "chapter": "Carbon and its Compounds",
       "slug": "carbon-and-its-compounds",
       "file": "carbon-and-its-compounds.json"
     },
     {
       "subject": "Science",
-      "chapter": "Periodic Classification of Elements",
-      "slug": "periodic-classification-of-elements",
-      "file": "periodic-classification-of-elements.json"
-    },
-    {
-      "subject": "Science",
-      "chapter": "Life Processes",
-      "slug": "life-processes",
-      "file": "life-processes.json"
-    },
-    {
-      "subject": "Science",
-      "chapter": "Control and Coordination",
-      "slug": "control-and-coordination",
-      "file": "control-and-coordination.json"
-    },
-    {
-      "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "slug": "how-do-organisms-reproduce",
-      "file": "how-do-organisms-reproduce.json"
-    },
-    {
-      "subject": "Science",
-      "chapter": "Heredity and Evolution",
-      "slug": "heredity-and-evolution",
-      "file": "heredity-and-evolution.json"
-    },
-    {
-      "subject": "Science",
-      "chapter": "Light Reflection and Refraction",
+      "chapter": "Light: Reflection and Refraction",
       "slug": "light-reflection-and-refraction",
       "file": "light-reflection-and-refraction.json"
     },
@@ -80,21 +50,33 @@
     },
     {
       "subject": "Science",
-      "chapter": "Sources of Energy",
-      "slug": "sources-of-energy",
-      "file": "sources-of-energy.json"
+      "chapter": "Life Processes",
+      "slug": "life-processes",
+      "file": "life-processes.json"
+    },
+    {
+      "subject": "Science",
+      "chapter": "Control and Coordination",
+      "slug": "control-and-coordination",
+      "file": "control-and-coordination.json"
+    },
+    {
+      "subject": "Science",
+      "chapter": "How do Organisms Reproduce?",
+      "slug": "how-do-organisms-reproduce",
+      "file": "how-do-organisms-reproduce.json"
+    },
+    {
+      "subject": "Science",
+      "chapter": "Heredity",
+      "slug": "heredity",
+      "file": "heredity.json"
     },
     {
       "subject": "Science",
       "chapter": "Our Environment",
       "slug": "our-environment",
       "file": "our-environment.json"
-    },
-    {
-      "subject": "Science",
-      "chapter": "Sustainable Management of Natural Resources",
-      "slug": "sustainable-management-of-natural-resources",
-      "file": "sustainable-management-of-natural-resources.json"
     }
   ]
 }

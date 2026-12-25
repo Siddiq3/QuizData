@@ -1,0 +1,136 @@
+{
+  "results": [
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Land Use and Agriculture",
+      "question": "Crops sown in June-July and harvested in September-October are",
+      "correct_answer": "kharif crops",
+      "incorrect_answers": [
+        "rabi crops",
+        "zaid crops",
+        "plantation crops"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Land Use and Agriculture",
+      "question": "Crops grown in the winter season are",
+      "correct_answer": "rabi crops",
+      "incorrect_answers": [
+        "kharif crops",
+        "summer crops",
+        "jhum crops"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Land Use and Agriculture",
+      "question": "Which is a rabi crop?",
+      "correct_answer": "Wheat",
+      "incorrect_answers": [
+        "Paddy",
+        "Cotton",
+        "Jute"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Land Use and Agriculture",
+      "question": "Which is a kharif crop?",
+      "correct_answer": "Paddy",
+      "incorrect_answers": [
+        "Wheat",
+        "Barley",
+        "Gram"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Land Use and Agriculture",
+      "question": "Growing crops only for the use of the farmer's family is",
+      "correct_answer": "subsistence farming",
+      "incorrect_answers": [
+        "commercial farming",
+        "plantation farming",
+        "floriculture"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Land Use and Agriculture",
+      "question": "Growing one crop on a large estate is",
+      "correct_answer": "plantation farming",
+      "incorrect_answers": [
+        "shifting farming",
+        "mixed farming",
+        "subsistence farming"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Land Use and Agriculture",
+      "question": "Growing crops along with rearing animals is",
+      "correct_answer": "mixed farming",
+      "incorrect_answers": [
+        "shifting farming",
+        "dry farming",
+        "jhum"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Land Use and Agriculture",
+      "question": "The state that produces the most coffee in India is",
+      "correct_answer": "Karnataka",
+      "incorrect_answers": [
+        "Assam",
+        "Punjab",
+        "West Bengal"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Land Use and Agriculture",
+      "question": "The state that produces the most jute in India is",
+      "correct_answer": "West Bengal",
+      "incorrect_answers": [
+        "Karnataka",
+        "Punjab",
+        "Rajasthan"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Land Use and Agriculture",
+      "question": "Sugarcane needs an annual rainfall of about",
+      "correct_answer": "100 to 150 cm",
+      "incorrect_answers": [
+        "10 to 20 cm",
+        "300 to 400 cm",
+        "less than 25 cm"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Land Use and Agriculture",
+      "question": "Growing flowers for sale is",
+      "correct_answer": "floriculture",
+      "incorrect_answers": [
+        "sericulture",
+        "pisciculture",
+        "apiculture"
+      ]
+    }
+  ]
+}

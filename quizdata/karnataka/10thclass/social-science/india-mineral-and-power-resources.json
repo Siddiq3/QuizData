@@ -1,0 +1,124 @@
+{
+  "results": [
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Mineral and Power Resources",
+      "question": "Aluminium is made from",
+      "correct_answer": "bauxite",
+      "incorrect_answers": [
+        "haematite",
+        "mica",
+        "manganese"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Mineral and Power Resources",
+      "question": "The best quality iron ore is",
+      "correct_answer": "magnetite",
+      "incorrect_answers": [
+        "limonite",
+        "siderite",
+        "bauxite"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Mineral and Power Resources",
+      "question": "The mineral used mostly in making steel along with iron is",
+      "correct_answer": "manganese",
+      "incorrect_answers": [
+        "mica",
+        "gold",
+        "bauxite"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Mineral and Power Resources",
+      "question": "The mineral used as an electrical insulator is",
+      "correct_answer": "mica",
+      "incorrect_answers": [
+        "iron ore",
+        "manganese",
+        "copper"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Mineral and Power Resources",
+      "question": "Mumbai High (Bombay High) is known for",
+      "correct_answer": "petroleum",
+      "incorrect_answers": [
+        "gold",
+        "coal",
+        "iron ore"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Mineral and Power Resources",
+      "question": "The gold mine still working in Karnataka is at",
+      "correct_answer": "Hutti",
+      "incorrect_answers": [
+        "Kudremukh",
+        "Sandur",
+        "Kaiga"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Mineral and Power Resources",
+      "question": "Which is a non-conventional source of energy?",
+      "correct_answer": "Solar energy",
+      "incorrect_answers": [
+        "Coal",
+        "Petroleum",
+        "Natural gas"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Mineral and Power Resources",
+      "question": "The Kaiga power station in Karnataka produces",
+      "correct_answer": "nuclear power",
+      "incorrect_answers": [
+        "wind power",
+        "tidal power",
+        "thermal power from coal"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Mineral and Power Resources",
+      "question": "'Black gold' is a name for",
+      "correct_answer": "petroleum",
+      "incorrect_answers": [
+        "iron ore",
+        "manganese",
+        "mica"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Mineral and Power Resources",
+      "question": "Uranium and thorium are",
+      "correct_answer": "atomic minerals",
+      "incorrect_answers": [
+        "precious stones",
+        "building stones",
+        "fuels like coal"
+      ]
+    }
+  ]
+}

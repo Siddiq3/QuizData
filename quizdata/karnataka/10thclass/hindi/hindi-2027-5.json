@@ -1,0 +1,124 @@
+{
+  "results": [
+    {
+      "name": "Hindi",
+      "subject": "Hindi",
+      "chapter": "पूरक वाचन और विराम चिह्न",
+      "question": "सौरमंडल का सबसे बड़ा ग्रह कौन-सा है?",
+      "correct_answer": "बृहस्पति",
+      "incorrect_answers": [
+        "शनि",
+        "पृथ्वी",
+        "मंगल"
+      ]
+    },
+    {
+      "name": "Hindi",
+      "subject": "Hindi",
+      "chapter": "पूरक वाचन और विराम चिह्न",
+      "question": "वलयों के कारण सबसे सुंदर ग्रह किसे कहा गया है?",
+      "correct_answer": "शनि",
+      "incorrect_answers": [
+        "बुध",
+        "शुक्र",
+        "मंगल"
+      ]
+    },
+    {
+      "name": "Hindi",
+      "subject": "Hindi",
+      "chapter": "पूरक वाचन और विराम चिह्न",
+      "question": "शनि का सबसे बड़ा उपग्रह कौन-सा है?",
+      "correct_answer": "टाइटन",
+      "incorrect_answers": [
+        "चंद्रमा",
+        "फ़ोबोस",
+        "यूरोपा"
+      ]
+    },
+    {
+      "name": "Hindi",
+      "subject": "Hindi",
+      "chapter": "पूरक वाचन और विराम चिह्न",
+      "question": "पुराणों में शनि को किसका पुत्र माना गया है?",
+      "correct_answer": "सूर्य का",
+      "incorrect_answers": [
+        "चंद्र का",
+        "इंद्र का",
+        "वायु का"
+      ]
+    },
+    {
+      "name": "Hindi",
+      "subject": "Hindi",
+      "chapter": "पूरक वाचन और विराम चिह्न",
+      "question": "'सत्य की महिमा' पाठ के अनुसार हमें हमेशा क्या बोलना चाहिए?",
+      "correct_answer": "सत्य",
+      "incorrect_answers": [
+        "असत्य",
+        "कटु वचन",
+        "कुछ नहीं"
+      ]
+    },
+    {
+      "name": "Hindi",
+      "subject": "Hindi",
+      "chapter": "पूरक वाचन और विराम चिह्न",
+      "question": "सत्य के मार्ग पर चलनेवाले राजा के रूप में कौन प्रसिद्ध हैं?",
+      "correct_answer": "हरिश्चंद्र",
+      "incorrect_answers": [
+        "दुर्योधन",
+        "कंस",
+        "रावण"
+      ]
+    },
+    {
+      "name": "Hindi",
+      "subject": "Hindi",
+      "chapter": "पूरक वाचन और विराम चिह्न",
+      "question": "'नागरिक के कर्तव्य' पाठ के अनुसार नागरिक का कर्तव्य क्या है?",
+      "correct_answer": "देश के नियमों का पालन करना",
+      "incorrect_answers": [
+        "कर न देना",
+        "सड़क गंदी करना",
+        "मतदान न करना"
+      ]
+    },
+    {
+      "name": "Hindi",
+      "subject": "Hindi",
+      "chapter": "पूरक वाचन और विराम चिह्न",
+      "question": "प्रश्नवाचक चिह्न कौन-सा है?",
+      "correct_answer": "?",
+      "incorrect_answers": [
+        "!",
+        ",",
+        ";"
+      ]
+    },
+    {
+      "name": "Hindi",
+      "subject": "Hindi",
+      "chapter": "पूरक वाचन और विराम चिह्न",
+      "question": "पूर्ण विराम चिह्न कौन-सा है?",
+      "correct_answer": "।",
+      "incorrect_answers": [
+        "?",
+        ",",
+        "!"
+      ]
+    },
+    {
+      "name": "Hindi",
+      "subject": "Hindi",
+      "chapter": "पूरक वाचन और विराम चिह्न",
+      "question": "विस्मयादिबोधक चिह्न कौन-सा है?",
+      "correct_answer": "!",
+      "incorrect_answers": [
+        "?",
+        ";",
+        "-"
+      ]
+    }
+  ]
+}

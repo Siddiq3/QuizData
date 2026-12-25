@@ -1,0 +1,100 @@
+{
+  "results": [
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Prose: Colours of Silence",
+      "question": "'Colours of Silence' is about the artist",
+      "correct_answer": "Satish Gujral",
+      "incorrect_answers": [
+        "Ravi Shankar",
+        "M.F. Husain",
+        "Anant"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Prose: Colours of Silence",
+      "question": "Satish lost his",
+      "correct_answer": "hearing",
+      "incorrect_answers": [
+        "sight",
+        "speech from birth",
+        "right hand"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Prose: Colours of Silence",
+      "question": "Satish met with an accident while on a holiday in",
+      "correct_answer": "Kashmir",
+      "incorrect_answers": [
+        "Goa",
+        "Mysore",
+        "Simla"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Prose: Colours of Silence",
+      "question": "Satish fell from a",
+      "correct_answer": "rickety bridge",
+      "incorrect_answers": [
+        "horse",
+        "tall tree",
+        "moving train"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Prose: Colours of Silence",
+      "question": "The first thing that Satish drew was a",
+      "correct_answer": "bird",
+      "incorrect_answers": [
+        "horse",
+        "house",
+        "river"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Prose: Colours of Silence",
+      "question": "Satish's father was",
+      "correct_answer": "Avtar Narain",
+      "incorrect_answers": [
+        "Inder",
+        "Baleshwar",
+        "Ravi Shankar"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Prose: Colours of Silence",
+      "question": "Satish went to the Mayo School of Arts in",
+      "correct_answer": "Lahore",
+      "incorrect_answers": [
+        "Delhi",
+        "Mumbai",
+        "Kolkata"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Prose: Colours of Silence",
+      "question": "Colours of Silence teaches us that",
+      "correct_answer": "a disability cannot stop a determined person",
+      "incorrect_answers": [
+        "art is a waste of time",
+        "schools should not teach art",
+        "only healthy people succeed"
+      ]
+    }
+  ]
+}

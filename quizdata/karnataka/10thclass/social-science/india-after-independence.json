@@ -1,0 +1,124 @@
+{
+  "results": [
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India After Independence",
+      "question": "The first Governor-General of free India was",
+      "correct_answer": "Lord Mountbatten",
+      "incorrect_answers": [
+        "C. Rajagopalachari",
+        "Dr. Rajendra Prasad",
+        "Lord Wavell"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India After Independence",
+      "question": "The leader who united the princely states was",
+      "correct_answer": "Sardar Vallabhbhai Patel",
+      "incorrect_answers": [
+        "Jawaharlal Nehru",
+        "Maulana Azad",
+        "B.R. Ambedkar"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India After Independence",
+      "question": "The first President of India was",
+      "correct_answer": "Dr. Rajendra Prasad",
+      "incorrect_answers": [
+        "C. Rajagopalachari",
+        "Dr. S. Radhakrishnan",
+        "Jawaharlal Nehru"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India After Independence",
+      "question": "The king of Junagadh wanted to join",
+      "correct_answer": "Pakistan",
+      "incorrect_answers": [
+        "Nepal",
+        "Burma",
+        "Sri Lanka"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India After Independence",
+      "question": "Hyderabad joined the Indian Union in",
+      "correct_answer": "1948",
+      "incorrect_answers": [
+        "1956",
+        "1961",
+        "1973"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India After Independence",
+      "question": "Goa was freed from the Portuguese in",
+      "correct_answer": "1961",
+      "incorrect_answers": [
+        "1947",
+        "1954",
+        "1975"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India After Independence",
+      "question": "The head of the States Reorganisation Commission was",
+      "correct_answer": "Fazl Ali",
+      "incorrect_answers": [
+        "K.M. Panikkar",
+        "H.N. Kunzru",
+        "Potti Sriramulu"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India After Independence",
+      "question": "The first state formed on the basis of language (1953) was",
+      "correct_answer": "Andhra",
+      "incorrect_answers": [
+        "Karnataka",
+        "Kerala",
+        "Gujarat"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India After Independence",
+      "question": "Mysore State was renamed Karnataka in",
+      "correct_answer": "1973",
+      "incorrect_answers": [
+        "1956",
+        "1950",
+        "1969"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India After Independence",
+      "question": "The States Reorganisation Act came into force in",
+      "correct_answer": "1956",
+      "incorrect_answers": [
+        "1947",
+        "1953",
+        "1973"
+      ]
+    }
+  ]
+}

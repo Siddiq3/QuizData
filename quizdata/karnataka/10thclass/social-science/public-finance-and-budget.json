@@ -1,0 +1,112 @@
+{
+  "results": [
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Public Finance and Budget",
+      "question": "The financial year of the Government of India is from",
+      "correct_answer": "1 April to 31 March",
+      "incorrect_answers": [
+        "1 January to 31 December",
+        "1 July to 30 June",
+        "1 June to 31 May"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Public Finance and Budget",
+      "question": "The Union Budget is presented in the Lok Sabha by the",
+      "correct_answer": "Finance Minister",
+      "incorrect_answers": [
+        "President",
+        "Prime Minister's secretary",
+        "RBI Governor"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Public Finance and Budget",
+      "question": "Which is a direct tax?",
+      "correct_answer": "Income tax",
+      "incorrect_answers": [
+        "GST",
+        "Import duty",
+        "Excise duty"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Public Finance and Budget",
+      "question": "Which is an indirect tax?",
+      "correct_answer": "Import and export tax",
+      "incorrect_answers": [
+        "Income tax",
+        "Company tax",
+        "Stamp duty"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Public Finance and Budget",
+      "question": "GST came into force in India in",
+      "correct_answer": "2017",
+      "incorrect_answers": [
+        "2010",
+        "1991",
+        "2020"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Public Finance and Budget",
+      "question": "A budget in which expenditure is more than income is a",
+      "correct_answer": "deficit budget",
+      "incorrect_answers": [
+        "surplus budget",
+        "balanced budget",
+        "zero budget"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Public Finance and Budget",
+      "question": "A budget in which income is more than expenditure is a",
+      "correct_answer": "surplus budget",
+      "incorrect_answers": [
+        "deficit budget",
+        "balanced budget",
+        "interim budget"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Public Finance and Budget",
+      "question": "The income and expenditure of a government is called",
+      "correct_answer": "public finance",
+      "incorrect_answers": [
+        "private finance",
+        "barter",
+        "personal finance"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Public Finance and Budget",
+      "question": "The policy of the government on income, spending and debt is",
+      "correct_answer": "fiscal policy",
+      "incorrect_answers": [
+        "foreign policy",
+        "forest policy",
+        "education policy"
+      ]
+    }
+  ]
+}

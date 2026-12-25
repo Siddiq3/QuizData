@@ -1,0 +1,124 @@
+{
+  "results": [
+    {
+      "name": "Kannada",
+      "subject": "Kannada",
+      "chapter": "ವ್ಯಾಕರಣ: ಛಂದಸ್ಸು ಮತ್ತು ಅಲಂಕಾರ",
+      "question": "ಲಘು ಅಕ್ಷರಕ್ಕೆ ಎಷ್ಟು ಮಾತ್ರೆ?",
+      "correct_answer": "ಒಂದು",
+      "incorrect_answers": [
+        "ಎರಡು",
+        "ಮೂರು",
+        "ನಾಲ್ಕು"
+      ]
+    },
+    {
+      "name": "Kannada",
+      "subject": "Kannada",
+      "chapter": "ವ್ಯಾಕರಣ: ಛಂದಸ್ಸು ಮತ್ತು ಅಲಂಕಾರ",
+      "question": "ಗುರು ಅಕ್ಷರಕ್ಕೆ ಎಷ್ಟು ಮಾತ್ರೆ?",
+      "correct_answer": "ಎರಡು",
+      "incorrect_answers": [
+        "ಒಂದು",
+        "ಮೂರು",
+        "ನಾಲ್ಕು"
+      ]
+    },
+    {
+      "name": "Kannada",
+      "subject": "Kannada",
+      "chapter": "ವ್ಯಾಕರಣ: ಛಂದಸ್ಸು ಮತ್ತು ಅಲಂಕಾರ",
+      "question": "ಷಟ್ಪದಿಯಲ್ಲಿ ಎಷ್ಟು ಸಾಲುಗಳಿರುತ್ತವೆ?",
+      "correct_answer": "ಆರು",
+      "incorrect_answers": [
+        "ನಾಲ್ಕು",
+        "ಎಂಟು",
+        "ಮೂರು"
+      ]
+    },
+    {
+      "name": "Kannada",
+      "subject": "Kannada",
+      "chapter": "ವ್ಯಾಕರಣ: ಛಂದಸ್ಸು ಮತ್ತು ಅಲಂಕಾರ",
+      "question": "ಕಂದ ಪದ್ಯದಲ್ಲಿ ಎಷ್ಟು ಸಾಲುಗಳಿರುತ್ತವೆ?",
+      "correct_answer": "ನಾಲ್ಕು",
+      "incorrect_answers": [
+        "ಆರು",
+        "ಎಂಟು",
+        "ಎರಡು"
+      ]
+    },
+    {
+      "name": "Kannada",
+      "subject": "Kannada",
+      "chapter": "ವ್ಯಾಕರಣ: ಛಂದಸ್ಸು ಮತ್ತು ಅಲಂಕಾರ",
+      "question": "ಅಕ್ಷರಗಣದ ಪ್ರತಿ ಗಣದಲ್ಲಿ ಎಷ್ಟು ಅಕ್ಷರಗಳಿರುತ್ತವೆ?",
+      "correct_answer": "ಮೂರು",
+      "incorrect_answers": [
+        "ನಾಲ್ಕು",
+        "ಐದು",
+        "ಎರಡು"
+      ]
+    },
+    {
+      "name": "Kannada",
+      "subject": "Kannada",
+      "chapter": "ವ್ಯಾಕರಣ: ಛಂದಸ್ಸು ಮತ್ತು ಅಲಂಕಾರ",
+      "question": "ಉತ್ಪಲಮಾಲಾ ವೃತ್ತದ ಪ್ರತಿ ಸಾಲಿನಲ್ಲಿ ಎಷ್ಟು ಅಕ್ಷರಗಳಿರುತ್ತವೆ?",
+      "correct_answer": "20",
+      "incorrect_answers": [
+        "19",
+        "21",
+        "22"
+      ]
+    },
+    {
+      "name": "Kannada",
+      "subject": "Kannada",
+      "chapter": "ವ್ಯಾಕರಣ: ಛಂದಸ್ಸು ಮತ್ತು ಅಲಂಕಾರ",
+      "question": "ಚಂಪಕಮಾಲಾ ವೃತ್ತದ ಪ್ರತಿ ಸಾಲಿನಲ್ಲಿ ಎಷ್ಟು ಅಕ್ಷರಗಳಿರುತ್ತವೆ?",
+      "correct_answer": "21",
+      "incorrect_answers": [
+        "20",
+        "19",
+        "22"
+      ]
+    },
+    {
+      "name": "Kannada",
+      "subject": "Kannada",
+      "chapter": "ವ್ಯಾಕರಣ: ಛಂದಸ್ಸು ಮತ್ತು ಅಲಂಕಾರ",
+      "question": "'ಸೀತೆಯ ಮುಖ ಕಮಲದಂತೆ ಅರಳಿತು' - ಈ ವಾಕ್ಯದಲ್ಲಿರುವ ಅಲಂಕಾರ ಯಾವುದು?",
+      "correct_answer": "ಉಪಮಾಲಂಕಾರ",
+      "incorrect_answers": [
+        "ರೂಪಕಾಲಂಕಾರ",
+        "ಶ್ಲೇಷಾಲಂಕಾರ",
+        "ದೃಷ್ಟಾಂತಾಲಂಕಾರ"
+      ]
+    },
+    {
+      "name": "Kannada",
+      "subject": "Kannada",
+      "chapter": "ವ್ಯಾಕರಣ: ಛಂದಸ್ಸು ಮತ್ತು ಅಲಂಕಾರ",
+      "question": "'ಸೀತೆಯ ಮುಖಕಮಲ ಅರಳಿತು' - ಈ ವಾಕ್ಯದಲ್ಲಿರುವ ಅಲಂಕಾರ ಯಾವುದು?",
+      "correct_answer": "ರೂಪಕಾಲಂಕಾರ",
+      "incorrect_answers": [
+        "ಉಪಮಾಲಂಕಾರ",
+        "ಶ್ಲೇಷಾಲಂಕಾರ",
+        "ಯಮಕಾಲಂಕಾರ"
+      ]
+    },
+    {
+      "name": "Kannada",
+      "subject": "Kannada",
+      "chapter": "ವ್ಯಾಕರಣ: ಛಂದಸ್ಸು ಮತ್ತು ಅಲಂಕಾರ",
+      "question": "ಒಂದು ಪದಕ್ಕೆ ಹಲವು ಅರ್ಥ ಬರುವ ಅಲಂಕಾರ ಯಾವುದು?",
+      "correct_answer": "ಶ್ಲೇಷಾಲಂಕಾರ",
+      "incorrect_answers": [
+        "ಉಪಮಾಲಂಕಾರ",
+        "ರೂಪಕಾಲಂಕಾರ",
+        "ಉತ್ಪ್ರೇಕ್ಷಾಲಂಕಾರ"
+      ]
+    }
+  ]
+}

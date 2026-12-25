@@ -3,1201 +3,289 @@
     {
       "name": "Science",
       "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "In \"How Do Organisms Reproduce\", which statement is most accurate about asexual reproduction?",
-      "correct_answer": "Asexual Reproduction is central when assumptions are stated clearly and checked against context.",
+      "chapter": "How do Organisms Reproduce?",
+      "question": "Hydra reproduces asexually by",
+      "correct_answer": "budding",
       "incorrect_answers": [
-        "How Do Organisms Reproduce Application can replace all chapter logic without assumptions.",
-        "Reproductive Health is valid only if core conditions are ignored.",
-        "How Do Organisms Reproduce Inference is a memory cue, not a defensible explanation."
+        "fragmentation",
+        "spore formation",
+        "vegetative propagation"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "A learner applies sexual reproduction in a new problem from \"How Do Organisms Reproduce\". What is the best first step?",
-      "correct_answer": "Define conditions, apply sexual reproduction stepwise, and verify the conclusion with evidence.",
+      "chapter": "How do Organisms Reproduce?",
+      "question": "Amoeba reproduces by",
+      "correct_answer": "binary fission",
       "incorrect_answers": [
-        "Start from How Do Organisms Reproduce application and skip checking constraints.",
-        "Use reproductive health as a shortcut and avoid interpretation.",
-        "Pick How Do Organisms Reproduce inference by intuition and finalise without verification."
+        "budding",
+        "grafting",
+        "layering"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "Which option shows a valid example of fertilisation in \"How Do Organisms Reproduce\"?",
-      "correct_answer": "An example where fertilisation is used with correct assumptions and justified reasoning.",
+      "chapter": "How do Organisms Reproduce?",
+      "question": "The male reproductive part of a flower is the",
+      "correct_answer": "stamen",
       "incorrect_answers": [
-        "An example where How Do Organisms Reproduce application is used without relevance to chapter context.",
-        "An example where asexual reproduction is memorised but not applied logically.",
-        "An example where reproductive health is stated without evidence."
+        "pistil",
+        "sepal",
+        "petal"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "Choose the most defensible correction for this claim in \"How Do Organisms Reproduce\": \"reproductive health works without constraints.\"",
-      "correct_answer": "Reproductive Health works only when chapter-specific constraints and definitions are satisfied.",
+      "chapter": "How do Organisms Reproduce?",
+      "question": "Transfer of pollen from the anther to the stigma is called",
+      "correct_answer": "pollination",
       "incorrect_answers": [
-        "How Do Organisms Reproduce Framework removes the need for all constraints in every case.",
-        "How Do Organisms Reproduce is always equivalent to reproductive health, regardless of context.",
-        "How Do Organisms Reproduce Application is enough even when data contradict the claim."
+        "fertilisation",
+        "germination",
+        "ovulation"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "Assertion-Reason in \"How Do Organisms Reproduce\": Assertion: How Do Organisms Reproduce is useful. Reason: It must still be validated. Pick the correct option.",
-      "correct_answer": "Both Assertion and Reason are true, and the Reason correctly supports the Assertion.",
+      "chapter": "How do Organisms Reproduce?",
+      "question": "Fertilisation in humans normally takes place in the",
+      "correct_answer": "fallopian tube",
       "incorrect_answers": [
-        "Both are true, but the Reason does not explain the Assertion.",
-        "Assertion is true, but Reason is false.",
-        "Assertion is false, but Reason is true."
+        "uterus",
+        "ovary",
+        "vagina"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "In \"How Do Organisms Reproduce\", which mismatch is incorrect?",
-      "correct_answer": "How Do Organisms Reproduce Framework - applied with definitions, constraints, and evidence.",
+      "chapter": "How do Organisms Reproduce?",
+      "question": "The number of chromosomes in a normal human body cell is",
+      "correct_answer": "46",
       "incorrect_answers": [
-        "Reproductive Health - applied without confirming assumptions.",
-        "Sexual Reproduction - interpreted against contradictory data.",
-        "Asexual Reproduction - concluded before checking consistency."
+        "23",
+        "44",
+        "48"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "Which interpretation is strongest when How Do Organisms Reproduce application and chapter evidence appear to conflict?",
-      "correct_answer": "Re-examine assumptions, validate data quality, and reconcile using chapter principles.",
+      "chapter": "How do Organisms Reproduce?",
+      "question": "The type of cell division that halves the chromosome number is",
+      "correct_answer": "meiosis",
       "incorrect_answers": [
-        "Retain the first answer and ignore conflicting evidence.",
-        "Discard chapter logic and choose the shortest statement.",
-        "Treat all options as equivalent without analysis."
+        "mitosis",
+        "binary fission",
+        "budding"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "Which inference is most rigorous for How Do Organisms Reproduce inference in \"How Do Organisms Reproduce\"?",
-      "correct_answer": "The inference that links How Do Organisms Reproduce inference to evidence, limits, and justified conclusion.",
+      "chapter": "How do Organisms Reproduce?",
+      "question": "After fertilisation, the ovary of a flower develops into the",
+      "correct_answer": "fruit",
       "incorrect_answers": [
-        "An inference that substitutes reproductive health without checking relevance.",
-        "An inference that cites sexual reproduction but skips logical steps.",
-        "An inference that repeats asexual reproduction without interpretation."
+        "seed",
+        "root",
+        "leaf"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "In \"How Do Organisms Reproduce\", which response applies asexual reproduction using correct assumptions, evidence, and verification? (Practice Set 9)",
-      "correct_answer": "Apply asexual reproduction stepwise, validate constraints, and justify with chapter context.",
+      "chapter": "How do Organisms Reproduce?",
+      "question": "The organ that supplies food and oxygen to the growing foetus is the",
+      "correct_answer": "placenta",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "ovary",
+        "cervix",
+        "oviduct"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "In \"How Do Organisms Reproduce\", which response applies sexual reproduction using correct assumptions, evidence, and verification? (Practice Set 10)",
-      "correct_answer": "Apply sexual reproduction stepwise, validate constraints, and justify with chapter context.",
+      "chapter": "How do Organisms Reproduce?",
+      "question": "HIV stands for",
+      "correct_answer": "Human Immunodeficiency Virus",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "Human Infection Virus",
+        "Human Immunity Vaccine",
+        "Hybrid Immunodeficiency Virus"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "In \"How Do Organisms Reproduce\", which response applies fertilisation using correct assumptions, evidence, and verification? (Practice Set 11)",
-      "correct_answer": "Apply fertilisation stepwise, validate constraints, and justify with chapter context.",
+      "chapter": "How do Organisms Reproduce?",
+      "question": "AIDS stands for",
+      "correct_answer": "Acquired Immune Deficiency Syndrome",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "Acquired Infection Disease Symptom",
+        "Active Immune Deficiency State",
+        "Auto Immune Disease Syndrome"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "In \"How Do Organisms Reproduce\", which response applies reproductive health using correct assumptions, evidence, and verification? (Practice Set 12)",
-      "correct_answer": "Apply reproductive health stepwise, validate constraints, and justify with chapter context.",
+      "chapter": "How do Organisms Reproduce?",
+      "question": "DNA stands for",
+      "correct_answer": "Deoxyribonucleic acid",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "Diribonucleic acid",
+        "Deoxyribose amino acid",
+        "Dinitrogen acid"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "In \"How Do Organisms Reproduce\", which response applies How Do Organisms Reproduce using correct assumptions, evidence, and verification? (Practice Set 13)",
-      "correct_answer": "Apply How Do Organisms Reproduce stepwise, validate constraints, and justify with chapter context.",
+      "chapter": "How do Organisms Reproduce?",
+      "question": "A large germ cell with stored food is the",
+      "correct_answer": "egg (ovum)",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "sperm",
+        "zygote",
+        "spore"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "In \"How Do Organisms Reproduce\", which response applies How Do Organisms Reproduce framework using correct assumptions, evidence, and verification? (Practice Set 14)",
-      "correct_answer": "Apply How Do Organisms Reproduce framework stepwise, validate constraints, and justify with chapter context.",
+      "chapter": "How do Organisms Reproduce?",
+      "question": "Which organism reproduces by regeneration?",
+      "correct_answer": "Planaria",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "Mosquito",
+        "Frog",
+        "Snail"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "In \"How Do Organisms Reproduce\", which response applies How Do Organisms Reproduce application using correct assumptions, evidence, and verification? (Practice Set 15)",
-      "correct_answer": "Apply How Do Organisms Reproduce application stepwise, validate constraints, and justify with chapter context.",
+      "chapter": "How do Organisms Reproduce?",
+      "question": "Which organism reproduces by spore formation?",
+      "correct_answer": "Rhizopus",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "Hydra",
+        "Amoeba",
+        "Planaria"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "In \"How Do Organisms Reproduce\", which response applies How Do Organisms Reproduce inference using correct assumptions, evidence, and verification? (Practice Set 16)",
-      "correct_answer": "Apply How Do Organisms Reproduce inference stepwise, validate constraints, and justify with chapter context.",
+      "chapter": "How do Organisms Reproduce?",
+      "question": "Pollen from a flower lands on the stigma of the same flower. This is",
+      "correct_answer": "self-pollination",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "cross-pollination",
+        "fertilisation",
+        "germination"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "In \"How Do Organisms Reproduce\", which response applies asexual reproduction using correct assumptions, evidence, and verification? (Practice Set 17)",
-      "correct_answer": "Apply asexual reproduction stepwise, validate constraints, and justify with chapter context.",
+      "chapter": "How do Organisms Reproduce?",
+      "question": "The testes produce",
+      "correct_answer": "both sperm and testosterone",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "only sperm",
+        "only testosterone",
+        "sperm and urine"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "In \"How Do Organisms Reproduce\", which response applies sexual reproduction using correct assumptions, evidence, and verification? (Practice Set 18)",
-      "correct_answer": "Apply sexual reproduction stepwise, validate constraints, and justify with chapter context.",
+      "chapter": "How do Organisms Reproduce?",
+      "question": "The testes are located in a sac called the",
+      "correct_answer": "scrotum",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "uterus",
+        "ovary",
+        "placenta"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "In \"How Do Organisms Reproduce\", which response applies fertilisation using correct assumptions, evidence, and verification? (Practice Set 19)",
-      "correct_answer": "Apply fertilisation stepwise, validate constraints, and justify with chapter context.",
+      "chapter": "How do Organisms Reproduce?",
+      "question": "The surgical contraceptive method for men is",
+      "correct_answer": "vasectomy",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "tubectomy",
+        "copper-T",
+        "oral pill"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "In \"How Do Organisms Reproduce\", which response applies reproductive health using correct assumptions, evidence, and verification? (Practice Set 20)",
-      "correct_answer": "Apply reproductive health stepwise, validate constraints, and justify with chapter context.",
+      "chapter": "How do Organisms Reproduce?",
+      "question": "The surgical contraceptive method for women is",
+      "correct_answer": "tubectomy",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "vasectomy",
+        "copper-T",
+        "condom"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "In \"How Do Organisms Reproduce\", which response applies How Do Organisms Reproduce using correct assumptions, evidence, and verification? (Practice Set 21)",
-      "correct_answer": "Apply How Do Organisms Reproduce stepwise, validate constraints, and justify with chapter context.",
+      "chapter": "How do Organisms Reproduce?",
+      "question": "Ovules are present in which part of a flower?",
+      "correct_answer": "Ovary",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "Anther",
+        "Petal",
+        "Sepal"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "In \"How Do Organisms Reproduce\", which response applies How Do Organisms Reproduce framework using correct assumptions, evidence, and verification? (Practice Set 22)",
-      "correct_answer": "Apply How Do Organisms Reproduce framework stepwise, validate constraints, and justify with chapter context.",
+      "chapter": "How do Organisms Reproduce?",
+      "question": "The human gestation period is about",
+      "correct_answer": "nine months",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "six months",
+        "twelve months",
+        "three months"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "In \"How Do Organisms Reproduce\", which response applies How Do Organisms Reproduce application using correct assumptions, evidence, and verification? (Practice Set 23)",
-      "correct_answer": "Apply How Do Organisms Reproduce application stepwise, validate constraints, and justify with chapter context.",
+      "chapter": "How do Organisms Reproduce?",
+      "question": "Budding in yeast is best seen when the sugar solution is kept in a",
+      "correct_answer": "warm place",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "refrigerator",
+        "freezer",
+        "vacuum"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "In \"How Do Organisms Reproduce\", which response applies How Do Organisms Reproduce inference using correct assumptions, evidence, and verification? (Practice Set 24)",
-      "correct_answer": "Apply How Do Organisms Reproduce inference stepwise, validate constraints, and justify with chapter context.",
+      "chapter": "How do Organisms Reproduce?",
+      "question": "A sexually transmitted disease is",
+      "correct_answer": "gonorrhoea",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "In \"How Do Organisms Reproduce\", which response applies asexual reproduction using correct assumptions, evidence, and verification? (Practice Set 25)",
-      "correct_answer": "Apply asexual reproduction stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "In \"How Do Organisms Reproduce\", which response applies sexual reproduction using correct assumptions, evidence, and verification? (Practice Set 26)",
-      "correct_answer": "Apply sexual reproduction stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "In \"How Do Organisms Reproduce\", which response applies fertilisation using correct assumptions, evidence, and verification? (Practice Set 27)",
-      "correct_answer": "Apply fertilisation stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "In \"How Do Organisms Reproduce\", which response applies reproductive health using correct assumptions, evidence, and verification? (Practice Set 28)",
-      "correct_answer": "Apply reproductive health stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "In \"How Do Organisms Reproduce\", which response applies How Do Organisms Reproduce using correct assumptions, evidence, and verification? (Practice Set 29)",
-      "correct_answer": "Apply How Do Organisms Reproduce stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "In \"How Do Organisms Reproduce\", which response applies How Do Organisms Reproduce framework using correct assumptions, evidence, and verification? (Practice Set 30)",
-      "correct_answer": "Apply How Do Organisms Reproduce framework stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "In \"How Do Organisms Reproduce\", which response applies How Do Organisms Reproduce application using correct assumptions, evidence, and verification? (Practice Set 31)",
-      "correct_answer": "Apply How Do Organisms Reproduce application stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "In \"How Do Organisms Reproduce\", which response applies How Do Organisms Reproduce inference using correct assumptions, evidence, and verification? (Practice Set 32)",
-      "correct_answer": "Apply How Do Organisms Reproduce inference stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "In \"How Do Organisms Reproduce\", which response applies asexual reproduction using correct assumptions, evidence, and verification? (Practice Set 33)",
-      "correct_answer": "Apply asexual reproduction stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "In \"How Do Organisms Reproduce\", which response applies sexual reproduction using correct assumptions, evidence, and verification? (Practice Set 34)",
-      "correct_answer": "Apply sexual reproduction stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "In \"How Do Organisms Reproduce\", which response applies fertilisation using correct assumptions, evidence, and verification? (Practice Set 35)",
-      "correct_answer": "Apply fertilisation stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "In \"How Do Organisms Reproduce\", which response applies reproductive health using correct assumptions, evidence, and verification? (Practice Set 36)",
-      "correct_answer": "Apply reproductive health stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "In \"How Do Organisms Reproduce\", which response applies How Do Organisms Reproduce using correct assumptions, evidence, and verification? (Practice Set 37)",
-      "correct_answer": "Apply How Do Organisms Reproduce stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "In \"How Do Organisms Reproduce\", which response applies How Do Organisms Reproduce framework using correct assumptions, evidence, and verification? (Practice Set 38)",
-      "correct_answer": "Apply How Do Organisms Reproduce framework stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "In \"How Do Organisms Reproduce\", which response applies How Do Organisms Reproduce application using correct assumptions, evidence, and verification? (Practice Set 39)",
-      "correct_answer": "Apply How Do Organisms Reproduce application stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "In \"How Do Organisms Reproduce\", which response applies How Do Organisms Reproduce inference using correct assumptions, evidence, and verification? (Practice Set 40)",
-      "correct_answer": "Apply How Do Organisms Reproduce inference stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "In \"How Do Organisms Reproduce\", which response applies asexual reproduction using correct assumptions, evidence, and verification? (Practice Set 41)",
-      "correct_answer": "Apply asexual reproduction stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "In \"How Do Organisms Reproduce\", which response applies sexual reproduction using correct assumptions, evidence, and verification? (Practice Set 42)",
-      "correct_answer": "Apply sexual reproduction stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "In \"How Do Organisms Reproduce\", which response applies fertilisation using correct assumptions, evidence, and verification? (Practice Set 43)",
-      "correct_answer": "Apply fertilisation stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "In \"How Do Organisms Reproduce\", which response applies reproductive health using correct assumptions, evidence, and verification? (Practice Set 44)",
-      "correct_answer": "Apply reproductive health stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "In \"How Do Organisms Reproduce\", which response applies How Do Organisms Reproduce using correct assumptions, evidence, and verification? (Practice Set 45)",
-      "correct_answer": "Apply How Do Organisms Reproduce stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "In \"How Do Organisms Reproduce\", which response applies How Do Organisms Reproduce framework using correct assumptions, evidence, and verification? (Practice Set 46)",
-      "correct_answer": "Apply How Do Organisms Reproduce framework stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "In \"How Do Organisms Reproduce\", which response applies How Do Organisms Reproduce application using correct assumptions, evidence, and verification? (Practice Set 47)",
-      "correct_answer": "Apply How Do Organisms Reproduce application stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "In \"How Do Organisms Reproduce\", which response applies How Do Organisms Reproduce inference using correct assumptions, evidence, and verification? (Practice Set 48)",
-      "correct_answer": "Apply How Do Organisms Reproduce inference stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "In \"How Do Organisms Reproduce\", which response applies asexual reproduction using correct assumptions, evidence, and verification? (Practice Set 49)",
-      "correct_answer": "Apply asexual reproduction stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "In \"How Do Organisms Reproduce\", which response applies sexual reproduction using correct assumptions, evidence, and verification? (Practice Set 50)",
-      "correct_answer": "Apply sexual reproduction stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "In \"How Do Organisms Reproduce\", which response applies fertilisation using correct assumptions, evidence, and verification? (Practice Set 51)",
-      "correct_answer": "Apply fertilisation stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "In \"How Do Organisms Reproduce\", which response applies reproductive health using correct assumptions, evidence, and verification? (Practice Set 52)",
-      "correct_answer": "Apply reproductive health stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "In \"How Do Organisms Reproduce\", which response applies How Do Organisms Reproduce using correct assumptions, evidence, and verification? (Practice Set 53)",
-      "correct_answer": "Apply How Do Organisms Reproduce stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "In \"How Do Organisms Reproduce\", which response applies How Do Organisms Reproduce framework using correct assumptions, evidence, and verification? (Practice Set 54)",
-      "correct_answer": "Apply How Do Organisms Reproduce framework stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "In \"How Do Organisms Reproduce\", which response applies How Do Organisms Reproduce application using correct assumptions, evidence, and verification? (Practice Set 55)",
-      "correct_answer": "Apply How Do Organisms Reproduce application stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "In \"How Do Organisms Reproduce\", which response applies How Do Organisms Reproduce inference using correct assumptions, evidence, and verification? (Practice Set 56)",
-      "correct_answer": "Apply How Do Organisms Reproduce inference stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "In \"How Do Organisms Reproduce\", which response applies asexual reproduction using correct assumptions, evidence, and verification? (Practice Set 57)",
-      "correct_answer": "Apply asexual reproduction stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "In \"How Do Organisms Reproduce\", which response applies sexual reproduction using correct assumptions, evidence, and verification? (Practice Set 58)",
-      "correct_answer": "Apply sexual reproduction stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "In \"How Do Organisms Reproduce\", which response applies fertilisation using correct assumptions, evidence, and verification? (Practice Set 59)",
-      "correct_answer": "Apply fertilisation stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "In \"How Do Organisms Reproduce\", which response applies reproductive health using correct assumptions, evidence, and verification? (Practice Set 60)",
-      "correct_answer": "Apply reproductive health stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "In \"How Do Organisms Reproduce\", which response applies How Do Organisms Reproduce using correct assumptions, evidence, and verification? (Practice Set 61)",
-      "correct_answer": "Apply How Do Organisms Reproduce stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "In \"How Do Organisms Reproduce\", which response applies How Do Organisms Reproduce framework using correct assumptions, evidence, and verification? (Practice Set 62)",
-      "correct_answer": "Apply How Do Organisms Reproduce framework stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "In \"How Do Organisms Reproduce\", which response applies How Do Organisms Reproduce application using correct assumptions, evidence, and verification? (Practice Set 63)",
-      "correct_answer": "Apply How Do Organisms Reproduce application stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "In \"How Do Organisms Reproduce\", which response applies How Do Organisms Reproduce inference using correct assumptions, evidence, and verification? (Practice Set 64)",
-      "correct_answer": "Apply How Do Organisms Reproduce inference stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "In \"How Do Organisms Reproduce\", which response applies asexual reproduction using correct assumptions, evidence, and verification? (Practice Set 65)",
-      "correct_answer": "Apply asexual reproduction stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "In \"How Do Organisms Reproduce\", which response applies sexual reproduction using correct assumptions, evidence, and verification? (Practice Set 66)",
-      "correct_answer": "Apply sexual reproduction stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "In \"How Do Organisms Reproduce\", which response applies fertilisation using correct assumptions, evidence, and verification? (Practice Set 67)",
-      "correct_answer": "Apply fertilisation stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "In \"How Do Organisms Reproduce\", which response applies reproductive health using correct assumptions, evidence, and verification? (Practice Set 68)",
-      "correct_answer": "Apply reproductive health stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "In \"How Do Organisms Reproduce\", which response applies How Do Organisms Reproduce using correct assumptions, evidence, and verification? (Practice Set 69)",
-      "correct_answer": "Apply How Do Organisms Reproduce stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "In \"How Do Organisms Reproduce\", which response applies How Do Organisms Reproduce framework using correct assumptions, evidence, and verification? (Practice Set 70)",
-      "correct_answer": "Apply How Do Organisms Reproduce framework stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "In \"How Do Organisms Reproduce\", which response applies How Do Organisms Reproduce application using correct assumptions, evidence, and verification? (Practice Set 71)",
-      "correct_answer": "Apply How Do Organisms Reproduce application stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "In \"How Do Organisms Reproduce\", which response applies How Do Organisms Reproduce inference using correct assumptions, evidence, and verification? (Practice Set 72)",
-      "correct_answer": "Apply How Do Organisms Reproduce inference stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "In \"How Do Organisms Reproduce\", which response applies asexual reproduction using correct assumptions, evidence, and verification? (Practice Set 73)",
-      "correct_answer": "Apply asexual reproduction stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "In \"How Do Organisms Reproduce\", which response applies sexual reproduction using correct assumptions, evidence, and verification? (Practice Set 74)",
-      "correct_answer": "Apply sexual reproduction stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "In \"How Do Organisms Reproduce\", which response applies fertilisation using correct assumptions, evidence, and verification? (Practice Set 75)",
-      "correct_answer": "Apply fertilisation stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "In \"How Do Organisms Reproduce\", which response applies reproductive health using correct assumptions, evidence, and verification? (Practice Set 76)",
-      "correct_answer": "Apply reproductive health stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "In \"How Do Organisms Reproduce\", which response applies How Do Organisms Reproduce using correct assumptions, evidence, and verification? (Practice Set 77)",
-      "correct_answer": "Apply How Do Organisms Reproduce stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "In \"How Do Organisms Reproduce\", which response applies How Do Organisms Reproduce framework using correct assumptions, evidence, and verification? (Practice Set 78)",
-      "correct_answer": "Apply How Do Organisms Reproduce framework stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "In \"How Do Organisms Reproduce\", which response applies How Do Organisms Reproduce application using correct assumptions, evidence, and verification? (Practice Set 79)",
-      "correct_answer": "Apply How Do Organisms Reproduce application stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "In \"How Do Organisms Reproduce\", which response applies How Do Organisms Reproduce inference using correct assumptions, evidence, and verification? (Practice Set 80)",
-      "correct_answer": "Apply How Do Organisms Reproduce inference stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "In \"How Do Organisms Reproduce\", which response applies asexual reproduction using correct assumptions, evidence, and verification? (Practice Set 81)",
-      "correct_answer": "Apply asexual reproduction stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "In \"How Do Organisms Reproduce\", which response applies sexual reproduction using correct assumptions, evidence, and verification? (Practice Set 82)",
-      "correct_answer": "Apply sexual reproduction stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "In \"How Do Organisms Reproduce\", which response applies fertilisation using correct assumptions, evidence, and verification? (Practice Set 83)",
-      "correct_answer": "Apply fertilisation stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "In \"How Do Organisms Reproduce\", which response applies reproductive health using correct assumptions, evidence, and verification? (Practice Set 84)",
-      "correct_answer": "Apply reproductive health stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "In \"How Do Organisms Reproduce\", which response applies How Do Organisms Reproduce using correct assumptions, evidence, and verification? (Practice Set 85)",
-      "correct_answer": "Apply How Do Organisms Reproduce stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "In \"How Do Organisms Reproduce\", which response applies How Do Organisms Reproduce framework using correct assumptions, evidence, and verification? (Practice Set 86)",
-      "correct_answer": "Apply How Do Organisms Reproduce framework stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "In \"How Do Organisms Reproduce\", which response applies How Do Organisms Reproduce application using correct assumptions, evidence, and verification? (Practice Set 87)",
-      "correct_answer": "Apply How Do Organisms Reproduce application stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "In \"How Do Organisms Reproduce\", which response applies How Do Organisms Reproduce inference using correct assumptions, evidence, and verification? (Practice Set 88)",
-      "correct_answer": "Apply How Do Organisms Reproduce inference stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "In \"How Do Organisms Reproduce\", which response applies asexual reproduction using correct assumptions, evidence, and verification? (Practice Set 89)",
-      "correct_answer": "Apply asexual reproduction stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "In \"How Do Organisms Reproduce\", which response applies sexual reproduction using correct assumptions, evidence, and verification? (Practice Set 90)",
-      "correct_answer": "Apply sexual reproduction stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "In \"How Do Organisms Reproduce\", which response applies fertilisation using correct assumptions, evidence, and verification? (Practice Set 91)",
-      "correct_answer": "Apply fertilisation stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "In \"How Do Organisms Reproduce\", which response applies reproductive health using correct assumptions, evidence, and verification? (Practice Set 92)",
-      "correct_answer": "Apply reproductive health stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "In \"How Do Organisms Reproduce\", which response applies How Do Organisms Reproduce using correct assumptions, evidence, and verification? (Practice Set 93)",
-      "correct_answer": "Apply How Do Organisms Reproduce stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "In \"How Do Organisms Reproduce\", which response applies How Do Organisms Reproduce framework using correct assumptions, evidence, and verification? (Practice Set 94)",
-      "correct_answer": "Apply How Do Organisms Reproduce framework stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "In \"How Do Organisms Reproduce\", which response applies How Do Organisms Reproduce application using correct assumptions, evidence, and verification? (Practice Set 95)",
-      "correct_answer": "Apply How Do Organisms Reproduce application stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "In \"How Do Organisms Reproduce\", which response applies How Do Organisms Reproduce inference using correct assumptions, evidence, and verification? (Practice Set 96)",
-      "correct_answer": "Apply How Do Organisms Reproduce inference stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "In \"How Do Organisms Reproduce\", which response applies asexual reproduction using correct assumptions, evidence, and verification? (Practice Set 97)",
-      "correct_answer": "Apply asexual reproduction stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "In \"How Do Organisms Reproduce\", which response applies sexual reproduction using correct assumptions, evidence, and verification? (Practice Set 98)",
-      "correct_answer": "Apply sexual reproduction stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "In \"How Do Organisms Reproduce\", which response applies fertilisation using correct assumptions, evidence, and verification? (Practice Set 99)",
-      "correct_answer": "Apply fertilisation stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "How Do Organisms Reproduce",
-      "question": "In \"How Do Organisms Reproduce\", which response applies reproductive health using correct assumptions, evidence, and verification? (Practice Set 100)",
-      "correct_answer": "Apply reproductive health stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "malaria",
+        "scurvy",
+        "goitre"
       ]
     }
   ]

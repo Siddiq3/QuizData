@@ -1,0 +1,112 @@
+{
+  "results": [
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Collective Behaviour and Protests",
+      "question": "The Chipko Movement is linked with",
+      "correct_answer": "Sunderlal Bahuguna",
+      "incorrect_answers": [
+        "Medha Patkar",
+        "Shivaram Karanth",
+        "Annie Besant"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Collective Behaviour and Protests",
+      "question": "The Appiko Movement took place in the district of",
+      "correct_answer": "Uttara Kannada",
+      "incorrect_answers": [
+        "Kolar",
+        "Bidar",
+        "Mandya"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Collective Behaviour and Protests",
+      "question": "The Narmada Bachao Andolan was led by",
+      "correct_answer": "Medha Patkar",
+      "incorrect_answers": [
+        "Sunderlal Bahuguna",
+        "Vandana Shiva",
+        "Shivaram Karanth"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Collective Behaviour and Protests",
+      "question": "The protest against the Kaiga nuclear plant was led by",
+      "correct_answer": "Dr. Shivaram Karanth",
+      "incorrect_answers": [
+        "Kuvempu",
+        "Medha Patkar",
+        "M. Visvesvaraya"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Collective Behaviour and Protests",
+      "question": "The Silent Valley Movement took place in",
+      "correct_answer": "Kerala",
+      "incorrect_answers": [
+        "Karnataka",
+        "Gujarat",
+        "Odisha"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Collective Behaviour and Protests",
+      "question": "The Chipko Movement aimed to protect",
+      "correct_answer": "trees",
+      "incorrect_answers": [
+        "rivers from floods",
+        "temples",
+        "factories"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Collective Behaviour and Protests",
+      "question": "A crowd that becomes violent and destroys property is a",
+      "correct_answer": "mob",
+      "incorrect_answers": [
+        "family",
+        "panchayat",
+        "cooperative"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Collective Behaviour and Protests",
+      "question": "The word 'Appiko' in Kannada means to",
+      "correct_answer": "embrace",
+      "incorrect_answers": [
+        "cut",
+        "plant",
+        "sell"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Collective Behaviour and Protests",
+      "question": "Women Self-Help Groups are mainly formed by",
+      "correct_answer": "poor rural women",
+      "incorrect_answers": [
+        "factory owners",
+        "landlords",
+        "foreign traders"
+      ]
+    }
+  ]
+}

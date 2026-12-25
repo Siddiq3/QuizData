@@ -1,0 +1,124 @@
+{
+  "results": [
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "The First War of Indian Independence (1857)",
+      "question": "The immediate cause of the 1857 revolt was the",
+      "correct_answer": "greased cartridges of the Enfield rifle",
+      "incorrect_answers": [
+        "partition of Bengal",
+        "Salt Act",
+        "Rowlatt Act"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "The First War of Indian Independence (1857)",
+      "question": "The soldier who killed a British officer at Barrackpore was",
+      "correct_answer": "Mangal Pandey",
+      "incorrect_answers": [
+        "Tatya Tope",
+        "Nana Saheb",
+        "Kunwar Singh"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "The First War of Indian Independence (1857)",
+      "question": "The Mughal emperor declared leader of the 1857 revolt was",
+      "correct_answer": "Bahadur Shah II",
+      "incorrect_answers": [
+        "Akbar II",
+        "Aurangzeb",
+        "Shah Alam II"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "The First War of Indian Independence (1857)",
+      "question": "The revolt at Kanpur was led by",
+      "correct_answer": "Nana Saheb",
+      "incorrect_answers": [
+        "Rani Lakshmibai",
+        "Mangal Pandey",
+        "Venkatappa Nayaka"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "The First War of Indian Independence (1857)",
+      "question": "The brave queen who fought from Jhansi was",
+      "correct_answer": "Rani Lakshmibai",
+      "incorrect_answers": [
+        "Rani Chennamma",
+        "Begum Hazrat Mahal",
+        "Rani Abbakka"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "The First War of Indian Independence (1857)",
+      "question": "The sepoys who began the revolt in May 1857 marched to Delhi from",
+      "correct_answer": "Meerut",
+      "incorrect_answers": [
+        "Kanpur",
+        "Lucknow",
+        "Gwalior"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "The First War of Indian Independence (1857)",
+      "question": "Which was an economic cause of the 1857 revolt?",
+      "correct_answer": "Ruin of Indian handicrafts",
+      "incorrect_answers": [
+        "Greased cartridges",
+        "Doctrine of Lapse",
+        "Low rank of Indian soldiers"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "The First War of Indian Independence (1857)",
+      "question": "Which was a political cause of the 1857 revolt?",
+      "correct_answer": "Doctrine of Lapse",
+      "incorrect_answers": [
+        "Heavy land tax",
+        "Ruin of weavers",
+        "Low pay of soldiers"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "The First War of Indian Independence (1857)",
+      "question": "After 1857, the rule of India passed to the",
+      "correct_answer": "British Crown",
+      "incorrect_answers": [
+        "Mughal emperor",
+        "Indian princes",
+        "French Company"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "The First War of Indian Independence (1857)",
+      "question": "The Commission that took back gifted lands was the",
+      "correct_answer": "Inam Commission",
+      "incorrect_answers": [
+        "Simon Commission",
+        "Hunter Commission",
+        "Planning Commission"
+      ]
+    }
+  ]
+}

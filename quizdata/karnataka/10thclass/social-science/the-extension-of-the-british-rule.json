@@ -1,0 +1,100 @@
+{
+  "results": [
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "The Extension of the British Rule",
+      "question": "The Subsidiary Alliance was introduced by",
+      "correct_answer": "Lord Wellesley",
+      "incorrect_answers": [
+        "Lord Dalhousie",
+        "Lord Cornwallis",
+        "Lord Curzon"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "The Extension of the British Rule",
+      "question": "The Doctrine of Lapse was introduced by",
+      "correct_answer": "Lord Dalhousie",
+      "incorrect_answers": [
+        "Lord Wellesley",
+        "Lord Bentinck",
+        "Robert Clive"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "The Extension of the British Rule",
+      "question": "The First Anglo-Maratha War ended with the treaty of",
+      "correct_answer": "Salbai",
+      "incorrect_answers": [
+        "Madras",
+        "Mangalore",
+        "Lahore"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "The Extension of the British Rule",
+      "question": "Which state was among the first to accept the Subsidiary Alliance?",
+      "correct_answer": "Hyderabad",
+      "incorrect_answers": [
+        "Punjab",
+        "Satara",
+        "Jhansi"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "The Extension of the British Rule",
+      "question": "Under the Doctrine of Lapse, a ruler without a natural heir could not pass the throne to",
+      "correct_answer": "an adopted son",
+      "incorrect_answers": [
+        "his own son",
+        "his own grandson",
+        "his eldest son"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "The Extension of the British Rule",
+      "question": "Under the Subsidiary Alliance, an Indian king had to keep in his state",
+      "correct_answer": "a British army and a Resident",
+      "incorrect_answers": [
+        "a French army and a governor",
+        "a Dutch factory and a viceroy",
+        "a Portuguese fleet and a priest"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "The Extension of the British Rule",
+      "question": "Which state was annexed under the Doctrine of Lapse?",
+      "correct_answer": "Satara",
+      "incorrect_answers": [
+        "Hyderabad",
+        "Mysore",
+        "Travancore"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "The Extension of the British Rule",
+      "question": "The treaty of Lahore (1846) was signed between the British and the",
+      "correct_answer": "Sikhs",
+      "incorrect_answers": [
+        "Marathas",
+        "Nizam",
+        "Dutch"
+      ]
+    }
+  ]
+}

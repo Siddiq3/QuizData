@@ -1,0 +1,100 @@
+{
+  "results": [
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Prose: Dr. B.R. Ambedkar",
+      "question": "Dr. Ambedkar was a voracious",
+      "correct_answer": "reader",
+      "incorrect_answers": [
+        "traveller",
+        "eater",
+        "singer"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Prose: Dr. B.R. Ambedkar",
+      "question": "In New York, Ambedkar bought about 2,000",
+      "correct_answer": "old books",
+      "incorrect_answers": [
+        "newspapers",
+        "paintings",
+        "pens"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Prose: Dr. B.R. Ambedkar",
+      "question": "Ambedkar studied in the USA at",
+      "correct_answer": "Columbia University",
+      "incorrect_answers": [
+        "Harvard University",
+        "Yale University",
+        "Oxford University"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Prose: Dr. B.R. Ambedkar",
+      "question": "The social reformer whose work influenced Ambedkar was",
+      "correct_answer": "Mahatma Phule",
+      "incorrect_answers": [
+        "Lord Curzon",
+        "Derozio",
+        "A.O. Hume"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Prose: Dr. B.R. Ambedkar",
+      "question": "Which amendment of the US Constitution influenced Ambedkar?",
+      "correct_answer": "The 14th Amendment",
+      "incorrect_answers": [
+        "The 1st Amendment",
+        "The 5th Amendment",
+        "The 10th Amendment"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Prose: Dr. B.R. Ambedkar",
+      "question": "Ambedkar was the chairman of the",
+      "correct_answer": "Drafting Committee of the Constitution",
+      "incorrect_answers": [
+        "Planning Commission",
+        "Finance Commission",
+        "Muslim League"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Prose: Dr. B.R. Ambedkar",
+      "question": "In Nehru's first cabinet, Ambedkar was the",
+      "correct_answer": "Law Minister",
+      "incorrect_answers": [
+        "Home Minister",
+        "Finance Minister",
+        "Railway Minister"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Prose: Dr. B.R. Ambedkar",
+      "question": "A newspaper started by Ambedkar was",
+      "correct_answer": "Mook Nayak",
+      "incorrect_answers": [
+        "Kesari",
+        "New India",
+        "Harijan"
+      ]
+    }
+  ]
+}

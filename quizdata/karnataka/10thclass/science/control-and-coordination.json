@@ -4,1200 +4,288 @@
       "name": "Science",
       "subject": "Science",
       "chapter": "Control and Coordination",
-      "question": "In \"Control and Coordination\", which statement is most accurate about nervous coordination?",
-      "correct_answer": "Nervous Coordination is central when assumptions are stated clearly and checked against context.",
+      "question": "The structural and functional unit of the nervous system is the",
+      "correct_answer": "neuron",
       "incorrect_answers": [
-        "Control And Coordination Inference can replace all chapter logic without assumptions.",
-        "Control And Coordination Framework is valid only if core conditions are ignored.",
-        "Control And Coordination is a memory cue, not a defensible explanation."
+        "nephron",
+        "axon hillock",
+        "synapse"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
       "chapter": "Control and Coordination",
-      "question": "A learner applies hormonal control in a new problem from \"Control and Coordination\". What is the best first step?",
-      "correct_answer": "Define conditions, apply hormonal control stepwise, and verify the conclusion with evidence.",
+      "question": "The junction between two neurons is called a",
+      "correct_answer": "synapse",
       "incorrect_answers": [
-        "Start from Control and Coordination application and skip checking constraints.",
-        "Use plant hormones as a shortcut and avoid interpretation.",
-        "Pick Control and Coordination framework by intuition and finalise without verification."
+        "node",
+        "cyton",
+        "dendrite"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
       "chapter": "Control and Coordination",
-      "question": "Which option shows a valid example of reflex action in \"Control and Coordination\"?",
-      "correct_answer": "An example where reflex action is used with correct assumptions and justified reasoning.",
+      "question": "The largest part of the human brain is the",
+      "correct_answer": "cerebrum",
       "incorrect_answers": [
-        "An example where Control and Coordination framework is used without relevance to chapter context.",
-        "An example where hormonal control is memorised but not applied logically.",
-        "An example where Control and Coordination application is stated without evidence."
+        "cerebellum",
+        "medulla oblongata",
+        "midbrain"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
       "chapter": "Control and Coordination",
-      "question": "Choose the most defensible correction for this claim in \"Control and Coordination\": \"plant hormones works without constraints.\"",
-      "correct_answer": "Plant Hormones works only when chapter-specific constraints and definitions are satisfied.",
+      "question": "The part of the brain that maintains body balance is the",
+      "correct_answer": "cerebellum",
       "incorrect_answers": [
-        "Hormonal Control removes the need for all constraints in every case.",
-        "Reflex Action is always equivalent to plant hormones, regardless of context.",
-        "Control And Coordination Inference is enough even when data contradict the claim."
+        "cerebrum",
+        "medulla oblongata",
+        "hypothalamus"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
       "chapter": "Control and Coordination",
-      "question": "Assertion-Reason in \"Control and Coordination\": Assertion: Control and Coordination is useful. Reason: It must still be validated. Pick the correct option.",
-      "correct_answer": "Both Assertion and Reason are true, and the Reason correctly supports the Assertion.",
+      "question": "The hormone that controls the blood sugar level is",
+      "correct_answer": "insulin",
       "incorrect_answers": [
-        "Both are true, but the Reason does not explain the Assertion.",
-        "Assertion is true, but Reason is false.",
-        "Assertion is false, but Reason is true."
+        "thyroxine",
+        "adrenaline",
+        "testosterone"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
       "chapter": "Control and Coordination",
-      "question": "In \"Control and Coordination\", which mismatch is incorrect?",
-      "correct_answer": "Control And Coordination Framework - applied with definitions, constraints, and evidence.",
+      "question": "The hormone released in an emergency is",
+      "correct_answer": "adrenaline",
       "incorrect_answers": [
-        "Control And Coordination Application - applied without confirming assumptions.",
-        "Reflex Action - interpreted against contradictory data.",
-        "Nervous Coordination - concluded before checking consistency."
+        "insulin",
+        "oestrogen",
+        "growth hormone"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
       "chapter": "Control and Coordination",
-      "question": "Which interpretation is strongest when Control and Coordination application and chapter evidence appear to conflict?",
-      "correct_answer": "Re-examine assumptions, validate data quality, and reconcile using chapter principles.",
+      "question": "The gland called the 'master gland' is the",
+      "correct_answer": "pituitary",
       "incorrect_answers": [
-        "Retain the first answer and ignore conflicting evidence.",
-        "Discard chapter logic and choose the shortest statement.",
-        "Treat all options as equivalent without analysis."
+        "thyroid",
+        "pancreas",
+        "adrenal"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
       "chapter": "Control and Coordination",
-      "question": "Which inference is most rigorous for Control and Coordination inference in \"Control and Coordination\"?",
-      "correct_answer": "The inference that links Control and Coordination inference to evidence, limits, and justified conclusion.",
+      "question": "Growth of a shoot towards light is called",
+      "correct_answer": "phototropism",
       "incorrect_answers": [
-        "An inference that substitutes Control and Coordination application without checking relevance.",
-        "An inference that cites nervous coordination but skips logical steps.",
-        "An inference that repeats plant hormones without interpretation."
+        "geotropism",
+        "hydrotropism",
+        "thigmotropism"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
       "chapter": "Control and Coordination",
-      "question": "In \"Control and Coordination\", which response applies nervous coordination using correct assumptions, evidence, and verification? (Practice Set 9)",
-      "correct_answer": "Apply nervous coordination stepwise, validate constraints, and justify with chapter context.",
+      "question": "Which plant hormone helps fruits to ripen?",
+      "correct_answer": "Ethylene",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "Auxin",
+        "Abscisic acid only",
+        "Cytokinin"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
       "chapter": "Control and Coordination",
-      "question": "In \"Control and Coordination\", which response applies hormonal control using correct assumptions, evidence, and verification? (Practice Set 10)",
-      "correct_answer": "Apply hormonal control stepwise, validate constraints, and justify with chapter context.",
+      "question": "Reflex actions are mainly controlled by the",
+      "correct_answer": "spinal cord",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "cerebrum",
+        "heart",
+        "pancreas"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
       "chapter": "Control and Coordination",
-      "question": "In \"Control and Coordination\", which response applies reflex action using correct assumptions, evidence, and verification? (Practice Set 11)",
-      "correct_answer": "Apply reflex action stepwise, validate constraints, and justify with chapter context.",
+      "question": "Which part of the brain controls blood pressure, salivation and vomiting?",
+      "correct_answer": "Medulla",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "Cerebellum",
+        "Cerebrum",
+        "Pituitary"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
       "chapter": "Control and Coordination",
-      "question": "In \"Control and Coordination\", which response applies plant hormones using correct assumptions, evidence, and verification? (Practice Set 12)",
-      "correct_answer": "Apply plant hormones stepwise, validate constraints, and justify with chapter context.",
+      "question": "Which part of the brain is responsible for thinking and reasoning?",
+      "correct_answer": "Cerebrum",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "Cerebellum",
+        "Medulla",
+        "Spinal cord"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
       "chapter": "Control and Coordination",
-      "question": "In \"Control and Coordination\", which response applies Control and Coordination using correct assumptions, evidence, and verification? (Practice Set 13)",
-      "correct_answer": "Apply Control and Coordination stepwise, validate constraints, and justify with chapter context.",
+      "question": "Which plant hormone inhibits growth?",
+      "correct_answer": "Abscisic acid",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "Auxin",
+        "Gibberellin",
+        "Cytokinin"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
       "chapter": "Control and Coordination",
-      "question": "In \"Control and Coordination\", which response applies Control and Coordination framework using correct assumptions, evidence, and verification? (Practice Set 14)",
-      "correct_answer": "Apply Control and Coordination framework stepwise, validate constraints, and justify with chapter context.",
+      "question": "A shoot bends towards light mainly because of",
+      "correct_answer": "auxin",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "abscisic acid",
+        "cytokinin",
+        "ethylene"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
       "chapter": "Control and Coordination",
-      "question": "In \"Control and Coordination\", which response applies Control and Coordination application using correct assumptions, evidence, and verification? (Practice Set 15)",
-      "correct_answer": "Apply Control and Coordination application stepwise, validate constraints, and justify with chapter context.",
+      "question": "A climber coils around a stick in response to",
+      "correct_answer": "touch",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "light",
+        "water",
+        "gravity"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
       "chapter": "Control and Coordination",
-      "question": "In \"Control and Coordination\", which response applies Control and Coordination inference using correct assumptions, evidence, and verification? (Practice Set 16)",
-      "correct_answer": "Apply Control and Coordination inference stepwise, validate constraints, and justify with chapter context.",
+      "question": "Tapping below the knee cap tests a",
+      "correct_answer": "reflex action",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "voluntary action",
+        "hormonal response",
+        "digestive process"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
       "chapter": "Control and Coordination",
-      "question": "In \"Control and Coordination\", which response applies nervous coordination using correct assumptions, evidence, and verification? (Practice Set 17)",
-      "correct_answer": "Apply nervous coordination stepwise, validate constraints, and justify with chapter context.",
+      "question": "The central nervous system consists of the",
+      "correct_answer": "brain and spinal cord",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "cranial and spinal nerves",
+        "brain and nerves",
+        "spinal cord and muscles"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
       "chapter": "Control and Coordination",
-      "question": "In \"Control and Coordination\", which response applies hormonal control using correct assumptions, evidence, and verification? (Practice Set 18)",
-      "correct_answer": "Apply hormonal control stepwise, validate constraints, and justify with chapter context.",
+      "question": "The peripheral nervous system consists of",
+      "correct_answer": "cranial and spinal nerves",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "brain and spinal cord",
+        "cerebrum and cerebellum",
+        "glands and hormones"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
       "chapter": "Control and Coordination",
-      "question": "In \"Control and Coordination\", which response applies reflex action using correct assumptions, evidence, and verification? (Practice Set 19)",
-      "correct_answer": "Apply reflex action stepwise, validate constraints, and justify with chapter context.",
+      "question": "Lack of growth hormone in childhood leads to",
+      "correct_answer": "dwarfism",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "gigantism",
+        "goitre",
+        "diabetes"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
       "chapter": "Control and Coordination",
-      "question": "In \"Control and Coordination\", which response applies plant hormones using correct assumptions, evidence, and verification? (Practice Set 20)",
-      "correct_answer": "Apply plant hormones stepwise, validate constraints, and justify with chapter context.",
+      "question": "Oestrogen is secreted by the",
+      "correct_answer": "ovary",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "uterus",
+        "fallopian tube",
+        "testis"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
       "chapter": "Control and Coordination",
-      "question": "In \"Control and Coordination\", which response applies Control and Coordination using correct assumptions, evidence, and verification? (Practice Set 21)",
-      "correct_answer": "Apply Control and Coordination stepwise, validate constraints, and justify with chapter context.",
+      "question": "The male sex hormone is",
+      "correct_answer": "testosterone",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "oestrogen",
+        "progesterone",
+        "insulin"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
       "chapter": "Control and Coordination",
-      "question": "In \"Control and Coordination\", which response applies Control and Coordination framework using correct assumptions, evidence, and verification? (Practice Set 22)",
-      "correct_answer": "Apply Control and Coordination framework stepwise, validate constraints, and justify with chapter context.",
+      "question": "Movement of a plant part in response to a chemical is",
+      "correct_answer": "chemotropism",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "phototropism",
+        "geotropism",
+        "hydrotropism"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
       "chapter": "Control and Coordination",
-      "question": "In \"Control and Coordination\", which response applies Control and Coordination application using correct assumptions, evidence, and verification? (Practice Set 23)",
-      "correct_answer": "Apply Control and Coordination application stepwise, validate constraints, and justify with chapter context.",
+      "question": "In a reflex arc: receptor → sensory neuron → X → motor neuron → effector, X is the",
+      "correct_answer": "spinal cord",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "muscle",
+        "gland",
+        "skin"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
       "chapter": "Control and Coordination",
-      "question": "In \"Control and Coordination\", which response applies Control and Coordination inference using correct assumptions, evidence, and verification? (Practice Set 24)",
-      "correct_answer": "Apply Control and Coordination inference stepwise, validate constraints, and justify with chapter context.",
+      "question": "Low insulin leads to",
+      "correct_answer": "diabetes",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Control and Coordination",
-      "question": "In \"Control and Coordination\", which response applies nervous coordination using correct assumptions, evidence, and verification? (Practice Set 25)",
-      "correct_answer": "Apply nervous coordination stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Control and Coordination",
-      "question": "In \"Control and Coordination\", which response applies hormonal control using correct assumptions, evidence, and verification? (Practice Set 26)",
-      "correct_answer": "Apply hormonal control stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Control and Coordination",
-      "question": "In \"Control and Coordination\", which response applies reflex action using correct assumptions, evidence, and verification? (Practice Set 27)",
-      "correct_answer": "Apply reflex action stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Control and Coordination",
-      "question": "In \"Control and Coordination\", which response applies plant hormones using correct assumptions, evidence, and verification? (Practice Set 28)",
-      "correct_answer": "Apply plant hormones stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Control and Coordination",
-      "question": "In \"Control and Coordination\", which response applies Control and Coordination using correct assumptions, evidence, and verification? (Practice Set 29)",
-      "correct_answer": "Apply Control and Coordination stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Control and Coordination",
-      "question": "In \"Control and Coordination\", which response applies Control and Coordination framework using correct assumptions, evidence, and verification? (Practice Set 30)",
-      "correct_answer": "Apply Control and Coordination framework stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Control and Coordination",
-      "question": "In \"Control and Coordination\", which response applies Control and Coordination application using correct assumptions, evidence, and verification? (Practice Set 31)",
-      "correct_answer": "Apply Control and Coordination application stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Control and Coordination",
-      "question": "In \"Control and Coordination\", which response applies Control and Coordination inference using correct assumptions, evidence, and verification? (Practice Set 32)",
-      "correct_answer": "Apply Control and Coordination inference stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Control and Coordination",
-      "question": "In \"Control and Coordination\", which response applies nervous coordination using correct assumptions, evidence, and verification? (Practice Set 33)",
-      "correct_answer": "Apply nervous coordination stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Control and Coordination",
-      "question": "In \"Control and Coordination\", which response applies hormonal control using correct assumptions, evidence, and verification? (Practice Set 34)",
-      "correct_answer": "Apply hormonal control stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Control and Coordination",
-      "question": "In \"Control and Coordination\", which response applies reflex action using correct assumptions, evidence, and verification? (Practice Set 35)",
-      "correct_answer": "Apply reflex action stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Control and Coordination",
-      "question": "In \"Control and Coordination\", which response applies plant hormones using correct assumptions, evidence, and verification? (Practice Set 36)",
-      "correct_answer": "Apply plant hormones stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Control and Coordination",
-      "question": "In \"Control and Coordination\", which response applies Control and Coordination using correct assumptions, evidence, and verification? (Practice Set 37)",
-      "correct_answer": "Apply Control and Coordination stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Control and Coordination",
-      "question": "In \"Control and Coordination\", which response applies Control and Coordination framework using correct assumptions, evidence, and verification? (Practice Set 38)",
-      "correct_answer": "Apply Control and Coordination framework stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Control and Coordination",
-      "question": "In \"Control and Coordination\", which response applies Control and Coordination application using correct assumptions, evidence, and verification? (Practice Set 39)",
-      "correct_answer": "Apply Control and Coordination application stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Control and Coordination",
-      "question": "In \"Control and Coordination\", which response applies Control and Coordination inference using correct assumptions, evidence, and verification? (Practice Set 40)",
-      "correct_answer": "Apply Control and Coordination inference stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Control and Coordination",
-      "question": "In \"Control and Coordination\", which response applies nervous coordination using correct assumptions, evidence, and verification? (Practice Set 41)",
-      "correct_answer": "Apply nervous coordination stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Control and Coordination",
-      "question": "In \"Control and Coordination\", which response applies hormonal control using correct assumptions, evidence, and verification? (Practice Set 42)",
-      "correct_answer": "Apply hormonal control stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Control and Coordination",
-      "question": "In \"Control and Coordination\", which response applies reflex action using correct assumptions, evidence, and verification? (Practice Set 43)",
-      "correct_answer": "Apply reflex action stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Control and Coordination",
-      "question": "In \"Control and Coordination\", which response applies plant hormones using correct assumptions, evidence, and verification? (Practice Set 44)",
-      "correct_answer": "Apply plant hormones stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Control and Coordination",
-      "question": "In \"Control and Coordination\", which response applies Control and Coordination using correct assumptions, evidence, and verification? (Practice Set 45)",
-      "correct_answer": "Apply Control and Coordination stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Control and Coordination",
-      "question": "In \"Control and Coordination\", which response applies Control and Coordination framework using correct assumptions, evidence, and verification? (Practice Set 46)",
-      "correct_answer": "Apply Control and Coordination framework stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Control and Coordination",
-      "question": "In \"Control and Coordination\", which response applies Control and Coordination application using correct assumptions, evidence, and verification? (Practice Set 47)",
-      "correct_answer": "Apply Control and Coordination application stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Control and Coordination",
-      "question": "In \"Control and Coordination\", which response applies Control and Coordination inference using correct assumptions, evidence, and verification? (Practice Set 48)",
-      "correct_answer": "Apply Control and Coordination inference stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Control and Coordination",
-      "question": "In \"Control and Coordination\", which response applies nervous coordination using correct assumptions, evidence, and verification? (Practice Set 49)",
-      "correct_answer": "Apply nervous coordination stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Control and Coordination",
-      "question": "In \"Control and Coordination\", which response applies hormonal control using correct assumptions, evidence, and verification? (Practice Set 50)",
-      "correct_answer": "Apply hormonal control stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Control and Coordination",
-      "question": "In \"Control and Coordination\", which response applies reflex action using correct assumptions, evidence, and verification? (Practice Set 51)",
-      "correct_answer": "Apply reflex action stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Control and Coordination",
-      "question": "In \"Control and Coordination\", which response applies plant hormones using correct assumptions, evidence, and verification? (Practice Set 52)",
-      "correct_answer": "Apply plant hormones stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Control and Coordination",
-      "question": "In \"Control and Coordination\", which response applies Control and Coordination using correct assumptions, evidence, and verification? (Practice Set 53)",
-      "correct_answer": "Apply Control and Coordination stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Control and Coordination",
-      "question": "In \"Control and Coordination\", which response applies Control and Coordination framework using correct assumptions, evidence, and verification? (Practice Set 54)",
-      "correct_answer": "Apply Control and Coordination framework stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Control and Coordination",
-      "question": "In \"Control and Coordination\", which response applies Control and Coordination application using correct assumptions, evidence, and verification? (Practice Set 55)",
-      "correct_answer": "Apply Control and Coordination application stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Control and Coordination",
-      "question": "In \"Control and Coordination\", which response applies Control and Coordination inference using correct assumptions, evidence, and verification? (Practice Set 56)",
-      "correct_answer": "Apply Control and Coordination inference stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Control and Coordination",
-      "question": "In \"Control and Coordination\", which response applies nervous coordination using correct assumptions, evidence, and verification? (Practice Set 57)",
-      "correct_answer": "Apply nervous coordination stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Control and Coordination",
-      "question": "In \"Control and Coordination\", which response applies hormonal control using correct assumptions, evidence, and verification? (Practice Set 58)",
-      "correct_answer": "Apply hormonal control stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Control and Coordination",
-      "question": "In \"Control and Coordination\", which response applies reflex action using correct assumptions, evidence, and verification? (Practice Set 59)",
-      "correct_answer": "Apply reflex action stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Control and Coordination",
-      "question": "In \"Control and Coordination\", which response applies plant hormones using correct assumptions, evidence, and verification? (Practice Set 60)",
-      "correct_answer": "Apply plant hormones stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Control and Coordination",
-      "question": "In \"Control and Coordination\", which response applies Control and Coordination using correct assumptions, evidence, and verification? (Practice Set 61)",
-      "correct_answer": "Apply Control and Coordination stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Control and Coordination",
-      "question": "In \"Control and Coordination\", which response applies Control and Coordination framework using correct assumptions, evidence, and verification? (Practice Set 62)",
-      "correct_answer": "Apply Control and Coordination framework stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Control and Coordination",
-      "question": "In \"Control and Coordination\", which response applies Control and Coordination application using correct assumptions, evidence, and verification? (Practice Set 63)",
-      "correct_answer": "Apply Control and Coordination application stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Control and Coordination",
-      "question": "In \"Control and Coordination\", which response applies Control and Coordination inference using correct assumptions, evidence, and verification? (Practice Set 64)",
-      "correct_answer": "Apply Control and Coordination inference stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Control and Coordination",
-      "question": "In \"Control and Coordination\", which response applies nervous coordination using correct assumptions, evidence, and verification? (Practice Set 65)",
-      "correct_answer": "Apply nervous coordination stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Control and Coordination",
-      "question": "In \"Control and Coordination\", which response applies hormonal control using correct assumptions, evidence, and verification? (Practice Set 66)",
-      "correct_answer": "Apply hormonal control stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Control and Coordination",
-      "question": "In \"Control and Coordination\", which response applies reflex action using correct assumptions, evidence, and verification? (Practice Set 67)",
-      "correct_answer": "Apply reflex action stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Control and Coordination",
-      "question": "In \"Control and Coordination\", which response applies plant hormones using correct assumptions, evidence, and verification? (Practice Set 68)",
-      "correct_answer": "Apply plant hormones stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Control and Coordination",
-      "question": "In \"Control and Coordination\", which response applies Control and Coordination using correct assumptions, evidence, and verification? (Practice Set 69)",
-      "correct_answer": "Apply Control and Coordination stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Control and Coordination",
-      "question": "In \"Control and Coordination\", which response applies Control and Coordination framework using correct assumptions, evidence, and verification? (Practice Set 70)",
-      "correct_answer": "Apply Control and Coordination framework stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Control and Coordination",
-      "question": "In \"Control and Coordination\", which response applies Control and Coordination application using correct assumptions, evidence, and verification? (Practice Set 71)",
-      "correct_answer": "Apply Control and Coordination application stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Control and Coordination",
-      "question": "In \"Control and Coordination\", which response applies Control and Coordination inference using correct assumptions, evidence, and verification? (Practice Set 72)",
-      "correct_answer": "Apply Control and Coordination inference stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Control and Coordination",
-      "question": "In \"Control and Coordination\", which response applies nervous coordination using correct assumptions, evidence, and verification? (Practice Set 73)",
-      "correct_answer": "Apply nervous coordination stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Control and Coordination",
-      "question": "In \"Control and Coordination\", which response applies hormonal control using correct assumptions, evidence, and verification? (Practice Set 74)",
-      "correct_answer": "Apply hormonal control stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Control and Coordination",
-      "question": "In \"Control and Coordination\", which response applies reflex action using correct assumptions, evidence, and verification? (Practice Set 75)",
-      "correct_answer": "Apply reflex action stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Control and Coordination",
-      "question": "In \"Control and Coordination\", which response applies plant hormones using correct assumptions, evidence, and verification? (Practice Set 76)",
-      "correct_answer": "Apply plant hormones stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Control and Coordination",
-      "question": "In \"Control and Coordination\", which response applies Control and Coordination using correct assumptions, evidence, and verification? (Practice Set 77)",
-      "correct_answer": "Apply Control and Coordination stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Control and Coordination",
-      "question": "In \"Control and Coordination\", which response applies Control and Coordination framework using correct assumptions, evidence, and verification? (Practice Set 78)",
-      "correct_answer": "Apply Control and Coordination framework stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Control and Coordination",
-      "question": "In \"Control and Coordination\", which response applies Control and Coordination application using correct assumptions, evidence, and verification? (Practice Set 79)",
-      "correct_answer": "Apply Control and Coordination application stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Control and Coordination",
-      "question": "In \"Control and Coordination\", which response applies Control and Coordination inference using correct assumptions, evidence, and verification? (Practice Set 80)",
-      "correct_answer": "Apply Control and Coordination inference stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Control and Coordination",
-      "question": "In \"Control and Coordination\", which response applies nervous coordination using correct assumptions, evidence, and verification? (Practice Set 81)",
-      "correct_answer": "Apply nervous coordination stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Control and Coordination",
-      "question": "In \"Control and Coordination\", which response applies hormonal control using correct assumptions, evidence, and verification? (Practice Set 82)",
-      "correct_answer": "Apply hormonal control stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Control and Coordination",
-      "question": "In \"Control and Coordination\", which response applies reflex action using correct assumptions, evidence, and verification? (Practice Set 83)",
-      "correct_answer": "Apply reflex action stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Control and Coordination",
-      "question": "In \"Control and Coordination\", which response applies plant hormones using correct assumptions, evidence, and verification? (Practice Set 84)",
-      "correct_answer": "Apply plant hormones stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Control and Coordination",
-      "question": "In \"Control and Coordination\", which response applies Control and Coordination using correct assumptions, evidence, and verification? (Practice Set 85)",
-      "correct_answer": "Apply Control and Coordination stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Control and Coordination",
-      "question": "In \"Control and Coordination\", which response applies Control and Coordination framework using correct assumptions, evidence, and verification? (Practice Set 86)",
-      "correct_answer": "Apply Control and Coordination framework stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Control and Coordination",
-      "question": "In \"Control and Coordination\", which response applies Control and Coordination application using correct assumptions, evidence, and verification? (Practice Set 87)",
-      "correct_answer": "Apply Control and Coordination application stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Control and Coordination",
-      "question": "In \"Control and Coordination\", which response applies Control and Coordination inference using correct assumptions, evidence, and verification? (Practice Set 88)",
-      "correct_answer": "Apply Control and Coordination inference stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Control and Coordination",
-      "question": "In \"Control and Coordination\", which response applies nervous coordination using correct assumptions, evidence, and verification? (Practice Set 89)",
-      "correct_answer": "Apply nervous coordination stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Control and Coordination",
-      "question": "In \"Control and Coordination\", which response applies hormonal control using correct assumptions, evidence, and verification? (Practice Set 90)",
-      "correct_answer": "Apply hormonal control stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Control and Coordination",
-      "question": "In \"Control and Coordination\", which response applies reflex action using correct assumptions, evidence, and verification? (Practice Set 91)",
-      "correct_answer": "Apply reflex action stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Control and Coordination",
-      "question": "In \"Control and Coordination\", which response applies plant hormones using correct assumptions, evidence, and verification? (Practice Set 92)",
-      "correct_answer": "Apply plant hormones stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Control and Coordination",
-      "question": "In \"Control and Coordination\", which response applies Control and Coordination using correct assumptions, evidence, and verification? (Practice Set 93)",
-      "correct_answer": "Apply Control and Coordination stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Control and Coordination",
-      "question": "In \"Control and Coordination\", which response applies Control and Coordination framework using correct assumptions, evidence, and verification? (Practice Set 94)",
-      "correct_answer": "Apply Control and Coordination framework stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Control and Coordination",
-      "question": "In \"Control and Coordination\", which response applies Control and Coordination application using correct assumptions, evidence, and verification? (Practice Set 95)",
-      "correct_answer": "Apply Control and Coordination application stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Control and Coordination",
-      "question": "In \"Control and Coordination\", which response applies Control and Coordination inference using correct assumptions, evidence, and verification? (Practice Set 96)",
-      "correct_answer": "Apply Control and Coordination inference stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Control and Coordination",
-      "question": "In \"Control and Coordination\", which response applies nervous coordination using correct assumptions, evidence, and verification? (Practice Set 97)",
-      "correct_answer": "Apply nervous coordination stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Control and Coordination",
-      "question": "In \"Control and Coordination\", which response applies hormonal control using correct assumptions, evidence, and verification? (Practice Set 98)",
-      "correct_answer": "Apply hormonal control stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Control and Coordination",
-      "question": "In \"Control and Coordination\", which response applies reflex action using correct assumptions, evidence, and verification? (Practice Set 99)",
-      "correct_answer": "Apply reflex action stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Control and Coordination",
-      "question": "In \"Control and Coordination\", which response applies plant hormones using correct assumptions, evidence, and verification? (Practice Set 100)",
-      "correct_answer": "Apply plant hormones stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "goitre",
+        "dwarfism",
+        "scurvy"
       ]
     }
   ]

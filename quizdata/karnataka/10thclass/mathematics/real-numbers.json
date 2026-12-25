@@ -4,947 +4,59 @@
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Real Numbers",
-      "question": "Find the HCF of 25 and 66.",
-      "correct_answer": "1",
+      "question": "The prime factorisation of 72 is",
+      "correct_answer": "2³ × 3²",
       "incorrect_answers": [
-        "5",
-        "-3",
-        "4"
+        "2² × 3²",
+        "2³ × 3³",
+        "2 × 3³"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Real Numbers",
-      "question": "Find the LCM of 53 and 90.",
-      "correct_answer": "4770",
+      "question": "The prime factorisation of 120 is",
+      "correct_answer": "2³ × 3 × 5",
       "incorrect_answers": [
-        "4780",
-        "4759",
-        "4795"
+        "2² × 3² × 5",
+        "2 × 3² × 5",
+        "2 × 3 × 5²"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Real Numbers",
-      "question": "Find the LCM of 82 and 17.",
-      "correct_answer": "1394",
+      "question": "If p = ab² and q = a²b, where a and b are primes, then HCF(p, q) is",
+      "correct_answer": "ab",
       "incorrect_answers": [
-        "1395",
-        "1388",
-        "1419"
+        "a",
+        "b",
+        "a²b²"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Real Numbers",
-      "question": "Find the HCF of 17 and 35.",
-      "correct_answer": "1",
+      "question": "If HCF(336, 54) = 6, then LCM(336, 54) is",
+      "correct_answer": "3024",
       "incorrect_answers": [
-        "5",
-        "-3",
-        "4"
+        "2024",
+        "1012",
+        "1512"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Real Numbers",
-      "question": "Find the LCM of 58 and 59.",
-      "correct_answer": "3422",
-      "incorrect_answers": [
-        "3434",
-        "3421",
-        "3443"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Real Numbers",
-      "question": "Find the LCM of 30 and 89.",
-      "correct_answer": "2670",
-      "incorrect_answers": [
-        "2671",
-        "2669",
-        "2684"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Real Numbers",
-      "question": "Find the HCF of 29 and 67.",
-      "correct_answer": "1",
-      "incorrect_answers": [
-        "5",
-        "-3",
-        "4"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Real Numbers",
-      "question": "Find the LCM of 65 and 77.",
-      "correct_answer": "5005",
-      "incorrect_answers": [
-        "5006",
-        "5001",
-        "5029"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Real Numbers",
-      "question": "Find the LCM of 13 and 89.",
-      "correct_answer": "1157",
-      "incorrect_answers": [
-        "1164",
-        "1151",
-        "1182"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Real Numbers",
-      "question": "Find the HCF of 37 and 29.",
-      "correct_answer": "1",
-      "incorrect_answers": [
-        "5",
-        "-3",
-        "4"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Real Numbers",
-      "question": "Find the LCM of 47 and 88.",
-      "correct_answer": "4136",
-      "incorrect_answers": [
-        "4137",
-        "4125",
-        "4169"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Real Numbers",
-      "question": "Find the LCM of 25 and 82.",
-      "correct_answer": "2050",
-      "incorrect_answers": [
-        "2061",
-        "2043",
-        "2065"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Real Numbers",
-      "question": "Find the HCF of 47 and 28.",
-      "correct_answer": "1",
-      "incorrect_answers": [
-        "5",
-        "-3",
-        "4"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Real Numbers",
-      "question": "Find the LCM of 23 and 71.",
-      "correct_answer": "1633",
-      "incorrect_answers": [
-        "1637",
-        "1629",
-        "1666"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Real Numbers",
-      "question": "Find the LCM of 54 and 19.",
-      "correct_answer": "1026",
-      "incorrect_answers": [
-        "1032",
-        "1025",
-        "1050"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Real Numbers",
-      "question": "Find the HCF of 48 and 62.",
-      "correct_answer": "2",
-      "incorrect_answers": [
-        "6",
-        "-2",
-        "5"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Real Numbers",
-      "question": "Find the LCM of 41 and 31.",
-      "correct_answer": "1271",
-      "incorrect_answers": [
-        "1276",
-        "1267",
-        "1299"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Real Numbers",
-      "question": "Find the LCM of 81 and 80.",
-      "correct_answer": "6480",
-      "incorrect_answers": [
-        "6491",
-        "6476",
-        "6510"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Real Numbers",
-      "question": "Find the HCF of 54 and 40.",
-      "correct_answer": "2",
-      "incorrect_answers": [
-        "6",
-        "-2",
-        "5"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Real Numbers",
-      "question": "Find the LCM of 31 and 15.",
-      "correct_answer": "465",
-      "incorrect_answers": [
-        "474",
-        "460",
-        "487"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Real Numbers",
-      "question": "Find the LCM of 22 and 35.",
-      "correct_answer": "770",
-      "incorrect_answers": [
-        "774",
-        "762",
-        "783"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Real Numbers",
-      "question": "Find the HCF of 58 and 72.",
-      "correct_answer": "2",
-      "incorrect_answers": [
-        "6",
-        "-2",
-        "5"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Real Numbers",
-      "question": "Find the LCM of 62 and 40.",
-      "correct_answer": "1240",
-      "incorrect_answers": [
-        "1246",
-        "1239",
-        "1269"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Real Numbers",
-      "question": "Find the LCM of 12 and 17.",
-      "correct_answer": "204",
-      "incorrect_answers": [
-        "216",
-        "198",
-        "232"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Real Numbers",
-      "question": "Find the HCF of 75 and 76.",
-      "correct_answer": "1",
-      "incorrect_answers": [
-        "5",
-        "-3",
-        "4"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Real Numbers",
-      "question": "Find the LCM of 74 and 36.",
-      "correct_answer": "1332",
-      "incorrect_answers": [
-        "1333",
-        "1322",
-        "1348"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Real Numbers",
-      "question": "Find the LCM of 34 and 71.",
-      "correct_answer": "2414",
-      "incorrect_answers": [
-        "2419",
-        "2406",
-        "2436"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Real Numbers",
-      "question": "Find the HCF of 69 and 52.",
-      "correct_answer": "1",
-      "incorrect_answers": [
-        "5",
-        "-3",
-        "4"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Real Numbers",
-      "question": "Find the LCM of 46 and 78.",
-      "correct_answer": "1794",
-      "incorrect_answers": [
-        "1797",
-        "1789",
-        "1826"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Real Numbers",
-      "question": "Find the LCM of 39 and 20.",
-      "correct_answer": "780",
-      "incorrect_answers": [
-        "789",
-        "775",
-        "793"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Real Numbers",
-      "question": "Find the HCF of 37 and 60.",
-      "correct_answer": "1",
-      "incorrect_answers": [
-        "5",
-        "-3",
-        "4"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Real Numbers",
-      "question": "Find the LCM of 24 and 31.",
-      "correct_answer": "744",
-      "incorrect_answers": [
-        "747",
-        "733",
-        "778"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Real Numbers",
-      "question": "Find the LCM of 70 and 85.",
-      "correct_answer": "1190",
-      "incorrect_answers": [
-        "1202",
-        "1180",
-        "1217"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Real Numbers",
-      "question": "Find the HCF of 44 and 81.",
-      "correct_answer": "1",
-      "incorrect_answers": [
-        "5",
-        "-3",
-        "4"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Real Numbers",
-      "question": "Find the LCM of 26 and 82.",
-      "correct_answer": "1066",
-      "incorrect_answers": [
-        "1077",
-        "1064",
-        "1095"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Real Numbers",
-      "question": "Find the LCM of 78 and 31.",
-      "correct_answer": "2418",
-      "incorrect_answers": [
-        "2430",
-        "2412",
-        "2433"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Real Numbers",
-      "question": "Find the HCF of 80 and 56.",
-      "correct_answer": "8",
-      "incorrect_answers": [
-        "12",
-        "4",
-        "11"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Real Numbers",
-      "question": "Find the LCM of 23 and 79.",
-      "correct_answer": "1817",
-      "incorrect_answers": [
-        "1824",
-        "1809",
-        "1836"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Real Numbers",
-      "question": "Find the LCM of 75 and 24.",
-      "correct_answer": "600",
-      "incorrect_answers": [
-        "609",
-        "599",
-        "632"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Real Numbers",
-      "question": "Find the HCF of 33 and 43.",
-      "correct_answer": "1",
-      "incorrect_answers": [
-        "5",
-        "-3",
-        "4"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Real Numbers",
-      "question": "Find the LCM of 26 and 65.",
-      "correct_answer": "130",
-      "incorrect_answers": [
-        "141",
-        "118",
-        "144"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Real Numbers",
-      "question": "Find the LCM of 17 and 80.",
-      "correct_answer": "1360",
-      "incorrect_answers": [
-        "1367",
-        "1354",
-        "1388"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Real Numbers",
-      "question": "Find the HCF of 82 and 48.",
-      "correct_answer": "2",
-      "incorrect_answers": [
-        "6",
-        "-2",
-        "5"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Real Numbers",
-      "question": "Find the LCM of 69 and 28.",
-      "correct_answer": "1932",
-      "incorrect_answers": [
-        "1938",
-        "1923",
-        "1953"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Real Numbers",
-      "question": "Find the LCM of 66 and 89.",
-      "correct_answer": "5874",
-      "incorrect_answers": [
-        "5875",
-        "5867",
-        "5905"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Real Numbers",
-      "question": "Find the HCF of 73 and 65.",
-      "correct_answer": "1",
-      "incorrect_answers": [
-        "5",
-        "-3",
-        "4"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Real Numbers",
-      "question": "Find the LCM of 50 and 29.",
-      "correct_answer": "1450",
-      "incorrect_answers": [
-        "1459",
-        "1447",
-        "1471"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Real Numbers",
-      "question": "Find the LCM of 38 and 26.",
-      "correct_answer": "494",
-      "incorrect_answers": [
-        "502",
-        "490",
-        "511"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Real Numbers",
-      "question": "Find the HCF of 33 and 80.",
-      "correct_answer": "1",
-      "incorrect_answers": [
-        "5",
-        "-3",
-        "4"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Real Numbers",
-      "question": "Find the LCM of 65 and 62.",
-      "correct_answer": "4030",
-      "incorrect_answers": [
-        "4040",
-        "4026",
-        "4056"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Real Numbers",
-      "question": "Find the LCM of 28 and 23.",
-      "correct_answer": "644",
-      "incorrect_answers": [
-        "654",
-        "641",
-        "678"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Real Numbers",
-      "question": "Find the HCF of 47 and 42.",
-      "correct_answer": "1",
-      "incorrect_answers": [
-        "5",
-        "-3",
-        "4"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Real Numbers",
-      "question": "Find the LCM of 26 and 32.",
-      "correct_answer": "416",
-      "incorrect_answers": [
-        "423",
-        "414",
-        "443"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Real Numbers",
-      "question": "Find the LCM of 59 and 80.",
-      "correct_answer": "4720",
-      "incorrect_answers": [
-        "4724",
-        "4717",
-        "4755"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Real Numbers",
-      "question": "Find the HCF of 27 and 42.",
-      "correct_answer": "3",
-      "incorrect_answers": [
-        "7",
-        "-1",
-        "6"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Real Numbers",
-      "question": "Find the LCM of 38 and 76.",
-      "correct_answer": "76",
-      "incorrect_answers": [
-        "77",
-        "64",
-        "109"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Real Numbers",
-      "question": "Find the LCM of 84 and 75.",
-      "correct_answer": "2100",
-      "incorrect_answers": [
-        "2106",
-        "2096",
-        "2120"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Real Numbers",
-      "question": "Find the HCF of 49 and 54.",
-      "correct_answer": "1",
-      "incorrect_answers": [
-        "5",
-        "-3",
-        "4"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Real Numbers",
-      "question": "Find the LCM of 51 and 60.",
-      "correct_answer": "1020",
-      "incorrect_answers": [
-        "1024",
-        "1015",
-        "1034"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Real Numbers",
-      "question": "Find the LCM of 52 and 30.",
-      "correct_answer": "780",
-      "incorrect_answers": [
-        "789",
-        "779",
-        "800"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Real Numbers",
-      "question": "Find the HCF of 75 and 61.",
-      "correct_answer": "1",
-      "incorrect_answers": [
-        "5",
-        "-3",
-        "4"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Real Numbers",
-      "question": "Find the LCM of 41 and 90.",
-      "correct_answer": "3690",
-      "incorrect_answers": [
-        "3693",
-        "3680",
-        "3716"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Real Numbers",
-      "question": "Find the LCM of 20 and 36.",
-      "correct_answer": "180",
-      "incorrect_answers": [
-        "186",
-        "177",
-        "195"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Real Numbers",
-      "question": "Find the HCF of 40 and 49.",
-      "correct_answer": "1",
-      "incorrect_answers": [
-        "5",
-        "-3",
-        "4"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Real Numbers",
-      "question": "Find the LCM of 50 and 28.",
-      "correct_answer": "700",
-      "incorrect_answers": [
-        "708",
-        "688",
-        "727"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Real Numbers",
-      "question": "Find the LCM of 30 and 49.",
-      "correct_answer": "1470",
-      "incorrect_answers": [
-        "1476",
-        "1459",
-        "1502"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Real Numbers",
-      "question": "Find the HCF of 47 and 63.",
-      "correct_answer": "1",
-      "incorrect_answers": [
-        "5",
-        "-3",
-        "4"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Real Numbers",
-      "question": "Find the LCM of 25 and 19.",
-      "correct_answer": "475",
-      "incorrect_answers": [
-        "486",
-        "466",
-        "499"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Real Numbers",
-      "question": "Find the LCM of 84 and 18.",
-      "correct_answer": "252",
-      "incorrect_answers": [
-        "257",
-        "250",
-        "276"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Real Numbers",
-      "question": "Find the HCF of 28 and 37.",
-      "correct_answer": "1",
-      "incorrect_answers": [
-        "5",
-        "-3",
-        "4"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Real Numbers",
-      "question": "Find the LCM of 23 and 36.",
-      "correct_answer": "828",
-      "incorrect_answers": [
-        "836",
-        "817",
-        "863"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Real Numbers",
-      "question": "Find the LCM of 67 and 22.",
-      "correct_answer": "1474",
-      "incorrect_answers": [
-        "1480",
-        "1466",
-        "1499"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Real Numbers",
-      "question": "Find the HCF of 23 and 76.",
-      "correct_answer": "1",
-      "incorrect_answers": [
-        "5",
-        "-3",
-        "4"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Real Numbers",
-      "question": "Find the LCM of 82 and 18.",
-      "correct_answer": "738",
-      "incorrect_answers": [
-        "741",
-        "730",
-        "751"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Real Numbers",
-      "question": "Find the LCM of 31 and 23.",
-      "correct_answer": "713",
-      "incorrect_answers": [
-        "721",
-        "702",
-        "737"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Real Numbers",
-      "question": "Find the HCF of 69 and 15.",
-      "correct_answer": "3",
-      "incorrect_answers": [
-        "7",
-        "-1",
-        "6"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Real Numbers",
-      "question": "Find the LCM of 12 and 66.",
-      "correct_answer": "132",
-      "incorrect_answers": [
-        "133",
-        "128",
-        "160"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Real Numbers",
-      "question": "Find the LCM of 18 and 35.",
-      "correct_answer": "630",
-      "incorrect_answers": [
-        "635",
-        "629",
-        "660"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Real Numbers",
-      "question": "Find the HCF of 36 and 68.",
+      "question": "If HCF(x, 18) = 2 and LCM(x, 18) = 36, then x is",
       "correct_answer": "4",
       "incorrect_answers": [
-        "8",
-        "0",
+        "2",
+        "5",
         "7"
       ]
     },
@@ -952,252 +64,300 @@
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Real Numbers",
-      "question": "Find the LCM of 24 and 72.",
-      "correct_answer": "72",
+      "question": "If n is a natural number, 8ⁿ cannot end with the digit",
+      "correct_answer": "0",
       "incorrect_answers": [
-        "73",
-        "70",
-        "89"
+        "2",
+        "4",
+        "8"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Real Numbers",
-      "question": "Find the LCM of 83 and 58.",
-      "correct_answer": "4814",
-      "incorrect_answers": [
-        "4817",
-        "4805",
-        "4831"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Real Numbers",
-      "question": "Find the HCF of 61 and 23.",
+      "question": "If a and b are co-prime, their HCF is",
       "correct_answer": "1",
       "incorrect_answers": [
-        "5",
-        "-3",
-        "4"
+        "a",
+        "b",
+        "ab"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Real Numbers",
-      "question": "Find the LCM of 17 and 20.",
-      "correct_answer": "340",
+      "question": "If p is prime and p divides a², then p also divides",
+      "correct_answer": "a",
       "incorrect_answers": [
-        "350",
-        "331",
-        "368"
+        "a + 1",
+        "2p",
+        "p²"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Real Numbers",
-      "question": "Find the LCM of 33 and 23.",
-      "correct_answer": "759",
+      "question": "Which of these is a composite number?",
+      "correct_answer": "4 × 5 + 6 × 7",
       "incorrect_answers": [
-        "760",
-        "751",
-        "779"
+        "6² + 1",
+        "2 × 3 × 4 − 1",
+        "101"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Real Numbers",
-      "question": "Find the HCF of 61 and 79.",
-      "correct_answer": "1",
+      "question": "Which of these is an irrational number?",
+      "correct_answer": "√5",
       "incorrect_answers": [
-        "5",
-        "-3",
-        "4"
+        "√16",
+        "0.75",
+        "3/7"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Real Numbers",
-      "question": "Find the LCM of 38 and 16.",
-      "correct_answer": "304",
-      "incorrect_answers": [
-        "310",
-        "293",
-        "334"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Real Numbers",
-      "question": "Find the LCM of 68 and 47.",
-      "correct_answer": "3196",
-      "incorrect_answers": [
-        "3200",
-        "3194",
-        "3218"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Real Numbers",
-      "question": "Find the HCF of 37 and 35.",
-      "correct_answer": "1",
-      "incorrect_answers": [
-        "5",
-        "-3",
-        "4"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Real Numbers",
-      "question": "Find the LCM of 37 and 63.",
-      "correct_answer": "2331",
-      "incorrect_answers": [
-        "2340",
-        "2324",
-        "2355"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Real Numbers",
-      "question": "Find the LCM of 52 and 38.",
-      "correct_answer": "988",
-      "incorrect_answers": [
-        "991",
-        "980",
-        "1001"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Real Numbers",
-      "question": "Find the HCF of 28 and 42.",
-      "correct_answer": "14",
-      "incorrect_answers": [
-        "18",
-        "10",
-        "17"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Real Numbers",
-      "question": "Find the LCM of 50 and 49.",
-      "correct_answer": "2450",
-      "incorrect_answers": [
-        "2458",
-        "2439",
-        "2480"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Real Numbers",
-      "question": "Find the LCM of 56 and 90.",
-      "correct_answer": "2520",
-      "incorrect_answers": [
-        "2532",
-        "2519",
-        "2549"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Real Numbers",
-      "question": "Find the HCF of 34 and 85.",
-      "correct_answer": "17",
-      "incorrect_answers": [
-        "21",
-        "13",
-        "20"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Real Numbers",
-      "question": "Find the LCM of 43 and 37.",
-      "correct_answer": "1591",
-      "incorrect_answers": [
-        "1599",
-        "1582",
-        "1626"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Real Numbers",
-      "question": "Find the LCM of 38 and 40.",
-      "correct_answer": "760",
-      "incorrect_answers": [
-        "769",
-        "751",
-        "791"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Real Numbers",
-      "question": "Find the HCF of 34 and 82.",
-      "correct_answer": "2",
-      "incorrect_answers": [
-        "6",
-        "-2",
-        "5"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Real Numbers",
-      "question": "Find the LCM of 63 and 21.",
+      "question": "The HCF of two numbers is 9 and their LCM is 315. If one number is 45, the other is",
       "correct_answer": "63",
       "incorrect_answers": [
-        "65",
-        "51",
-        "85"
+        "54",
+        "72",
+        "315"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Real Numbers",
-      "question": "Find the LCM of 69 and 19.",
-      "correct_answer": "1311",
+      "question": "The HCF of two numbers is 8 and their LCM is 96. If one number is 24, the other is",
+      "correct_answer": "32",
       "incorrect_answers": [
-        "1313",
-        "1303",
-        "1340"
+        "40",
+        "96",
+        "48"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Real Numbers",
-      "question": "Find the HCF of 43 and 70.",
-      "correct_answer": "1",
+      "question": "The LCM of 16 and 10 is",
+      "correct_answer": "80",
       "incorrect_answers": [
-        "5",
-        "-3",
+        "160",
+        "2",
+        "96"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Real Numbers",
+      "question": "The HCF of 24 and 16 is",
+      "correct_answer": "8",
+      "incorrect_answers": [
+        "16",
+        "9",
+        "48"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Real Numbers",
+      "question": "The HCF of 30 and 36 is",
+      "correct_answer": "6",
+      "incorrect_answers": [
+        "12",
+        "7",
+        "180"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Real Numbers",
+      "question": "The HCF of 16 and 18 is",
+      "correct_answer": "2",
+      "incorrect_answers": [
+        "4",
+        "3",
+        "144"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Real Numbers",
+      "question": "The HCF of 64 and 72 is",
+      "correct_answer": "8",
+      "incorrect_answers": [
+        "16",
+        "9",
+        "576"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Real Numbers",
+      "question": "The HCF of 8 and 6 is",
+      "correct_answer": "2",
+      "incorrect_answers": [
+        "4",
+        "3",
+        "24"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Real Numbers",
+      "question": "The HCF of 40 and 70 is",
+      "correct_answer": "10",
+      "incorrect_answers": [
+        "20",
+        "11",
+        "280"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Real Numbers",
+      "question": "The LCM of 7 and 25 is",
+      "correct_answer": "175",
+      "incorrect_answers": [
+        "350",
+        "1",
+        "182"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Real Numbers",
+      "question": "The HCF of 84 and 24 is",
+      "correct_answer": "12",
+      "incorrect_answers": [
+        "24",
+        "13",
+        "168"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Real Numbers",
+      "question": "The LCM of 20 and 28 is",
+      "correct_answer": "140",
+      "incorrect_answers": [
+        "280",
+        "560",
         "4"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Real Numbers",
+      "question": "The HCF of 96 and 108 is",
+      "correct_answer": "12",
+      "incorrect_answers": [
+        "24",
+        "13",
+        "864"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Real Numbers",
+      "question": "The HCF of 10 and 40 is",
+      "correct_answer": "10",
+      "incorrect_answers": [
+        "20",
+        "11",
+        "40"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Real Numbers",
+      "question": "The LCM of 24 and 6 is",
+      "correct_answer": "24",
+      "incorrect_answers": [
+        "48",
+        "144",
+        "6"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Real Numbers",
+      "question": "The HCF of 108 and 48 is",
+      "correct_answer": "12",
+      "incorrect_answers": [
+        "24",
+        "13",
+        "432"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Real Numbers",
+      "question": "The LCM of 12 and 14 is",
+      "correct_answer": "84",
+      "incorrect_answers": [
+        "168",
+        "2",
+        "96"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Real Numbers",
+      "question": "The LCM of 22 and 17 is",
+      "correct_answer": "374",
+      "incorrect_answers": [
+        "748",
+        "1",
+        "396"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Real Numbers",
+      "question": "The HCF of two numbers is 5 and their LCM is 30. If one number is 10, the other is",
+      "correct_answer": "15",
+      "incorrect_answers": [
+        "20",
+        "30",
+        "25"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Real Numbers",
+      "question": "The LCM of 19 and 18 is",
+      "correct_answer": "342",
+      "incorrect_answers": [
+        "684",
+        "1",
+        "361"
       ]
     }
   ]

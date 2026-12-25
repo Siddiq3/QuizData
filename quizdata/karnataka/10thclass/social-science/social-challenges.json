@@ -1,0 +1,124 @@
+{
+  "results": [
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Social Challenges",
+      "question": "The Article that prohibits child labour in factories is",
+      "correct_answer": "Article 24",
+      "incorrect_answers": [
+        "Article 17",
+        "Article 30",
+        "Article 51"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Social Challenges",
+      "question": "The Child Labour (Prohibition and Regulation) Act was passed in",
+      "correct_answer": "1986",
+      "incorrect_answers": [
+        "1961",
+        "1994",
+        "2006"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Social Challenges",
+      "question": "The Dowry Prohibition Act was passed in",
+      "correct_answer": "1961",
+      "incorrect_answers": [
+        "1986",
+        "1994",
+        "2012"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Social Challenges",
+      "question": "The Prohibition of Child Marriage Act was passed in",
+      "correct_answer": "2006",
+      "incorrect_answers": [
+        "1961",
+        "1986",
+        "1994"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Social Challenges",
+      "question": "The child helpline number is",
+      "correct_answer": "1098",
+      "incorrect_answers": [
+        "100",
+        "108",
+        "112"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Social Challenges",
+      "question": "Under the 2006 Child Marriage Act, a girl must be at least",
+      "correct_answer": "18 years",
+      "incorrect_answers": [
+        "16 years",
+        "21 years",
+        "14 years"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Social Challenges",
+      "question": "Killing a female baby in the womb is called",
+      "correct_answer": "female foeticide",
+      "incorrect_answers": [
+        "child labour",
+        "dowry",
+        "trafficking"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Social Challenges",
+      "question": "The law against sexual offences on children is known as",
+      "correct_answer": "POCSO Act",
+      "incorrect_answers": [
+        "RTI Act",
+        "COPRA",
+        "GST Act"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Social Challenges",
+      "question": "Buying and selling people for forced work is",
+      "correct_answer": "human trafficking",
+      "incorrect_answers": [
+        "migration",
+        "division of labour",
+        "entrepreneurship"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Social Challenges",
+      "question": "Which is a reason for child marriage?",
+      "correct_answer": "Lack of education",
+      "incorrect_answers": [
+        "Good implementation of law",
+        "Gender equality",
+        "High literacy"
+      ]
+    }
+  ]
+}

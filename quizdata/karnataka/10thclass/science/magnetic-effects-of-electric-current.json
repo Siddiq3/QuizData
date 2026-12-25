@@ -4,1200 +4,180 @@
       "name": "Science",
       "subject": "Science",
       "chapter": "Magnetic Effects of Electric Current",
-      "question": "In \"Magnetic Effects of Electric Current\", which statement is most accurate about electromagnetism?",
-      "correct_answer": "Electromagnetism is central when assumptions are stated clearly and checked against context.",
+      "question": "Who first showed that a current-carrying wire deflects a compass needle?",
+      "correct_answer": "Oersted",
       "incorrect_answers": [
-        "Magnetic Effects Of Electric Current Application can replace all chapter logic without assumptions.",
-        "Electromagnetic Induction is valid only if core conditions are ignored.",
-        "Right-Hand Thumb Rule is a memory cue, not a defensible explanation."
+        "Faraday",
+        "Ohm",
+        "Lenz"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
       "chapter": "Magnetic Effects of Electric Current",
-      "question": "A learner applies motor principle in a new problem from \"Magnetic Effects of Electric Current\". What is the best first step?",
-      "correct_answer": "Define conditions, apply motor principle stepwise, and verify the conclusion with evidence.",
+      "question": "A device that converts electrical energy into mechanical energy is",
+      "correct_answer": "an electric motor",
       "incorrect_answers": [
-        "Start from Magnetic Effects of Electric Current inference and skip checking constraints.",
-        "Use electromagnetism as a shortcut and avoid interpretation.",
-        "Pick Magnetic Effects of Electric Current application by intuition and finalise without verification."
+        "a generator",
+        "a battery",
+        "a voltmeter"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
       "chapter": "Magnetic Effects of Electric Current",
-      "question": "Which option shows a valid example of right-hand thumb rule in \"Magnetic Effects of Electric Current\"?",
-      "correct_answer": "An example where right-hand thumb rule is used with correct assumptions and justified reasoning.",
+      "question": "Outside a bar magnet, magnetic field lines go from the",
+      "correct_answer": "north pole to the south pole",
       "incorrect_answers": [
-        "An example where motor principle is used without relevance to chapter context.",
-        "An example where Magnetic Effects of Electric Current framework is memorised but not applied logically.",
-        "An example where electromagnetic induction is stated without evidence."
+        "south pole to the north pole",
+        "centre to the ends",
+        "south pole to the centre"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
       "chapter": "Magnetic Effects of Electric Current",
-      "question": "Choose the most defensible correction for this claim in \"Magnetic Effects of Electric Current\": \"electromagnetic induction works without constraints.\"",
-      "correct_answer": "Electromagnetic Induction works only when chapter-specific constraints and definitions are satisfied.",
+      "question": "Two magnetic field lines never",
+      "correct_answer": "cross each other",
       "incorrect_answers": [
-        "Magnetic Effects Of Electric Current Application removes the need for all constraints in every case.",
-        "Magnetic Effects Of Electric Current is always equivalent to electromagnetic induction, regardless of context.",
-        "Magnetic Effects Of Electric Current Framework is enough even when data contradict the claim."
+        "form closed loops",
+        "come close together",
+        "exist around a wire"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
       "chapter": "Magnetic Effects of Electric Current",
-      "question": "Assertion-Reason in \"Magnetic Effects of Electric Current\": Assertion: Magnetic Effects of Electric Current is useful. Reason: It must still be validated. Pick the correct option.",
-      "correct_answer": "Both Assertion and Reason are true, and the Reason correctly supports the Assertion.",
+      "question": "The magnetic field inside a long solenoid carrying current is",
+      "correct_answer": "uniform",
       "incorrect_answers": [
-        "Both are true, but the Reason does not explain the Assertion.",
-        "Assertion is true, but Reason is false.",
-        "Assertion is false, but Reason is true."
+        "zero",
+        "circular",
+        "different at every point"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
       "chapter": "Magnetic Effects of Electric Current",
-      "question": "In \"Magnetic Effects of Electric Current\", which mismatch is incorrect?",
-      "correct_answer": "Magnetic Effects Of Electric Current Framework - applied with definitions, constraints, and evidence.",
+      "question": "The direction of the magnetic field around a straight wire is found by the",
+      "correct_answer": "right-hand thumb rule",
       "incorrect_answers": [
-        "Electromagnetism - applied without confirming assumptions.",
-        "Electromagnetic Induction - interpreted against contradictory data.",
-        "Motor Principle - concluded before checking consistency."
+        "Fleming's left-hand rule",
+        "Ohm's law",
+        "law of reflection"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
       "chapter": "Magnetic Effects of Electric Current",
-      "question": "Which interpretation is strongest when Magnetic Effects of Electric Current application and chapter evidence appear to conflict?",
-      "correct_answer": "Re-examine assumptions, validate data quality, and reconcile using chapter principles.",
+      "question": "The direction of force on a current-carrying conductor in a magnetic field is found by",
+      "correct_answer": "Fleming's left-hand rule",
       "incorrect_answers": [
-        "Retain the first answer and ignore conflicting evidence.",
-        "Discard chapter logic and choose the shortest statement.",
-        "Treat all options as equivalent without analysis."
+        "right-hand thumb rule",
+        "Joule's law",
+        "Snell's law"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
       "chapter": "Magnetic Effects of Electric Current",
-      "question": "Which inference is most rigorous for Magnetic Effects of Electric Current inference in \"Magnetic Effects of Electric Current\"?",
-      "correct_answer": "The inference that links Magnetic Effects of Electric Current inference to evidence, limits, and justified conclusion.",
+      "question": "In Fleming's left-hand rule, the thumb shows the direction of",
+      "correct_answer": "force (motion)",
       "incorrect_answers": [
-        "An inference that substitutes Magnetic Effects of Electric Current application without checking relevance.",
-        "An inference that cites Magnetic Effects of Electric Current framework but skips logical steps.",
-        "An inference that repeats Magnetic Effects of Electric Current without interpretation."
+        "current",
+        "magnetic field",
+        "voltage"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
       "chapter": "Magnetic Effects of Electric Current",
-      "question": "In \"Magnetic Effects of Electric Current\", which response applies electromagnetism using correct assumptions, evidence, and verification? (Practice Set 9)",
-      "correct_answer": "Apply electromagnetism stepwise, validate constraints, and justify with chapter context.",
+      "question": "A safety device that melts when too much current flows is a",
+      "correct_answer": "fuse",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "switch",
+        "rheostat",
+        "socket"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
       "chapter": "Magnetic Effects of Electric Current",
-      "question": "In \"Magnetic Effects of Electric Current\", which response applies motor principle using correct assumptions, evidence, and verification? (Practice Set 10)",
-      "correct_answer": "Apply motor principle stepwise, validate constraints, and justify with chapter context.",
+      "question": "The colour of the live wire's insulation in household circuits is usually",
+      "correct_answer": "red",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "black",
+        "green",
+        "white"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
       "chapter": "Magnetic Effects of Electric Current",
-      "question": "In \"Magnetic Effects of Electric Current\", which response applies right-hand thumb rule using correct assumptions, evidence, and verification? (Practice Set 11)",
-      "correct_answer": "Apply right-hand thumb rule stepwise, validate constraints, and justify with chapter context.",
+      "question": "The colour of the earth wire's insulation is usually",
+      "correct_answer": "green",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "red",
+        "black",
+        "yellow only"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
       "chapter": "Magnetic Effects of Electric Current",
-      "question": "In \"Magnetic Effects of Electric Current\", which response applies electromagnetic induction using correct assumptions, evidence, and verification? (Practice Set 12)",
-      "correct_answer": "Apply electromagnetic induction stepwise, validate constraints, and justify with chapter context.",
+      "question": "The frequency of AC supply in India is",
+      "correct_answer": "50 Hz",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "60 Hz",
+        "100 Hz",
+        "220 Hz"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
       "chapter": "Magnetic Effects of Electric Current",
-      "question": "In \"Magnetic Effects of Electric Current\", which response applies Magnetic Effects of Electric Current using correct assumptions, evidence, and verification? (Practice Set 13)",
-      "correct_answer": "Apply Magnetic Effects of Electric Current stepwise, validate constraints, and justify with chapter context.",
+      "question": "The household supply voltage in India is about",
+      "correct_answer": "220 V",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "110 V",
+        "440 V",
+        "50 V"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
       "chapter": "Magnetic Effects of Electric Current",
-      "question": "In \"Magnetic Effects of Electric Current\", which response applies Magnetic Effects of Electric Current framework using correct assumptions, evidence, and verification? (Practice Set 14)",
-      "correct_answer": "Apply Magnetic Effects of Electric Current framework stepwise, validate constraints, and justify with chapter context.",
+      "question": "A short circuit happens when the live wire touches the",
+      "correct_answer": "neutral wire",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "switch",
+        "bulb glass",
+        "plastic socket"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
       "chapter": "Magnetic Effects of Electric Current",
-      "question": "In \"Magnetic Effects of Electric Current\", which response applies Magnetic Effects of Electric Current application using correct assumptions, evidence, and verification? (Practice Set 15)",
-      "correct_answer": "Apply Magnetic Effects of Electric Current application stepwise, validate constraints, and justify with chapter context.",
+      "question": "A magnet made by passing current through a coil around soft iron is an",
+      "correct_answer": "electromagnet",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Magnetic Effects of Electric Current",
-      "question": "In \"Magnetic Effects of Electric Current\", which response applies Magnetic Effects of Electric Current inference using correct assumptions, evidence, and verification? (Practice Set 16)",
-      "correct_answer": "Apply Magnetic Effects of Electric Current inference stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Magnetic Effects of Electric Current",
-      "question": "In \"Magnetic Effects of Electric Current\", which response applies electromagnetism using correct assumptions, evidence, and verification? (Practice Set 17)",
-      "correct_answer": "Apply electromagnetism stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Magnetic Effects of Electric Current",
-      "question": "In \"Magnetic Effects of Electric Current\", which response applies motor principle using correct assumptions, evidence, and verification? (Practice Set 18)",
-      "correct_answer": "Apply motor principle stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Magnetic Effects of Electric Current",
-      "question": "In \"Magnetic Effects of Electric Current\", which response applies right-hand thumb rule using correct assumptions, evidence, and verification? (Practice Set 19)",
-      "correct_answer": "Apply right-hand thumb rule stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Magnetic Effects of Electric Current",
-      "question": "In \"Magnetic Effects of Electric Current\", which response applies electromagnetic induction using correct assumptions, evidence, and verification? (Practice Set 20)",
-      "correct_answer": "Apply electromagnetic induction stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Magnetic Effects of Electric Current",
-      "question": "In \"Magnetic Effects of Electric Current\", which response applies Magnetic Effects of Electric Current using correct assumptions, evidence, and verification? (Practice Set 21)",
-      "correct_answer": "Apply Magnetic Effects of Electric Current stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Magnetic Effects of Electric Current",
-      "question": "In \"Magnetic Effects of Electric Current\", which response applies Magnetic Effects of Electric Current framework using correct assumptions, evidence, and verification? (Practice Set 22)",
-      "correct_answer": "Apply Magnetic Effects of Electric Current framework stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Magnetic Effects of Electric Current",
-      "question": "In \"Magnetic Effects of Electric Current\", which response applies Magnetic Effects of Electric Current application using correct assumptions, evidence, and verification? (Practice Set 23)",
-      "correct_answer": "Apply Magnetic Effects of Electric Current application stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Magnetic Effects of Electric Current",
-      "question": "In \"Magnetic Effects of Electric Current\", which response applies Magnetic Effects of Electric Current inference using correct assumptions, evidence, and verification? (Practice Set 24)",
-      "correct_answer": "Apply Magnetic Effects of Electric Current inference stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Magnetic Effects of Electric Current",
-      "question": "In \"Magnetic Effects of Electric Current\", which response applies electromagnetism using correct assumptions, evidence, and verification? (Practice Set 25)",
-      "correct_answer": "Apply electromagnetism stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Magnetic Effects of Electric Current",
-      "question": "In \"Magnetic Effects of Electric Current\", which response applies motor principle using correct assumptions, evidence, and verification? (Practice Set 26)",
-      "correct_answer": "Apply motor principle stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Magnetic Effects of Electric Current",
-      "question": "In \"Magnetic Effects of Electric Current\", which response applies right-hand thumb rule using correct assumptions, evidence, and verification? (Practice Set 27)",
-      "correct_answer": "Apply right-hand thumb rule stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Magnetic Effects of Electric Current",
-      "question": "In \"Magnetic Effects of Electric Current\", which response applies electromagnetic induction using correct assumptions, evidence, and verification? (Practice Set 28)",
-      "correct_answer": "Apply electromagnetic induction stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Magnetic Effects of Electric Current",
-      "question": "In \"Magnetic Effects of Electric Current\", which response applies Magnetic Effects of Electric Current using correct assumptions, evidence, and verification? (Practice Set 29)",
-      "correct_answer": "Apply Magnetic Effects of Electric Current stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Magnetic Effects of Electric Current",
-      "question": "In \"Magnetic Effects of Electric Current\", which response applies Magnetic Effects of Electric Current framework using correct assumptions, evidence, and verification? (Practice Set 30)",
-      "correct_answer": "Apply Magnetic Effects of Electric Current framework stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Magnetic Effects of Electric Current",
-      "question": "In \"Magnetic Effects of Electric Current\", which response applies Magnetic Effects of Electric Current application using correct assumptions, evidence, and verification? (Practice Set 31)",
-      "correct_answer": "Apply Magnetic Effects of Electric Current application stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Magnetic Effects of Electric Current",
-      "question": "In \"Magnetic Effects of Electric Current\", which response applies Magnetic Effects of Electric Current inference using correct assumptions, evidence, and verification? (Practice Set 32)",
-      "correct_answer": "Apply Magnetic Effects of Electric Current inference stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Magnetic Effects of Electric Current",
-      "question": "In \"Magnetic Effects of Electric Current\", which response applies electromagnetism using correct assumptions, evidence, and verification? (Practice Set 33)",
-      "correct_answer": "Apply electromagnetism stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Magnetic Effects of Electric Current",
-      "question": "In \"Magnetic Effects of Electric Current\", which response applies motor principle using correct assumptions, evidence, and verification? (Practice Set 34)",
-      "correct_answer": "Apply motor principle stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Magnetic Effects of Electric Current",
-      "question": "In \"Magnetic Effects of Electric Current\", which response applies right-hand thumb rule using correct assumptions, evidence, and verification? (Practice Set 35)",
-      "correct_answer": "Apply right-hand thumb rule stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Magnetic Effects of Electric Current",
-      "question": "In \"Magnetic Effects of Electric Current\", which response applies electromagnetic induction using correct assumptions, evidence, and verification? (Practice Set 36)",
-      "correct_answer": "Apply electromagnetic induction stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Magnetic Effects of Electric Current",
-      "question": "In \"Magnetic Effects of Electric Current\", which response applies Magnetic Effects of Electric Current using correct assumptions, evidence, and verification? (Practice Set 37)",
-      "correct_answer": "Apply Magnetic Effects of Electric Current stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Magnetic Effects of Electric Current",
-      "question": "In \"Magnetic Effects of Electric Current\", which response applies Magnetic Effects of Electric Current framework using correct assumptions, evidence, and verification? (Practice Set 38)",
-      "correct_answer": "Apply Magnetic Effects of Electric Current framework stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Magnetic Effects of Electric Current",
-      "question": "In \"Magnetic Effects of Electric Current\", which response applies Magnetic Effects of Electric Current application using correct assumptions, evidence, and verification? (Practice Set 39)",
-      "correct_answer": "Apply Magnetic Effects of Electric Current application stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Magnetic Effects of Electric Current",
-      "question": "In \"Magnetic Effects of Electric Current\", which response applies Magnetic Effects of Electric Current inference using correct assumptions, evidence, and verification? (Practice Set 40)",
-      "correct_answer": "Apply Magnetic Effects of Electric Current inference stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Magnetic Effects of Electric Current",
-      "question": "In \"Magnetic Effects of Electric Current\", which response applies electromagnetism using correct assumptions, evidence, and verification? (Practice Set 41)",
-      "correct_answer": "Apply electromagnetism stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Magnetic Effects of Electric Current",
-      "question": "In \"Magnetic Effects of Electric Current\", which response applies motor principle using correct assumptions, evidence, and verification? (Practice Set 42)",
-      "correct_answer": "Apply motor principle stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Magnetic Effects of Electric Current",
-      "question": "In \"Magnetic Effects of Electric Current\", which response applies right-hand thumb rule using correct assumptions, evidence, and verification? (Practice Set 43)",
-      "correct_answer": "Apply right-hand thumb rule stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Magnetic Effects of Electric Current",
-      "question": "In \"Magnetic Effects of Electric Current\", which response applies electromagnetic induction using correct assumptions, evidence, and verification? (Practice Set 44)",
-      "correct_answer": "Apply electromagnetic induction stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Magnetic Effects of Electric Current",
-      "question": "In \"Magnetic Effects of Electric Current\", which response applies Magnetic Effects of Electric Current using correct assumptions, evidence, and verification? (Practice Set 45)",
-      "correct_answer": "Apply Magnetic Effects of Electric Current stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Magnetic Effects of Electric Current",
-      "question": "In \"Magnetic Effects of Electric Current\", which response applies Magnetic Effects of Electric Current framework using correct assumptions, evidence, and verification? (Practice Set 46)",
-      "correct_answer": "Apply Magnetic Effects of Electric Current framework stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Magnetic Effects of Electric Current",
-      "question": "In \"Magnetic Effects of Electric Current\", which response applies Magnetic Effects of Electric Current application using correct assumptions, evidence, and verification? (Practice Set 47)",
-      "correct_answer": "Apply Magnetic Effects of Electric Current application stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Magnetic Effects of Electric Current",
-      "question": "In \"Magnetic Effects of Electric Current\", which response applies Magnetic Effects of Electric Current inference using correct assumptions, evidence, and verification? (Practice Set 48)",
-      "correct_answer": "Apply Magnetic Effects of Electric Current inference stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Magnetic Effects of Electric Current",
-      "question": "In \"Magnetic Effects of Electric Current\", which response applies electromagnetism using correct assumptions, evidence, and verification? (Practice Set 49)",
-      "correct_answer": "Apply electromagnetism stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Magnetic Effects of Electric Current",
-      "question": "In \"Magnetic Effects of Electric Current\", which response applies motor principle using correct assumptions, evidence, and verification? (Practice Set 50)",
-      "correct_answer": "Apply motor principle stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Magnetic Effects of Electric Current",
-      "question": "In \"Magnetic Effects of Electric Current\", which response applies right-hand thumb rule using correct assumptions, evidence, and verification? (Practice Set 51)",
-      "correct_answer": "Apply right-hand thumb rule stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Magnetic Effects of Electric Current",
-      "question": "In \"Magnetic Effects of Electric Current\", which response applies electromagnetic induction using correct assumptions, evidence, and verification? (Practice Set 52)",
-      "correct_answer": "Apply electromagnetic induction stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Magnetic Effects of Electric Current",
-      "question": "In \"Magnetic Effects of Electric Current\", which response applies Magnetic Effects of Electric Current using correct assumptions, evidence, and verification? (Practice Set 53)",
-      "correct_answer": "Apply Magnetic Effects of Electric Current stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Magnetic Effects of Electric Current",
-      "question": "In \"Magnetic Effects of Electric Current\", which response applies Magnetic Effects of Electric Current framework using correct assumptions, evidence, and verification? (Practice Set 54)",
-      "correct_answer": "Apply Magnetic Effects of Electric Current framework stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Magnetic Effects of Electric Current",
-      "question": "In \"Magnetic Effects of Electric Current\", which response applies Magnetic Effects of Electric Current application using correct assumptions, evidence, and verification? (Practice Set 55)",
-      "correct_answer": "Apply Magnetic Effects of Electric Current application stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Magnetic Effects of Electric Current",
-      "question": "In \"Magnetic Effects of Electric Current\", which response applies Magnetic Effects of Electric Current inference using correct assumptions, evidence, and verification? (Practice Set 56)",
-      "correct_answer": "Apply Magnetic Effects of Electric Current inference stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Magnetic Effects of Electric Current",
-      "question": "In \"Magnetic Effects of Electric Current\", which response applies electromagnetism using correct assumptions, evidence, and verification? (Practice Set 57)",
-      "correct_answer": "Apply electromagnetism stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Magnetic Effects of Electric Current",
-      "question": "In \"Magnetic Effects of Electric Current\", which response applies motor principle using correct assumptions, evidence, and verification? (Practice Set 58)",
-      "correct_answer": "Apply motor principle stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Magnetic Effects of Electric Current",
-      "question": "In \"Magnetic Effects of Electric Current\", which response applies right-hand thumb rule using correct assumptions, evidence, and verification? (Practice Set 59)",
-      "correct_answer": "Apply right-hand thumb rule stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Magnetic Effects of Electric Current",
-      "question": "In \"Magnetic Effects of Electric Current\", which response applies electromagnetic induction using correct assumptions, evidence, and verification? (Practice Set 60)",
-      "correct_answer": "Apply electromagnetic induction stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Magnetic Effects of Electric Current",
-      "question": "In \"Magnetic Effects of Electric Current\", which response applies Magnetic Effects of Electric Current using correct assumptions, evidence, and verification? (Practice Set 61)",
-      "correct_answer": "Apply Magnetic Effects of Electric Current stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Magnetic Effects of Electric Current",
-      "question": "In \"Magnetic Effects of Electric Current\", which response applies Magnetic Effects of Electric Current framework using correct assumptions, evidence, and verification? (Practice Set 62)",
-      "correct_answer": "Apply Magnetic Effects of Electric Current framework stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Magnetic Effects of Electric Current",
-      "question": "In \"Magnetic Effects of Electric Current\", which response applies Magnetic Effects of Electric Current application using correct assumptions, evidence, and verification? (Practice Set 63)",
-      "correct_answer": "Apply Magnetic Effects of Electric Current application stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Magnetic Effects of Electric Current",
-      "question": "In \"Magnetic Effects of Electric Current\", which response applies Magnetic Effects of Electric Current inference using correct assumptions, evidence, and verification? (Practice Set 64)",
-      "correct_answer": "Apply Magnetic Effects of Electric Current inference stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Magnetic Effects of Electric Current",
-      "question": "In \"Magnetic Effects of Electric Current\", which response applies electromagnetism using correct assumptions, evidence, and verification? (Practice Set 65)",
-      "correct_answer": "Apply electromagnetism stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Magnetic Effects of Electric Current",
-      "question": "In \"Magnetic Effects of Electric Current\", which response applies motor principle using correct assumptions, evidence, and verification? (Practice Set 66)",
-      "correct_answer": "Apply motor principle stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Magnetic Effects of Electric Current",
-      "question": "In \"Magnetic Effects of Electric Current\", which response applies right-hand thumb rule using correct assumptions, evidence, and verification? (Practice Set 67)",
-      "correct_answer": "Apply right-hand thumb rule stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Magnetic Effects of Electric Current",
-      "question": "In \"Magnetic Effects of Electric Current\", which response applies electromagnetic induction using correct assumptions, evidence, and verification? (Practice Set 68)",
-      "correct_answer": "Apply electromagnetic induction stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Magnetic Effects of Electric Current",
-      "question": "In \"Magnetic Effects of Electric Current\", which response applies Magnetic Effects of Electric Current using correct assumptions, evidence, and verification? (Practice Set 69)",
-      "correct_answer": "Apply Magnetic Effects of Electric Current stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Magnetic Effects of Electric Current",
-      "question": "In \"Magnetic Effects of Electric Current\", which response applies Magnetic Effects of Electric Current framework using correct assumptions, evidence, and verification? (Practice Set 70)",
-      "correct_answer": "Apply Magnetic Effects of Electric Current framework stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Magnetic Effects of Electric Current",
-      "question": "In \"Magnetic Effects of Electric Current\", which response applies Magnetic Effects of Electric Current application using correct assumptions, evidence, and verification? (Practice Set 71)",
-      "correct_answer": "Apply Magnetic Effects of Electric Current application stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Magnetic Effects of Electric Current",
-      "question": "In \"Magnetic Effects of Electric Current\", which response applies Magnetic Effects of Electric Current inference using correct assumptions, evidence, and verification? (Practice Set 72)",
-      "correct_answer": "Apply Magnetic Effects of Electric Current inference stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Magnetic Effects of Electric Current",
-      "question": "In \"Magnetic Effects of Electric Current\", which response applies electromagnetism using correct assumptions, evidence, and verification? (Practice Set 73)",
-      "correct_answer": "Apply electromagnetism stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Magnetic Effects of Electric Current",
-      "question": "In \"Magnetic Effects of Electric Current\", which response applies motor principle using correct assumptions, evidence, and verification? (Practice Set 74)",
-      "correct_answer": "Apply motor principle stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Magnetic Effects of Electric Current",
-      "question": "In \"Magnetic Effects of Electric Current\", which response applies right-hand thumb rule using correct assumptions, evidence, and verification? (Practice Set 75)",
-      "correct_answer": "Apply right-hand thumb rule stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Magnetic Effects of Electric Current",
-      "question": "In \"Magnetic Effects of Electric Current\", which response applies electromagnetic induction using correct assumptions, evidence, and verification? (Practice Set 76)",
-      "correct_answer": "Apply electromagnetic induction stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Magnetic Effects of Electric Current",
-      "question": "In \"Magnetic Effects of Electric Current\", which response applies Magnetic Effects of Electric Current using correct assumptions, evidence, and verification? (Practice Set 77)",
-      "correct_answer": "Apply Magnetic Effects of Electric Current stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Magnetic Effects of Electric Current",
-      "question": "In \"Magnetic Effects of Electric Current\", which response applies Magnetic Effects of Electric Current framework using correct assumptions, evidence, and verification? (Practice Set 78)",
-      "correct_answer": "Apply Magnetic Effects of Electric Current framework stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Magnetic Effects of Electric Current",
-      "question": "In \"Magnetic Effects of Electric Current\", which response applies Magnetic Effects of Electric Current application using correct assumptions, evidence, and verification? (Practice Set 79)",
-      "correct_answer": "Apply Magnetic Effects of Electric Current application stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Magnetic Effects of Electric Current",
-      "question": "In \"Magnetic Effects of Electric Current\", which response applies Magnetic Effects of Electric Current inference using correct assumptions, evidence, and verification? (Practice Set 80)",
-      "correct_answer": "Apply Magnetic Effects of Electric Current inference stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Magnetic Effects of Electric Current",
-      "question": "In \"Magnetic Effects of Electric Current\", which response applies electromagnetism using correct assumptions, evidence, and verification? (Practice Set 81)",
-      "correct_answer": "Apply electromagnetism stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Magnetic Effects of Electric Current",
-      "question": "In \"Magnetic Effects of Electric Current\", which response applies motor principle using correct assumptions, evidence, and verification? (Practice Set 82)",
-      "correct_answer": "Apply motor principle stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Magnetic Effects of Electric Current",
-      "question": "In \"Magnetic Effects of Electric Current\", which response applies right-hand thumb rule using correct assumptions, evidence, and verification? (Practice Set 83)",
-      "correct_answer": "Apply right-hand thumb rule stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Magnetic Effects of Electric Current",
-      "question": "In \"Magnetic Effects of Electric Current\", which response applies electromagnetic induction using correct assumptions, evidence, and verification? (Practice Set 84)",
-      "correct_answer": "Apply electromagnetic induction stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Magnetic Effects of Electric Current",
-      "question": "In \"Magnetic Effects of Electric Current\", which response applies Magnetic Effects of Electric Current using correct assumptions, evidence, and verification? (Practice Set 85)",
-      "correct_answer": "Apply Magnetic Effects of Electric Current stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Magnetic Effects of Electric Current",
-      "question": "In \"Magnetic Effects of Electric Current\", which response applies Magnetic Effects of Electric Current framework using correct assumptions, evidence, and verification? (Practice Set 86)",
-      "correct_answer": "Apply Magnetic Effects of Electric Current framework stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Magnetic Effects of Electric Current",
-      "question": "In \"Magnetic Effects of Electric Current\", which response applies Magnetic Effects of Electric Current application using correct assumptions, evidence, and verification? (Practice Set 87)",
-      "correct_answer": "Apply Magnetic Effects of Electric Current application stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Magnetic Effects of Electric Current",
-      "question": "In \"Magnetic Effects of Electric Current\", which response applies Magnetic Effects of Electric Current inference using correct assumptions, evidence, and verification? (Practice Set 88)",
-      "correct_answer": "Apply Magnetic Effects of Electric Current inference stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Magnetic Effects of Electric Current",
-      "question": "In \"Magnetic Effects of Electric Current\", which response applies electromagnetism using correct assumptions, evidence, and verification? (Practice Set 89)",
-      "correct_answer": "Apply electromagnetism stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Magnetic Effects of Electric Current",
-      "question": "In \"Magnetic Effects of Electric Current\", which response applies motor principle using correct assumptions, evidence, and verification? (Practice Set 90)",
-      "correct_answer": "Apply motor principle stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Magnetic Effects of Electric Current",
-      "question": "In \"Magnetic Effects of Electric Current\", which response applies right-hand thumb rule using correct assumptions, evidence, and verification? (Practice Set 91)",
-      "correct_answer": "Apply right-hand thumb rule stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Magnetic Effects of Electric Current",
-      "question": "In \"Magnetic Effects of Electric Current\", which response applies electromagnetic induction using correct assumptions, evidence, and verification? (Practice Set 92)",
-      "correct_answer": "Apply electromagnetic induction stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Magnetic Effects of Electric Current",
-      "question": "In \"Magnetic Effects of Electric Current\", which response applies Magnetic Effects of Electric Current using correct assumptions, evidence, and verification? (Practice Set 93)",
-      "correct_answer": "Apply Magnetic Effects of Electric Current stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Magnetic Effects of Electric Current",
-      "question": "In \"Magnetic Effects of Electric Current\", which response applies Magnetic Effects of Electric Current framework using correct assumptions, evidence, and verification? (Practice Set 94)",
-      "correct_answer": "Apply Magnetic Effects of Electric Current framework stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Magnetic Effects of Electric Current",
-      "question": "In \"Magnetic Effects of Electric Current\", which response applies Magnetic Effects of Electric Current application using correct assumptions, evidence, and verification? (Practice Set 95)",
-      "correct_answer": "Apply Magnetic Effects of Electric Current application stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Magnetic Effects of Electric Current",
-      "question": "In \"Magnetic Effects of Electric Current\", which response applies Magnetic Effects of Electric Current inference using correct assumptions, evidence, and verification? (Practice Set 96)",
-      "correct_answer": "Apply Magnetic Effects of Electric Current inference stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Magnetic Effects of Electric Current",
-      "question": "In \"Magnetic Effects of Electric Current\", which response applies electromagnetism using correct assumptions, evidence, and verification? (Practice Set 97)",
-      "correct_answer": "Apply electromagnetism stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Magnetic Effects of Electric Current",
-      "question": "In \"Magnetic Effects of Electric Current\", which response applies motor principle using correct assumptions, evidence, and verification? (Practice Set 98)",
-      "correct_answer": "Apply motor principle stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Magnetic Effects of Electric Current",
-      "question": "In \"Magnetic Effects of Electric Current\", which response applies right-hand thumb rule using correct assumptions, evidence, and verification? (Practice Set 99)",
-      "correct_answer": "Apply right-hand thumb rule stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Magnetic Effects of Electric Current",
-      "question": "In \"Magnetic Effects of Electric Current\", which response applies electromagnetic induction using correct assumptions, evidence, and verification? (Practice Set 100)",
-      "correct_answer": "Apply electromagnetic induction stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "permanent magnet",
+        "ammeter",
+        "insulator"
       ]
     }
   ]

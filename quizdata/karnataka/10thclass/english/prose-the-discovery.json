@@ -1,0 +1,76 @@
+{
+  "results": [
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Prose: The Discovery",
+      "question": "'The Discovery' is a",
+      "correct_answer": "play",
+      "incorrect_answers": [
+        "poem",
+        "letter",
+        "diary"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Prose: The Discovery",
+      "question": "The writer of 'The Discovery' is",
+      "correct_answer": "Herman Ould",
+      "incorrect_answers": [
+        "William Shakespeare",
+        "Juan A.A. Sedillo",
+        "Norman Nicholson"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Prose: The Discovery",
+      "question": "The main character of 'The Discovery' is",
+      "correct_answer": "Christopher Columbus",
+      "incorrect_answers": [
+        "Vasco da Gama",
+        "Don Anselmo",
+        "Marco Polo"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Prose: The Discovery",
+      "question": "The sailors were angry with Columbus because",
+      "correct_answer": "land was not yet seen after a long voyage",
+      "incorrect_answers": [
+        "he gave them too much food",
+        "he took them back to Spain",
+        "he sold the ship"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Prose: The Discovery",
+      "question": "The boy who was loyal to Columbus was",
+      "correct_answer": "Pepe",
+      "incorrect_answers": [
+        "Pedro",
+        "Swami",
+        "Anant"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Prose: The Discovery",
+      "question": "Which quality of Columbus is shown in the play?",
+      "correct_answer": "Determination",
+      "incorrect_answers": [
+        "Fear",
+        "Greed",
+        "Laziness"
+      ]
+    }
+  ]
+}

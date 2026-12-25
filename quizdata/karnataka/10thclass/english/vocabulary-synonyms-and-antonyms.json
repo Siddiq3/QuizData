@@ -1,0 +1,136 @@
+{
+  "results": [
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Vocabulary: Synonyms and Antonyms",
+      "question": "The synonym of 'brave' is",
+      "correct_answer": "courageous",
+      "incorrect_answers": [
+        "timid",
+        "weak",
+        "lazy"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Vocabulary: Synonyms and Antonyms",
+      "question": "The synonym of 'begin' is",
+      "correct_answer": "start",
+      "incorrect_answers": [
+        "finish",
+        "stop",
+        "delay"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Vocabulary: Synonyms and Antonyms",
+      "question": "The antonym of 'ancient' is",
+      "correct_answer": "modern",
+      "incorrect_answers": [
+        "old",
+        "antique",
+        "aged"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Vocabulary: Synonyms and Antonyms",
+      "question": "The antonym of 'accept' is",
+      "correct_answer": "reject",
+      "incorrect_answers": [
+        "receive",
+        "agree",
+        "take"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Vocabulary: Synonyms and Antonyms",
+      "question": "The noun form of 'decide' is",
+      "correct_answer": "decision",
+      "incorrect_answers": [
+        "decisive",
+        "deciding",
+        "decidedly"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Vocabulary: Synonyms and Antonyms",
+      "question": "The adjective form of 'danger' is",
+      "correct_answer": "dangerous",
+      "incorrect_answers": [
+        "dangerously",
+        "endanger",
+        "dangered"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Vocabulary: Synonyms and Antonyms",
+      "question": "A person who cannot read or write is",
+      "correct_answer": "illiterate",
+      "incorrect_answers": [
+        "illegible",
+        "literate",
+        "eligible"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Vocabulary: Synonyms and Antonyms",
+      "question": "The synonym of 'liberate' is",
+      "correct_answer": "free",
+      "incorrect_answers": [
+        "bind",
+        "punish",
+        "divide"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Vocabulary: Synonyms and Antonyms",
+      "question": "The antonym of 'courage' is",
+      "correct_answer": "cowardice",
+      "incorrect_answers": [
+        "bravery",
+        "strength",
+        "valour"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Vocabulary: Synonyms and Antonyms",
+      "question": "The synonym of 'exhausted' is",
+      "correct_answer": "very tired",
+      "incorrect_answers": [
+        "fresh",
+        "angry",
+        "excited"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Vocabulary: Synonyms and Antonyms",
+      "question": "The antonym of 'profitable' is",
+      "correct_answer": "unprofitable",
+      "incorrect_answers": [
+        "useful",
+        "gainful",
+        "costly gift"
+      ]
+    }
+  ]
+}

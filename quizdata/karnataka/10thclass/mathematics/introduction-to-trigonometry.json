@@ -1,0 +1,400 @@
+{
+  "results": [
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Introduction to Trigonometry",
+      "question": "The value of sin 60° × cos 30° is",
+      "correct_answer": "3/4",
+      "incorrect_answers": [
+        "0",
+        "1",
+        "√3/4"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Introduction to Trigonometry",
+      "question": "sin²θ + cos²θ is equal to",
+      "correct_answer": "1",
+      "incorrect_answers": [
+        "0",
+        "2",
+        "tan²θ"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Introduction to Trigonometry",
+      "question": "sec²θ − tan²θ is equal to",
+      "correct_answer": "1",
+      "incorrect_answers": [
+        "0",
+        "−1",
+        "2"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Introduction to Trigonometry",
+      "question": "1 + cot²θ is equal to",
+      "correct_answer": "cosec²θ",
+      "incorrect_answers": [
+        "sec²θ",
+        "tan²θ",
+        "sin²θ"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Introduction to Trigonometry",
+      "question": "If sec θ = 2 cos θ and θ is acute, then θ is",
+      "correct_answer": "45°",
+      "incorrect_answers": [
+        "60°",
+        "30°",
+        "90°"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Introduction to Trigonometry",
+      "question": "If sec θ − tan θ = 1/3, then sec θ + tan θ is",
+      "correct_answer": "3",
+      "incorrect_answers": [
+        "1/3",
+        "2/3",
+        "1"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Introduction to Trigonometry",
+      "question": "If 4 tan θ = 3 and θ is acute, then 5 sin θ is",
+      "correct_answer": "3",
+      "incorrect_answers": [
+        "4",
+        "5",
+        "15"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Introduction to Trigonometry",
+      "question": "cot θ + tan θ is equal to",
+      "correct_answer": "sec θ cosec θ",
+      "incorrect_answers": [
+        "sin θ cos θ",
+        "1",
+        "2 tan θ"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Introduction to Trigonometry",
+      "question": "cosec²θ + sec²θ is equal to",
+      "correct_answer": "cosec²θ sec²θ",
+      "incorrect_answers": [
+        "sin²θ cos²θ",
+        "1",
+        "2"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Introduction to Trigonometry",
+      "question": "The value of sin 30° is",
+      "correct_answer": "1/2",
+      "incorrect_answers": [
+        "√3/2",
+        "1",
+        "1/√2"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Introduction to Trigonometry",
+      "question": "The value of tan 45° is",
+      "correct_answer": "1",
+      "incorrect_answers": [
+        "0",
+        "√3",
+        "1/√3"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Introduction to Trigonometry",
+      "question": "The value of cos 60° is",
+      "correct_answer": "1/2",
+      "incorrect_answers": [
+        "√3/2",
+        "0",
+        "1/√2"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Introduction to Trigonometry",
+      "question": "The value of tan 60° is",
+      "correct_answer": "√3",
+      "incorrect_answers": [
+        "1/√3",
+        "1",
+        "2"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Introduction to Trigonometry",
+      "question": "If tan A = 3/4 and A is acute, then sin A is",
+      "correct_answer": "3/5",
+      "incorrect_answers": [
+        "5/3",
+        "3/4",
+        "5/4"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Introduction to Trigonometry",
+      "question": "If sin A = 4/5 and A is acute, then cos A is",
+      "correct_answer": "3/5",
+      "incorrect_answers": [
+        "5/3",
+        "4/5",
+        "3/4"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Introduction to Trigonometry",
+      "question": "If cos A = 3/5 and A is acute, then tan A is",
+      "correct_answer": "4/3",
+      "incorrect_answers": [
+        "3/4",
+        "3/5",
+        "5/3"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Introduction to Trigonometry",
+      "question": "If sin A = 4/5 and A is acute, then tan A is",
+      "correct_answer": "4/3",
+      "incorrect_answers": [
+        "3/4",
+        "4/5",
+        "5/3"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Introduction to Trigonometry",
+      "question": "If tan A = 7/24 and A is acute, then cos A is",
+      "correct_answer": "24/25",
+      "incorrect_answers": [
+        "25/24",
+        "7/24",
+        "24/7"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Introduction to Trigonometry",
+      "question": "If tan A = 24/7 and A is acute, then sin A is",
+      "correct_answer": "24/25",
+      "incorrect_answers": [
+        "25/24",
+        "24/7",
+        "25/7"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Introduction to Trigonometry",
+      "question": "If cos A = 8/17 and A is acute, then sin A is",
+      "correct_answer": "15/17",
+      "incorrect_answers": [
+        "17/15",
+        "8/17",
+        "17/8"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Introduction to Trigonometry",
+      "question": "If tan A = 8/15 and A is acute, then sin A is",
+      "correct_answer": "8/17",
+      "incorrect_answers": [
+        "17/8",
+        "8/15",
+        "17/15"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Introduction to Trigonometry",
+      "question": "If cos A = 12/13 and A is acute, then sin A is",
+      "correct_answer": "5/13",
+      "incorrect_answers": [
+        "13/5",
+        "12/13",
+        "13/12"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Introduction to Trigonometry",
+      "question": "If cos A = 3/5 and A is acute, then sin A is",
+      "correct_answer": "4/5",
+      "incorrect_answers": [
+        "5/4",
+        "3/5",
+        "5/3"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Introduction to Trigonometry",
+      "question": "If sin A = 8/17 and A is acute, then cos A is",
+      "correct_answer": "15/17",
+      "incorrect_answers": [
+        "17/15",
+        "8/17",
+        "15/8"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Introduction to Trigonometry",
+      "question": "If sin A = 3/5 and A is acute, then cos A is",
+      "correct_answer": "4/5",
+      "incorrect_answers": [
+        "5/4",
+        "3/5",
+        "4/3"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Introduction to Trigonometry",
+      "question": "If sin A = 24/25 and A is acute, then tan A is",
+      "correct_answer": "24/7",
+      "incorrect_answers": [
+        "7/24",
+        "24/25",
+        "25/7"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Introduction to Trigonometry",
+      "question": "If sin A = 8/17 and A is acute, then tan A is",
+      "correct_answer": "8/15",
+      "incorrect_answers": [
+        "15/8",
+        "8/17",
+        "17/15"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Introduction to Trigonometry",
+      "question": "If sin A = 3/5 and A is acute, then tan A is",
+      "correct_answer": "3/4",
+      "incorrect_answers": [
+        "4/3",
+        "3/5",
+        "5/4"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Introduction to Trigonometry",
+      "question": "If cos A = 4/5 and A is acute, then sin A is",
+      "correct_answer": "3/5",
+      "incorrect_answers": [
+        "5/3",
+        "4/5",
+        "5/4"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Introduction to Trigonometry",
+      "question": "If sin A = 12/13 and A is acute, then tan A is",
+      "correct_answer": "12/5",
+      "incorrect_answers": [
+        "5/12",
+        "12/13",
+        "13/5"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Introduction to Trigonometry",
+      "question": "If tan A = 5/12 and A is acute, then cos A is",
+      "correct_answer": "12/13",
+      "incorrect_answers": [
+        "13/12",
+        "5/12",
+        "12/5"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Introduction to Trigonometry",
+      "question": "If tan A = 4/3 and A is acute, then sin A is",
+      "correct_answer": "4/5",
+      "incorrect_answers": [
+        "5/4",
+        "4/3",
+        "5/3"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Introduction to Trigonometry",
+      "question": "If tan A = 15/8 and A is acute, then sin A is",
+      "correct_answer": "15/17",
+      "incorrect_answers": [
+        "17/15",
+        "15/8",
+        "17/8"
+      ]
+    }
+  ]
+}

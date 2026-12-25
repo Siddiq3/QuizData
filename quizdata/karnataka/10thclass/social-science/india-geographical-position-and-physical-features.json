@@ -1,0 +1,148 @@
+{
+  "results": [
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Geographical Position and Physical Features",
+      "question": "The standard meridian of India is",
+      "correct_answer": "82½° East",
+      "incorrect_answers": [
+        "23½° North",
+        "68° East",
+        "97° East"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Geographical Position and Physical Features",
+      "question": "The southernmost point of India is",
+      "correct_answer": "Indira Point",
+      "incorrect_answers": [
+        "Kanyakumari",
+        "Kochi",
+        "Rameswaram"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Geographical Position and Physical Features",
+      "question": "In area, India's rank in the world is",
+      "correct_answer": "7th",
+      "incorrect_answers": [
+        "2nd",
+        "5th",
+        "10th"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Geographical Position and Physical Features",
+      "question": "The line that passes through the middle of India is the",
+      "correct_answer": "Tropic of Cancer",
+      "incorrect_answers": [
+        "Equator",
+        "Tropic of Capricorn",
+        "Arctic Circle"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Geographical Position and Physical Features",
+      "question": "The highest peak in India is",
+      "correct_answer": "Mount K2 (Godwin Austen)",
+      "incorrect_answers": [
+        "Anaimudi",
+        "Mullayanagiri",
+        "Doddabetta"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Geographical Position and Physical Features",
+      "question": "The outermost range of the Himalayas is",
+      "correct_answer": "the Siwaliks",
+      "incorrect_answers": [
+        "Himachal",
+        "Himadri",
+        "Karakoram"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Geographical Position and Physical Features",
+      "question": "Flat valleys found in the Siwalik hills are called",
+      "correct_answer": "doons",
+      "incorrect_answers": [
+        "deltas",
+        "ghats",
+        "lagoons"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Geographical Position and Physical Features",
+      "question": "The highest peak of South India is",
+      "correct_answer": "Anaimudi",
+      "incorrect_answers": [
+        "Doddabetta",
+        "Mullayanagiri",
+        "K2"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Geographical Position and Physical Features",
+      "question": "The Western Ghats are also called the",
+      "correct_answer": "Sahyadris",
+      "incorrect_answers": [
+        "Siwaliks",
+        "Aravallis",
+        "Vindhyas"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Geographical Position and Physical Features",
+      "question": "The Lakshadweep islands are formed of",
+      "correct_answer": "corals",
+      "incorrect_answers": [
+        "lava",
+        "sandstone",
+        "ice"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Geographical Position and Physical Features",
+      "question": "The Northern Plains are formed by",
+      "correct_answer": "river deposits of silt",
+      "incorrect_answers": [
+        "volcanic lava",
+        "coral growth",
+        "wind-blown snow"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Geographical Position and Physical Features",
+      "question": "The coast between Goa and Kerala is the",
+      "correct_answer": "Karnataka coast",
+      "incorrect_answers": [
+        "Utkal coast",
+        "Coromandel coast",
+        "Andhra coast"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "results": [
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Grammar: Articles and Relative Pronouns",
+      "question": "'He is ... honest man.'",
+      "correct_answer": "an",
+      "incorrect_answers": [
+        "a",
+        "the",
+        "no article"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Grammar: Articles and Relative Pronouns",
+      "question": "'His brother is ... university professor.'",
+      "correct_answer": "a",
+      "incorrect_answers": [
+        "an",
+        "the",
+        "no article"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Grammar: Articles and Relative Pronouns",
+      "question": "'... Ganga is a sacred river in India.'",
+      "correct_answer": "The",
+      "incorrect_answers": [
+        "A",
+        "An",
+        "No article"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Grammar: Articles and Relative Pronouns",
+      "question": "'She wants to become ... IAS officer.'",
+      "correct_answer": "an",
+      "incorrect_answers": [
+        "a",
+        "the",
+        "no article"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Grammar: Articles and Relative Pronouns",
+      "question": "'I saw ... one-eyed cat.'",
+      "correct_answer": "a",
+      "incorrect_answers": [
+        "an",
+        "the",
+        "no article"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Grammar: Articles and Relative Pronouns",
+      "question": "'He found ... old coin in the garden.'",
+      "correct_answer": "an",
+      "incorrect_answers": [
+        "a",
+        "the",
+        "no article"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Grammar: Articles and Relative Pronouns",
+      "question": "'The principal invited ... European scholar.'",
+      "correct_answer": "a",
+      "incorrect_answers": [
+        "an",
+        "the",
+        "no article"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Grammar: Articles and Relative Pronouns",
+      "question": "'She gave me ... useful piece of advice.'",
+      "correct_answer": "a",
+      "incorrect_answers": [
+        "an",
+        "the",
+        "no article"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Grammar: Articles and Relative Pronouns",
+      "question": "'The students visited ... historical monument.'",
+      "correct_answer": "a",
+      "incorrect_answers": [
+        "an",
+        "the",
+        "no article"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Grammar: Articles and Relative Pronouns",
+      "question": "'He wants to become ... engineer.'",
+      "correct_answer": "an",
+      "incorrect_answers": [
+        "a",
+        "the",
+        "no article"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Grammar: Articles and Relative Pronouns",
+      "question": "'A dictionary is a book ... contains the meanings of words.'",
+      "correct_answer": "which",
+      "incorrect_answers": [
+        "who",
+        "whom",
+        "whose"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Grammar: Articles and Relative Pronouns",
+      "question": "'A tailor is a person ... stitches clothes.'",
+      "correct_answer": "who",
+      "incorrect_answers": [
+        "which",
+        "whose",
+        "whom"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Grammar: Articles and Relative Pronouns",
+      "question": "'We saw some people ... car had broken down.'",
+      "correct_answer": "whose",
+      "incorrect_answers": [
+        "who",
+        "which",
+        "whom"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Grammar: Articles and Relative Pronouns",
+      "question": "'The man ... I trusted cheated me.'",
+      "correct_answer": "whom",
+      "incorrect_answers": [
+        "whose",
+        "which",
+        "what"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Grammar: Articles and Relative Pronouns",
+      "question": "'I met a man ... sister knows you.'",
+      "correct_answer": "whose",
+      "incorrect_answers": [
+        "who",
+        "whom",
+        "which"
+      ]
+    }
+  ]
+}

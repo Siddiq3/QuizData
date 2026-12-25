@@ -1,0 +1,112 @@
+{
+  "results": [
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Rural Development",
+      "question": "'India's development means development of its villages' was the idea of",
+      "correct_answer": "Gandhiji",
+      "incorrect_answers": [
+        "Lord Curzon",
+        "Dalhousie",
+        "Macaulay"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Rural Development",
+      "question": "Three-tier panchayat raj got constitutional status by the",
+      "correct_answer": "73rd Amendment",
+      "incorrect_answers": [
+        "42nd Amendment",
+        "44th Amendment",
+        "86th Amendment"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Rural Development",
+      "question": "The lowest unit of the panchayat raj system is the",
+      "correct_answer": "Gram Panchayat",
+      "incorrect_answers": [
+        "Taluk Panchayat",
+        "Zilla Panchayat",
+        "Vidhana Sabha"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Rural Development",
+      "question": "The highest unit of the panchayat raj system is the",
+      "correct_answer": "Zilla Panchayat",
+      "incorrect_answers": [
+        "Taluk Panchayat",
+        "Gram Panchayat",
+        "Gram Sabha"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Rural Development",
+      "question": "A scheme that gives houses to the poor is",
+      "correct_answer": "Pradhan Mantri Awas Yojana",
+      "incorrect_answers": [
+        "Sarva Shiksha Abhiyan",
+        "Project Tiger",
+        "Digital India"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Rural Development",
+      "question": "Women's self-help groups mainly encourage",
+      "correct_answer": "savings and small loans",
+      "incorrect_answers": [
+        "gambling",
+        "imports",
+        "dowry"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Rural Development",
+      "question": "Moving from villages to cities in search of work is called",
+      "correct_answer": "migration",
+      "incorrect_answers": [
+        "irrigation",
+        "decentralisation",
+        "privatisation"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Rural Development",
+      "question": "Giving administrative power to local bodies is",
+      "correct_answer": "decentralisation",
+      "incorrect_answers": [
+        "centralisation",
+        "colonialism",
+        "globalisation"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Rural Development",
+      "question": "Which is NOT an aim of rural development?",
+      "correct_answer": "Increasing poverty",
+      "incorrect_answers": [
+        "Better roads",
+        "Better health",
+        "More jobs"
+      ]
+    }
+  ]
+}

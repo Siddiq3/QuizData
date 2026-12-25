@@ -1,0 +1,124 @@
+{
+  "results": [
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Soils",
+      "question": "Black soil is most suitable for",
+      "correct_answer": "cotton",
+      "incorrect_answers": [
+        "tea",
+        "coffee",
+        "cashew"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Soils",
+      "question": "Black soil is also called",
+      "correct_answer": "regur soil",
+      "incorrect_answers": [
+        "laterite soil",
+        "khadar soil",
+        "desert soil"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Soils",
+      "question": "Black soil is formed from the weathering of",
+      "correct_answer": "basalt rock",
+      "incorrect_answers": [
+        "granite",
+        "limestone",
+        "sandstone"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Soils",
+      "question": "Red soil is formed from the weathering of",
+      "correct_answer": "granite",
+      "incorrect_answers": [
+        "basalt",
+        "coral",
+        "marble"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Soils",
+      "question": "Laterite soil is formed in areas of",
+      "correct_answer": "high temperature and heavy rainfall",
+      "incorrect_answers": [
+        "low temperature and no rain",
+        "snowfall",
+        "desert winds"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Soils",
+      "question": "The Northern Plains mainly have",
+      "correct_answer": "alluvial soil",
+      "incorrect_answers": [
+        "black soil",
+        "laterite soil",
+        "desert soil"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Soils",
+      "question": "The removal of the top layer of soil is",
+      "correct_answer": "soil erosion",
+      "incorrect_answers": [
+        "soil conservation",
+        "crop rotation",
+        "irrigation"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Soils",
+      "question": "Which helps to conserve soil?",
+      "correct_answer": "Contour ploughing",
+      "incorrect_answers": [
+        "Deforestation",
+        "Overgrazing",
+        "Shifting cultivation"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Soils",
+      "question": "Which soil holds moisture for the longest time?",
+      "correct_answer": "Black soil",
+      "incorrect_answers": [
+        "Red soil",
+        "Desert soil",
+        "Laterite soil"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Soils",
+      "question": "Desert soil is mainly found in",
+      "correct_answer": "Rajasthan",
+      "incorrect_answers": [
+        "Kerala",
+        "Assam",
+        "West Bengal"
+      ]
+    }
+  ]
+}

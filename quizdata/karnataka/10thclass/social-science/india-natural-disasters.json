@@ -1,0 +1,124 @@
+{
+  "results": [
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Natural Disasters",
+      "question": "The strength of an earthquake is recorded by a",
+      "correct_answer": "seismograph",
+      "incorrect_answers": [
+        "barometer",
+        "thermometer",
+        "hygrometer"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Natural Disasters",
+      "question": "The point on the earth's surface right above the focus of an earthquake is the",
+      "correct_answer": "epicentre",
+      "incorrect_answers": [
+        "crater",
+        "eye",
+        "delta"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Natural Disasters",
+      "question": "Huge sea waves caused by an undersea earthquake are",
+      "correct_answer": "tsunamis",
+      "incorrect_answers": [
+        "tides",
+        "cyclones",
+        "landslides"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Natural Disasters",
+      "question": "The tsunami that hit the coast of Tamil Nadu came in",
+      "correct_answer": "2004",
+      "incorrect_answers": [
+        "1990",
+        "2012",
+        "2018"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Natural Disasters",
+      "question": "The coast of India most often hit by cyclones is the",
+      "correct_answer": "eastern coast",
+      "incorrect_answers": [
+        "western coast",
+        "Kutch coast",
+        "Lakshadweep coast"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Natural Disasters",
+      "question": "Which is an effect of cyclones?",
+      "correct_answer": "Crops are destroyed",
+      "incorrect_answers": [
+        "Soil becomes more fertile",
+        "Water becomes sweet",
+        "Transport improves"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Natural Disasters",
+      "question": "Coastal erosion can be reduced by",
+      "correct_answer": "growing mangroves",
+      "incorrect_answers": [
+        "removing sand",
+        "cutting coastal trees",
+        "building houses on the beach"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Natural Disasters",
+      "question": "The sliding of rocks and soil down a slope is a",
+      "correct_answer": "landslide",
+      "incorrect_answers": [
+        "flood",
+        "cyclone",
+        "drought"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Natural Disasters",
+      "question": "Heavy rain and overflowing rivers cause",
+      "correct_answer": "floods",
+      "incorrect_answers": [
+        "droughts",
+        "earthquakes",
+        "tsunamis"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "India - Natural Disasters",
+      "question": "A safe step during an earthquake is to",
+      "correct_answer": "move to an open place",
+      "incorrect_answers": [
+        "use the lift",
+        "stand near glass windows",
+        "hide under a bridge"
+      ]
+    }
+  ]
+}

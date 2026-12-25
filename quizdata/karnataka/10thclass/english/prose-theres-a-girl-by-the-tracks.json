@@ -1,0 +1,88 @@
+{
+  "results": [
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Prose: There's a Girl by the Tracks!",
+      "question": "The writer of 'There's a Girl by the Tracks!' is",
+      "correct_answer": "Deven Kanal",
+      "incorrect_answers": [
+        "R.K. Narayan",
+        "Satish Gujral",
+        "Shashi Deshpande"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Prose: There's a Girl by the Tracks!",
+      "question": "The girl who fell from the train was",
+      "correct_answer": "Roma Talreja",
+      "incorrect_answers": [
+        "Smita",
+        "Dicky Dolma",
+        "Wangjia"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Prose: There's a Girl by the Tracks!",
+      "question": "The young man who saved the girl was",
+      "correct_answer": "Baleshwar Mishra",
+      "incorrect_answers": [
+        "Dinesh Talreja",
+        "Mohan",
+        "Anant"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Prose: There's a Girl by the Tracks!",
+      "question": "How did Baleshwar try to reach the girl?",
+      "correct_answer": "He jumped off the moving train",
+      "incorrect_answers": [
+        "He rang the station master",
+        "He pulled the chain and waited",
+        "He sent his friend"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Prose: There's a Girl by the Tracks!",
+      "question": "Which person helped Baleshwar to take the girl to hospital?",
+      "correct_answer": "A tempo-truck driver",
+      "incorrect_answers": [
+        "A bus conductor",
+        "A police inspector",
+        "A railway guard"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Prose: There's a Girl by the Tracks!",
+      "question": "Dinesh in the lesson is Roma's",
+      "correct_answer": "brother",
+      "incorrect_answers": [
+        "father",
+        "doctor",
+        "teacher"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Prose: There's a Girl by the Tracks!",
+      "question": "The main message of the lesson is to",
+      "correct_answer": "help others in danger",
+      "incorrect_answers": [
+        "avoid train travel",
+        "call only the police",
+        "earn more money"
+      ]
+    }
+  ]
+}

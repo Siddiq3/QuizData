@@ -1,0 +1,100 @@
+{
+  "results": [
+    {
+      "name": "Kannada",
+      "subject": "Kannada",
+      "chapter": "ಪಠ್ಯಪೂರಕ ಅಧ್ಯಯನ",
+      "question": "ಸ್ವಾಮಿ ವಿವೇಕಾನಂದರ ಮೊದಲ ಹೆಸರೇನು?",
+      "correct_answer": "ನರೇಂದ್ರ",
+      "incorrect_answers": [
+        "ಗದಾಧರ",
+        "ಮೂಲಶಂಕರ",
+        "ಸಿದ್ಧಾರ್ಥ"
+      ]
+    },
+    {
+      "name": "Kannada",
+      "subject": "Kannada",
+      "chapter": "ಪಠ್ಯಪೂರಕ ಅಧ್ಯಯನ",
+      "question": "ವಿವೇಕಾನಂದರ ಗುರುಗಳು ಯಾರು?",
+      "correct_answer": "ರಾಮಕೃಷ್ಣ ಪರಮಹಂಸರು",
+      "incorrect_answers": [
+        "ದಯಾನಂದ ಸರಸ್ವತಿ",
+        "ನಾರಾಯಣ ಗುರು",
+        "ರಾಜಾರಾಮ ಮೋಹನರಾಯ್"
+      ]
+    },
+    {
+      "name": "Kannada",
+      "subject": "Kannada",
+      "chapter": "ಪಠ್ಯಪೂರಕ ಅಧ್ಯಯನ",
+      "question": "ವಿವೇಕಾನಂದರು ಸರ್ವಧರ್ಮ ಸಮ್ಮೇಳನದಲ್ಲಿ ಭಾಷಣ ಮಾಡಿದ ನಗರ ಯಾವುದು?",
+      "correct_answer": "ಚಿಕಾಗೊ",
+      "incorrect_answers": [
+        "ಲಂಡನ್",
+        "ಪ್ಯಾರಿಸ್",
+        "ರೋಮ್"
+      ]
+    },
+    {
+      "name": "Kannada",
+      "subject": "Kannada",
+      "chapter": "ಪಠ್ಯಪೂರಕ ಅಧ್ಯಯನ",
+      "question": "'ವಸಂತ ಮುಖ ತೋರಲಿಲ್ಲ' ಪದ್ಯದ ಕವಿ ಯಾರು?",
+      "correct_answer": "ಮೂಡ್ನಾಕೂಡು ಚಿನ್ನಸ್ವಾಮಿ",
+      "incorrect_answers": [
+        "ಸಿದ್ಧಲಿಂಗಯ್ಯ",
+        "ದೇವನೂರ ಮಹಾದೇವ",
+        "ಕುವೆಂಪು"
+      ]
+    },
+    {
+      "name": "Kannada",
+      "subject": "Kannada",
+      "chapter": "ಪಠ್ಯಪೂರಕ ಅಧ್ಯಯನ",
+      "question": "ಭಗತ್ ಸಿಂಗ್ ಯಾವ ರಾಜ್ಯಕ್ಕೆ ಸೇರಿದ ಕ್ರಾಂತಿಕಾರಿ?",
+      "correct_answer": "ಪಂಜಾಬ್",
+      "incorrect_answers": [
+        "ಕೇರಳ",
+        "ಅಸ್ಸಾಂ",
+        "ಒಡಿಶಾ"
+      ]
+    },
+    {
+      "name": "Kannada",
+      "subject": "Kannada",
+      "chapter": "ಪಠ್ಯಪೂರಕ ಅಧ್ಯಯನ",
+      "question": "ಭಗತ್ ಸಿಂಗ್ ಅವರ ತಂದೆಯ ಹೆಸರೇನು?",
+      "correct_answer": "ಕಿಶನ್ ಸಿಂಗ್",
+      "incorrect_answers": [
+        "ಅಜಿತ್ ಸಿಂಗ್",
+        "ರಣಜಿತ್ ಸಿಂಗ್",
+        "ಉಧಮ್ ಸಿಂಗ್"
+      ]
+    },
+    {
+      "name": "Kannada",
+      "subject": "Kannada",
+      "chapter": "ಪಠ್ಯಪೂರಕ ಅಧ್ಯಯನ",
+      "question": "ಭಗತ್ ಸಿಂಗ್ ಅವರನ್ನು ಗಲ್ಲಿಗೇರಿಸಿದ ವರ್ಷ ಯಾವುದು?",
+      "correct_answer": "1931",
+      "incorrect_answers": [
+        "1919",
+        "1942",
+        "1947"
+      ]
+    },
+    {
+      "name": "Kannada",
+      "subject": "Kannada",
+      "chapter": "ಪಠ್ಯಪೂರಕ ಅಧ್ಯಯನ",
+      "question": "ಭಗತ್ ಸಿಂಗ್ ಅವರ ಜೊತೆ ಗಲ್ಲಿಗೇರಿದವರು ಯಾರು?",
+      "correct_answer": "ರಾಜಗುರು ಮತ್ತು ಸುಖದೇವ್",
+      "incorrect_answers": [
+        "ನೆಹರು ಮತ್ತು ಪಟೇಲ್",
+        "ತಿಲಕ್ ಮತ್ತು ಗೋಖಲೆ",
+        "ಆಜಾದ್ ಮತ್ತು ಬೋಸ್"
+      ]
+    }
+  ]
+}

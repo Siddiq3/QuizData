@@ -4,1200 +4,240 @@
       "name": "Science",
       "subject": "Science",
       "chapter": "Electricity",
-      "question": "In \"Electricity\", which statement is most accurate about Ohm law?",
-      "correct_answer": "Ohm Law is central when assumptions are stated clearly and checked against context.",
+      "question": "The SI unit of electric current is the",
+      "correct_answer": "ampere",
       "incorrect_answers": [
-        "Electricity Application can replace all chapter logic without assumptions.",
-        "Electricity is valid only if core conditions are ignored.",
-        "Electricity Framework is a memory cue, not a defensible explanation."
+        "volt",
+        "ohm",
+        "coulomb"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
       "chapter": "Electricity",
-      "question": "A learner applies resistance in a new problem from \"Electricity\". What is the best first step?",
-      "correct_answer": "Define conditions, apply resistance stepwise, and verify the conclusion with evidence.",
+      "question": "Which device changes the current in a circuit without changing the battery?",
+      "correct_answer": "Rheostat",
       "incorrect_answers": [
-        "Start from Electricity application and skip checking constraints.",
-        "Use Ohm law as a shortcut and avoid interpretation.",
-        "Pick Electricity by intuition and finalise without verification."
+        "Ammeter",
+        "Voltmeter",
+        "Galvanometer"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
       "chapter": "Electricity",
-      "question": "Which option shows a valid example of series-parallel circuits in \"Electricity\"?",
-      "correct_answer": "An example where series-parallel circuits is used with correct assumptions and justified reasoning.",
+      "question": "An ammeter is connected in a circuit in",
+      "correct_answer": "series",
       "incorrect_answers": [
-        "An example where Electricity framework is used without relevance to chapter context.",
-        "An example where electric power is memorised but not applied logically.",
-        "An example where Electricity inference is stated without evidence."
+        "parallel",
+        "either way",
+        "place of the bulb"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
       "chapter": "Electricity",
-      "question": "Choose the most defensible correction for this claim in \"Electricity\": \"electric power works without constraints.\"",
-      "correct_answer": "Electric Power works only when chapter-specific constraints and definitions are satisfied.",
+      "question": "Which instrument measures the potential difference across a bulb?",
+      "correct_answer": "Voltmeter",
       "incorrect_answers": [
-        "Resistance removes the need for all constraints in every case.",
-        "Electricity Application is always equivalent to electric power, regardless of context.",
-        "Series-Parallel Circuits is enough even when data contradict the claim."
+        "Ammeter",
+        "Rheostat",
+        "Fuse"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
       "chapter": "Electricity",
-      "question": "Assertion-Reason in \"Electricity\": Assertion: Electricity is useful. Reason: It must still be validated. Pick the correct option.",
-      "correct_answer": "Both Assertion and Reason are true, and the Reason correctly supports the Assertion.",
+      "question": "Electric bulbs are filled with nitrogen and argon because these gases",
+      "correct_answer": "do not react with the hot filament",
       "incorrect_answers": [
-        "Both are true, but the Reason does not explain the Assertion.",
-        "Assertion is true, but Reason is false.",
-        "Assertion is false, but Reason is true."
+        "glow brightly",
+        "conduct electricity well",
+        "cool the bulb to freezing"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
       "chapter": "Electricity",
-      "question": "In \"Electricity\", which mismatch is incorrect?",
-      "correct_answer": "Electricity Framework - applied with definitions, constraints, and evidence.",
+      "question": "Ohm's law is valid when the conductor's",
+      "correct_answer": "temperature stays constant",
       "incorrect_answers": [
-        "Electricity - applied without confirming assumptions.",
-        "Electric Power - interpreted against contradictory data.",
-        "Electricity Inference - concluded before checking consistency."
+        "length changes",
+        "material changes",
+        "temperature rises quickly"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
       "chapter": "Electricity",
-      "question": "Which interpretation is strongest when Electricity application and chapter evidence appear to conflict?",
-      "correct_answer": "Re-examine assumptions, validate data quality, and reconcile using chapter principles.",
+      "question": "The SI unit of resistivity is",
+      "correct_answer": "ohm metre",
       "incorrect_answers": [
-        "Retain the first answer and ignore conflicting evidence.",
-        "Discard chapter logic and choose the shortest statement.",
-        "Treat all options as equivalent without analysis."
+        "ohm",
+        "ohm per metre",
+        "ohm per square metre"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
       "chapter": "Electricity",
-      "question": "Which inference is most rigorous for Electricity inference in \"Electricity\"?",
-      "correct_answer": "The inference that links Electricity inference to evidence, limits, and justified conclusion.",
+      "question": "Two 3 Ω resistors must give a resistance less than 2 Ω. They should be connected in",
+      "correct_answer": "parallel",
       "incorrect_answers": [
-        "An inference that substitutes Electricity application without checking relevance.",
-        "An inference that cites Electricity framework but skips logical steps.",
-        "An inference that repeats electric power without interpretation."
+        "series",
+        "a line with a switch",
+        "no combination"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
       "chapter": "Electricity",
-      "question": "In \"Electricity\", which response applies Ohm law using correct assumptions, evidence, and verification? (Practice Set 9)",
-      "correct_answer": "Apply Ohm law stepwise, validate constraints, and justify with chapter context.",
+      "question": "Household appliances are connected in",
+      "correct_answer": "parallel",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "series",
+        "a mixed random way",
+        "series with the fuse only"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
       "chapter": "Electricity",
-      "question": "In \"Electricity\", which response applies resistance using correct assumptions, evidence, and verification? (Practice Set 10)",
-      "correct_answer": "Apply resistance stepwise, validate constraints, and justify with chapter context.",
+      "question": "The lowest resistance possible with coils of 4 Ω, 8 Ω and 12 Ω is about",
+      "correct_answer": "2.18 Ω",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "24 Ω",
+        "4 Ω",
+        "8 Ω"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
       "chapter": "Electricity",
-      "question": "In \"Electricity\", which response applies series-parallel circuits using correct assumptions, evidence, and verification? (Practice Set 11)",
-      "correct_answer": "Apply series-parallel circuits stepwise, validate constraints, and justify with chapter context.",
+      "question": "Two wires have the same length and material. More current flows through the",
+      "correct_answer": "thicker wire",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "thinner wire",
+        "both equally",
+        "neither wire"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
       "chapter": "Electricity",
-      "question": "In \"Electricity\", which response applies electric power using correct assumptions, evidence, and verification? (Practice Set 12)",
-      "correct_answer": "Apply electric power stepwise, validate constraints, and justify with chapter context.",
+      "question": "Alloys are used in heating devices because they",
+      "correct_answer": "have high resistivity and do not oxidise easily",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "are cheap and soft",
+        "melt at low temperature",
+        "have zero resistance"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
       "chapter": "Electricity",
-      "question": "In \"Electricity\", which response applies Electricity using correct assumptions, evidence, and verification? (Practice Set 13)",
-      "correct_answer": "Apply Electricity stepwise, validate constraints, and justify with chapter context.",
+      "question": "If the voltage across a conductor is doubled at constant temperature, the current",
+      "correct_answer": "doubles",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "halves",
+        "stays the same",
+        "becomes four times"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
       "chapter": "Electricity",
-      "question": "In \"Electricity\", which response applies Electricity framework using correct assumptions, evidence, and verification? (Practice Set 14)",
-      "correct_answer": "Apply Electricity framework stepwise, validate constraints, and justify with chapter context.",
+      "question": "The potential difference across a 5 Ω resistor carrying 2 A is",
+      "correct_answer": "10 V",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "2.5 V",
+        "7 V",
+        "3 V"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
       "chapter": "Electricity",
-      "question": "In \"Electricity\", which response applies Electricity application using correct assumptions, evidence, and verification? (Practice Set 15)",
-      "correct_answer": "Apply Electricity application stepwise, validate constraints, and justify with chapter context.",
+      "question": "Two resistors of 4 Ω and 8 Ω in series have a resistance of",
+      "correct_answer": "12 Ω",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "2.67 Ω",
+        "32 Ω",
+        "4 Ω"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
       "chapter": "Electricity",
-      "question": "In \"Electricity\", which response applies Electricity inference using correct assumptions, evidence, and verification? (Practice Set 16)",
-      "correct_answer": "Apply Electricity inference stepwise, validate constraints, and justify with chapter context.",
+      "question": "A 100 W bulb used for 10 hours consumes",
+      "correct_answer": "1 kWh",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "10 kWh",
+        "0.1 kWh",
+        "100 kWh"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
       "chapter": "Electricity",
-      "question": "In \"Electricity\", which response applies Ohm law using correct assumptions, evidence, and verification? (Practice Set 17)",
-      "correct_answer": "Apply Ohm law stepwise, validate constraints, and justify with chapter context.",
+      "question": "The commercial unit of electrical energy is the",
+      "correct_answer": "kilowatt hour",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "watt",
+        "ampere hour",
+        "volt"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
       "chapter": "Electricity",
-      "question": "In \"Electricity\", which response applies resistance using correct assumptions, evidence, and verification? (Practice Set 18)",
-      "correct_answer": "Apply resistance stepwise, validate constraints, and justify with chapter context.",
+      "question": "The heat produced in a resistor is given by",
+      "correct_answer": "H = I²Rt",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "H = IRt",
+        "H = I/Rt",
+        "H = VR"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
       "chapter": "Electricity",
-      "question": "In \"Electricity\", which response applies series-parallel circuits using correct assumptions, evidence, and verification? (Practice Set 19)",
-      "correct_answer": "Apply series-parallel circuits stepwise, validate constraints, and justify with chapter context.",
+      "question": "The filament of an electric bulb is made of",
+      "correct_answer": "tungsten",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "copper",
+        "aluminium",
+        "nichrome"
       ]
     },
     {
       "name": "Science",
       "subject": "Science",
       "chapter": "Electricity",
-      "question": "In \"Electricity\", which response applies electric power using correct assumptions, evidence, and verification? (Practice Set 20)",
-      "correct_answer": "Apply electric power stepwise, validate constraints, and justify with chapter context.",
+      "question": "One coulomb per second is equal to one",
+      "correct_answer": "ampere",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Electricity",
-      "question": "In \"Electricity\", which response applies Electricity using correct assumptions, evidence, and verification? (Practice Set 21)",
-      "correct_answer": "Apply Electricity stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Electricity",
-      "question": "In \"Electricity\", which response applies Electricity framework using correct assumptions, evidence, and verification? (Practice Set 22)",
-      "correct_answer": "Apply Electricity framework stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Electricity",
-      "question": "In \"Electricity\", which response applies Electricity application using correct assumptions, evidence, and verification? (Practice Set 23)",
-      "correct_answer": "Apply Electricity application stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Electricity",
-      "question": "In \"Electricity\", which response applies Electricity inference using correct assumptions, evidence, and verification? (Practice Set 24)",
-      "correct_answer": "Apply Electricity inference stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Electricity",
-      "question": "In \"Electricity\", which response applies Ohm law using correct assumptions, evidence, and verification? (Practice Set 25)",
-      "correct_answer": "Apply Ohm law stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Electricity",
-      "question": "In \"Electricity\", which response applies resistance using correct assumptions, evidence, and verification? (Practice Set 26)",
-      "correct_answer": "Apply resistance stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Electricity",
-      "question": "In \"Electricity\", which response applies series-parallel circuits using correct assumptions, evidence, and verification? (Practice Set 27)",
-      "correct_answer": "Apply series-parallel circuits stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Electricity",
-      "question": "In \"Electricity\", which response applies electric power using correct assumptions, evidence, and verification? (Practice Set 28)",
-      "correct_answer": "Apply electric power stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Electricity",
-      "question": "In \"Electricity\", which response applies Electricity using correct assumptions, evidence, and verification? (Practice Set 29)",
-      "correct_answer": "Apply Electricity stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Electricity",
-      "question": "In \"Electricity\", which response applies Electricity framework using correct assumptions, evidence, and verification? (Practice Set 30)",
-      "correct_answer": "Apply Electricity framework stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Electricity",
-      "question": "In \"Electricity\", which response applies Electricity application using correct assumptions, evidence, and verification? (Practice Set 31)",
-      "correct_answer": "Apply Electricity application stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Electricity",
-      "question": "In \"Electricity\", which response applies Electricity inference using correct assumptions, evidence, and verification? (Practice Set 32)",
-      "correct_answer": "Apply Electricity inference stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Electricity",
-      "question": "In \"Electricity\", which response applies Ohm law using correct assumptions, evidence, and verification? (Practice Set 33)",
-      "correct_answer": "Apply Ohm law stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Electricity",
-      "question": "In \"Electricity\", which response applies resistance using correct assumptions, evidence, and verification? (Practice Set 34)",
-      "correct_answer": "Apply resistance stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Electricity",
-      "question": "In \"Electricity\", which response applies series-parallel circuits using correct assumptions, evidence, and verification? (Practice Set 35)",
-      "correct_answer": "Apply series-parallel circuits stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Electricity",
-      "question": "In \"Electricity\", which response applies electric power using correct assumptions, evidence, and verification? (Practice Set 36)",
-      "correct_answer": "Apply electric power stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Electricity",
-      "question": "In \"Electricity\", which response applies Electricity using correct assumptions, evidence, and verification? (Practice Set 37)",
-      "correct_answer": "Apply Electricity stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Electricity",
-      "question": "In \"Electricity\", which response applies Electricity framework using correct assumptions, evidence, and verification? (Practice Set 38)",
-      "correct_answer": "Apply Electricity framework stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Electricity",
-      "question": "In \"Electricity\", which response applies Electricity application using correct assumptions, evidence, and verification? (Practice Set 39)",
-      "correct_answer": "Apply Electricity application stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Electricity",
-      "question": "In \"Electricity\", which response applies Electricity inference using correct assumptions, evidence, and verification? (Practice Set 40)",
-      "correct_answer": "Apply Electricity inference stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Electricity",
-      "question": "In \"Electricity\", which response applies Ohm law using correct assumptions, evidence, and verification? (Practice Set 41)",
-      "correct_answer": "Apply Ohm law stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Electricity",
-      "question": "In \"Electricity\", which response applies resistance using correct assumptions, evidence, and verification? (Practice Set 42)",
-      "correct_answer": "Apply resistance stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Electricity",
-      "question": "In \"Electricity\", which response applies series-parallel circuits using correct assumptions, evidence, and verification? (Practice Set 43)",
-      "correct_answer": "Apply series-parallel circuits stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Electricity",
-      "question": "In \"Electricity\", which response applies electric power using correct assumptions, evidence, and verification? (Practice Set 44)",
-      "correct_answer": "Apply electric power stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Electricity",
-      "question": "In \"Electricity\", which response applies Electricity using correct assumptions, evidence, and verification? (Practice Set 45)",
-      "correct_answer": "Apply Electricity stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Electricity",
-      "question": "In \"Electricity\", which response applies Electricity framework using correct assumptions, evidence, and verification? (Practice Set 46)",
-      "correct_answer": "Apply Electricity framework stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Electricity",
-      "question": "In \"Electricity\", which response applies Electricity application using correct assumptions, evidence, and verification? (Practice Set 47)",
-      "correct_answer": "Apply Electricity application stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Electricity",
-      "question": "In \"Electricity\", which response applies Electricity inference using correct assumptions, evidence, and verification? (Practice Set 48)",
-      "correct_answer": "Apply Electricity inference stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Electricity",
-      "question": "In \"Electricity\", which response applies Ohm law using correct assumptions, evidence, and verification? (Practice Set 49)",
-      "correct_answer": "Apply Ohm law stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Electricity",
-      "question": "In \"Electricity\", which response applies resistance using correct assumptions, evidence, and verification? (Practice Set 50)",
-      "correct_answer": "Apply resistance stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Electricity",
-      "question": "In \"Electricity\", which response applies series-parallel circuits using correct assumptions, evidence, and verification? (Practice Set 51)",
-      "correct_answer": "Apply series-parallel circuits stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Electricity",
-      "question": "In \"Electricity\", which response applies electric power using correct assumptions, evidence, and verification? (Practice Set 52)",
-      "correct_answer": "Apply electric power stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Electricity",
-      "question": "In \"Electricity\", which response applies Electricity using correct assumptions, evidence, and verification? (Practice Set 53)",
-      "correct_answer": "Apply Electricity stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Electricity",
-      "question": "In \"Electricity\", which response applies Electricity framework using correct assumptions, evidence, and verification? (Practice Set 54)",
-      "correct_answer": "Apply Electricity framework stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Electricity",
-      "question": "In \"Electricity\", which response applies Electricity application using correct assumptions, evidence, and verification? (Practice Set 55)",
-      "correct_answer": "Apply Electricity application stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Electricity",
-      "question": "In \"Electricity\", which response applies Electricity inference using correct assumptions, evidence, and verification? (Practice Set 56)",
-      "correct_answer": "Apply Electricity inference stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Electricity",
-      "question": "In \"Electricity\", which response applies Ohm law using correct assumptions, evidence, and verification? (Practice Set 57)",
-      "correct_answer": "Apply Ohm law stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Electricity",
-      "question": "In \"Electricity\", which response applies resistance using correct assumptions, evidence, and verification? (Practice Set 58)",
-      "correct_answer": "Apply resistance stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Electricity",
-      "question": "In \"Electricity\", which response applies series-parallel circuits using correct assumptions, evidence, and verification? (Practice Set 59)",
-      "correct_answer": "Apply series-parallel circuits stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Electricity",
-      "question": "In \"Electricity\", which response applies electric power using correct assumptions, evidence, and verification? (Practice Set 60)",
-      "correct_answer": "Apply electric power stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Electricity",
-      "question": "In \"Electricity\", which response applies Electricity using correct assumptions, evidence, and verification? (Practice Set 61)",
-      "correct_answer": "Apply Electricity stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Electricity",
-      "question": "In \"Electricity\", which response applies Electricity framework using correct assumptions, evidence, and verification? (Practice Set 62)",
-      "correct_answer": "Apply Electricity framework stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Electricity",
-      "question": "In \"Electricity\", which response applies Electricity application using correct assumptions, evidence, and verification? (Practice Set 63)",
-      "correct_answer": "Apply Electricity application stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Electricity",
-      "question": "In \"Electricity\", which response applies Electricity inference using correct assumptions, evidence, and verification? (Practice Set 64)",
-      "correct_answer": "Apply Electricity inference stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Electricity",
-      "question": "In \"Electricity\", which response applies Ohm law using correct assumptions, evidence, and verification? (Practice Set 65)",
-      "correct_answer": "Apply Ohm law stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Electricity",
-      "question": "In \"Electricity\", which response applies resistance using correct assumptions, evidence, and verification? (Practice Set 66)",
-      "correct_answer": "Apply resistance stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Electricity",
-      "question": "In \"Electricity\", which response applies series-parallel circuits using correct assumptions, evidence, and verification? (Practice Set 67)",
-      "correct_answer": "Apply series-parallel circuits stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Electricity",
-      "question": "In \"Electricity\", which response applies electric power using correct assumptions, evidence, and verification? (Practice Set 68)",
-      "correct_answer": "Apply electric power stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Electricity",
-      "question": "In \"Electricity\", which response applies Electricity using correct assumptions, evidence, and verification? (Practice Set 69)",
-      "correct_answer": "Apply Electricity stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Electricity",
-      "question": "In \"Electricity\", which response applies Electricity framework using correct assumptions, evidence, and verification? (Practice Set 70)",
-      "correct_answer": "Apply Electricity framework stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Electricity",
-      "question": "In \"Electricity\", which response applies Electricity application using correct assumptions, evidence, and verification? (Practice Set 71)",
-      "correct_answer": "Apply Electricity application stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Electricity",
-      "question": "In \"Electricity\", which response applies Electricity inference using correct assumptions, evidence, and verification? (Practice Set 72)",
-      "correct_answer": "Apply Electricity inference stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Electricity",
-      "question": "In \"Electricity\", which response applies Ohm law using correct assumptions, evidence, and verification? (Practice Set 73)",
-      "correct_answer": "Apply Ohm law stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Electricity",
-      "question": "In \"Electricity\", which response applies resistance using correct assumptions, evidence, and verification? (Practice Set 74)",
-      "correct_answer": "Apply resistance stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Electricity",
-      "question": "In \"Electricity\", which response applies series-parallel circuits using correct assumptions, evidence, and verification? (Practice Set 75)",
-      "correct_answer": "Apply series-parallel circuits stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Electricity",
-      "question": "In \"Electricity\", which response applies electric power using correct assumptions, evidence, and verification? (Practice Set 76)",
-      "correct_answer": "Apply electric power stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Electricity",
-      "question": "In \"Electricity\", which response applies Electricity using correct assumptions, evidence, and verification? (Practice Set 77)",
-      "correct_answer": "Apply Electricity stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Electricity",
-      "question": "In \"Electricity\", which response applies Electricity framework using correct assumptions, evidence, and verification? (Practice Set 78)",
-      "correct_answer": "Apply Electricity framework stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Electricity",
-      "question": "In \"Electricity\", which response applies Electricity application using correct assumptions, evidence, and verification? (Practice Set 79)",
-      "correct_answer": "Apply Electricity application stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Electricity",
-      "question": "In \"Electricity\", which response applies Electricity inference using correct assumptions, evidence, and verification? (Practice Set 80)",
-      "correct_answer": "Apply Electricity inference stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Electricity",
-      "question": "In \"Electricity\", which response applies Ohm law using correct assumptions, evidence, and verification? (Practice Set 81)",
-      "correct_answer": "Apply Ohm law stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Electricity",
-      "question": "In \"Electricity\", which response applies resistance using correct assumptions, evidence, and verification? (Practice Set 82)",
-      "correct_answer": "Apply resistance stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Electricity",
-      "question": "In \"Electricity\", which response applies series-parallel circuits using correct assumptions, evidence, and verification? (Practice Set 83)",
-      "correct_answer": "Apply series-parallel circuits stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Electricity",
-      "question": "In \"Electricity\", which response applies electric power using correct assumptions, evidence, and verification? (Practice Set 84)",
-      "correct_answer": "Apply electric power stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Electricity",
-      "question": "In \"Electricity\", which response applies Electricity using correct assumptions, evidence, and verification? (Practice Set 85)",
-      "correct_answer": "Apply Electricity stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Electricity",
-      "question": "In \"Electricity\", which response applies Electricity framework using correct assumptions, evidence, and verification? (Practice Set 86)",
-      "correct_answer": "Apply Electricity framework stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Electricity",
-      "question": "In \"Electricity\", which response applies Electricity application using correct assumptions, evidence, and verification? (Practice Set 87)",
-      "correct_answer": "Apply Electricity application stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Electricity",
-      "question": "In \"Electricity\", which response applies Electricity inference using correct assumptions, evidence, and verification? (Practice Set 88)",
-      "correct_answer": "Apply Electricity inference stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Electricity",
-      "question": "In \"Electricity\", which response applies Ohm law using correct assumptions, evidence, and verification? (Practice Set 89)",
-      "correct_answer": "Apply Ohm law stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Electricity",
-      "question": "In \"Electricity\", which response applies resistance using correct assumptions, evidence, and verification? (Practice Set 90)",
-      "correct_answer": "Apply resistance stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Electricity",
-      "question": "In \"Electricity\", which response applies series-parallel circuits using correct assumptions, evidence, and verification? (Practice Set 91)",
-      "correct_answer": "Apply series-parallel circuits stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Electricity",
-      "question": "In \"Electricity\", which response applies electric power using correct assumptions, evidence, and verification? (Practice Set 92)",
-      "correct_answer": "Apply electric power stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Electricity",
-      "question": "In \"Electricity\", which response applies Electricity using correct assumptions, evidence, and verification? (Practice Set 93)",
-      "correct_answer": "Apply Electricity stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Electricity",
-      "question": "In \"Electricity\", which response applies Electricity framework using correct assumptions, evidence, and verification? (Practice Set 94)",
-      "correct_answer": "Apply Electricity framework stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Electricity",
-      "question": "In \"Electricity\", which response applies Electricity application using correct assumptions, evidence, and verification? (Practice Set 95)",
-      "correct_answer": "Apply Electricity application stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Electricity",
-      "question": "In \"Electricity\", which response applies Electricity inference using correct assumptions, evidence, and verification? (Practice Set 96)",
-      "correct_answer": "Apply Electricity inference stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Electricity",
-      "question": "In \"Electricity\", which response applies Ohm law using correct assumptions, evidence, and verification? (Practice Set 97)",
-      "correct_answer": "Apply Ohm law stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Electricity",
-      "question": "In \"Electricity\", which response applies resistance using correct assumptions, evidence, and verification? (Practice Set 98)",
-      "correct_answer": "Apply resistance stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Electricity",
-      "question": "In \"Electricity\", which response applies series-parallel circuits using correct assumptions, evidence, and verification? (Practice Set 99)",
-      "correct_answer": "Apply series-parallel circuits stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Science",
-      "subject": "Science",
-      "chapter": "Electricity",
-      "question": "In \"Electricity\", which response applies electric power using correct assumptions, evidence, and verification? (Practice Set 100)",
-      "correct_answer": "Apply electric power stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "volt",
+        "watt",
+        "ohm"
       ]
     }
   ]

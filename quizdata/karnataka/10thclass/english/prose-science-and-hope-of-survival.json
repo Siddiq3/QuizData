@@ -1,0 +1,76 @@
+{
+  "results": [
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Prose: Science and Hope of Survival",
+      "question": "The lesson 'Science and Hope of Survival' is by",
+      "correct_answer": "V. Ramanathan",
+      "incorrect_answers": [
+        "C.V. Raman",
+        "A.P.J. Abdul Kalam",
+        "M.S. Swaminathan"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Prose: Science and Hope of Survival",
+      "question": "The gases which damage the ozone layer are",
+      "correct_answer": "CFCs",
+      "incorrect_answers": [
+        "oxygen and nitrogen",
+        "hydrogen and helium",
+        "water vapour and argon"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Prose: Science and Hope of Survival",
+      "question": "The ozone layer protects us from",
+      "correct_answer": "ultraviolet rays",
+      "incorrect_answers": [
+        "rain",
+        "sound waves",
+        "wind"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Prose: Science and Hope of Survival",
+      "question": "CFCs were widely used in",
+      "correct_answer": "refrigerators",
+      "incorrect_answers": [
+        "bicycles",
+        "books",
+        "candles"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Prose: Science and Hope of Survival",
+      "question": "The lesson warns us about",
+      "correct_answer": "global warming",
+      "incorrect_answers": [
+        "earthquakes",
+        "unemployment",
+        "child marriage"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Prose: Science and Hope of Survival",
+      "question": "Which gas is a greenhouse gas?",
+      "correct_answer": "Carbon dioxide",
+      "incorrect_answers": [
+        "Helium",
+        "Neon",
+        "Argon"
+      ]
+    }
+  ]
+}

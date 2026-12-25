@@ -1,0 +1,112 @@
+{
+  "results": [
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Entrepreneurship",
+      "question": "The word 'entrepreneur' comes from the French word",
+      "correct_answer": "entreprendre",
+      "incorrect_answers": [
+        "banco",
+        "bougette",
+        "laissez"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Entrepreneurship",
+      "question": "A person who starts and runs a new business taking risks is an",
+      "correct_answer": "entrepreneur",
+      "incorrect_answers": [
+        "employee",
+        "auditor",
+        "umpire"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Entrepreneurship",
+      "question": "Which is a quality of an entrepreneur?",
+      "correct_answer": "Risk taking",
+      "incorrect_answers": [
+        "Fear of change",
+        "Laziness",
+        "Lack of planning"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Entrepreneurship",
+      "question": "The co-founder of Infosys is",
+      "correct_answer": "N.R. Narayana Murthy",
+      "incorrect_answers": [
+        "Verghese Kurien",
+        "Dhirubhai Ambani",
+        "Ratan Tata"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Entrepreneurship",
+      "question": "The founder of Biocon is",
+      "correct_answer": "Kiran Mazumdar Shaw",
+      "incorrect_answers": [
+        "Ekta Kapoor",
+        "Sudha Murty",
+        "Indra Nooyi"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Entrepreneurship",
+      "question": "Reliance Industries was founded by",
+      "correct_answer": "Dhirubhai Ambani",
+      "incorrect_answers": [
+        "Azim Premji",
+        "J.R.D. Tata",
+        "N.R. Narayana Murthy"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Entrepreneurship",
+      "question": "Verghese Kurien is linked with",
+      "correct_answer": "Amul",
+      "incorrect_answers": [
+        "Infosys",
+        "Biocon",
+        "Wipro"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Entrepreneurship",
+      "question": "The founder of the Apollo Hospitals is",
+      "correct_answer": "Dr. Prathap C. Reddy",
+      "incorrect_answers": [
+        "Dr. Devi Shetty",
+        "Azim Premji",
+        "Naresh Goyal"
+      ]
+    },
+    {
+      "name": "Social Science",
+      "subject": "Social Science",
+      "chapter": "Entrepreneurship",
+      "question": "The office that helps small industries at the district level is the",
+      "correct_answer": "District Industries Centre",
+      "incorrect_answers": [
+        "District Court",
+        "Zilla Panchayat school",
+        "Lokayukta"
+      ]
+    }
+  ]
+}
