@@ -1,0 +1,124 @@
+{
+  "results": [
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Heredity and Evolution",
+      "question": "The father of genetics is",
+      "correct_answer": "Gregor Mendel",
+      "incorrect_answers": [
+        "Charles Darwin",
+        "Robert Hooke",
+        "Louis Pasteur"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Heredity and Evolution",
+      "question": "Mendel did his experiments on",
+      "correct_answer": "pea plants",
+      "incorrect_answers": [
+        "bean plants",
+        "wheat plants",
+        "fruit flies"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Heredity and Evolution",
+      "question": "The phenotypic ratio in the F₂ generation of a monohybrid cross is",
+      "correct_answer": "3 : 1",
+      "incorrect_answers": [
+        "1 : 2 : 1",
+        "9 : 3 : 3 : 1",
+        "1 : 1"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Heredity and Evolution",
+      "question": "The genotypic ratio in the F₂ generation of a monohybrid cross is",
+      "correct_answer": "1 : 2 : 1",
+      "incorrect_answers": [
+        "3 : 1",
+        "9 : 3 : 3 : 1",
+        "2 : 1"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Heredity and Evolution",
+      "question": "The sex chromosomes of a human male are",
+      "correct_answer": "XY",
+      "incorrect_answers": [
+        "XX",
+        "YY",
+        "XO"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Heredity and Evolution",
+      "question": "The theory of natural selection was proposed by",
+      "correct_answer": "Charles Darwin",
+      "incorrect_answers": [
+        "Lamarck",
+        "Mendel",
+        "Watson"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Heredity and Evolution",
+      "question": "The theory of inheritance of acquired characters was proposed by",
+      "correct_answer": "Lamarck",
+      "incorrect_answers": [
+        "Darwin",
+        "Mendel",
+        "Crick"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Heredity and Evolution",
+      "question": "Organs with the same basic structure but different functions are",
+      "correct_answer": "homologous",
+      "incorrect_answers": [
+        "analogous",
+        "vestigial",
+        "artificial"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Heredity and Evolution",
+      "question": "The study of fossils is called",
+      "correct_answer": "palaeontology",
+      "incorrect_answers": [
+        "genetics",
+        "ecology",
+        "histology"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Heredity and Evolution",
+      "question": "The human appendix is an example of a",
+      "correct_answer": "vestigial organ",
+      "incorrect_answers": [
+        "homologous gland",
+        "sense organ",
+        "reproductive organ"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "results": [
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Unit 5: Social Issues",
+      "question": "In 'The Storeyed House', the main character is",
+      "correct_answer": "Bayaji",
+      "incorrect_answers": [
+        "Kondiba",
+        "Bhujaba",
+        "Ray"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Unit 5: Social Issues",
+      "question": "'The Storeyed House' mainly shows the problem of",
+      "correct_answer": "caste discrimination",
+      "incorrect_answers": [
+        "water pollution",
+        "road safety",
+        "film making"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Unit 5: Social Issues",
+      "question": "Bayaji returned to his village after",
+      "correct_answer": "retirement",
+      "incorrect_answers": [
+        "his school exam",
+        "a war",
+        "his wedding"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Unit 5: Social Issues",
+      "question": "The poem 'Abandoned' speaks about a",
+      "correct_answer": "neglected child",
+      "incorrect_answers": [
+        "broken toy shop",
+        "lost dog",
+        "sinking ship"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Unit 5: Social Issues",
+      "question": "'Storeyed' in 'two-storeyed house' refers to",
+      "correct_answer": "floors of a building",
+      "incorrect_answers": [
+        "stories in a book",
+        "stores in a market",
+        "a history"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Unit 5: Social Issues",
+      "question": "Choose the correct reported speech: He said, 'I am tired.'",
+      "correct_answer": "He said that he was tired.",
+      "incorrect_answers": [
+        "He said that I am tired.",
+        "He said that he is being tired.",
+        "He told that he tired."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "results": [
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Electromagnetism",
+      "question": "Who first showed that a current-carrying wire deflects a compass needle?",
+      "correct_answer": "Oersted",
+      "incorrect_answers": [
+        "Faraday",
+        "Ohm",
+        "Lenz"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Electromagnetism",
+      "question": "The SI unit of magnetic flux is the",
+      "correct_answer": "weber",
+      "incorrect_answers": [
+        "tesla",
+        "ampere",
+        "henry per metre"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Electromagnetism",
+      "question": "A device that converts electrical energy into mechanical energy is",
+      "correct_answer": "an electric motor",
+      "incorrect_answers": [
+        "a generator",
+        "a battery",
+        "a transformer"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Electromagnetism",
+      "question": "A device that converts mechanical energy into electrical energy is",
+      "correct_answer": "a generator",
+      "incorrect_answers": [
+        "an electric motor",
+        "an electric bulb",
+        "a heater"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Electromagnetism",
+      "question": "Electromagnetic induction was discovered by",
+      "correct_answer": "Faraday",
+      "incorrect_answers": [
+        "Oersted",
+        "Newton",
+        "Volta"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Electromagnetism",
+      "question": "The direction of an induced current is given by",
+      "correct_answer": "Lenz's law",
+      "incorrect_answers": [
+        "Ohm's law",
+        "Boyle's law",
+        "Coulomb's law"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Electromagnetism",
+      "question": "The magnetic field inside a long current-carrying solenoid is",
+      "correct_answer": "uniform",
+      "incorrect_answers": [
+        "zero",
+        "circular",
+        "stronger only at the ends"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Electromagnetism",
+      "question": "The SI unit of magnetic flux density is the",
+      "correct_answer": "tesla",
+      "incorrect_answers": [
+        "weber",
+        "volt",
+        "ohm"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Electromagnetism",
+      "question": "The force on a current-carrying wire placed parallel to a magnetic field is",
+      "correct_answer": "zero",
+      "incorrect_answers": [
+        "maximum",
+        "equal to its weight",
+        "always upward"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Electromagnetism",
+      "question": "The part of a DC motor that reverses the current in the coil every half turn is the",
+      "correct_answer": "split-ring commutator",
+      "incorrect_answers": [
+        "armature",
+        "slip ring",
+        "magnet"
+      ]
+    }
+  ]
+}

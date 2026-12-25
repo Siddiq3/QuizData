@@ -1,0 +1,76 @@
+{
+  "results": [
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Unit 8: Human Rights",
+      "question": "'Jamaican Fragment' was written by",
+      "correct_answer": "A.L. Hendricks",
+      "incorrect_answers": [
+        "Gabriel Okara",
+        "Imtiaz Dharker",
+        "Stanley Houghton"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Unit 8: Human Rights",
+      "question": "The poem 'Once upon a Time' was written by",
+      "correct_answer": "Gabriel Okara",
+      "incorrect_answers": [
+        "A.L. Hendricks",
+        "Robert Frost",
+        "Imtiaz Dharker"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Unit 8: Human Rights",
+      "question": "In 'Once upon a Time', the father wants to relearn how to",
+      "correct_answer": "laugh sincerely",
+      "incorrect_answers": [
+        "drive a car",
+        "speak English",
+        "earn money"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Unit 8: Human Rights",
+      "question": "'Jamaican Fragment' deals with the idea of",
+      "correct_answer": "racial equality",
+      "incorrect_answers": [
+        "water scarcity",
+        "road accidents",
+        "film making"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Unit 8: Human Rights",
+      "question": "In 'What Is My Name?', the main character searches for her",
+      "correct_answer": "identity",
+      "incorrect_answers": [
+        "lost jewels",
+        "school bag",
+        "father's house"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Unit 8: Human Rights",
+      "question": "Choose the correct comparative: 'This box is ... than that one.'",
+      "correct_answer": "heavier",
+      "incorrect_answers": [
+        "more heavier",
+        "heaviest",
+        "heavy"
+      ]
+    }
+  ]
+}

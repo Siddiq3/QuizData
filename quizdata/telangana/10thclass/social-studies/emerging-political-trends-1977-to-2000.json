@@ -1,0 +1,100 @@
+{
+  "results": [
+    {
+      "name": "Social Studies",
+      "subject": "Social Studies",
+      "chapter": "Emerging Political Trends, 1977 to 2000",
+      "question": "The first non-Congress Prime Minister of India was",
+      "correct_answer": "Morarji Desai",
+      "incorrect_answers": [
+        "Charan Singh",
+        "V.P. Singh",
+        "A.B. Vajpayee"
+      ]
+    },
+    {
+      "name": "Social Studies",
+      "subject": "Social Studies",
+      "chapter": "Emerging Political Trends, 1977 to 2000",
+      "question": "The Telugu Desam Party was founded by",
+      "correct_answer": "N.T. Rama Rao",
+      "incorrect_answers": [
+        "M. Channa Reddy",
+        "P.V. Narasimha Rao",
+        "K. Chandrashekar Rao"
+      ]
+    },
+    {
+      "name": "Social Studies",
+      "subject": "Social Studies",
+      "chapter": "Emerging Political Trends, 1977 to 2000",
+      "question": "The Telugu Desam Party was founded in",
+      "correct_answer": "1982",
+      "incorrect_answers": [
+        "1977",
+        "1989",
+        "1969"
+      ]
+    },
+    {
+      "name": "Social Studies",
+      "subject": "Social Studies",
+      "chapter": "Emerging Political Trends, 1977 to 2000",
+      "question": "The Mandal Commission is linked with reservations for",
+      "correct_answer": "Other Backward Classes",
+      "incorrect_answers": [
+        "women in Parliament",
+        "farmers",
+        "soldiers"
+      ]
+    },
+    {
+      "name": "Social Studies",
+      "subject": "Social Studies",
+      "chapter": "Emerging Political Trends, 1977 to 2000",
+      "question": "The Prime Minister who decided to implement the Mandal report in 1990 was",
+      "correct_answer": "V.P. Singh",
+      "incorrect_answers": [
+        "Rajiv Gandhi",
+        "Chandra Shekhar",
+        "P.V. Narasimha Rao"
+      ]
+    },
+    {
+      "name": "Social Studies",
+      "subject": "Social Studies",
+      "chapter": "Emerging Political Trends, 1977 to 2000",
+      "question": "The Bhopal gas tragedy took place in",
+      "correct_answer": "1984",
+      "incorrect_answers": [
+        "1977",
+        "1991",
+        "1999"
+      ]
+    },
+    {
+      "name": "Social Studies",
+      "subject": "Social Studies",
+      "chapter": "Emerging Political Trends, 1977 to 2000",
+      "question": "A government formed by several parties together is a",
+      "correct_answer": "coalition government",
+      "incorrect_answers": [
+        "unitary government",
+        "monarchy",
+        "caretaker army"
+      ]
+    },
+    {
+      "name": "Social Studies",
+      "subject": "Social Studies",
+      "chapter": "Emerging Political Trends, 1977 to 2000",
+      "question": "Panchayati Raj got constitutional status through the",
+      "correct_answer": "73rd Amendment",
+      "incorrect_answers": [
+        "42nd Amendment",
+        "44th Amendment",
+        "61st Amendment"
+      ]
+    }
+  ]
+}

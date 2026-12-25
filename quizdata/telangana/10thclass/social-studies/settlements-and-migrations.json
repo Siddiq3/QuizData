@@ -1,0 +1,100 @@
+{
+  "results": [
+    {
+      "name": "Social Studies",
+      "subject": "Social Studies",
+      "chapter": "Settlements and Migrations",
+      "question": "Moving from one place to another to live is called",
+      "correct_answer": "migration",
+      "incorrect_answers": [
+        "settlement",
+        "urban planning",
+        "irrigation"
+      ]
+    },
+    {
+      "name": "Social Studies",
+      "subject": "Social Studies",
+      "chapter": "Settlements and Migrations",
+      "question": "A person who comes into a country to live is an",
+      "correct_answer": "immigrant",
+      "incorrect_answers": [
+        "emigrant",
+        "exile",
+        "tourist"
+      ]
+    },
+    {
+      "name": "Social Studies",
+      "subject": "Social Studies",
+      "chapter": "Settlements and Migrations",
+      "question": "Which of these is a pull factor of migration?",
+      "correct_answer": "Better jobs in cities",
+      "incorrect_answers": [
+        "Drought",
+        "Floods",
+        "Unemployment in the village"
+      ]
+    },
+    {
+      "name": "Social Studies",
+      "subject": "Social Studies",
+      "chapter": "Settlements and Migrations",
+      "question": "Which of these is a push factor of migration?",
+      "correct_answer": "Lack of work in the village",
+      "incorrect_answers": [
+        "Better schools in cities",
+        "Higher wages in cities",
+        "Better hospitals in cities"
+      ]
+    },
+    {
+      "name": "Social Studies",
+      "subject": "Social Studies",
+      "chapter": "Settlements and Migrations",
+      "question": "Migration for a few months in a year for work is called",
+      "correct_answer": "seasonal migration",
+      "incorrect_answers": [
+        "permanent migration",
+        "international migration",
+        "forced exile"
+      ]
+    },
+    {
+      "name": "Social Studies",
+      "subject": "Social Studies",
+      "chapter": "Settlements and Migrations",
+      "question": "A settlement planned around an airport is called an",
+      "correct_answer": "aerotropolis",
+      "incorrect_answers": [
+        "acropolis",
+        "hamlet",
+        "port town"
+      ]
+    },
+    {
+      "name": "Social Studies",
+      "subject": "Social Studies",
+      "chapter": "Settlements and Migrations",
+      "question": "The growth in the share of people living in towns and cities is called",
+      "correct_answer": "urbanisation",
+      "incorrect_answers": [
+        "industrialisation",
+        "globalisation",
+        "deforestation"
+      ]
+    },
+    {
+      "name": "Social Studies",
+      "subject": "Social Studies",
+      "chapter": "Settlements and Migrations",
+      "question": "The largest group of people who migrate within India because of marriage are",
+      "correct_answer": "women",
+      "incorrect_answers": [
+        "men",
+        "children",
+        "retired workers"
+      ]
+    }
+  ]
+}

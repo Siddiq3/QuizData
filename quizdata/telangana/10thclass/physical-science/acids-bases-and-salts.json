@@ -1,0 +1,124 @@
+{
+  "results": [
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Acids, Bases and Salts",
+      "question": "The pH of a neutral solution at 25°C is",
+      "correct_answer": "7",
+      "incorrect_answers": [
+        "0",
+        "14",
+        "1"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Acids, Bases and Salts",
+      "question": "Acids turn blue litmus",
+      "correct_answer": "red",
+      "incorrect_answers": [
+        "green",
+        "yellow",
+        "colourless"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Acids, Bases and Salts",
+      "question": "Phenolphthalein in a basic solution turns",
+      "correct_answer": "pink",
+      "incorrect_answers": [
+        "blue",
+        "yellow",
+        "colourless"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Acids, Bases and Salts",
+      "question": "The gas released when an acid reacts with a metal carbonate is",
+      "correct_answer": "carbon dioxide",
+      "incorrect_answers": [
+        "hydrogen",
+        "oxygen",
+        "ammonia"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Acids, Bases and Salts",
+      "question": "The chemical formula of baking soda is",
+      "correct_answer": "NaHCO₃",
+      "incorrect_answers": [
+        "Na₂CO₃·10H₂O",
+        "NaOH",
+        "CaOCl₂"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Acids, Bases and Salts",
+      "question": "Plaster of Paris is chemically",
+      "correct_answer": "CaSO₄·½H₂O",
+      "incorrect_answers": [
+        "CaSO₄·2H₂O",
+        "CaCO₃",
+        "CaOCl₂"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Acids, Bases and Salts",
+      "question": "The reaction between an acid and a base to give salt and water is called",
+      "correct_answer": "neutralisation",
+      "incorrect_answers": [
+        "oxidation",
+        "corrosion",
+        "electrolysis"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Acids, Bases and Salts",
+      "question": "Bleaching powder is made by passing chlorine over dry",
+      "correct_answer": "slaked lime",
+      "incorrect_answers": [
+        "quicklime",
+        "limestone",
+        "gypsum"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Acids, Bases and Salts",
+      "question": "Which of these solutions has a pH below 7?",
+      "correct_answer": "Lemon juice",
+      "incorrect_answers": [
+        "Soap solution",
+        "Lime water",
+        "Baking soda solution"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Acids, Bases and Salts",
+      "question": "Tooth decay starts when the pH of the mouth falls below",
+      "correct_answer": "5.5",
+      "incorrect_answers": [
+        "7.5",
+        "9.0",
+        "10.5"
+      ]
+    }
+  ]
+}

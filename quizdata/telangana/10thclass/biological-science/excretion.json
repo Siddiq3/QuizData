@@ -1,0 +1,124 @@
+{
+  "results": [
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Excretion",
+      "question": "The structural and functional unit of the kidney is the",
+      "correct_answer": "nephron",
+      "incorrect_answers": [
+        "neuron",
+        "alveolus",
+        "villus"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Excretion",
+      "question": "The main nitrogenous waste in human urine is",
+      "correct_answer": "urea",
+      "incorrect_answers": [
+        "starch",
+        "glucose",
+        "glycogen"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Excretion",
+      "question": "Urine is stored in the",
+      "correct_answer": "urinary bladder",
+      "incorrect_answers": [
+        "ureter",
+        "kidney",
+        "urethra"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Excretion",
+      "question": "The tube that carries urine from the kidney to the bladder is the",
+      "correct_answer": "ureter",
+      "incorrect_answers": [
+        "urethra",
+        "renal artery",
+        "nephridium"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Excretion",
+      "question": "Removing waste from the blood with an artificial kidney is called",
+      "correct_answer": "dialysis",
+      "incorrect_answers": [
+        "transfusion",
+        "digestion",
+        "diffusion"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Excretion",
+      "question": "The excretory organs of the earthworm are",
+      "correct_answer": "nephridia",
+      "incorrect_answers": [
+        "kidneys",
+        "Malpighian tubules",
+        "flame cells"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Excretion",
+      "question": "The excretory organs of insects are",
+      "correct_answer": "Malpighian tubules",
+      "incorrect_answers": [
+        "nephridia",
+        "flame cells",
+        "green glands"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Excretion",
+      "question": "The hormone that controls reabsorption of water in the kidney is",
+      "correct_answer": "vasopressin (ADH)",
+      "incorrect_answers": [
+        "insulin",
+        "adrenaline",
+        "thyroxine"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Excretion",
+      "question": "Filtration of blood in the nephron takes place in the",
+      "correct_answer": "glomerulus",
+      "incorrect_answers": [
+        "collecting duct",
+        "ureter",
+        "loop of Henle"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Excretion",
+      "question": "Latex is obtained from",
+      "correct_answer": "the rubber plant",
+      "incorrect_answers": [
+        "the neem fruit",
+        "the wheat grain",
+        "the mustard seed"
+      ]
+    }
+  ]
+}

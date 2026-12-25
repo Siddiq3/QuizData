@@ -1,0 +1,124 @@
+{
+  "results": [
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Nutrition",
+      "question": "The green pigment that traps light in plants is",
+      "correct_answer": "chlorophyll",
+      "incorrect_answers": [
+        "carotene",
+        "haemoglobin",
+        "xanthophyll only"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Nutrition",
+      "question": "The enzyme present in saliva is",
+      "correct_answer": "salivary amylase",
+      "incorrect_answers": [
+        "pepsin",
+        "lipase",
+        "trypsin"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Nutrition",
+      "question": "The main products of photosynthesis are glucose and",
+      "correct_answer": "oxygen",
+      "incorrect_answers": [
+        "nitrogen",
+        "carbon dioxide",
+        "hydrogen"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Nutrition",
+      "question": "Bile juice is produced by the",
+      "correct_answer": "liver",
+      "incorrect_answers": [
+        "stomach",
+        "pancreas",
+        "small intestine"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Nutrition",
+      "question": "Deficiency of vitamin C causes",
+      "correct_answer": "scurvy",
+      "incorrect_answers": [
+        "rickets",
+        "night blindness",
+        "beriberi"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Nutrition",
+      "question": "Most digested food is absorbed in the",
+      "correct_answer": "small intestine",
+      "incorrect_answers": [
+        "stomach",
+        "oesophagus",
+        "large intestine"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Nutrition",
+      "question": "The light reaction of photosynthesis takes place in the",
+      "correct_answer": "grana of the chloroplast",
+      "incorrect_answers": [
+        "mitochondria",
+        "cell wall",
+        "nucleus"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Nutrition",
+      "question": "Cuscuta (dodder) is an example of a",
+      "correct_answer": "parasitic plant",
+      "incorrect_answers": [
+        "saprophytic plant",
+        "symbiotic bacterium",
+        "green alga"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Nutrition",
+      "question": "Iodine solution turns blue-black in the presence of",
+      "correct_answer": "starch",
+      "incorrect_answers": [
+        "protein",
+        "fat",
+        "glucose"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Nutrition",
+      "question": "Kwashiorkor is caused by a deficiency of",
+      "correct_answer": "proteins",
+      "incorrect_answers": [
+        "iodine",
+        "iron",
+        "water"
+      ]
+    }
+  ]
+}

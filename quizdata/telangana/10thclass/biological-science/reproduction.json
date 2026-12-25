@@ -1,0 +1,124 @@
+{
+  "results": [
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Reproduction",
+      "question": "Hydra reproduces asexually by",
+      "correct_answer": "budding",
+      "incorrect_answers": [
+        "fragmentation",
+        "spore formation",
+        "vegetative propagation"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Reproduction",
+      "question": "Amoeba reproduces by",
+      "correct_answer": "binary fission",
+      "incorrect_answers": [
+        "budding",
+        "grafting",
+        "layering"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Reproduction",
+      "question": "The male reproductive part of a flower is the",
+      "correct_answer": "stamen",
+      "incorrect_answers": [
+        "pistil",
+        "sepal",
+        "petal"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Reproduction",
+      "question": "Transfer of pollen from the anther to the stigma is called",
+      "correct_answer": "pollination",
+      "incorrect_answers": [
+        "fertilisation",
+        "germination",
+        "ovulation"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Reproduction",
+      "question": "Fertilisation in humans normally takes place in the",
+      "correct_answer": "fallopian tube",
+      "incorrect_answers": [
+        "uterus",
+        "ovary",
+        "vagina"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Reproduction",
+      "question": "The number of chromosomes in a normal human body cell is",
+      "correct_answer": "46",
+      "incorrect_answers": [
+        "23",
+        "44",
+        "48"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Reproduction",
+      "question": "The type of cell division that halves the chromosome number is",
+      "correct_answer": "meiosis",
+      "incorrect_answers": [
+        "mitosis",
+        "binary fission",
+        "budding"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Reproduction",
+      "question": "After fertilisation, the ovary of a flower develops into the",
+      "correct_answer": "fruit",
+      "incorrect_answers": [
+        "seed",
+        "root",
+        "leaf"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Reproduction",
+      "question": "The organ that supplies food and oxygen to the growing foetus is the",
+      "correct_answer": "placenta",
+      "incorrect_answers": [
+        "ovary",
+        "cervix",
+        "oviduct"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Reproduction",
+      "question": "A new plant grows from the leaf margins of",
+      "correct_answer": "Bryophyllum",
+      "incorrect_answers": [
+        "rose",
+        "mango",
+        "wheat"
+      ]
+    }
+  ]
+}

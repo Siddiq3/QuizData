@@ -1,0 +1,124 @@
+{
+  "results": [
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Chemical Equations",
+      "question": "Chemical equations are balanced to obey the law of",
+      "correct_answer": "conservation of mass",
+      "incorrect_answers": [
+        "constant volume",
+        "gravitation",
+        "multiple proportions"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Chemical Equations",
+      "question": "In 2H₂ + O₂ → 2H₂O, the coefficient of hydrogen is",
+      "correct_answer": "2",
+      "incorrect_answers": [
+        "1",
+        "4",
+        "3"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Chemical Equations",
+      "question": "Which gas is released when zinc reacts with dilute hydrochloric acid?",
+      "correct_answer": "Hydrogen",
+      "incorrect_answers": [
+        "Oxygen",
+        "Chlorine",
+        "Carbon dioxide"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Chemical Equations",
+      "question": "CaCO₃ → CaO + CO₂ is a",
+      "correct_answer": "decomposition reaction",
+      "incorrect_answers": [
+        "combination reaction",
+        "displacement reaction",
+        "neutralisation reaction"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Chemical Equations",
+      "question": "The white precipitate formed when Na₂SO₄ reacts with BaCl₂ is",
+      "correct_answer": "BaSO₄",
+      "incorrect_answers": [
+        "NaCl",
+        "Na₂SO₃",
+        "BaO"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Chemical Equations",
+      "question": "A reaction in which heat is given out is called",
+      "correct_answer": "exothermic",
+      "incorrect_answers": [
+        "endothermic",
+        "photochemical",
+        "reversible"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Chemical Equations",
+      "question": "Fe + CuSO₄ → FeSO₄ + Cu is an example of",
+      "correct_answer": "displacement",
+      "incorrect_answers": [
+        "combination",
+        "decomposition",
+        "double displacement"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Chemical Equations",
+      "question": "When N₂ + H₂ → NH₃ is balanced, the coefficient of H₂ is",
+      "correct_answer": "3",
+      "incorrect_answers": [
+        "1",
+        "2",
+        "6"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Chemical Equations",
+      "question": "The symbol (aq) in an equation means the substance is",
+      "correct_answer": "dissolved in water",
+      "incorrect_answers": [
+        "a solid",
+        "a gas",
+        "a pure liquid"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Chemical Equations",
+      "question": "How many grams of CO₂ form when 12 g of carbon burns completely?",
+      "correct_answer": "44 g",
+      "incorrect_answers": [
+        "12 g",
+        "32 g",
+        "28 g"
+      ]
+    }
+  ]
+}

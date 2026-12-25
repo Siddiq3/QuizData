@@ -1,0 +1,100 @@
+{
+  "results": [
+    {
+      "name": "Social Studies",
+      "subject": "Social Studies",
+      "chapter": "The Making of Independent India's Constitution",
+      "question": "The Constitution of India came into force on",
+      "correct_answer": "26 January 1950",
+      "incorrect_answers": [
+        "15 August 1947",
+        "26 November 1949",
+        "30 January 1948"
+      ]
+    },
+    {
+      "name": "Social Studies",
+      "subject": "Social Studies",
+      "chapter": "The Making of Independent India's Constitution",
+      "question": "The Constitution of India was adopted on",
+      "correct_answer": "26 November 1949",
+      "incorrect_answers": [
+        "26 January 1950",
+        "15 August 1947",
+        "9 December 1946"
+      ]
+    },
+    {
+      "name": "Social Studies",
+      "subject": "Social Studies",
+      "chapter": "The Making of Independent India's Constitution",
+      "question": "The chairman of the Drafting Committee was",
+      "correct_answer": "B.R. Ambedkar",
+      "incorrect_answers": [
+        "Rajendra Prasad",
+        "Jawaharlal Nehru",
+        "Vallabhbhai Patel"
+      ]
+    },
+    {
+      "name": "Social Studies",
+      "subject": "Social Studies",
+      "chapter": "The Making of Independent India's Constitution",
+      "question": "The President of the Constituent Assembly was",
+      "correct_answer": "Rajendra Prasad",
+      "incorrect_answers": [
+        "B.R. Ambedkar",
+        "Jawaharlal Nehru",
+        "M.K. Gandhi"
+      ]
+    },
+    {
+      "name": "Social Studies",
+      "subject": "Social Studies",
+      "chapter": "The Making of Independent India's Constitution",
+      "question": "The words 'Socialist' and 'Secular' were added to the Preamble by the",
+      "correct_answer": "42nd Amendment",
+      "incorrect_answers": [
+        "44th Amendment",
+        "73rd Amendment",
+        "1st Amendment"
+      ]
+    },
+    {
+      "name": "Social Studies",
+      "subject": "Social Studies",
+      "chapter": "The Making of Independent India's Constitution",
+      "question": "Untouchability is abolished by Article",
+      "correct_answer": "17",
+      "incorrect_answers": [
+        "14",
+        "21",
+        "370"
+      ]
+    },
+    {
+      "name": "Social Studies",
+      "subject": "Social Studies",
+      "chapter": "The Making of Independent India's Constitution",
+      "question": "A system in which power is shared between the centre and the states is",
+      "correct_answer": "federal",
+      "incorrect_answers": [
+        "unitary",
+        "military",
+        "monarchical"
+      ]
+    },
+    {
+      "name": "Social Studies",
+      "subject": "Social Studies",
+      "chapter": "The Making of Independent India's Constitution",
+      "question": "India chose a form of government that is",
+      "correct_answer": "parliamentary",
+      "incorrect_answers": [
+        "presidential",
+        "military",
+        "monarchical"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "results": [
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Structure of Atom",
+      "question": "The maximum number of electrons in the M shell (n = 3) is",
+      "correct_answer": "18",
+      "incorrect_answers": [
+        "8",
+        "32",
+        "2"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Structure of Atom",
+      "question": "The electronic configuration of sodium (Z = 11) is",
+      "correct_answer": "1s² 2s² 2p⁶ 3s¹",
+      "incorrect_answers": [
+        "1s² 2s² 2p⁵ 3s²",
+        "1s² 2s² 2p⁶ 3p¹",
+        "1s² 2s¹ 2p⁶ 3s²"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Structure of Atom",
+      "question": "The quantum number that gives the size and energy of the main shell is the",
+      "correct_answer": "principal quantum number",
+      "incorrect_answers": [
+        "magnetic quantum number",
+        "spin quantum number",
+        "angular momentum quantum number"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Structure of Atom",
+      "question": "How many orbitals are there in a p sub-shell?",
+      "correct_answer": "3",
+      "incorrect_answers": [
+        "1",
+        "5",
+        "7"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Structure of Atom",
+      "question": "The maximum number of electrons an orbital can hold is",
+      "correct_answer": "2",
+      "incorrect_answers": [
+        "1",
+        "6",
+        "8"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Structure of Atom",
+      "question": "The shape of an s orbital is",
+      "correct_answer": "spherical",
+      "incorrect_answers": [
+        "dumb-bell",
+        "double dumb-bell",
+        "linear"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Structure of Atom",
+      "question": "'No two electrons in an atom can have the same set of four quantum numbers.' This is",
+      "correct_answer": "Pauli's exclusion principle",
+      "incorrect_answers": [
+        "Hund's rule",
+        "the Aufbau principle",
+        "Bohr's theory"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Structure of Atom",
+      "question": "Electrons fill orbitals of equal energy singly before pairing. This is",
+      "correct_answer": "Hund's rule",
+      "incorrect_answers": [
+        "Pauli's principle",
+        "Planck's law",
+        "the octet rule"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Structure of Atom",
+      "question": "The possible values of the spin quantum number are",
+      "correct_answer": "+½ and −½",
+      "incorrect_answers": [
+        "0 and 1",
+        "+1 and −1",
+        "0 and ½"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Structure of Atom",
+      "question": "Which sub-shell fills just after 3p?",
+      "correct_answer": "4s",
+      "incorrect_answers": [
+        "3d",
+        "4p",
+        "4d"
+      ]
+    }
+  ]
+}

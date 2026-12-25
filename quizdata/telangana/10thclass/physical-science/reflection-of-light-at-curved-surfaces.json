@@ -1,0 +1,124 @@
+{
+  "results": [
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Reflection of Light at Curved Surfaces",
+      "question": "The focal length of a spherical mirror of radius of curvature 24 cm is",
+      "correct_answer": "12 cm",
+      "incorrect_answers": [
+        "24 cm",
+        "48 cm",
+        "6 cm"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Reflection of Light at Curved Surfaces",
+      "question": "Which mirror is used as the rear-view mirror in vehicles?",
+      "correct_answer": "Convex mirror",
+      "incorrect_answers": [
+        "Concave mirror",
+        "Plane mirror",
+        "Parabolic mirror"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Reflection of Light at Curved Surfaces",
+      "question": "Which mirror do dentists use to see an enlarged image of a tooth?",
+      "correct_answer": "Concave mirror",
+      "incorrect_answers": [
+        "Convex mirror",
+        "Plane mirror",
+        "Cylindrical mirror"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Reflection of Light at Curved Surfaces",
+      "question": "A convex mirror always forms an image that is",
+      "correct_answer": "virtual, erect and diminished",
+      "incorrect_answers": [
+        "real, inverted and enlarged",
+        "virtual, erect and enlarged",
+        "real, inverted and diminished"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Reflection of Light at Curved Surfaces",
+      "question": "An object at the centre of curvature of a concave mirror forms an image at",
+      "correct_answer": "the centre of curvature",
+      "incorrect_answers": [
+        "the focus",
+        "the pole",
+        "infinity"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Reflection of Light at Curved Surfaces",
+      "question": "Rays parallel to the principal axis of a concave mirror pass, after reflection, through the",
+      "correct_answer": "focus",
+      "incorrect_answers": [
+        "pole",
+        "centre of curvature",
+        "edge of the mirror"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Reflection of Light at Curved Surfaces",
+      "question": "The magnification of a mirror is given by",
+      "correct_answer": "−v/u",
+      "incorrect_answers": [
+        "v + u",
+        "u/v",
+        "uv"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Reflection of Light at Curved Surfaces",
+      "question": "A magnification of −1 means the image is",
+      "correct_answer": "real, inverted and the same size as the object",
+      "incorrect_answers": [
+        "virtual and enlarged",
+        "virtual and diminished",
+        "erect and the same size"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Reflection of Light at Curved Surfaces",
+      "question": "An object is 30 cm in front of a concave mirror of focal length 20 cm. The image forms at a distance of",
+      "correct_answer": "60 cm",
+      "incorrect_answers": [
+        "12 cm",
+        "30 cm",
+        "50 cm"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Reflection of Light at Curved Surfaces",
+      "question": "Which mirror is used in a solar cooker to concentrate sunlight?",
+      "correct_answer": "Concave mirror",
+      "incorrect_answers": [
+        "Convex mirror",
+        "Plane mirror",
+        "Frosted mirror"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "results": [
+    {
+      "name": "Social Studies",
+      "subject": "Social Studies",
+      "chapter": "Ideas of Development",
+      "question": "Per capita income is total income divided by total",
+      "correct_answer": "population",
+      "incorrect_answers": [
+        "area",
+        "number of workers",
+        "number of houses"
+      ]
+    },
+    {
+      "name": "Social Studies",
+      "subject": "Social Studies",
+      "chapter": "Ideas of Development",
+      "question": "The Human Development Index is published by the",
+      "correct_answer": "UNDP",
+      "incorrect_answers": [
+        "WTO",
+        "IMF",
+        "WHO"
+      ]
+    },
+    {
+      "name": "Social Studies",
+      "subject": "Social Studies",
+      "chapter": "Ideas of Development",
+      "question": "The three broad dimensions of the HDI are income, health and",
+      "correct_answer": "education",
+      "incorrect_answers": [
+        "defence",
+        "trade",
+        "transport"
+      ]
+    },
+    {
+      "name": "Social Studies",
+      "subject": "Social Studies",
+      "chapter": "Ideas of Development",
+      "question": "Infant Mortality Rate counts children who die before the age of",
+      "correct_answer": "one year",
+      "incorrect_answers": [
+        "five years",
+        "ten years",
+        "six months"
+      ]
+    },
+    {
+      "name": "Social Studies",
+      "subject": "Social Studies",
+      "chapter": "Ideas of Development",
+      "question": "The Infant Mortality Rate is counted per",
+      "correct_answer": "1,000 live births",
+      "incorrect_answers": [
+        "100 live births",
+        "10,000 people",
+        "1,00,000 people"
+      ]
+    },
+    {
+      "name": "Social Studies",
+      "subject": "Social Studies",
+      "chapter": "Ideas of Development",
+      "question": "Another name for per capita income is",
+      "correct_answer": "average income",
+      "incorrect_answers": [
+        "gross income",
+        "net profit",
+        "minimum wage"
+      ]
+    },
+    {
+      "name": "Social Studies",
+      "subject": "Social Studies",
+      "chapter": "Ideas of Development",
+      "question": "Which of these shows progress in health?",
+      "correct_answer": "Rise in life expectancy",
+      "incorrect_answers": [
+        "Rise in infant deaths",
+        "Fall in literacy",
+        "Rise in malnutrition"
+      ]
+    },
+    {
+      "name": "Social Studies",
+      "subject": "Social Studies",
+      "chapter": "Ideas of Development",
+      "question": "Income alone is not a full measure of development because it does not show",
+      "correct_answer": "how income is distributed",
+      "incorrect_answers": [
+        "the size of the country",
+        "the name of the currency",
+        "the number of banks"
+      ]
+    }
+  ]
+}

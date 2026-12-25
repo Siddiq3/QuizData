@@ -1,0 +1,124 @@
+{
+  "results": [
+    {
+      "name": "Hindi",
+      "subject": "Hindi",
+      "chapter": "कवि और लेखक",
+      "question": "'बरसते बादल' कविता के कवि कौन हैं?",
+      "correct_answer": "सुमित्रानंदन पंत",
+      "incorrect_answers": [
+        "रामधारी सिंह 'दिनकर'",
+        "मृदुल जोशी",
+        "रहीम"
+      ]
+    },
+    {
+      "name": "Hindi",
+      "subject": "Hindi",
+      "chapter": "कवि और लेखक",
+      "question": "'ईदगाह' कहानी के लेखक कौन हैं?",
+      "correct_answer": "प्रेमचंद",
+      "incorrect_answers": [
+        "विष्णु प्रभाकर",
+        "काका कालेलकर",
+        "भगवतशरण उपाध्याय"
+      ]
+    },
+    {
+      "name": "Hindi",
+      "subject": "Hindi",
+      "chapter": "कवि और लेखक",
+      "question": "'माँ मुझे आने दे!' कविता किसने लिखी है?",
+      "correct_answer": "मृदुल जोशी",
+      "incorrect_answers": [
+        "मीराबाई",
+        "सुमित्रानंदन पंत",
+        "महादेवी वर्मा"
+      ]
+    },
+    {
+      "name": "Hindi",
+      "subject": "Hindi",
+      "chapter": "कवि और लेखक",
+      "question": "'कण-कण का अधिकारी' कविता के कवि कौन हैं?",
+      "correct_answer": "रामधारी सिंह 'दिनकर'",
+      "incorrect_answers": [
+        "सुमित्रानंदन पंत",
+        "बिहारी",
+        "रैदास"
+      ]
+    },
+    {
+      "name": "Hindi",
+      "subject": "Hindi",
+      "chapter": "कवि और लेखक",
+      "question": "'लोकगीत' निबंध के लेखक कौन हैं?",
+      "correct_answer": "भगवतशरण उपाध्याय",
+      "incorrect_answers": [
+        "प्रेमचंद",
+        "काका कालेलकर",
+        "विष्णु प्रभाकर"
+      ]
+    },
+    {
+      "name": "Hindi",
+      "subject": "Hindi",
+      "chapter": "कवि और लेखक",
+      "question": "'भक्ति पद' पाठ में किन कवियों के पद हैं?",
+      "correct_answer": "रैदास और मीराबाई",
+      "incorrect_answers": [
+        "रहीम और बिहारी",
+        "पंत और दिनकर",
+        "सूरदास और तुलसीदास"
+      ]
+    },
+    {
+      "name": "Hindi",
+      "subject": "Hindi",
+      "chapter": "कवि और लेखक",
+      "question": "'स्वराज्य की नींव' एकांकी के लेखक कौन हैं?",
+      "correct_answer": "विष्णु प्रभाकर",
+      "incorrect_answers": [
+        "प्रेमचंद",
+        "भगवतशरण उपाध्याय",
+        "काका कालेलकर"
+      ]
+    },
+    {
+      "name": "Hindi",
+      "subject": "Hindi",
+      "chapter": "कवि और लेखक",
+      "question": "'दक्षिणी गंगा गोदावरी' के लेखक कौन हैं?",
+      "correct_answer": "काका कालेलकर",
+      "incorrect_answers": [
+        "विष्णु प्रभाकर",
+        "प्रेमचंद",
+        "सुमित्रानंदन पंत"
+      ]
+    },
+    {
+      "name": "Hindi",
+      "subject": "Hindi",
+      "chapter": "कवि और लेखक",
+      "question": "'नीति दोहे' पाठ में किन कवियों के दोहे हैं?",
+      "correct_answer": "रहीम और बिहारी",
+      "incorrect_answers": [
+        "रैदास और मीराबाई",
+        "कबीर और सूरदास",
+        "पंत और दिनकर"
+      ]
+    },
+    {
+      "name": "Hindi",
+      "subject": "Hindi",
+      "chapter": "कवि और लेखक",
+      "question": "'ईदगाह' कहानी में हामिद मेले से क्या खरीदता है?",
+      "correct_answer": "चिमटा",
+      "incorrect_answers": [
+        "मिठाई",
+        "खिलौना सिपाही",
+        "टोपी"
+      ]
+    }
+  ]
+}

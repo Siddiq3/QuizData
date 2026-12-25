@@ -5,24 +5,28 @@
       "subject": "Mathematics"
     },
     {
-      "name": "Social Studies",
-      "subject": "Social Studies"
+      "name": "Physical Science",
+      "subject": "Physical Science"
     },
     {
-      "name": "Science",
-      "subject": "Science"
+      "name": "Biological Science",
+      "subject": "Biological Science"
+    },
+    {
+      "name": "Social Studies",
+      "subject": "Social Studies"
     },
     {
       "name": "English",
       "subject": "English"
     },
     {
-      "name": "Hindi",
-      "subject": "Hindi"
-    },
-    {
       "name": "Telugu",
       "subject": "Telugu"
+    },
+    {
+      "name": "Hindi",
+      "subject": "Hindi"
     }
   ]
 }

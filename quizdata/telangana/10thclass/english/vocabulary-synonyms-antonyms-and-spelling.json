@@ -1,0 +1,124 @@
+{
+  "results": [
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Vocabulary: Synonyms, Antonyms and Spelling",
+      "question": "The synonym of 'brave' is",
+      "correct_answer": "courageous",
+      "incorrect_answers": [
+        "timid",
+        "weak",
+        "lazy"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Vocabulary: Synonyms, Antonyms and Spelling",
+      "question": "The synonym of 'begin' is",
+      "correct_answer": "start",
+      "incorrect_answers": [
+        "finish",
+        "stop",
+        "delay"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Vocabulary: Synonyms, Antonyms and Spelling",
+      "question": "The antonym of 'ancient' is",
+      "correct_answer": "modern",
+      "incorrect_answers": [
+        "old",
+        "antique",
+        "aged"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Vocabulary: Synonyms, Antonyms and Spelling",
+      "question": "The antonym of 'accept' is",
+      "correct_answer": "reject",
+      "incorrect_answers": [
+        "receive",
+        "agree",
+        "take"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Vocabulary: Synonyms, Antonyms and Spelling",
+      "question": "Choose the correct spelling of the word that means \"the surroundings we live in\".",
+      "correct_answer": "Environment",
+      "incorrect_answers": [
+        "Enviroment",
+        "Envirnment",
+        "Environmant"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Vocabulary: Synonyms, Antonyms and Spelling",
+      "question": "Choose the correct spelling of the word that means \"the start\".",
+      "correct_answer": "Beginning",
+      "incorrect_answers": [
+        "Begining",
+        "Beggining",
+        "Biginning"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Vocabulary: Synonyms, Antonyms and Spelling",
+      "question": "Choose the correct spelling of the word that means \"needed\".",
+      "correct_answer": "Necessary",
+      "incorrect_answers": [
+        "Neccessary",
+        "Necesary",
+        "Neccesary"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Vocabulary: Synonyms, Antonyms and Spelling",
+      "question": "The noun form of 'decide' is",
+      "correct_answer": "decision",
+      "incorrect_answers": [
+        "decisive",
+        "deciding",
+        "decidedly"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Vocabulary: Synonyms, Antonyms and Spelling",
+      "question": "The adjective form of 'danger' is",
+      "correct_answer": "dangerous",
+      "incorrect_answers": [
+        "dangerously",
+        "endanger",
+        "dangered"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Vocabulary: Synonyms, Antonyms and Spelling",
+      "question": "A person who cannot read or write is",
+      "correct_answer": "illiterate",
+      "incorrect_answers": [
+        "illegible",
+        "literate",
+        "eligible"
+      ]
+    }
+  ]
+}

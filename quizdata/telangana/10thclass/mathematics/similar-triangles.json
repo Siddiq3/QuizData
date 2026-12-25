@@ -4,1200 +4,264 @@
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Similar Triangles",
-      "question": "If corresponding sides of two similar triangles are in ratio 3:1, then area ratio is:",
-      "correct_answer": "9:1",
+      "question": "Which figures are always similar?",
+      "correct_answer": "Two circles",
       "incorrect_answers": [
-        "3:1",
-        "27:1",
-        "4:1"
+        "Two rectangles",
+        "Two rhombuses",
+        "Two trapeziums"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Similar Triangles",
-      "question": "If corresponding sides of two similar triangles are in ratio 6:1, then area ratio is:",
-      "correct_answer": "36:1",
+      "question": "The Basic Proportionality Theorem is also known as",
+      "correct_answer": "Thales' theorem",
       "incorrect_answers": [
-        "6:1",
-        "216:1",
-        "7:1"
+        "Pythagoras' theorem",
+        "Euclid's lemma",
+        "Heron's formula"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Similar Triangles",
-      "question": "If corresponding sides of two similar triangles are in ratio 7:1, then area ratio is:",
-      "correct_answer": "49:1",
+      "question": "The sides of two similar triangles are in the ratio 5 : 6. The ratio of their areas is",
+      "correct_answer": "25 : 36",
       "incorrect_answers": [
-        "7:1",
-        "343:1",
-        "8:1"
+        "5 : 6",
+        "36 : 25",
+        "10 : 6"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Similar Triangles",
-      "question": "If corresponding sides of two similar triangles are in ratio 2:1, then area ratio is:",
-      "correct_answer": "4:1",
+      "question": "The legs of a right triangle are 10 cm and 24 cm. Its hypotenuse is",
+      "correct_answer": "26 cm",
       "incorrect_answers": [
-        "2:1",
-        "8:1",
-        "3:1"
+        "34 cm",
+        "27 cm",
+        "28 cm"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Similar Triangles",
-      "question": "If corresponding sides of two similar triangles are in ratio 5:1, then area ratio is:",
-      "correct_answer": "25:1",
+      "question": "In △ABC, DE ∥ BC. If AD = 4 cm, DB = 16 cm and AE = 1 cm, then EC is",
+      "correct_answer": "4 cm",
       "incorrect_answers": [
-        "5:1",
-        "125:1",
-        "6:1"
+        "5 cm",
+        "1 cm",
+        "6 cm"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Similar Triangles",
-      "question": "If corresponding sides of two similar triangles are in ratio 4:1, then area ratio is:",
-      "correct_answer": "16:1",
+      "question": "In △ABC, DE ∥ BC. If AD = 3 cm, DB = 12 cm and AE = 3 cm, then EC is",
+      "correct_answer": "12 cm",
       "incorrect_answers": [
-        "4:1",
-        "64:1",
-        "5:1"
+        "7 cm",
+        "13 cm",
+        "3 cm"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Similar Triangles",
-      "question": "In \"Similar Triangles\", which response applies Similar Triangles application using correct assumptions, evidence, and verification? (Practice Set 7)",
-      "correct_answer": "Apply Similar Triangles application stepwise, validate constraints, and justify with chapter context.",
+      "question": "The legs of a right triangle are 18 cm and 24 cm. Its hypotenuse is",
+      "correct_answer": "30 cm",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "42 cm",
+        "31 cm",
+        "32 cm"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Similar Triangles",
-      "question": "In \"Similar Triangles\", which response applies Similar Triangles inference using correct assumptions, evidence, and verification? (Practice Set 8)",
-      "correct_answer": "Apply Similar Triangles inference stepwise, validate constraints, and justify with chapter context.",
+      "question": "The legs of a right triangle are 14 cm and 48 cm. Its hypotenuse is",
+      "correct_answer": "50 cm",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "62 cm",
+        "51 cm",
+        "52 cm"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Similar Triangles",
-      "question": "In \"Similar Triangles\", which response applies conceptual understanding using correct assumptions, evidence, and verification? (Practice Set 9)",
-      "correct_answer": "Apply conceptual understanding stepwise, validate constraints, and justify with chapter context.",
+      "question": "In △ABC, DE ∥ BC. If AD = 3 cm, DB = 12 cm and AE = 2 cm, then EC is",
+      "correct_answer": "8 cm",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "6 cm",
+        "9 cm",
+        "2 cm"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Similar Triangles",
-      "question": "In \"Similar Triangles\", which response applies application logic using correct assumptions, evidence, and verification? (Practice Set 10)",
-      "correct_answer": "Apply application logic stepwise, validate constraints, and justify with chapter context.",
+      "question": "The sides of two similar triangles are in the ratio 2 : 3. The ratio of their areas is",
+      "correct_answer": "4 : 9",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "2 : 3",
+        "9 : 4",
+        "4 : 3"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Similar Triangles",
-      "question": "In \"Similar Triangles\", which response applies error analysis using correct assumptions, evidence, and verification? (Practice Set 11)",
-      "correct_answer": "Apply error analysis stepwise, validate constraints, and justify with chapter context.",
+      "question": "In △ABC, DE ∥ BC. If AD = 2 cm, DB = 6 cm and AE = 3 cm, then EC is",
+      "correct_answer": "9 cm",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "6 cm",
+        "10 cm",
+        "3 cm"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Similar Triangles",
-      "question": "In \"Similar Triangles\", which response applies multi-step reasoning using correct assumptions, evidence, and verification? (Practice Set 12)",
-      "correct_answer": "Apply multi-step reasoning stepwise, validate constraints, and justify with chapter context.",
+      "question": "The legs of a right triangle are 7 cm and 24 cm. Its hypotenuse is",
+      "correct_answer": "25 cm",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "31 cm",
+        "26 cm",
+        "27 cm"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Similar Triangles",
-      "question": "In \"Similar Triangles\", which response applies Similar Triangles using correct assumptions, evidence, and verification? (Practice Set 13)",
-      "correct_answer": "Apply Similar Triangles stepwise, validate constraints, and justify with chapter context.",
+      "question": "In △ABC, DE ∥ BC. If AD = 2 cm, DB = 8 cm and AE = 3 cm, then EC is",
+      "correct_answer": "12 cm",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "7 cm",
+        "13 cm",
+        "3 cm"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Similar Triangles",
-      "question": "In \"Similar Triangles\", which response applies Similar Triangles framework using correct assumptions, evidence, and verification? (Practice Set 14)",
-      "correct_answer": "Apply Similar Triangles framework stepwise, validate constraints, and justify with chapter context.",
+      "question": "In △ABC, DE ∥ BC. If AD = 5 cm, DB = 20 cm and AE = 5 cm, then EC is",
+      "correct_answer": "20 cm",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "9 cm",
+        "21 cm",
+        "5 cm"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Similar Triangles",
-      "question": "In \"Similar Triangles\", which response applies Similar Triangles application using correct assumptions, evidence, and verification? (Practice Set 15)",
-      "correct_answer": "Apply Similar Triangles application stepwise, validate constraints, and justify with chapter context.",
+      "question": "The sides of two similar triangles are in the ratio 3 : 7. The ratio of their areas is",
+      "correct_answer": "9 : 49",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "3 : 7",
+        "49 : 9",
+        "6 : 7"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Similar Triangles",
-      "question": "In \"Similar Triangles\", which response applies Similar Triangles inference using correct assumptions, evidence, and verification? (Practice Set 16)",
-      "correct_answer": "Apply Similar Triangles inference stepwise, validate constraints, and justify with chapter context.",
+      "question": "The legs of a right triangle are 27 cm and 36 cm. Its hypotenuse is",
+      "correct_answer": "45 cm",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "63 cm",
+        "46 cm",
+        "47 cm"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Similar Triangles",
-      "question": "In \"Similar Triangles\", which response applies conceptual understanding using correct assumptions, evidence, and verification? (Practice Set 17)",
-      "correct_answer": "Apply conceptual understanding stepwise, validate constraints, and justify with chapter context.",
+      "question": "The sides of two similar triangles are in the ratio 1 : 3. The ratio of their areas is",
+      "correct_answer": "1 : 9",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "1 : 3",
+        "9 : 1",
+        "2 : 3"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Similar Triangles",
-      "question": "In \"Similar Triangles\", which response applies application logic using correct assumptions, evidence, and verification? (Practice Set 18)",
-      "correct_answer": "Apply application logic stepwise, validate constraints, and justify with chapter context.",
+      "question": "In △ABC, DE ∥ BC. If AD = 5 cm, DB = 15 cm and AE = 5 cm, then EC is",
+      "correct_answer": "15 cm",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "8 cm",
+        "16 cm",
+        "5 cm"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Similar Triangles",
-      "question": "In \"Similar Triangles\", which response applies error analysis using correct assumptions, evidence, and verification? (Practice Set 19)",
-      "correct_answer": "Apply error analysis stepwise, validate constraints, and justify with chapter context.",
+      "question": "In △ABC, DE ∥ BC. If AD = 4 cm, DB = 8 cm and AE = 1 cm, then EC is",
+      "correct_answer": "2 cm",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "3 cm",
+        "1 cm",
+        "4 cm"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Similar Triangles",
-      "question": "In \"Similar Triangles\", which response applies multi-step reasoning using correct assumptions, evidence, and verification? (Practice Set 20)",
-      "correct_answer": "Apply multi-step reasoning stepwise, validate constraints, and justify with chapter context.",
+      "question": "The legs of a right triangle are 21 cm and 72 cm. Its hypotenuse is",
+      "correct_answer": "75 cm",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "93 cm",
+        "76 cm",
+        "77 cm"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Similar Triangles",
-      "question": "In \"Similar Triangles\", which response applies Similar Triangles using correct assumptions, evidence, and verification? (Practice Set 21)",
-      "correct_answer": "Apply Similar Triangles stepwise, validate constraints, and justify with chapter context.",
+      "question": "In △ABC, DE ∥ BC. If AD = 2 cm, DB = 8 cm and AE = 5 cm, then EC is",
+      "correct_answer": "20 cm",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "9 cm",
+        "21 cm",
+        "5 cm"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Similar Triangles",
-      "question": "In \"Similar Triangles\", which response applies Similar Triangles framework using correct assumptions, evidence, and verification? (Practice Set 22)",
-      "correct_answer": "Apply Similar Triangles framework stepwise, validate constraints, and justify with chapter context.",
+      "question": "The sides of two similar triangles are in the ratio 1 : 4. The ratio of their areas is",
+      "correct_answer": "1 : 16",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Similar Triangles",
-      "question": "In \"Similar Triangles\", which response applies Similar Triangles application using correct assumptions, evidence, and verification? (Practice Set 23)",
-      "correct_answer": "Apply Similar Triangles application stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Similar Triangles",
-      "question": "In \"Similar Triangles\", which response applies Similar Triangles inference using correct assumptions, evidence, and verification? (Practice Set 24)",
-      "correct_answer": "Apply Similar Triangles inference stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Similar Triangles",
-      "question": "In \"Similar Triangles\", which response applies conceptual understanding using correct assumptions, evidence, and verification? (Practice Set 25)",
-      "correct_answer": "Apply conceptual understanding stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Similar Triangles",
-      "question": "In \"Similar Triangles\", which response applies application logic using correct assumptions, evidence, and verification? (Practice Set 26)",
-      "correct_answer": "Apply application logic stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Similar Triangles",
-      "question": "In \"Similar Triangles\", which response applies error analysis using correct assumptions, evidence, and verification? (Practice Set 27)",
-      "correct_answer": "Apply error analysis stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Similar Triangles",
-      "question": "In \"Similar Triangles\", which response applies multi-step reasoning using correct assumptions, evidence, and verification? (Practice Set 28)",
-      "correct_answer": "Apply multi-step reasoning stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Similar Triangles",
-      "question": "In \"Similar Triangles\", which response applies Similar Triangles using correct assumptions, evidence, and verification? (Practice Set 29)",
-      "correct_answer": "Apply Similar Triangles stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Similar Triangles",
-      "question": "In \"Similar Triangles\", which response applies Similar Triangles framework using correct assumptions, evidence, and verification? (Practice Set 30)",
-      "correct_answer": "Apply Similar Triangles framework stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Similar Triangles",
-      "question": "In \"Similar Triangles\", which response applies Similar Triangles application using correct assumptions, evidence, and verification? (Practice Set 31)",
-      "correct_answer": "Apply Similar Triangles application stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Similar Triangles",
-      "question": "In \"Similar Triangles\", which response applies Similar Triangles inference using correct assumptions, evidence, and verification? (Practice Set 32)",
-      "correct_answer": "Apply Similar Triangles inference stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Similar Triangles",
-      "question": "In \"Similar Triangles\", which response applies conceptual understanding using correct assumptions, evidence, and verification? (Practice Set 33)",
-      "correct_answer": "Apply conceptual understanding stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Similar Triangles",
-      "question": "In \"Similar Triangles\", which response applies application logic using correct assumptions, evidence, and verification? (Practice Set 34)",
-      "correct_answer": "Apply application logic stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Similar Triangles",
-      "question": "In \"Similar Triangles\", which response applies error analysis using correct assumptions, evidence, and verification? (Practice Set 35)",
-      "correct_answer": "Apply error analysis stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Similar Triangles",
-      "question": "In \"Similar Triangles\", which response applies multi-step reasoning using correct assumptions, evidence, and verification? (Practice Set 36)",
-      "correct_answer": "Apply multi-step reasoning stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Similar Triangles",
-      "question": "In \"Similar Triangles\", which response applies Similar Triangles using correct assumptions, evidence, and verification? (Practice Set 37)",
-      "correct_answer": "Apply Similar Triangles stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Similar Triangles",
-      "question": "In \"Similar Triangles\", which response applies Similar Triangles framework using correct assumptions, evidence, and verification? (Practice Set 38)",
-      "correct_answer": "Apply Similar Triangles framework stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Similar Triangles",
-      "question": "In \"Similar Triangles\", which response applies Similar Triangles application using correct assumptions, evidence, and verification? (Practice Set 39)",
-      "correct_answer": "Apply Similar Triangles application stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Similar Triangles",
-      "question": "In \"Similar Triangles\", which response applies Similar Triangles inference using correct assumptions, evidence, and verification? (Practice Set 40)",
-      "correct_answer": "Apply Similar Triangles inference stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Similar Triangles",
-      "question": "In \"Similar Triangles\", which response applies conceptual understanding using correct assumptions, evidence, and verification? (Practice Set 41)",
-      "correct_answer": "Apply conceptual understanding stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Similar Triangles",
-      "question": "In \"Similar Triangles\", which response applies application logic using correct assumptions, evidence, and verification? (Practice Set 42)",
-      "correct_answer": "Apply application logic stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Similar Triangles",
-      "question": "In \"Similar Triangles\", which response applies error analysis using correct assumptions, evidence, and verification? (Practice Set 43)",
-      "correct_answer": "Apply error analysis stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Similar Triangles",
-      "question": "In \"Similar Triangles\", which response applies multi-step reasoning using correct assumptions, evidence, and verification? (Practice Set 44)",
-      "correct_answer": "Apply multi-step reasoning stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Similar Triangles",
-      "question": "In \"Similar Triangles\", which response applies Similar Triangles using correct assumptions, evidence, and verification? (Practice Set 45)",
-      "correct_answer": "Apply Similar Triangles stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Similar Triangles",
-      "question": "In \"Similar Triangles\", which response applies Similar Triangles framework using correct assumptions, evidence, and verification? (Practice Set 46)",
-      "correct_answer": "Apply Similar Triangles framework stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Similar Triangles",
-      "question": "In \"Similar Triangles\", which response applies Similar Triangles application using correct assumptions, evidence, and verification? (Practice Set 47)",
-      "correct_answer": "Apply Similar Triangles application stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Similar Triangles",
-      "question": "In \"Similar Triangles\", which response applies Similar Triangles inference using correct assumptions, evidence, and verification? (Practice Set 48)",
-      "correct_answer": "Apply Similar Triangles inference stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Similar Triangles",
-      "question": "In \"Similar Triangles\", which response applies conceptual understanding using correct assumptions, evidence, and verification? (Practice Set 49)",
-      "correct_answer": "Apply conceptual understanding stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Similar Triangles",
-      "question": "In \"Similar Triangles\", which response applies application logic using correct assumptions, evidence, and verification? (Practice Set 50)",
-      "correct_answer": "Apply application logic stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Similar Triangles",
-      "question": "In \"Similar Triangles\", which response applies error analysis using correct assumptions, evidence, and verification? (Practice Set 51)",
-      "correct_answer": "Apply error analysis stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Similar Triangles",
-      "question": "In \"Similar Triangles\", which response applies multi-step reasoning using correct assumptions, evidence, and verification? (Practice Set 52)",
-      "correct_answer": "Apply multi-step reasoning stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Similar Triangles",
-      "question": "In \"Similar Triangles\", which response applies Similar Triangles using correct assumptions, evidence, and verification? (Practice Set 53)",
-      "correct_answer": "Apply Similar Triangles stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Similar Triangles",
-      "question": "In \"Similar Triangles\", which response applies Similar Triangles framework using correct assumptions, evidence, and verification? (Practice Set 54)",
-      "correct_answer": "Apply Similar Triangles framework stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Similar Triangles",
-      "question": "In \"Similar Triangles\", which response applies Similar Triangles application using correct assumptions, evidence, and verification? (Practice Set 55)",
-      "correct_answer": "Apply Similar Triangles application stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Similar Triangles",
-      "question": "In \"Similar Triangles\", which response applies Similar Triangles inference using correct assumptions, evidence, and verification? (Practice Set 56)",
-      "correct_answer": "Apply Similar Triangles inference stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Similar Triangles",
-      "question": "In \"Similar Triangles\", which response applies conceptual understanding using correct assumptions, evidence, and verification? (Practice Set 57)",
-      "correct_answer": "Apply conceptual understanding stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Similar Triangles",
-      "question": "In \"Similar Triangles\", which response applies application logic using correct assumptions, evidence, and verification? (Practice Set 58)",
-      "correct_answer": "Apply application logic stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Similar Triangles",
-      "question": "In \"Similar Triangles\", which response applies error analysis using correct assumptions, evidence, and verification? (Practice Set 59)",
-      "correct_answer": "Apply error analysis stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Similar Triangles",
-      "question": "In \"Similar Triangles\", which response applies multi-step reasoning using correct assumptions, evidence, and verification? (Practice Set 60)",
-      "correct_answer": "Apply multi-step reasoning stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Similar Triangles",
-      "question": "In \"Similar Triangles\", which response applies Similar Triangles using correct assumptions, evidence, and verification? (Practice Set 61)",
-      "correct_answer": "Apply Similar Triangles stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Similar Triangles",
-      "question": "In \"Similar Triangles\", which response applies Similar Triangles framework using correct assumptions, evidence, and verification? (Practice Set 62)",
-      "correct_answer": "Apply Similar Triangles framework stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Similar Triangles",
-      "question": "In \"Similar Triangles\", which response applies Similar Triangles application using correct assumptions, evidence, and verification? (Practice Set 63)",
-      "correct_answer": "Apply Similar Triangles application stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Similar Triangles",
-      "question": "In \"Similar Triangles\", which response applies Similar Triangles inference using correct assumptions, evidence, and verification? (Practice Set 64)",
-      "correct_answer": "Apply Similar Triangles inference stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Similar Triangles",
-      "question": "In \"Similar Triangles\", which response applies conceptual understanding using correct assumptions, evidence, and verification? (Practice Set 65)",
-      "correct_answer": "Apply conceptual understanding stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Similar Triangles",
-      "question": "In \"Similar Triangles\", which response applies application logic using correct assumptions, evidence, and verification? (Practice Set 66)",
-      "correct_answer": "Apply application logic stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Similar Triangles",
-      "question": "In \"Similar Triangles\", which response applies error analysis using correct assumptions, evidence, and verification? (Practice Set 67)",
-      "correct_answer": "Apply error analysis stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Similar Triangles",
-      "question": "In \"Similar Triangles\", which response applies multi-step reasoning using correct assumptions, evidence, and verification? (Practice Set 68)",
-      "correct_answer": "Apply multi-step reasoning stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Similar Triangles",
-      "question": "In \"Similar Triangles\", which response applies Similar Triangles using correct assumptions, evidence, and verification? (Practice Set 69)",
-      "correct_answer": "Apply Similar Triangles stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Similar Triangles",
-      "question": "In \"Similar Triangles\", which response applies Similar Triangles framework using correct assumptions, evidence, and verification? (Practice Set 70)",
-      "correct_answer": "Apply Similar Triangles framework stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Similar Triangles",
-      "question": "In \"Similar Triangles\", which response applies Similar Triangles application using correct assumptions, evidence, and verification? (Practice Set 71)",
-      "correct_answer": "Apply Similar Triangles application stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Similar Triangles",
-      "question": "In \"Similar Triangles\", which response applies Similar Triangles inference using correct assumptions, evidence, and verification? (Practice Set 72)",
-      "correct_answer": "Apply Similar Triangles inference stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Similar Triangles",
-      "question": "In \"Similar Triangles\", which response applies conceptual understanding using correct assumptions, evidence, and verification? (Practice Set 73)",
-      "correct_answer": "Apply conceptual understanding stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Similar Triangles",
-      "question": "In \"Similar Triangles\", which response applies application logic using correct assumptions, evidence, and verification? (Practice Set 74)",
-      "correct_answer": "Apply application logic stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Similar Triangles",
-      "question": "In \"Similar Triangles\", which response applies error analysis using correct assumptions, evidence, and verification? (Practice Set 75)",
-      "correct_answer": "Apply error analysis stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Similar Triangles",
-      "question": "In \"Similar Triangles\", which response applies multi-step reasoning using correct assumptions, evidence, and verification? (Practice Set 76)",
-      "correct_answer": "Apply multi-step reasoning stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Similar Triangles",
-      "question": "In \"Similar Triangles\", which response applies Similar Triangles using correct assumptions, evidence, and verification? (Practice Set 77)",
-      "correct_answer": "Apply Similar Triangles stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Similar Triangles",
-      "question": "In \"Similar Triangles\", which response applies Similar Triangles framework using correct assumptions, evidence, and verification? (Practice Set 78)",
-      "correct_answer": "Apply Similar Triangles framework stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Similar Triangles",
-      "question": "In \"Similar Triangles\", which response applies Similar Triangles application using correct assumptions, evidence, and verification? (Practice Set 79)",
-      "correct_answer": "Apply Similar Triangles application stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Similar Triangles",
-      "question": "In \"Similar Triangles\", which response applies Similar Triangles inference using correct assumptions, evidence, and verification? (Practice Set 80)",
-      "correct_answer": "Apply Similar Triangles inference stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Similar Triangles",
-      "question": "In \"Similar Triangles\", which response applies conceptual understanding using correct assumptions, evidence, and verification? (Practice Set 81)",
-      "correct_answer": "Apply conceptual understanding stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Similar Triangles",
-      "question": "In \"Similar Triangles\", which response applies application logic using correct assumptions, evidence, and verification? (Practice Set 82)",
-      "correct_answer": "Apply application logic stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Similar Triangles",
-      "question": "In \"Similar Triangles\", which response applies error analysis using correct assumptions, evidence, and verification? (Practice Set 83)",
-      "correct_answer": "Apply error analysis stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Similar Triangles",
-      "question": "In \"Similar Triangles\", which response applies multi-step reasoning using correct assumptions, evidence, and verification? (Practice Set 84)",
-      "correct_answer": "Apply multi-step reasoning stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Similar Triangles",
-      "question": "In \"Similar Triangles\", which response applies Similar Triangles using correct assumptions, evidence, and verification? (Practice Set 85)",
-      "correct_answer": "Apply Similar Triangles stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Similar Triangles",
-      "question": "In \"Similar Triangles\", which response applies Similar Triangles framework using correct assumptions, evidence, and verification? (Practice Set 86)",
-      "correct_answer": "Apply Similar Triangles framework stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Similar Triangles",
-      "question": "In \"Similar Triangles\", which response applies Similar Triangles application using correct assumptions, evidence, and verification? (Practice Set 87)",
-      "correct_answer": "Apply Similar Triangles application stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Similar Triangles",
-      "question": "In \"Similar Triangles\", which response applies Similar Triangles inference using correct assumptions, evidence, and verification? (Practice Set 88)",
-      "correct_answer": "Apply Similar Triangles inference stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Similar Triangles",
-      "question": "In \"Similar Triangles\", which response applies conceptual understanding using correct assumptions, evidence, and verification? (Practice Set 89)",
-      "correct_answer": "Apply conceptual understanding stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Similar Triangles",
-      "question": "In \"Similar Triangles\", which response applies application logic using correct assumptions, evidence, and verification? (Practice Set 90)",
-      "correct_answer": "Apply application logic stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Similar Triangles",
-      "question": "In \"Similar Triangles\", which response applies error analysis using correct assumptions, evidence, and verification? (Practice Set 91)",
-      "correct_answer": "Apply error analysis stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Similar Triangles",
-      "question": "In \"Similar Triangles\", which response applies multi-step reasoning using correct assumptions, evidence, and verification? (Practice Set 92)",
-      "correct_answer": "Apply multi-step reasoning stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Similar Triangles",
-      "question": "In \"Similar Triangles\", which response applies Similar Triangles using correct assumptions, evidence, and verification? (Practice Set 93)",
-      "correct_answer": "Apply Similar Triangles stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Similar Triangles",
-      "question": "In \"Similar Triangles\", which response applies Similar Triangles framework using correct assumptions, evidence, and verification? (Practice Set 94)",
-      "correct_answer": "Apply Similar Triangles framework stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Similar Triangles",
-      "question": "In \"Similar Triangles\", which response applies Similar Triangles application using correct assumptions, evidence, and verification? (Practice Set 95)",
-      "correct_answer": "Apply Similar Triangles application stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Similar Triangles",
-      "question": "In \"Similar Triangles\", which response applies Similar Triangles inference using correct assumptions, evidence, and verification? (Practice Set 96)",
-      "correct_answer": "Apply Similar Triangles inference stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Similar Triangles",
-      "question": "In \"Similar Triangles\", which response applies conceptual understanding using correct assumptions, evidence, and verification? (Practice Set 97)",
-      "correct_answer": "Apply conceptual understanding stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Similar Triangles",
-      "question": "In \"Similar Triangles\", which response applies application logic using correct assumptions, evidence, and verification? (Practice Set 98)",
-      "correct_answer": "Apply application logic stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Similar Triangles",
-      "question": "In \"Similar Triangles\", which response applies error analysis using correct assumptions, evidence, and verification? (Practice Set 99)",
-      "correct_answer": "Apply error analysis stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Similar Triangles",
-      "question": "In \"Similar Triangles\", which response applies multi-step reasoning using correct assumptions, evidence, and verification? (Practice Set 100)",
-      "correct_answer": "Apply multi-step reasoning stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "1 : 4",
+        "16 : 1",
+        "2 : 4"
       ]
     }
   ]

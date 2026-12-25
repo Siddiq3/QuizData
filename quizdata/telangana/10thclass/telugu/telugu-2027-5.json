@@ -1,0 +1,124 @@
+{
+  "results": [
+    {
+      "name": "Telugu",
+      "subject": "Telugu",
+      "chapter": "అలంకారాలు, పదజాలం",
+      "question": "ఉపమాన, ఉపమేయాలకు పోలిక చెప్పే అలంకారం ఏది?",
+      "correct_answer": "ఉపమాలంకారం",
+      "incorrect_answers": [
+        "రూపకాలంకారం",
+        "అతిశయోక్తి",
+        "శ్లేష"
+      ]
+    },
+    {
+      "name": "Telugu",
+      "subject": "Telugu",
+      "chapter": "అలంకారాలు, పదజాలం",
+      "question": "ఉపమాన, ఉపమేయాలకు భేదం లేనట్లు చెప్పే అలంకారం ఏది?",
+      "correct_answer": "రూపకాలంకారం",
+      "incorrect_answers": [
+        "ఉపమాలంకారం",
+        "ఉత్ప్రేక్షాలంకారం",
+        "స్వభావోక్తి"
+      ]
+    },
+    {
+      "name": "Telugu",
+      "subject": "Telugu",
+      "chapter": "అలంకారాలు, పదజాలం",
+      "question": "ఉన్నదానిని ఎక్కువ చేసి చెప్పే అలంకారం ఏది?",
+      "correct_answer": "అతిశయోక్తి",
+      "incorrect_answers": [
+        "ఉపమాలంకారం",
+        "స్వభావోక్తి",
+        "యమకం"
+      ]
+    },
+    {
+      "name": "Telugu",
+      "subject": "Telugu",
+      "chapter": "అలంకారాలు, పదజాలం",
+      "question": "ఒకే హల్లు పలుమార్లు వచ్చే అలంకారం ఏది?",
+      "correct_answer": "వృత్త్యనుప్రాస",
+      "incorrect_answers": [
+        "ఉపమాలంకారం",
+        "రూపకాలంకారం",
+        "అతిశయోక్తి"
+      ]
+    },
+    {
+      "name": "Telugu",
+      "subject": "Telugu",
+      "chapter": "అలంకారాలు, పదజాలం",
+      "question": "వేర్వేరు అర్థాలు వచ్చేలా ఒకే పదాన్ని వాడే అలంకారం ఏది?",
+      "correct_answer": "శ్లేష",
+      "incorrect_answers": [
+        "ఉపమాలంకారం",
+        "స్వభావోక్తి",
+        "అతిశయోక్తి"
+      ]
+    },
+    {
+      "name": "Telugu",
+      "subject": "Telugu",
+      "chapter": "అలంకారాలు, పదజాలం",
+      "question": "'సూర్యుడు' పదానికి పర్యాయపదం ఏది?",
+      "correct_answer": "భానుడు",
+      "incorrect_answers": [
+        "శశి",
+        "అనిలం",
+        "అనలం"
+      ]
+    },
+    {
+      "name": "Telugu",
+      "subject": "Telugu",
+      "chapter": "అలంకారాలు, పదజాలం",
+      "question": "'చంద్రుడు' పదానికి పర్యాయపదం ఏది?",
+      "correct_answer": "శశి",
+      "incorrect_answers": [
+        "రవి",
+        "భానుడు",
+        "ధరణి"
+      ]
+    },
+    {
+      "name": "Telugu",
+      "subject": "Telugu",
+      "chapter": "అలంకారాలు, పదజాలం",
+      "question": "'భూమి' పదానికి పర్యాయపదం ఏది?",
+      "correct_answer": "ధరణి",
+      "incorrect_answers": [
+        "గగనం",
+        "అనిలం",
+        "జలధి"
+      ]
+    },
+    {
+      "name": "Telugu",
+      "subject": "Telugu",
+      "chapter": "అలంకారాలు, పదజాలం",
+      "question": "'ఆకాశం' పదానికి పర్యాయపదం ఏది?",
+      "correct_answer": "గగనం",
+      "incorrect_answers": [
+        "వసుధ",
+        "సాగరం",
+        "అటవి"
+      ]
+    },
+    {
+      "name": "Telugu",
+      "subject": "Telugu",
+      "chapter": "అలంకారాలు, పదజాలం",
+      "question": "'పక్షి' పదానికి వికృతి ఏది?",
+      "correct_answer": "పక్కి",
+      "incorrect_answers": [
+        "పక్క",
+        "పచ్చి",
+        "పట్టి"
+      ]
+    }
+  ]
+}

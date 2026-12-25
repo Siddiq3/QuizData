@@ -4,1200 +4,264 @@
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Progressions",
-      "question": "In an AP with first term 4 and common difference 1, find the 21th term.",
-      "correct_answer": "24",
+      "question": "In an AP, the difference between consecutive terms is",
+      "correct_answer": "constant",
       "incorrect_answers": [
-        "25",
-        "23",
-        "84"
+        "increasing",
+        "decreasing",
+        "always 1"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Progressions",
-      "question": "In an AP with first term 11 and common difference 2, find the 27th term.",
-      "correct_answer": "63",
+      "question": "In a GP, the ratio of consecutive terms is",
+      "correct_answer": "constant",
       "incorrect_answers": [
-        "65",
-        "61",
-        "297"
+        "zero",
+        "always 2",
+        "increasing"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Progressions",
-      "question": "In an AP with first term 11 and common difference 5, find the 19th term.",
-      "correct_answer": "101",
+      "question": "The sum of the first 11 terms of the AP 9, 14, 19, ... is",
+      "correct_answer": "374",
       "incorrect_answers": [
-        "106",
-        "96",
-        "209"
+        "379",
+        "365",
+        "59"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Progressions",
-      "question": "In an AP with first term 3 and common difference 3, find the 24th term.",
-      "correct_answer": "72",
+      "question": "The sum of the first 20 terms of the AP 1, 6, 11, ... is",
+      "correct_answer": "970",
       "incorrect_answers": [
-        "75",
-        "69",
-        "Distractor 3"
+        "975",
+        "969",
+        "96"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Progressions",
-      "question": "In an AP with first term 7 and common difference 2, find the 22th term.",
-      "correct_answer": "49",
+      "question": "The sum of the first 57 natural numbers is",
+      "correct_answer": "1653",
       "incorrect_answers": [
+        "1710",
+        "3249",
+        "1596"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Progressions",
+      "question": "The sum of the first 34 natural numbers is",
+      "correct_answer": "595",
+      "incorrect_answers": [
+        "629",
+        "1156",
+        "561"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Progressions",
+      "question": "The 23rd term of the AP 9, 11, 13, ... is",
+      "correct_answer": "53",
+      "incorrect_answers": [
+        "55",
         "51",
-        "47",
-        "154"
+        "56"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Progressions",
-      "question": "In an AP with first term 11 and common difference 6, find the 18th term.",
-      "correct_answer": "113",
-      "incorrect_answers": [
-        "119",
-        "107",
-        "198"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Progressions",
-      "question": "In an AP with first term 10 and common difference 4, find the 28th term.",
-      "correct_answer": "118",
-      "incorrect_answers": [
-        "122",
-        "114",
-        "280"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Progressions",
-      "question": "In an AP with first term 6 and common difference 6, find the 20th term.",
-      "correct_answer": "120",
-      "incorrect_answers": [
-        "126",
-        "114",
-        "Distractor 3"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Progressions",
-      "question": "In an AP with first term 7 and common difference 1, find the 24th term.",
-      "correct_answer": "30",
-      "incorrect_answers": [
-        "31",
-        "29",
-        "168"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Progressions",
-      "question": "In an AP with first term 5 and common difference 2, find the 12th term.",
-      "correct_answer": "27",
-      "incorrect_answers": [
-        "29",
-        "25",
-        "60"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Progressions",
-      "question": "In an AP with first term 7 and common difference 5, find the 26th term.",
-      "correct_answer": "132",
-      "incorrect_answers": [
-        "137",
-        "127",
-        "182"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Progressions",
-      "question": "In an AP with first term 1 and common difference 3, find the 19th term.",
-      "correct_answer": "55",
-      "incorrect_answers": [
-        "58",
-        "52",
-        "19"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Progressions",
-      "question": "In an AP with first term 2 and common difference 3, find the 19th term.",
-      "correct_answer": "56",
-      "incorrect_answers": [
-        "59",
-        "53",
-        "38"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Progressions",
-      "question": "In an AP with first term 12 and common difference 8, find the 13th term.",
-      "correct_answer": "108",
-      "incorrect_answers": [
-        "116",
-        "100",
-        "156"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Progressions",
-      "question": "In an AP with first term 6 and common difference 4, find the 20th term.",
-      "correct_answer": "82",
-      "incorrect_answers": [
-        "86",
-        "78",
-        "120"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Progressions",
-      "question": "In an AP with first term 3 and common difference 6, find the 22th term.",
-      "correct_answer": "129",
-      "incorrect_answers": [
-        "135",
-        "123",
-        "66"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Progressions",
-      "question": "In an AP with first term 3 and common difference 6, find the 21th term.",
-      "correct_answer": "123",
-      "incorrect_answers": [
-        "129",
-        "117",
-        "63"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Progressions",
-      "question": "In an AP with first term 9 and common difference 7, find the 17th term.",
-      "correct_answer": "121",
-      "incorrect_answers": [
-        "128",
-        "114",
-        "153"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Progressions",
-      "question": "In an AP with first term 11 and common difference 4, find the 16th term.",
-      "correct_answer": "71",
-      "incorrect_answers": [
-        "75",
-        "67",
-        "176"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Progressions",
-      "question": "In an AP with first term 4 and common difference 1, find the 10th term.",
-      "correct_answer": "13",
-      "incorrect_answers": [
-        "14",
-        "12",
-        "40"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Progressions",
-      "question": "In an AP with first term 1 and common difference 4, find the 25th term.",
-      "correct_answer": "97",
-      "incorrect_answers": [
-        "101",
-        "93",
-        "25"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Progressions",
-      "question": "In an AP with first term 10 and common difference 8, find the 17th term.",
-      "correct_answer": "138",
-      "incorrect_answers": [
-        "146",
-        "130",
-        "170"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Progressions",
-      "question": "In an AP with first term 11 and common difference 2, find the 28th term.",
+      "question": "The sum of the first 5 terms of the AP 9, 11, 13, ... is",
       "correct_answer": "65",
       "incorrect_answers": [
         "67",
-        "63",
-        "308"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Progressions",
-      "question": "In an AP with first term 3 and common difference 3, find the 15th term.",
-      "correct_answer": "45",
-      "incorrect_answers": [
-        "48",
-        "42",
-        "Distractor 3"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Progressions",
-      "question": "In an AP with first term 2 and common difference 8, find the 8th term.",
-      "correct_answer": "58",
-      "incorrect_answers": [
-        "66",
-        "50",
-        "16"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Progressions",
-      "question": "In an AP with first term 6 and common difference 8, find the 24th term.",
-      "correct_answer": "190",
-      "incorrect_answers": [
-        "198",
-        "182",
-        "144"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Progressions",
-      "question": "In an AP with first term 5 and common difference 5, find the 23th term.",
-      "correct_answer": "115",
-      "incorrect_answers": [
-        "120",
-        "110",
-        "Distractor 3"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Progressions",
-      "question": "In an AP with first term 7 and common difference 3, find the 30th term.",
-      "correct_answer": "94",
-      "incorrect_answers": [
-        "97",
-        "91",
-        "210"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Progressions",
-      "question": "In an AP with first term 9 and common difference 2, find the 8th term.",
-      "correct_answer": "23",
-      "incorrect_answers": [
-        "25",
-        "21",
-        "72"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Progressions",
-      "question": "In an AP with first term 5 and common difference 4, find the 12th term.",
-      "correct_answer": "49",
-      "incorrect_answers": [
-        "53",
-        "45",
-        "60"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Progressions",
-      "question": "In an AP with first term 9 and common difference 8, find the 26th term.",
-      "correct_answer": "209",
-      "incorrect_answers": [
-        "217",
-        "201",
-        "234"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Progressions",
-      "question": "In an AP with first term 9 and common difference 2, find the 22th term.",
-      "correct_answer": "51",
-      "incorrect_answers": [
-        "53",
-        "49",
-        "198"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Progressions",
-      "question": "In an AP with first term 11 and common difference 2, find the 26th term.",
-      "correct_answer": "61",
-      "incorrect_answers": [
-        "63",
-        "59",
-        "286"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Progressions",
-      "question": "In an AP with first term 8 and common difference 4, find the 24th term.",
-      "correct_answer": "100",
-      "incorrect_answers": [
-        "104",
-        "96",
-        "192"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Progressions",
-      "question": "In an AP with first term 7 and common difference 1, find the 11th term.",
-      "correct_answer": "17",
-      "incorrect_answers": [
-        "18",
-        "16",
-        "77"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Progressions",
-      "question": "In an AP with first term 3 and common difference 6, find the 26th term.",
-      "correct_answer": "153",
-      "incorrect_answers": [
-        "159",
-        "147",
-        "78"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Progressions",
-      "question": "In an AP with first term 12 and common difference 6, find the 11th term.",
-      "correct_answer": "72",
-      "incorrect_answers": [
-        "78",
-        "66",
-        "132"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Progressions",
-      "question": "In an AP with first term 10 and common difference 1, find the 26th term.",
-      "correct_answer": "35",
-      "incorrect_answers": [
-        "36",
-        "34",
-        "260"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Progressions",
-      "question": "In an AP with first term 2 and common difference 8, find the 23th term.",
-      "correct_answer": "178",
-      "incorrect_answers": [
-        "186",
-        "170",
-        "46"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Progressions",
-      "question": "In an AP with first term 2 and common difference 6, find the 23th term.",
-      "correct_answer": "134",
-      "incorrect_answers": [
-        "140",
-        "128",
-        "46"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Progressions",
-      "question": "In an AP with first term 11 and common difference 8, find the 8th term.",
-      "correct_answer": "67",
-      "incorrect_answers": [
-        "75",
-        "59",
-        "88"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Progressions",
-      "question": "In an AP with first term 9 and common difference 3, find the 8th term.",
-      "correct_answer": "30",
-      "incorrect_answers": [
-        "33",
-        "27",
-        "72"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Progressions",
-      "question": "In an AP with first term 1 and common difference 3, find the 20th term.",
-      "correct_answer": "58",
-      "incorrect_answers": [
-        "61",
-        "55",
-        "20"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Progressions",
-      "question": "In an AP with first term 4 and common difference 6, find the 21th term.",
-      "correct_answer": "124",
-      "incorrect_answers": [
-        "130",
-        "118",
-        "84"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Progressions",
-      "question": "In an AP with first term 1 and common difference 5, find the 28th term.",
-      "correct_answer": "136",
-      "incorrect_answers": [
-        "141",
-        "131",
-        "28"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Progressions",
-      "question": "In an AP with first term 11 and common difference 1, find the 25th term.",
-      "correct_answer": "35",
-      "incorrect_answers": [
-        "36",
-        "34",
-        "275"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Progressions",
-      "question": "In an AP with first term 4 and common difference 2, find the 16th term.",
-      "correct_answer": "34",
-      "incorrect_answers": [
-        "36",
-        "32",
-        "64"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Progressions",
-      "question": "In an AP with first term 7 and common difference 4, find the 24th term.",
-      "correct_answer": "99",
-      "incorrect_answers": [
-        "103",
-        "95",
-        "168"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Progressions",
-      "question": "In an AP with first term 10 and common difference 5, find the 14th term.",
-      "correct_answer": "75",
-      "incorrect_answers": [
-        "80",
-        "70",
-        "140"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Progressions",
-      "question": "In an AP with first term 3 and common difference 8, find the 30th term.",
-      "correct_answer": "235",
-      "incorrect_answers": [
-        "243",
-        "227",
-        "90"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Progressions",
-      "question": "In an AP with first term 9 and common difference 8, find the 16th term.",
-      "correct_answer": "129",
-      "incorrect_answers": [
-        "137",
-        "121",
-        "144"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Progressions",
-      "question": "In an AP with first term 4 and common difference 5, find the 9th term.",
-      "correct_answer": "44",
-      "incorrect_answers": [
-        "49",
-        "39",
-        "36"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Progressions",
-      "question": "In an AP with first term 4 and common difference 7, find the 20th term.",
-      "correct_answer": "137",
-      "incorrect_answers": [
-        "144",
-        "130",
-        "80"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Progressions",
-      "question": "In an AP with first term 7 and common difference 8, find the 8th term.",
-      "correct_answer": "63",
-      "incorrect_answers": [
-        "71",
-        "55",
-        "56"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Progressions",
-      "question": "In an AP with first term 3 and common difference 3, find the 26th term.",
-      "correct_answer": "78",
-      "incorrect_answers": [
-        "81",
-        "75",
-        "Distractor 3"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Progressions",
-      "question": "In an AP with first term 12 and common difference 5, find the 21th term.",
-      "correct_answer": "112",
-      "incorrect_answers": [
-        "117",
-        "107",
-        "252"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Progressions",
-      "question": "In an AP with first term 5 and common difference 5, find the 22th term.",
-      "correct_answer": "110",
-      "incorrect_answers": [
-        "115",
-        "105",
-        "Distractor 3"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Progressions",
-      "question": "In an AP with first term 6 and common difference 7, find the 19th term.",
-      "correct_answer": "132",
-      "incorrect_answers": [
-        "139",
-        "125",
-        "114"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Progressions",
-      "question": "In an AP with first term 11 and common difference 1, find the 29th term.",
-      "correct_answer": "39",
-      "incorrect_answers": [
-        "40",
-        "38",
-        "319"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Progressions",
-      "question": "In an AP with first term 7 and common difference 1, find the 29th term.",
-      "correct_answer": "35",
-      "incorrect_answers": [
-        "36",
-        "34",
-        "203"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Progressions",
-      "question": "In an AP with first term 9 and common difference 7, find the 30th term.",
-      "correct_answer": "212",
-      "incorrect_answers": [
-        "219",
-        "205",
-        "270"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Progressions",
-      "question": "In an AP with first term 5 and common difference 2, find the 20th term.",
-      "correct_answer": "43",
-      "incorrect_answers": [
-        "45",
-        "41",
-        "100"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Progressions",
-      "question": "In an AP with first term 9 and common difference 6, find the 25th term.",
-      "correct_answer": "153",
-      "incorrect_answers": [
-        "159",
-        "147",
-        "225"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Progressions",
-      "question": "In an AP with first term 7 and common difference 3, find the 8th term.",
-      "correct_answer": "28",
-      "incorrect_answers": [
-        "31",
-        "25",
-        "56"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Progressions",
-      "question": "In an AP with first term 12 and common difference 4, find the 10th term.",
-      "correct_answer": "48",
-      "incorrect_answers": [
-        "52",
-        "44",
-        "120"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Progressions",
-      "question": "In an AP with first term 8 and common difference 2, find the 12th term.",
-      "correct_answer": "30",
-      "incorrect_answers": [
-        "32",
-        "28",
-        "96"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Progressions",
-      "question": "In an AP with first term 4 and common difference 8, find the 17th term.",
-      "correct_answer": "132",
-      "incorrect_answers": [
-        "140",
-        "124",
-        "68"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Progressions",
-      "question": "In an AP with first term 1 and common difference 7, find the 14th term.",
-      "correct_answer": "92",
-      "incorrect_answers": [
-        "99",
-        "85",
-        "14"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Progressions",
-      "question": "In an AP with first term 12 and common difference 2, find the 21th term.",
-      "correct_answer": "52",
-      "incorrect_answers": [
-        "54",
-        "50",
-        "252"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Progressions",
-      "question": "In an AP with first term 5 and common difference 1, find the 18th term.",
-      "correct_answer": "22",
-      "incorrect_answers": [
-        "23",
-        "21",
-        "90"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Progressions",
-      "question": "In an AP with first term 10 and common difference 6, find the 12th term.",
-      "correct_answer": "76",
-      "incorrect_answers": [
-        "82",
-        "70",
-        "120"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Progressions",
-      "question": "In an AP with first term 12 and common difference 4, find the 19th term.",
-      "correct_answer": "84",
-      "incorrect_answers": [
-        "88",
-        "80",
-        "228"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Progressions",
-      "question": "In an AP with first term 9 and common difference 4, find the 19th term.",
-      "correct_answer": "81",
-      "incorrect_answers": [
-        "85",
-        "77",
-        "171"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Progressions",
-      "question": "In an AP with first term 8 and common difference 3, find the 15th term.",
-      "correct_answer": "50",
-      "incorrect_answers": [
-        "53",
-        "47",
-        "120"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Progressions",
-      "question": "In an AP with first term 8 and common difference 4, find the 12th term.",
-      "correct_answer": "52",
-      "incorrect_answers": [
         "56",
-        "48",
-        "96"
+        "17"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Progressions",
-      "question": "In an AP with first term 6 and common difference 7, find the 21th term.",
-      "correct_answer": "146",
+      "question": "The sum of the first 47 natural numbers is",
+      "correct_answer": "1128",
       "incorrect_answers": [
-        "153",
-        "139",
-        "126"
+        "1175",
+        "2209",
+        "1081"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Progressions",
-      "question": "In an AP with first term 4 and common difference 4, find the 14th term.",
-      "correct_answer": "56",
+      "question": "The 17th term of the AP 9, 12, 15, ... is",
+      "correct_answer": "57",
       "incorrect_answers": [
         "60",
-        "52",
-        "Distractor 3"
+        "54",
+        "61"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Progressions",
-      "question": "In an AP with first term 4 and common difference 8, find the 18th term.",
-      "correct_answer": "140",
+      "question": "The sum of the first 13 terms of the AP 6, 9, 12, ... is",
+      "correct_answer": "312",
       "incorrect_answers": [
-        "148",
-        "132",
-        "72"
+        "315",
+        "306",
+        "42"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Progressions",
-      "question": "In an AP with first term 6 and common difference 7, find the 12th term.",
-      "correct_answer": "83",
+      "question": "The sum of the first 14 terms of the AP 4, 9, 14, ... is",
+      "correct_answer": "511",
       "incorrect_answers": [
-        "90",
-        "76",
-        "72"
+        "516",
+        "507",
+        "69"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Progressions",
-      "question": "In an AP with first term 2 and common difference 2, find the 9th term.",
-      "correct_answer": "18",
-      "incorrect_answers": [
-        "20",
-        "16",
-        "Distractor 3"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Progressions",
-      "question": "In an AP with first term 1 and common difference 8, find the 20th term.",
-      "correct_answer": "153",
-      "incorrect_answers": [
-        "161",
-        "145",
-        "20"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Progressions",
-      "question": "In an AP with first term 9 and common difference 8, find the 9th term.",
-      "correct_answer": "73",
-      "incorrect_answers": [
-        "81",
-        "65",
-        "Distractor 3"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Progressions",
-      "question": "In an AP with first term 6 and common difference 5, find the 13th term.",
-      "correct_answer": "66",
-      "incorrect_answers": [
-        "71",
-        "61",
-        "78"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Progressions",
-      "question": "In an AP with first term 12 and common difference 2, find the 26th term.",
-      "correct_answer": "62",
-      "incorrect_answers": [
-        "64",
-        "60",
-        "312"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Progressions",
-      "question": "In an AP with first term 9 and common difference 8, find the 15th term.",
-      "correct_answer": "121",
-      "incorrect_answers": [
-        "129",
-        "113",
-        "135"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Progressions",
-      "question": "In an AP with first term 2 and common difference 5, find the 9th term.",
-      "correct_answer": "42",
-      "incorrect_answers": [
-        "47",
-        "37",
-        "18"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Progressions",
-      "question": "In an AP with first term 5 and common difference 6, find the 9th term.",
-      "correct_answer": "53",
-      "incorrect_answers": [
-        "59",
-        "47",
-        "45"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Progressions",
-      "question": "In an AP with first term 8 and common difference 1, find the 8th term.",
-      "correct_answer": "15",
-      "incorrect_answers": [
-        "16",
-        "14",
-        "64"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Progressions",
-      "question": "In an AP with first term 7 and common difference 1, find the 20th term.",
-      "correct_answer": "26",
-      "incorrect_answers": [
-        "27",
-        "25",
-        "140"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Progressions",
-      "question": "In an AP with first term 11 and common difference 2, find the 20th term.",
-      "correct_answer": "49",
-      "incorrect_answers": [
-        "51",
-        "47",
-        "220"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Progressions",
-      "question": "In an AP with first term 11 and common difference 7, find the 13th term.",
+      "question": "The 14th term of the AP 4, 11, 18, ... is",
       "correct_answer": "95",
       "incorrect_answers": [
         "102",
         "88",
-        "143"
+        "103"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Progressions",
-      "question": "In an AP with first term 1 and common difference 7, find the 25th term.",
-      "correct_answer": "169",
+      "question": "The 8th term of the AP 6, 12, 18, ... is",
+      "correct_answer": "48",
       "incorrect_answers": [
-        "176",
-        "162",
-        "25"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Progressions",
-      "question": "In an AP with first term 12 and common difference 8, find the 11th term.",
-      "correct_answer": "92",
-      "incorrect_answers": [
-        "100",
-        "84",
-        "132"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Progressions",
-      "question": "In an AP with first term 8 and common difference 5, find the 8th term.",
-      "correct_answer": "43",
-      "incorrect_answers": [
-        "48",
-        "38",
-        "64"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Progressions",
-      "question": "In an AP with first term 11 and common difference 1, find the 10th term.",
-      "correct_answer": "20",
-      "incorrect_answers": [
-        "21",
-        "19",
-        "110"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Progressions",
-      "question": "In an AP with first term 5 and common difference 1, find the 27th term.",
-      "correct_answer": "31",
-      "incorrect_answers": [
-        "32",
-        "30",
-        "135"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Progressions",
-      "question": "In an AP with first term 12 and common difference 6, find the 9th term.",
-      "correct_answer": "60",
-      "incorrect_answers": [
-        "66",
         "54",
-        "108"
+        "42",
+        "55"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Progressions",
-      "question": "In an AP with first term 9 and common difference 8, find the 20th term.",
-      "correct_answer": "161",
+      "question": "The sum of the first 35 natural numbers is",
+      "correct_answer": "630",
       "incorrect_answers": [
-        "169",
-        "153",
-        "180"
+        "665",
+        "1225",
+        "595"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Progressions",
-      "question": "In an AP with first term 10 and common difference 8, find the 12th term.",
-      "correct_answer": "98",
+      "question": "The 6th term of the GP 3, 9, 27, ... is",
+      "correct_answer": "729",
       "incorrect_answers": [
-        "106",
-        "90",
-        "120"
+        "2187",
+        "243",
+        "732"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Progressions",
-      "question": "In an AP with first term 9 and common difference 2, find the 19th term.",
-      "correct_answer": "45",
+      "question": "The 7th term of the GP 4, 8, 16, ... is",
+      "correct_answer": "256",
       "incorrect_answers": [
-        "47",
-        "43",
-        "171"
+        "512",
+        "128",
+        "258"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Progressions",
+      "question": "The 6th term of the GP 5, 15, 45, ... is",
+      "correct_answer": "1215",
+      "incorrect_answers": [
+        "3645",
+        "405",
+        "1218"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Progressions",
+      "question": "The 12th term of the AP 8, 17, 26, ... is",
+      "correct_answer": "107",
+      "incorrect_answers": [
+        "116",
+        "98",
+        "117"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Progressions",
+      "question": "The sum of the first 52 natural numbers is",
+      "correct_answer": "1378",
+      "incorrect_answers": [
+        "1430",
+        "2704",
+        "1326"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Progressions",
+      "question": "The sum of the first 14 terms of the AP 3, 7, 11, ... is",
+      "correct_answer": "406",
+      "incorrect_answers": [
+        "410",
+        "403",
+        "55"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Progressions",
+      "question": "The sum of the first 16 terms of the AP 3, 9, 15, ... is",
+      "correct_answer": "768",
+      "incorrect_answers": [
+        "774",
+        "765",
+        "93"
       ]
     }
   ]

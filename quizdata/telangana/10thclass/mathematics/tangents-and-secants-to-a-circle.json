@@ -4,1200 +4,288 @@
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Tangents and Secants to a Circle",
-      "question": "A tangent is drawn to a circle of radius 4 cm at point P. Angle between radius and tangent at P is:",
+      "question": "The angle between a tangent and the radius at the point of contact is",
       "correct_answer": "90°",
       "incorrect_answers": [
-        "45°",
         "60°",
-        "120°"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Tangents and Secants to a Circle",
-      "question": "A tangent is drawn to a circle of radius 10 cm at point P. Angle between radius and tangent at P is:",
-      "correct_answer": "90°",
-      "incorrect_answers": [
         "45°",
+        "180°"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Tangents and Secants to a Circle",
+      "question": "A line that cuts a circle at two points is a",
+      "correct_answer": "secant",
+      "incorrect_answers": [
+        "tangent",
+        "radius",
+        "diameter only"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Tangents and Secants to a Circle",
+      "question": "The number of tangents from a point outside a circle is",
+      "correct_answer": "2",
+      "incorrect_answers": [
+        "1",
+        "0",
+        "infinitely many"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Tangents and Secants to a Circle",
+      "question": "The number of tangents from a point inside a circle is",
+      "correct_answer": "0",
+      "incorrect_answers": [
+        "1",
+        "2",
+        "4"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Tangents and Secants to a Circle",
+      "question": "A point is 51 cm from the centre of a circle of radius 45 cm. The length of the tangent from it is",
+      "correct_answer": "24 cm",
+      "incorrect_answers": [
+        "45 cm",
+        "6 cm",
+        "25 cm"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Tangents and Secants to a Circle",
+      "question": "The area of a sector of radius 7 cm and angle 180° is (take π = 22/7)",
+      "correct_answer": "77 cm²",
+      "incorrect_answers": [
+        "154 cm²",
+        "38.50 cm²",
+        "84 cm²"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Tangents and Secants to a Circle",
+      "question": "Two tangents from a point meet at an angle of 70°. The angle between the radii to the points of contact is",
+      "correct_answer": "110°",
+      "incorrect_answers": [
+        "70°",
+        "290°",
+        "35°"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Tangents and Secants to a Circle",
+      "question": "The area of a sector of radius 7 cm and angle 60° is (take π = 22/7)",
+      "correct_answer": "25.67 cm²",
+      "incorrect_answers": [
+        "51.33 cm²",
+        "12.83 cm²",
+        "32.67 cm²"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Tangents and Secants to a Circle",
+      "question": "The area of a sector of radius 28 cm and angle 90° is (take π = 22/7)",
+      "correct_answer": "616 cm²",
+      "incorrect_answers": [
+        "1232 cm²",
+        "308 cm²",
+        "644 cm²"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Tangents and Secants to a Circle",
+      "question": "The area of a sector of radius 21 cm and angle 360° is (take π = 22/7)",
+      "correct_answer": "1386 cm²",
+      "incorrect_answers": [
+        "2772 cm²",
+        "693 cm²",
+        "1407 cm²"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Tangents and Secants to a Circle",
+      "question": "A point is 45 cm from the centre of a circle of radius 36 cm. The length of the tangent from it is",
+      "correct_answer": "27 cm",
+      "incorrect_answers": [
+        "36 cm",
+        "9 cm",
+        "28 cm"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Tangents and Secants to a Circle",
+      "question": "A point is 26 cm from the centre of a circle of radius 24 cm. The length of the tangent from it is",
+      "correct_answer": "10 cm",
+      "incorrect_answers": [
+        "24 cm",
+        "2 cm",
+        "11 cm"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Tangents and Secants to a Circle",
+      "question": "A point is 39 cm from the centre of a circle of radius 36 cm. The length of the tangent from it is",
+      "correct_answer": "15 cm",
+      "incorrect_answers": [
+        "36 cm",
+        "3 cm",
+        "16 cm"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Tangents and Secants to a Circle",
+      "question": "A point is 30 cm from the centre of a circle of radius 24 cm. The length of the tangent from it is",
+      "correct_answer": "18 cm",
+      "incorrect_answers": [
+        "24 cm",
+        "6 cm",
+        "19 cm"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "subject": "Mathematics",
+      "chapter": "Tangents and Secants to a Circle",
+      "question": "Two tangents from a point meet at an angle of 60°. The angle between the radii to the points of contact is",
+      "correct_answer": "120°",
+      "incorrect_answers": [
         "60°",
-        "120°"
+        "300°",
+        "30°"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Tangents and Secants to a Circle",
-      "question": "A tangent is drawn to a circle of radius 7 cm at point P. Angle between radius and tangent at P is:",
-      "correct_answer": "90°",
+      "question": "The area of a sector of radius 28 cm and angle 180° is (take π = 22/7)",
+      "correct_answer": "1232 cm²",
       "incorrect_answers": [
-        "45°",
-        "60°",
-        "120°"
+        "2464 cm²",
+        "616 cm²",
+        "1260 cm²"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Tangents and Secants to a Circle",
-      "question": "A tangent is drawn to a circle of radius 13 cm at point P. Angle between radius and tangent at P is:",
-      "correct_answer": "90°",
+      "question": "A point is 25 cm from the centre of a circle of radius 24 cm. The length of the tangent from it is",
+      "correct_answer": "7 cm",
       "incorrect_answers": [
-        "45°",
-        "60°",
-        "120°"
+        "24 cm",
+        "1 cm",
+        "8 cm"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Tangents and Secants to a Circle",
-      "question": "A tangent is drawn to a circle of radius 14 cm at point P. Angle between radius and tangent at P is:",
-      "correct_answer": "90°",
+      "question": "The area of a sector of radius 21 cm and angle 180° is (take π = 22/7)",
+      "correct_answer": "693 cm²",
       "incorrect_answers": [
-        "45°",
-        "60°",
-        "120°"
+        "1386 cm²",
+        "346.50 cm²",
+        "714 cm²"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Tangents and Secants to a Circle",
-      "question": "A tangent is drawn to a circle of radius 5 cm at point P. Angle between radius and tangent at P is:",
-      "correct_answer": "90°",
+      "question": "A point is 30 cm from the centre of a circle of radius 18 cm. The length of the tangent from it is",
+      "correct_answer": "24 cm",
       "incorrect_answers": [
-        "45°",
-        "60°",
-        "120°"
+        "18 cm",
+        "12 cm",
+        "25 cm"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Tangents and Secants to a Circle",
-      "question": "A tangent is drawn to a circle of radius 8 cm at point P. Angle between radius and tangent at P is:",
-      "correct_answer": "90°",
+      "question": "The area of a sector of radius 14 cm and angle 180° is (take π = 22/7)",
+      "correct_answer": "308 cm²",
       "incorrect_answers": [
-        "45°",
-        "60°",
-        "120°"
+        "616 cm²",
+        "154 cm²",
+        "322 cm²"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Tangents and Secants to a Circle",
-      "question": "A tangent is drawn to a circle of radius 3 cm at point P. Angle between radius and tangent at P is:",
-      "correct_answer": "90°",
+      "question": "A point is 45 cm from the centre of a circle of radius 27 cm. The length of the tangent from it is",
+      "correct_answer": "36 cm",
       "incorrect_answers": [
-        "45°",
-        "60°",
-        "120°"
+        "27 cm",
+        "18 cm",
+        "37 cm"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Tangents and Secants to a Circle",
-      "question": "A tangent is drawn to a circle of radius 9 cm at point P. Angle between radius and tangent at P is:",
-      "correct_answer": "90°",
+      "question": "A point is 10 cm from the centre of a circle of radius 8 cm. The length of the tangent from it is",
+      "correct_answer": "6 cm",
       "incorrect_answers": [
-        "45°",
-        "60°",
-        "120°"
+        "8 cm",
+        "2 cm",
+        "7 cm"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Tangents and Secants to a Circle",
-      "question": "A tangent is drawn to a circle of radius 12 cm at point P. Angle between radius and tangent at P is:",
-      "correct_answer": "90°",
+      "question": "A point is 34 cm from the centre of a circle of radius 30 cm. The length of the tangent from it is",
+      "correct_answer": "16 cm",
       "incorrect_answers": [
-        "45°",
-        "60°",
-        "120°"
+        "30 cm",
+        "4 cm",
+        "17 cm"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Tangents and Secants to a Circle",
-      "question": "A tangent is drawn to a circle of radius 6 cm at point P. Angle between radius and tangent at P is:",
-      "correct_answer": "90°",
+      "question": "Two tangents from a point meet at an angle of 110°. The angle between the radii to the points of contact is",
+      "correct_answer": "70°",
       "incorrect_answers": [
-        "45°",
-        "60°",
-        "120°"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Tangents and Secants to a Circle",
-      "question": "A tangent is drawn to a circle of radius 11 cm at point P. Angle between radius and tangent at P is:",
-      "correct_answer": "90°",
-      "incorrect_answers": [
-        "45°",
-        "60°",
-        "120°"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Tangents and Secants to a Circle",
-      "question": "In \"Tangents and Secants to a Circle\", which response applies Tangents and Secants to a Circle using correct assumptions, evidence, and verification? (Practice Set 13)",
-      "correct_answer": "Apply Tangents and Secants to a Circle stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Tangents and Secants to a Circle",
-      "question": "In \"Tangents and Secants to a Circle\", which response applies Tangents and Secants to a Circle framework using correct assumptions, evidence, and verification? (Practice Set 14)",
-      "correct_answer": "Apply Tangents and Secants to a Circle framework stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Tangents and Secants to a Circle",
-      "question": "In \"Tangents and Secants to a Circle\", which response applies Tangents and Secants to a Circle application using correct assumptions, evidence, and verification? (Practice Set 15)",
-      "correct_answer": "Apply Tangents and Secants to a Circle application stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Tangents and Secants to a Circle",
-      "question": "In \"Tangents and Secants to a Circle\", which response applies Tangents and Secants to a Circle inference using correct assumptions, evidence, and verification? (Practice Set 16)",
-      "correct_answer": "Apply Tangents and Secants to a Circle inference stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Tangents and Secants to a Circle",
-      "question": "In \"Tangents and Secants to a Circle\", which response applies conceptual understanding using correct assumptions, evidence, and verification? (Practice Set 17)",
-      "correct_answer": "Apply conceptual understanding stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Tangents and Secants to a Circle",
-      "question": "In \"Tangents and Secants to a Circle\", which response applies application logic using correct assumptions, evidence, and verification? (Practice Set 18)",
-      "correct_answer": "Apply application logic stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Tangents and Secants to a Circle",
-      "question": "In \"Tangents and Secants to a Circle\", which response applies error analysis using correct assumptions, evidence, and verification? (Practice Set 19)",
-      "correct_answer": "Apply error analysis stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Tangents and Secants to a Circle",
-      "question": "In \"Tangents and Secants to a Circle\", which response applies multi-step reasoning using correct assumptions, evidence, and verification? (Practice Set 20)",
-      "correct_answer": "Apply multi-step reasoning stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Tangents and Secants to a Circle",
-      "question": "In \"Tangents and Secants to a Circle\", which response applies Tangents and Secants to a Circle using correct assumptions, evidence, and verification? (Practice Set 21)",
-      "correct_answer": "Apply Tangents and Secants to a Circle stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Tangents and Secants to a Circle",
-      "question": "In \"Tangents and Secants to a Circle\", which response applies Tangents and Secants to a Circle framework using correct assumptions, evidence, and verification? (Practice Set 22)",
-      "correct_answer": "Apply Tangents and Secants to a Circle framework stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Tangents and Secants to a Circle",
-      "question": "In \"Tangents and Secants to a Circle\", which response applies Tangents and Secants to a Circle application using correct assumptions, evidence, and verification? (Practice Set 23)",
-      "correct_answer": "Apply Tangents and Secants to a Circle application stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Tangents and Secants to a Circle",
-      "question": "In \"Tangents and Secants to a Circle\", which response applies Tangents and Secants to a Circle inference using correct assumptions, evidence, and verification? (Practice Set 24)",
-      "correct_answer": "Apply Tangents and Secants to a Circle inference stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Tangents and Secants to a Circle",
-      "question": "In \"Tangents and Secants to a Circle\", which response applies conceptual understanding using correct assumptions, evidence, and verification? (Practice Set 25)",
-      "correct_answer": "Apply conceptual understanding stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Tangents and Secants to a Circle",
-      "question": "In \"Tangents and Secants to a Circle\", which response applies application logic using correct assumptions, evidence, and verification? (Practice Set 26)",
-      "correct_answer": "Apply application logic stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Tangents and Secants to a Circle",
-      "question": "In \"Tangents and Secants to a Circle\", which response applies error analysis using correct assumptions, evidence, and verification? (Practice Set 27)",
-      "correct_answer": "Apply error analysis stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Tangents and Secants to a Circle",
-      "question": "In \"Tangents and Secants to a Circle\", which response applies multi-step reasoning using correct assumptions, evidence, and verification? (Practice Set 28)",
-      "correct_answer": "Apply multi-step reasoning stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Tangents and Secants to a Circle",
-      "question": "In \"Tangents and Secants to a Circle\", which response applies Tangents and Secants to a Circle using correct assumptions, evidence, and verification? (Practice Set 29)",
-      "correct_answer": "Apply Tangents and Secants to a Circle stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Tangents and Secants to a Circle",
-      "question": "In \"Tangents and Secants to a Circle\", which response applies Tangents and Secants to a Circle framework using correct assumptions, evidence, and verification? (Practice Set 30)",
-      "correct_answer": "Apply Tangents and Secants to a Circle framework stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Tangents and Secants to a Circle",
-      "question": "In \"Tangents and Secants to a Circle\", which response applies Tangents and Secants to a Circle application using correct assumptions, evidence, and verification? (Practice Set 31)",
-      "correct_answer": "Apply Tangents and Secants to a Circle application stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Tangents and Secants to a Circle",
-      "question": "In \"Tangents and Secants to a Circle\", which response applies Tangents and Secants to a Circle inference using correct assumptions, evidence, and verification? (Practice Set 32)",
-      "correct_answer": "Apply Tangents and Secants to a Circle inference stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Tangents and Secants to a Circle",
-      "question": "In \"Tangents and Secants to a Circle\", which response applies conceptual understanding using correct assumptions, evidence, and verification? (Practice Set 33)",
-      "correct_answer": "Apply conceptual understanding stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Tangents and Secants to a Circle",
-      "question": "In \"Tangents and Secants to a Circle\", which response applies application logic using correct assumptions, evidence, and verification? (Practice Set 34)",
-      "correct_answer": "Apply application logic stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Tangents and Secants to a Circle",
-      "question": "In \"Tangents and Secants to a Circle\", which response applies error analysis using correct assumptions, evidence, and verification? (Practice Set 35)",
-      "correct_answer": "Apply error analysis stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Tangents and Secants to a Circle",
-      "question": "In \"Tangents and Secants to a Circle\", which response applies multi-step reasoning using correct assumptions, evidence, and verification? (Practice Set 36)",
-      "correct_answer": "Apply multi-step reasoning stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Tangents and Secants to a Circle",
-      "question": "In \"Tangents and Secants to a Circle\", which response applies Tangents and Secants to a Circle using correct assumptions, evidence, and verification? (Practice Set 37)",
-      "correct_answer": "Apply Tangents and Secants to a Circle stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Tangents and Secants to a Circle",
-      "question": "In \"Tangents and Secants to a Circle\", which response applies Tangents and Secants to a Circle framework using correct assumptions, evidence, and verification? (Practice Set 38)",
-      "correct_answer": "Apply Tangents and Secants to a Circle framework stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Tangents and Secants to a Circle",
-      "question": "In \"Tangents and Secants to a Circle\", which response applies Tangents and Secants to a Circle application using correct assumptions, evidence, and verification? (Practice Set 39)",
-      "correct_answer": "Apply Tangents and Secants to a Circle application stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Tangents and Secants to a Circle",
-      "question": "In \"Tangents and Secants to a Circle\", which response applies Tangents and Secants to a Circle inference using correct assumptions, evidence, and verification? (Practice Set 40)",
-      "correct_answer": "Apply Tangents and Secants to a Circle inference stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Tangents and Secants to a Circle",
-      "question": "In \"Tangents and Secants to a Circle\", which response applies conceptual understanding using correct assumptions, evidence, and verification? (Practice Set 41)",
-      "correct_answer": "Apply conceptual understanding stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Tangents and Secants to a Circle",
-      "question": "In \"Tangents and Secants to a Circle\", which response applies application logic using correct assumptions, evidence, and verification? (Practice Set 42)",
-      "correct_answer": "Apply application logic stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Tangents and Secants to a Circle",
-      "question": "In \"Tangents and Secants to a Circle\", which response applies error analysis using correct assumptions, evidence, and verification? (Practice Set 43)",
-      "correct_answer": "Apply error analysis stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Tangents and Secants to a Circle",
-      "question": "In \"Tangents and Secants to a Circle\", which response applies multi-step reasoning using correct assumptions, evidence, and verification? (Practice Set 44)",
-      "correct_answer": "Apply multi-step reasoning stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Tangents and Secants to a Circle",
-      "question": "In \"Tangents and Secants to a Circle\", which response applies Tangents and Secants to a Circle using correct assumptions, evidence, and verification? (Practice Set 45)",
-      "correct_answer": "Apply Tangents and Secants to a Circle stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Tangents and Secants to a Circle",
-      "question": "In \"Tangents and Secants to a Circle\", which response applies Tangents and Secants to a Circle framework using correct assumptions, evidence, and verification? (Practice Set 46)",
-      "correct_answer": "Apply Tangents and Secants to a Circle framework stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Tangents and Secants to a Circle",
-      "question": "In \"Tangents and Secants to a Circle\", which response applies Tangents and Secants to a Circle application using correct assumptions, evidence, and verification? (Practice Set 47)",
-      "correct_answer": "Apply Tangents and Secants to a Circle application stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Tangents and Secants to a Circle",
-      "question": "In \"Tangents and Secants to a Circle\", which response applies Tangents and Secants to a Circle inference using correct assumptions, evidence, and verification? (Practice Set 48)",
-      "correct_answer": "Apply Tangents and Secants to a Circle inference stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Tangents and Secants to a Circle",
-      "question": "In \"Tangents and Secants to a Circle\", which response applies conceptual understanding using correct assumptions, evidence, and verification? (Practice Set 49)",
-      "correct_answer": "Apply conceptual understanding stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Tangents and Secants to a Circle",
-      "question": "In \"Tangents and Secants to a Circle\", which response applies application logic using correct assumptions, evidence, and verification? (Practice Set 50)",
-      "correct_answer": "Apply application logic stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Tangents and Secants to a Circle",
-      "question": "In \"Tangents and Secants to a Circle\", which response applies error analysis using correct assumptions, evidence, and verification? (Practice Set 51)",
-      "correct_answer": "Apply error analysis stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Tangents and Secants to a Circle",
-      "question": "In \"Tangents and Secants to a Circle\", which response applies multi-step reasoning using correct assumptions, evidence, and verification? (Practice Set 52)",
-      "correct_answer": "Apply multi-step reasoning stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Tangents and Secants to a Circle",
-      "question": "In \"Tangents and Secants to a Circle\", which response applies Tangents and Secants to a Circle using correct assumptions, evidence, and verification? (Practice Set 53)",
-      "correct_answer": "Apply Tangents and Secants to a Circle stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Tangents and Secants to a Circle",
-      "question": "In \"Tangents and Secants to a Circle\", which response applies Tangents and Secants to a Circle framework using correct assumptions, evidence, and verification? (Practice Set 54)",
-      "correct_answer": "Apply Tangents and Secants to a Circle framework stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Tangents and Secants to a Circle",
-      "question": "In \"Tangents and Secants to a Circle\", which response applies Tangents and Secants to a Circle application using correct assumptions, evidence, and verification? (Practice Set 55)",
-      "correct_answer": "Apply Tangents and Secants to a Circle application stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Tangents and Secants to a Circle",
-      "question": "In \"Tangents and Secants to a Circle\", which response applies Tangents and Secants to a Circle inference using correct assumptions, evidence, and verification? (Practice Set 56)",
-      "correct_answer": "Apply Tangents and Secants to a Circle inference stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Tangents and Secants to a Circle",
-      "question": "In \"Tangents and Secants to a Circle\", which response applies conceptual understanding using correct assumptions, evidence, and verification? (Practice Set 57)",
-      "correct_answer": "Apply conceptual understanding stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Tangents and Secants to a Circle",
-      "question": "In \"Tangents and Secants to a Circle\", which response applies application logic using correct assumptions, evidence, and verification? (Practice Set 58)",
-      "correct_answer": "Apply application logic stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Tangents and Secants to a Circle",
-      "question": "In \"Tangents and Secants to a Circle\", which response applies error analysis using correct assumptions, evidence, and verification? (Practice Set 59)",
-      "correct_answer": "Apply error analysis stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Tangents and Secants to a Circle",
-      "question": "In \"Tangents and Secants to a Circle\", which response applies multi-step reasoning using correct assumptions, evidence, and verification? (Practice Set 60)",
-      "correct_answer": "Apply multi-step reasoning stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Tangents and Secants to a Circle",
-      "question": "In \"Tangents and Secants to a Circle\", which response applies Tangents and Secants to a Circle using correct assumptions, evidence, and verification? (Practice Set 61)",
-      "correct_answer": "Apply Tangents and Secants to a Circle stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Tangents and Secants to a Circle",
-      "question": "In \"Tangents and Secants to a Circle\", which response applies Tangents and Secants to a Circle framework using correct assumptions, evidence, and verification? (Practice Set 62)",
-      "correct_answer": "Apply Tangents and Secants to a Circle framework stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Tangents and Secants to a Circle",
-      "question": "In \"Tangents and Secants to a Circle\", which response applies Tangents and Secants to a Circle application using correct assumptions, evidence, and verification? (Practice Set 63)",
-      "correct_answer": "Apply Tangents and Secants to a Circle application stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Tangents and Secants to a Circle",
-      "question": "In \"Tangents and Secants to a Circle\", which response applies Tangents and Secants to a Circle inference using correct assumptions, evidence, and verification? (Practice Set 64)",
-      "correct_answer": "Apply Tangents and Secants to a Circle inference stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Tangents and Secants to a Circle",
-      "question": "In \"Tangents and Secants to a Circle\", which response applies conceptual understanding using correct assumptions, evidence, and verification? (Practice Set 65)",
-      "correct_answer": "Apply conceptual understanding stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Tangents and Secants to a Circle",
-      "question": "In \"Tangents and Secants to a Circle\", which response applies application logic using correct assumptions, evidence, and verification? (Practice Set 66)",
-      "correct_answer": "Apply application logic stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Tangents and Secants to a Circle",
-      "question": "In \"Tangents and Secants to a Circle\", which response applies error analysis using correct assumptions, evidence, and verification? (Practice Set 67)",
-      "correct_answer": "Apply error analysis stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Tangents and Secants to a Circle",
-      "question": "In \"Tangents and Secants to a Circle\", which response applies multi-step reasoning using correct assumptions, evidence, and verification? (Practice Set 68)",
-      "correct_answer": "Apply multi-step reasoning stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Tangents and Secants to a Circle",
-      "question": "In \"Tangents and Secants to a Circle\", which response applies Tangents and Secants to a Circle using correct assumptions, evidence, and verification? (Practice Set 69)",
-      "correct_answer": "Apply Tangents and Secants to a Circle stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Tangents and Secants to a Circle",
-      "question": "In \"Tangents and Secants to a Circle\", which response applies Tangents and Secants to a Circle framework using correct assumptions, evidence, and verification? (Practice Set 70)",
-      "correct_answer": "Apply Tangents and Secants to a Circle framework stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Tangents and Secants to a Circle",
-      "question": "In \"Tangents and Secants to a Circle\", which response applies Tangents and Secants to a Circle application using correct assumptions, evidence, and verification? (Practice Set 71)",
-      "correct_answer": "Apply Tangents and Secants to a Circle application stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Tangents and Secants to a Circle",
-      "question": "In \"Tangents and Secants to a Circle\", which response applies Tangents and Secants to a Circle inference using correct assumptions, evidence, and verification? (Practice Set 72)",
-      "correct_answer": "Apply Tangents and Secants to a Circle inference stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Tangents and Secants to a Circle",
-      "question": "In \"Tangents and Secants to a Circle\", which response applies conceptual understanding using correct assumptions, evidence, and verification? (Practice Set 73)",
-      "correct_answer": "Apply conceptual understanding stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Tangents and Secants to a Circle",
-      "question": "In \"Tangents and Secants to a Circle\", which response applies application logic using correct assumptions, evidence, and verification? (Practice Set 74)",
-      "correct_answer": "Apply application logic stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Tangents and Secants to a Circle",
-      "question": "In \"Tangents and Secants to a Circle\", which response applies error analysis using correct assumptions, evidence, and verification? (Practice Set 75)",
-      "correct_answer": "Apply error analysis stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Tangents and Secants to a Circle",
-      "question": "In \"Tangents and Secants to a Circle\", which response applies multi-step reasoning using correct assumptions, evidence, and verification? (Practice Set 76)",
-      "correct_answer": "Apply multi-step reasoning stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Tangents and Secants to a Circle",
-      "question": "In \"Tangents and Secants to a Circle\", which response applies Tangents and Secants to a Circle using correct assumptions, evidence, and verification? (Practice Set 77)",
-      "correct_answer": "Apply Tangents and Secants to a Circle stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Tangents and Secants to a Circle",
-      "question": "In \"Tangents and Secants to a Circle\", which response applies Tangents and Secants to a Circle framework using correct assumptions, evidence, and verification? (Practice Set 78)",
-      "correct_answer": "Apply Tangents and Secants to a Circle framework stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Tangents and Secants to a Circle",
-      "question": "In \"Tangents and Secants to a Circle\", which response applies Tangents and Secants to a Circle application using correct assumptions, evidence, and verification? (Practice Set 79)",
-      "correct_answer": "Apply Tangents and Secants to a Circle application stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Tangents and Secants to a Circle",
-      "question": "In \"Tangents and Secants to a Circle\", which response applies Tangents and Secants to a Circle inference using correct assumptions, evidence, and verification? (Practice Set 80)",
-      "correct_answer": "Apply Tangents and Secants to a Circle inference stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Tangents and Secants to a Circle",
-      "question": "In \"Tangents and Secants to a Circle\", which response applies conceptual understanding using correct assumptions, evidence, and verification? (Practice Set 81)",
-      "correct_answer": "Apply conceptual understanding stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Tangents and Secants to a Circle",
-      "question": "In \"Tangents and Secants to a Circle\", which response applies application logic using correct assumptions, evidence, and verification? (Practice Set 82)",
-      "correct_answer": "Apply application logic stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Tangents and Secants to a Circle",
-      "question": "In \"Tangents and Secants to a Circle\", which response applies error analysis using correct assumptions, evidence, and verification? (Practice Set 83)",
-      "correct_answer": "Apply error analysis stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Tangents and Secants to a Circle",
-      "question": "In \"Tangents and Secants to a Circle\", which response applies multi-step reasoning using correct assumptions, evidence, and verification? (Practice Set 84)",
-      "correct_answer": "Apply multi-step reasoning stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Tangents and Secants to a Circle",
-      "question": "In \"Tangents and Secants to a Circle\", which response applies Tangents and Secants to a Circle using correct assumptions, evidence, and verification? (Practice Set 85)",
-      "correct_answer": "Apply Tangents and Secants to a Circle stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Tangents and Secants to a Circle",
-      "question": "In \"Tangents and Secants to a Circle\", which response applies Tangents and Secants to a Circle framework using correct assumptions, evidence, and verification? (Practice Set 86)",
-      "correct_answer": "Apply Tangents and Secants to a Circle framework stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Tangents and Secants to a Circle",
-      "question": "In \"Tangents and Secants to a Circle\", which response applies Tangents and Secants to a Circle application using correct assumptions, evidence, and verification? (Practice Set 87)",
-      "correct_answer": "Apply Tangents and Secants to a Circle application stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Tangents and Secants to a Circle",
-      "question": "In \"Tangents and Secants to a Circle\", which response applies Tangents and Secants to a Circle inference using correct assumptions, evidence, and verification? (Practice Set 88)",
-      "correct_answer": "Apply Tangents and Secants to a Circle inference stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Tangents and Secants to a Circle",
-      "question": "In \"Tangents and Secants to a Circle\", which response applies conceptual understanding using correct assumptions, evidence, and verification? (Practice Set 89)",
-      "correct_answer": "Apply conceptual understanding stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Tangents and Secants to a Circle",
-      "question": "In \"Tangents and Secants to a Circle\", which response applies application logic using correct assumptions, evidence, and verification? (Practice Set 90)",
-      "correct_answer": "Apply application logic stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Tangents and Secants to a Circle",
-      "question": "In \"Tangents and Secants to a Circle\", which response applies error analysis using correct assumptions, evidence, and verification? (Practice Set 91)",
-      "correct_answer": "Apply error analysis stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Tangents and Secants to a Circle",
-      "question": "In \"Tangents and Secants to a Circle\", which response applies multi-step reasoning using correct assumptions, evidence, and verification? (Practice Set 92)",
-      "correct_answer": "Apply multi-step reasoning stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Tangents and Secants to a Circle",
-      "question": "In \"Tangents and Secants to a Circle\", which response applies Tangents and Secants to a Circle using correct assumptions, evidence, and verification? (Practice Set 93)",
-      "correct_answer": "Apply Tangents and Secants to a Circle stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Tangents and Secants to a Circle",
-      "question": "In \"Tangents and Secants to a Circle\", which response applies Tangents and Secants to a Circle framework using correct assumptions, evidence, and verification? (Practice Set 94)",
-      "correct_answer": "Apply Tangents and Secants to a Circle framework stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Tangents and Secants to a Circle",
-      "question": "In \"Tangents and Secants to a Circle\", which response applies Tangents and Secants to a Circle application using correct assumptions, evidence, and verification? (Practice Set 95)",
-      "correct_answer": "Apply Tangents and Secants to a Circle application stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Tangents and Secants to a Circle",
-      "question": "In \"Tangents and Secants to a Circle\", which response applies Tangents and Secants to a Circle inference using correct assumptions, evidence, and verification? (Practice Set 96)",
-      "correct_answer": "Apply Tangents and Secants to a Circle inference stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Tangents and Secants to a Circle",
-      "question": "In \"Tangents and Secants to a Circle\", which response applies conceptual understanding using correct assumptions, evidence, and verification? (Practice Set 97)",
-      "correct_answer": "Apply conceptual understanding stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Tangents and Secants to a Circle",
-      "question": "In \"Tangents and Secants to a Circle\", which response applies application logic using correct assumptions, evidence, and verification? (Practice Set 98)",
-      "correct_answer": "Apply application logic stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Tangents and Secants to a Circle",
-      "question": "In \"Tangents and Secants to a Circle\", which response applies error analysis using correct assumptions, evidence, and verification? (Practice Set 99)",
-      "correct_answer": "Apply error analysis stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Tangents and Secants to a Circle",
-      "question": "In \"Tangents and Secants to a Circle\", which response applies multi-step reasoning using correct assumptions, evidence, and verification? (Practice Set 100)",
-      "correct_answer": "Apply multi-step reasoning stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "110°",
+        "250°",
+        "55°"
       ]
     }
   ]

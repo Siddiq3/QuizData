@@ -1,0 +1,100 @@
+{
+  "results": [
+    {
+      "name": "Social Studies",
+      "subject": "Social Studies",
+      "chapter": "World Between the World Wars",
+      "question": "The First World War began in",
+      "correct_answer": "1914",
+      "incorrect_answers": [
+        "1905",
+        "1918",
+        "1939"
+      ]
+    },
+    {
+      "name": "Social Studies",
+      "subject": "Social Studies",
+      "chapter": "World Between the World Wars",
+      "question": "The Second World War began in",
+      "correct_answer": "1939",
+      "incorrect_answers": [
+        "1914",
+        "1929",
+        "1945"
+      ]
+    },
+    {
+      "name": "Social Studies",
+      "subject": "Social Studies",
+      "chapter": "World Between the World Wars",
+      "question": "The treaty signed with Germany after the First World War was the",
+      "correct_answer": "Treaty of Versailles",
+      "incorrect_answers": [
+        "Treaty of Paris (1783)",
+        "Munich Pact",
+        "Warsaw Pact"
+      ]
+    },
+    {
+      "name": "Social Studies",
+      "subject": "Social Studies",
+      "chapter": "World Between the World Wars",
+      "question": "The leader of the Nazi Party in Germany was",
+      "correct_answer": "Adolf Hitler",
+      "incorrect_answers": [
+        "Benito Mussolini",
+        "Joseph Stalin",
+        "Winston Churchill"
+      ]
+    },
+    {
+      "name": "Social Studies",
+      "subject": "Social Studies",
+      "chapter": "World Between the World Wars",
+      "question": "The Russian Revolution took place in",
+      "correct_answer": "1917",
+      "incorrect_answers": [
+        "1905",
+        "1922",
+        "1939"
+      ]
+    },
+    {
+      "name": "Social Studies",
+      "subject": "Social Studies",
+      "chapter": "World Between the World Wars",
+      "question": "The Great Depression began in",
+      "correct_answer": "1929",
+      "incorrect_answers": [
+        "1914",
+        "1939",
+        "1945"
+      ]
+    },
+    {
+      "name": "Social Studies",
+      "subject": "Social Studies",
+      "chapter": "World Between the World Wars",
+      "question": "The leader of the Bolsheviks in 1917 was",
+      "correct_answer": "Lenin",
+      "incorrect_answers": [
+        "Tsar Nicholas II",
+        "Kerensky",
+        "Gorbachev"
+      ]
+    },
+    {
+      "name": "Social Studies",
+      "subject": "Social Studies",
+      "chapter": "World Between the World Wars",
+      "question": "The League of Nations was formed after the",
+      "correct_answer": "First World War",
+      "incorrect_answers": [
+        "Second World War",
+        "Cold War",
+        "Russo-Japanese War"
+      ]
+    }
+  ]
+}

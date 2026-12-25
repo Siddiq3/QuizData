@@ -1,0 +1,124 @@
+{
+  "results": [
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Classification of Elements: The Periodic Table",
+      "question": "The modern periodic table is arranged in order of increasing",
+      "correct_answer": "atomic number",
+      "incorrect_answers": [
+        "atomic mass",
+        "number of neutrons",
+        "density"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Classification of Elements: The Periodic Table",
+      "question": "How many groups are there in the long form of the periodic table?",
+      "correct_answer": "18",
+      "incorrect_answers": [
+        "7",
+        "8",
+        "16"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Classification of Elements: The Periodic Table",
+      "question": "How many periods are there in the long form of the periodic table?",
+      "correct_answer": "7",
+      "incorrect_answers": [
+        "18",
+        "8",
+        "9"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Classification of Elements: The Periodic Table",
+      "question": "The elements of group 17 are called",
+      "correct_answer": "halogens",
+      "incorrect_answers": [
+        "noble gases",
+        "alkali metals",
+        "chalcogens"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Classification of Elements: The Periodic Table",
+      "question": "Going from left to right in a period, the atomic radius generally",
+      "correct_answer": "decreases",
+      "incorrect_answers": [
+        "increases",
+        "stays the same",
+        "doubles"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Classification of Elements: The Periodic Table",
+      "question": "Going down a group, the atomic radius",
+      "correct_answer": "increases",
+      "incorrect_answers": [
+        "decreases",
+        "stays the same",
+        "becomes zero"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Classification of Elements: The Periodic Table",
+      "question": "Mendeleev arranged the elements mainly by their",
+      "correct_answer": "atomic weights",
+      "incorrect_answers": [
+        "atomic numbers",
+        "number of electrons",
+        "melting points"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Classification of Elements: The Periodic Table",
+      "question": "The law of octaves was proposed by",
+      "correct_answer": "Newlands",
+      "incorrect_answers": [
+        "Dobereiner",
+        "Mendeleev",
+        "Moseley"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Classification of Elements: The Periodic Table",
+      "question": "Which block contains the transition elements?",
+      "correct_answer": "d-block",
+      "incorrect_answers": [
+        "s-block",
+        "p-block",
+        "f-block"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Classification of Elements: The Periodic Table",
+      "question": "The most electronegative element is",
+      "correct_answer": "fluorine",
+      "incorrect_answers": [
+        "oxygen",
+        "chlorine",
+        "caesium"
+      ]
+    }
+  ]
+}

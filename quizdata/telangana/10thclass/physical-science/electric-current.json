@@ -1,0 +1,124 @@
+{
+  "results": [
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Electric Current",
+      "question": "The SI unit of electric current is the",
+      "correct_answer": "ampere",
+      "incorrect_answers": [
+        "volt",
+        "ohm",
+        "coulomb"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Electric Current",
+      "question": "The potential difference across a 5 Ω resistor carrying 2 A is",
+      "correct_answer": "10 V",
+      "incorrect_answers": [
+        "2.5 V",
+        "7 V",
+        "3 V"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Electric Current",
+      "question": "Two 6 Ω resistors in parallel have an equivalent resistance of",
+      "correct_answer": "3 Ω",
+      "incorrect_answers": [
+        "12 Ω",
+        "6 Ω",
+        "36 Ω"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Electric Current",
+      "question": "Two resistors of 4 Ω and 8 Ω in series have an equivalent resistance of",
+      "correct_answer": "12 Ω",
+      "incorrect_answers": [
+        "4 Ω",
+        "32 Ω",
+        "2 Ω"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Electric Current",
+      "question": "A voltmeter is connected in a circuit in",
+      "correct_answer": "parallel",
+      "incorrect_answers": [
+        "series",
+        "series with the switch only",
+        "place of the battery"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Electric Current",
+      "question": "An ammeter is connected in a circuit in",
+      "correct_answer": "series",
+      "incorrect_answers": [
+        "parallel",
+        "across the battery only",
+        "any way"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Electric Current",
+      "question": "Kirchhoff's junction law is based on the conservation of",
+      "correct_answer": "charge",
+      "incorrect_answers": [
+        "energy",
+        "mass",
+        "momentum"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Electric Current",
+      "question": "The SI unit of resistivity is",
+      "correct_answer": "ohm metre",
+      "incorrect_answers": [
+        "ohm",
+        "ohm per metre",
+        "volt metre"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Electric Current",
+      "question": "A 100 W bulb used for 10 hours consumes",
+      "correct_answer": "1 kWh",
+      "incorrect_answers": [
+        "10 kWh",
+        "0.1 kWh",
+        "100 kWh"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Electric Current",
+      "question": "When the length of a uniform wire is doubled, its resistance",
+      "correct_answer": "doubles",
+      "incorrect_answers": [
+        "halves",
+        "stays the same",
+        "becomes four times"
+      ]
+    }
+  ]
+}

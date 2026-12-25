@@ -1,0 +1,76 @@
+{
+  "results": [
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Unit 7: Nation and Diversity",
+      "question": "'My Childhood' is taken from the autobiography of",
+      "correct_answer": "A.P.J. Abdul Kalam",
+      "incorrect_answers": [
+        "Mahatma Gandhi",
+        "Rabindranath Tagore",
+        "Jawaharlal Nehru"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Unit 7: Nation and Diversity",
+      "question": "Abdul Kalam's autobiography is called",
+      "correct_answer": "Wings of Fire",
+      "incorrect_answers": [
+        "My Experiments with Truth",
+        "The Discovery of India",
+        "Gitanjali"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Unit 7: Nation and Diversity",
+      "question": "Abdul Kalam was born in",
+      "correct_answer": "Rameswaram",
+      "incorrect_answers": [
+        "Chennai",
+        "Hyderabad",
+        "Madurai"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Unit 7: Nation and Diversity",
+      "question": "Abdul Kalam's father was",
+      "correct_answer": "Jainulabdeen",
+      "incorrect_answers": [
+        "Sivasubramania Iyer",
+        "Lakshmana Sastry",
+        "Samsuddin"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Unit 7: Nation and Diversity",
+      "question": "'Unity in diversity' means being",
+      "correct_answer": "one in spite of differences",
+      "incorrect_answers": [
+        "the same in every way",
+        "always separate",
+        "against each other"
+      ]
+    },
+    {
+      "name": "English",
+      "subject": "English",
+      "chapter": "Unit 7: Nation and Diversity",
+      "question": "Choose the correct word: 'He is good ... mathematics.'",
+      "correct_answer": "at",
+      "incorrect_answers": [
+        "in on",
+        "to",
+        "of"
+      ]
+    }
+  ]
+}

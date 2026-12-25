@@ -1,0 +1,100 @@
+{
+  "results": [
+    {
+      "name": "Social Studies",
+      "subject": "Social Studies",
+      "chapter": "Election Process in India",
+      "question": "The minimum age to vote in India is",
+      "correct_answer": "18 years",
+      "incorrect_answers": [
+        "21 years",
+        "25 years",
+        "16 years"
+      ]
+    },
+    {
+      "name": "Social Studies",
+      "subject": "Social Studies",
+      "chapter": "Election Process in India",
+      "question": "Elections to the Lok Sabha are conducted by the",
+      "correct_answer": "Election Commission of India",
+      "incorrect_answers": [
+        "Supreme Court",
+        "Prime Minister's Office",
+        "Reserve Bank of India"
+      ]
+    },
+    {
+      "name": "Social Studies",
+      "subject": "Social Studies",
+      "chapter": "Election Process in India",
+      "question": "EVM stands for",
+      "correct_answer": "Electronic Voting Machine",
+      "incorrect_answers": [
+        "Election Verification Method",
+        "Electoral Vote Manager",
+        "Electronic Verified Mail"
+      ]
+    },
+    {
+      "name": "Social Studies",
+      "subject": "Social Studies",
+      "chapter": "Election Process in India",
+      "question": "NOTA stands for",
+      "correct_answer": "None of the Above",
+      "incorrect_answers": [
+        "No Option to Accept",
+        "Notice of the Assembly",
+        "Names of the Applicants"
+      ]
+    },
+    {
+      "name": "Social Studies",
+      "subject": "Social Studies",
+      "chapter": "Election Process in India",
+      "question": "The rules that parties and candidates follow during elections are the",
+      "correct_answer": "Model Code of Conduct",
+      "incorrect_answers": [
+        "Fundamental Rights",
+        "Directive Principles",
+        "Preamble"
+      ]
+    },
+    {
+      "name": "Social Studies",
+      "subject": "Social Studies",
+      "chapter": "Election Process in India",
+      "question": "The minimum age to contest a Lok Sabha election is",
+      "correct_answer": "25 years",
+      "incorrect_answers": [
+        "18 years",
+        "21 years",
+        "35 years"
+      ]
+    },
+    {
+      "name": "Social Studies",
+      "subject": "Social Studies",
+      "chapter": "Election Process in India",
+      "question": "The Chief Election Commissioner is appointed by the",
+      "correct_answer": "President of India",
+      "incorrect_answers": [
+        "Speaker",
+        "Chief Justice",
+        "Governor"
+      ]
+    },
+    {
+      "name": "Social Studies",
+      "subject": "Social Studies",
+      "chapter": "Election Process in India",
+      "question": "The first general elections in independent India were held in",
+      "correct_answer": "1951-52",
+      "incorrect_answers": [
+        "1947-48",
+        "1957",
+        "1962"
+      ]
+    }
+  ]
+}

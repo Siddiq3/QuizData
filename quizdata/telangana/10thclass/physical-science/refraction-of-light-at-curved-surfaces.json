@@ -1,0 +1,124 @@
+{
+  "results": [
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Refraction of Light at Curved Surfaces",
+      "question": "The power of a convex lens of focal length 50 cm is",
+      "correct_answer": "+2 D",
+      "incorrect_answers": [
+        "−2 D",
+        "+0.5 D",
+        "+5 D"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Refraction of Light at Curved Surfaces",
+      "question": "The SI unit of the power of a lens is the",
+      "correct_answer": "dioptre",
+      "incorrect_answers": [
+        "watt",
+        "metre",
+        "joule"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Refraction of Light at Curved Surfaces",
+      "question": "A lens that is thicker in the middle than at the edges is",
+      "correct_answer": "convex",
+      "incorrect_answers": [
+        "concave",
+        "plano-concave",
+        "cylindrical concave"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Refraction of Light at Curved Surfaces",
+      "question": "A concave lens always forms an image that is",
+      "correct_answer": "virtual, erect and diminished",
+      "incorrect_answers": [
+        "real, inverted and enlarged",
+        "virtual, erect and enlarged",
+        "real and the same size"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Refraction of Light at Curved Surfaces",
+      "question": "The lens formula is",
+      "correct_answer": "1/f = 1/v − 1/u",
+      "incorrect_answers": [
+        "1/f = 1/v + 1/u",
+        "f = v + u",
+        "f = uv"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Refraction of Light at Curved Surfaces",
+      "question": "An object at 2F of a convex lens forms an image at",
+      "correct_answer": "2F on the other side",
+      "incorrect_answers": [
+        "F on the other side",
+        "infinity",
+        "the optic centre"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Refraction of Light at Curved Surfaces",
+      "question": "A ray passing through the optic centre of a thin lens",
+      "correct_answer": "goes straight without bending",
+      "incorrect_answers": [
+        "passes through the focus",
+        "turns back",
+        "bends towards the normal"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Refraction of Light at Curved Surfaces",
+      "question": "A convex lens acts as a magnifying glass when the object is placed",
+      "correct_answer": "between the focus and the lens",
+      "incorrect_answers": [
+        "at 2F",
+        "beyond 2F",
+        "at infinity"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Refraction of Light at Curved Surfaces",
+      "question": "The focal length of a lens depends on its radii of curvature and the",
+      "correct_answer": "refractive index of its material",
+      "incorrect_answers": [
+        "size of the object",
+        "colour of the screen",
+        "height of the image"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Refraction of Light at Curved Surfaces",
+      "question": "A lens has a power of −4 D. It is a",
+      "correct_answer": "concave lens of focal length 25 cm",
+      "incorrect_answers": [
+        "convex lens of focal length 25 cm",
+        "concave lens of focal length 4 cm",
+        "convex lens of focal length 40 cm"
+      ]
+    }
+  ]
+}

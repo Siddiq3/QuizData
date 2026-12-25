@@ -2,123 +2,69 @@
   "results": [
     {
       "subject": "English",
-      "chapter": "A Letter to God",
-      "slug": "a-letter-to-god",
-      "file": "a-letter-to-god.json"
+      "chapter": "Unit 1: Personality Development",
+      "slug": "unit-1-personality-development",
+      "file": "unit-1-personality-development.json"
     },
     {
       "subject": "English",
-      "chapter": "Nelson Mandela Long Walk to Freedom",
-      "slug": "nelson-mandela-long-walk-to-freedom",
-      "file": "nelson-mandela-long-walk-to-freedom.json"
+      "chapter": "Unit 2: Wit and Humour",
+      "slug": "unit-2-wit-and-humour",
+      "file": "unit-2-wit-and-humour.json"
     },
     {
       "subject": "English",
-      "chapter": "Two Stories About Flying",
-      "slug": "two-stories-about-flying",
-      "file": "two-stories-about-flying.json"
+      "chapter": "Unit 3: Human Relations",
+      "slug": "unit-3-human-relations",
+      "file": "unit-3-human-relations.json"
     },
     {
       "subject": "English",
-      "chapter": "From the Diary of Anne Frank",
-      "slug": "from-the-diary-of-anne-frank",
-      "file": "from-the-diary-of-anne-frank.json"
+      "chapter": "Unit 4: Films and Theatre",
+      "slug": "unit-4-films-and-theatre",
+      "file": "unit-4-films-and-theatre.json"
     },
     {
       "subject": "English",
-      "chapter": "The Hundred Dresses Part One",
-      "slug": "the-hundred-dresses-part-one",
-      "file": "the-hundred-dresses-part-one.json"
+      "chapter": "Unit 5: Social Issues",
+      "slug": "unit-5-social-issues",
+      "file": "unit-5-social-issues.json"
     },
     {
       "subject": "English",
-      "chapter": "The Hundred Dresses Part Two",
-      "slug": "the-hundred-dresses-part-two",
-      "file": "the-hundred-dresses-part-two.json"
+      "chapter": "Unit 6: Bio-Diversity",
+      "slug": "unit-6-bio-diversity",
+      "file": "unit-6-bio-diversity.json"
     },
     {
       "subject": "English",
-      "chapter": "Glimpses of India",
-      "slug": "glimpses-of-india",
-      "file": "glimpses-of-india.json"
+      "chapter": "Unit 7: Nation and Diversity",
+      "slug": "unit-7-nation-and-diversity",
+      "file": "unit-7-nation-and-diversity.json"
     },
     {
       "subject": "English",
-      "chapter": "Mijbil the Otter",
-      "slug": "mijbil-the-otter",
-      "file": "mijbil-the-otter.json"
+      "chapter": "Unit 8: Human Rights",
+      "slug": "unit-8-human-rights",
+      "file": "unit-8-human-rights.json"
     },
     {
       "subject": "English",
-      "chapter": "Madam Rides the Bus",
-      "slug": "madam-rides-the-bus",
-      "file": "madam-rides-the-bus.json"
+      "chapter": "Grammar: Tenses and Voice",
+      "slug": "grammar-tenses-and-voice",
+      "file": "grammar-tenses-and-voice.json"
     },
     {
       "subject": "English",
-      "chapter": "The Sermon at Benares",
-      "slug": "the-sermon-at-benares",
-      "file": "the-sermon-at-benares.json"
+      "chapter": "Grammar: Prepositions, Articles and Linkers",
+      "slug": "grammar-prepositions-articles-and-linkers",
+      "file": "grammar-prepositions-articles-and-linkers.json"
     },
     {
       "subject": "English",
-      "chapter": "The Proposal",
-      "slug": "the-proposal",
-      "file": "the-proposal.json"
-    },
-    {
-      "subject": "English",
-      "chapter": "A Triumph of Surgery",
-      "slug": "a-triumph-of-surgery",
-      "file": "a-triumph-of-surgery.json"
-    },
-    {
-      "subject": "English",
-      "chapter": "The Thief Story",
-      "slug": "the-thief-story",
-      "file": "the-thief-story.json"
-    },
-    {
-      "subject": "English",
-      "chapter": "The Midnight Visitor",
-      "slug": "the-midnight-visitor",
-      "file": "the-midnight-visitor.json"
-    },
-    {
-      "subject": "English",
-      "chapter": "A Question of Trust",
-      "slug": "a-question-of-trust",
-      "file": "a-question-of-trust.json"
-    },
-    {
-      "subject": "English",
-      "chapter": "Footprints Without Feet",
-      "slug": "footprints-without-feet",
-      "file": "footprints-without-feet.json"
-    },
-    {
-      "subject": "English",
-      "chapter": "The Making of a Scientist",
-      "slug": "the-making-of-a-scientist",
-      "file": "the-making-of-a-scientist.json"
-    },
-    {
-      "subject": "English",
-      "chapter": "The Necklace",
-      "slug": "the-necklace",
-      "file": "the-necklace.json"
-    },
-    {
-      "subject": "English",
-      "chapter": "Bholi",
-      "slug": "bholi",
-      "file": "bholi.json"
-    },
-    {
-      "subject": "English",
-      "chapter": "The Book That Saved the Earth",
-      "slug": "the-book-that-saved-the-earth",
-      "file": "the-book-that-saved-the-earth.json"
+      "chapter": "Vocabulary: Synonyms, Antonyms and Spelling",
+      "slug": "vocabulary-synonyms-antonyms-and-spelling",
+      "file": "vocabulary-synonyms-antonyms-and-spelling.json"
     }
   ]
 }

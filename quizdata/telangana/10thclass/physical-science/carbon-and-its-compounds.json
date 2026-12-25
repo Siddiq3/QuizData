@@ -1,0 +1,124 @@
+{
+  "results": [
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Carbon and its Compounds",
+      "question": "The property by which carbon atoms join to form long chains is",
+      "correct_answer": "catenation",
+      "incorrect_answers": [
+        "allotropy",
+        "isomerism",
+        "polymerisation"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Carbon and its Compounds",
+      "question": "The hardest natural allotrope of carbon is",
+      "correct_answer": "diamond",
+      "incorrect_answers": [
+        "graphite",
+        "fullerene",
+        "coal"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Carbon and its Compounds",
+      "question": "Which allotrope of carbon conducts electricity well?",
+      "correct_answer": "Graphite",
+      "incorrect_answers": [
+        "Diamond",
+        "Fullerene (C₆₀)",
+        "Coal"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Carbon and its Compounds",
+      "question": "The general formula of alkanes is",
+      "correct_answer": "CₙH₂ₙ₊₂",
+      "incorrect_answers": [
+        "CₙH₂ₙ",
+        "CₙH₂ₙ₋₂",
+        "CₙHₙ"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Carbon and its Compounds",
+      "question": "The functional group in alcohols is",
+      "correct_answer": "−OH",
+      "incorrect_answers": [
+        "−CHO",
+        "−COOH",
+        "−CO−"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Carbon and its Compounds",
+      "question": "The common name of ethanoic acid is",
+      "correct_answer": "acetic acid",
+      "incorrect_answers": [
+        "formic acid",
+        "citric acid",
+        "lactic acid"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Carbon and its Compounds",
+      "question": "The reaction between an alcohol and a carboxylic acid gives",
+      "correct_answer": "an ester",
+      "incorrect_answers": [
+        "an alkane",
+        "an aldehyde",
+        "a ketone"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Carbon and its Compounds",
+      "question": "Compounds with the same molecular formula but different structures are called",
+      "correct_answer": "isomers",
+      "incorrect_answers": [
+        "isotopes",
+        "allotropes",
+        "polymers"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Carbon and its Compounds",
+      "question": "The simplest hydrocarbon is",
+      "correct_answer": "methane",
+      "incorrect_answers": [
+        "ethane",
+        "ethene",
+        "benzene"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Carbon and its Compounds",
+      "question": "Making soap from oil or fat and an alkali is called",
+      "correct_answer": "saponification",
+      "incorrect_answers": [
+        "esterification",
+        "fermentation",
+        "hydrogenation"
+      ]
+    }
+  ]
+}

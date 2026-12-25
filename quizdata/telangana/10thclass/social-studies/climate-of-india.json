@@ -1,0 +1,100 @@
+{
+  "results": [
+    {
+      "name": "Social Studies",
+      "subject": "Social Studies",
+      "chapter": "Climate of India",
+      "question": "India's climate is described as",
+      "correct_answer": "monsoon type",
+      "incorrect_answers": [
+        "Mediterranean type",
+        "tundra type",
+        "equatorial type"
+      ]
+    },
+    {
+      "name": "Social Studies",
+      "subject": "Social Studies",
+      "chapter": "Climate of India",
+      "question": "The south-west monsoon normally reaches Kerala around",
+      "correct_answer": "the beginning of June",
+      "incorrect_answers": [
+        "the beginning of March",
+        "the end of August",
+        "the middle of December"
+      ]
+    },
+    {
+      "name": "Social Studies",
+      "subject": "Social Studies",
+      "chapter": "Climate of India",
+      "question": "The hot, dry wind that blows over the northern plains in summer is the",
+      "correct_answer": "Loo",
+      "incorrect_answers": [
+        "Chinook",
+        "Mistral",
+        "Sirocco"
+      ]
+    },
+    {
+      "name": "Social Studies",
+      "subject": "Social Studies",
+      "chapter": "Climate of India",
+      "question": "Tamil Nadu gets much of its rain from the",
+      "correct_answer": "north-east (retreating) monsoon",
+      "incorrect_answers": [
+        "Loo",
+        "western disturbances",
+        "Arabian Sea branch in June"
+      ]
+    },
+    {
+      "name": "Social Studies",
+      "subject": "Social Studies",
+      "chapter": "Climate of India",
+      "question": "Pre-monsoon showers in Kerala and Karnataka are called",
+      "correct_answer": "mango showers",
+      "incorrect_answers": [
+        "snow showers",
+        "Kalbaisakhi",
+        "jet showers"
+      ]
+    },
+    {
+      "name": "Social Studies",
+      "subject": "Social Studies",
+      "chapter": "Climate of India",
+      "question": "Winter rain in north-west India is brought by",
+      "correct_answer": "western disturbances",
+      "incorrect_answers": [
+        "the south-west monsoon",
+        "mango showers",
+        "cyclones from Tamil Nadu"
+      ]
+    },
+    {
+      "name": "Social Studies",
+      "subject": "Social Studies",
+      "chapter": "Climate of India",
+      "question": "Which gas is mainly responsible for global warming?",
+      "correct_answer": "Carbon dioxide",
+      "incorrect_answers": [
+        "Oxygen",
+        "Nitrogen",
+        "Argon"
+      ]
+    },
+    {
+      "name": "Social Studies",
+      "subject": "Social Studies",
+      "chapter": "Climate of India",
+      "question": "As height above sea level increases, temperature generally",
+      "correct_answer": "decreases",
+      "incorrect_answers": [
+        "increases",
+        "stays the same",
+        "doubles"
+      ]
+    }
+  ]
+}

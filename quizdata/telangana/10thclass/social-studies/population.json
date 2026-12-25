@@ -1,0 +1,100 @@
+{
+  "results": [
+    {
+      "name": "Social Studies",
+      "subject": "Social Studies",
+      "chapter": "Population",
+      "question": "The Census in India is normally taken every",
+      "correct_answer": "10 years",
+      "incorrect_answers": [
+        "5 years",
+        "15 years",
+        "20 years"
+      ]
+    },
+    {
+      "name": "Social Studies",
+      "subject": "Social Studies",
+      "chapter": "Population",
+      "question": "Sex ratio in India means the number of",
+      "correct_answer": "females per 1,000 males",
+      "incorrect_answers": [
+        "males per 1,000 females",
+        "children per family",
+        "adults per 1,000 people"
+      ]
+    },
+    {
+      "name": "Social Studies",
+      "subject": "Social Studies",
+      "chapter": "Population",
+      "question": "Population density is the number of people per",
+      "correct_answer": "square kilometre",
+      "incorrect_answers": [
+        "village",
+        "household",
+        "district"
+      ]
+    },
+    {
+      "name": "Social Studies",
+      "subject": "Social Studies",
+      "chapter": "Population",
+      "question": "According to the 2011 Census, India's population was about",
+      "correct_answer": "121 crore",
+      "incorrect_answers": [
+        "102 crore",
+        "84 crore",
+        "150 crore"
+      ]
+    },
+    {
+      "name": "Social Studies",
+      "subject": "Social Studies",
+      "chapter": "Population",
+      "question": "According to the 2011 Census, the most densely populated state was",
+      "correct_answer": "Bihar",
+      "incorrect_answers": [
+        "Rajasthan",
+        "Sikkim",
+        "Arunachal Pradesh"
+      ]
+    },
+    {
+      "name": "Social Studies",
+      "subject": "Social Studies",
+      "chapter": "Population",
+      "question": "According to the 2011 Census, the state with the highest literacy rate was",
+      "correct_answer": "Kerala",
+      "incorrect_answers": [
+        "Bihar",
+        "Rajasthan",
+        "Uttar Pradesh"
+      ]
+    },
+    {
+      "name": "Social Studies",
+      "subject": "Social Studies",
+      "chapter": "Population",
+      "question": "The working-age group is usually taken as",
+      "correct_answer": "15 to 59 years",
+      "incorrect_answers": [
+        "0 to 14 years",
+        "60 years and above",
+        "5 to 10 years"
+      ]
+    },
+    {
+      "name": "Social Studies",
+      "subject": "Social Studies",
+      "chapter": "Population",
+      "question": "Natural growth of population is the difference between births and",
+      "correct_answer": "deaths",
+      "incorrect_answers": [
+        "marriages",
+        "migrants",
+        "voters"
+      ]
+    }
+  ]
+}

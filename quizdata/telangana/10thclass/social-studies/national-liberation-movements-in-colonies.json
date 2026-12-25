@@ -1,0 +1,100 @@
+{
+  "results": [
+    {
+      "name": "Social Studies",
+      "subject": "Social Studies",
+      "chapter": "National Liberation Movements in Colonies",
+      "question": "The first President of the Republic of China in 1912 was",
+      "correct_answer": "Sun Yat-sen",
+      "incorrect_answers": [
+        "Mao Zedong",
+        "Chiang Kai-shek",
+        "Ho Chi Minh"
+      ]
+    },
+    {
+      "name": "Social Studies",
+      "subject": "Social Studies",
+      "chapter": "National Liberation Movements in Colonies",
+      "question": "The People's Republic of China was established in",
+      "correct_answer": "1949",
+      "incorrect_answers": [
+        "1911",
+        "1945",
+        "1954"
+      ]
+    },
+    {
+      "name": "Social Studies",
+      "subject": "Social Studies",
+      "chapter": "National Liberation Movements in Colonies",
+      "question": "The leader of the freedom movement in Vietnam was",
+      "correct_answer": "Ho Chi Minh",
+      "incorrect_answers": [
+        "Mao Zedong",
+        "Kwame Nkrumah",
+        "Sun Yat-sen"
+      ]
+    },
+    {
+      "name": "Social Studies",
+      "subject": "Social Studies",
+      "chapter": "National Liberation Movements in Colonies",
+      "question": "Vietnam was a colony of",
+      "correct_answer": "France",
+      "incorrect_answers": [
+        "Britain",
+        "Portugal",
+        "Germany"
+      ]
+    },
+    {
+      "name": "Social Studies",
+      "subject": "Social Studies",
+      "chapter": "National Liberation Movements in Colonies",
+      "question": "The French were defeated in 1954 at",
+      "correct_answer": "Dien Bien Phu",
+      "incorrect_answers": [
+        "Hanoi harbour",
+        "Saigon",
+        "Hue"
+      ]
+    },
+    {
+      "name": "Social Studies",
+      "subject": "Social Studies",
+      "chapter": "National Liberation Movements in Colonies",
+      "question": "Nigeria became independent in",
+      "correct_answer": "1960",
+      "incorrect_answers": [
+        "1947",
+        "1949",
+        "1975"
+      ]
+    },
+    {
+      "name": "Social Studies",
+      "subject": "Social Studies",
+      "chapter": "National Liberation Movements in Colonies",
+      "question": "Nigeria was a colony of",
+      "correct_answer": "Britain",
+      "incorrect_answers": [
+        "France",
+        "Spain",
+        "Italy"
+      ]
+    },
+    {
+      "name": "Social Studies",
+      "subject": "Social Studies",
+      "chapter": "National Liberation Movements in Colonies",
+      "question": "The Long March was led by the",
+      "correct_answer": "Chinese Communists",
+      "incorrect_answers": [
+        "Japanese army",
+        "French army",
+        "Nigerian Youth Movement"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "results": [
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Coordination in Life Processes",
+      "question": "The hormone that makes us feel hungry is",
+      "correct_answer": "ghrelin",
+      "incorrect_answers": [
+        "leptin",
+        "insulin",
+        "thyroxine"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Coordination in Life Processes",
+      "question": "The hormone that reduces the feeling of hunger is",
+      "correct_answer": "leptin",
+      "incorrect_answers": [
+        "ghrelin",
+        "adrenaline",
+        "auxin"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Coordination in Life Processes",
+      "question": "The wave-like movement that pushes food down the oesophagus is",
+      "correct_answer": "peristalsis",
+      "incorrect_answers": [
+        "mastication",
+        "absorption",
+        "emulsification"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Coordination in Life Processes",
+      "question": "The partly digested food in the stomach is called",
+      "correct_answer": "chyme",
+      "incorrect_answers": [
+        "bolus",
+        "saliva",
+        "villi"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Coordination in Life Processes",
+      "question": "The acid present in the stomach is",
+      "correct_answer": "hydrochloric acid",
+      "incorrect_answers": [
+        "sulphuric acid",
+        "acetic acid",
+        "nitric acid"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Coordination in Life Processes",
+      "question": "Cutting and grinding of food by the teeth is called",
+      "correct_answer": "mastication",
+      "incorrect_answers": [
+        "deglutition",
+        "egestion",
+        "assimilation"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Coordination in Life Processes",
+      "question": "The finger-like structures that absorb food in the small intestine are",
+      "correct_answer": "villi",
+      "incorrect_answers": [
+        "alveoli",
+        "nephrons",
+        "cilia"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Coordination in Life Processes",
+      "question": "The muscular valve at the end of the stomach is the",
+      "correct_answer": "pyloric sphincter",
+      "incorrect_answers": [
+        "epiglottis",
+        "bicuspid valve",
+        "iris"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Coordination in Life Processes",
+      "question": "The stomach is protected from its own acid by",
+      "correct_answer": "mucus",
+      "incorrect_answers": [
+        "bile",
+        "saliva",
+        "blood plasma"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Coordination in Life Processes",
+      "question": "The chewed, soft ball of food that we swallow is the",
+      "correct_answer": "bolus",
+      "incorrect_answers": [
+        "chyme",
+        "chyle",
+        "faeces"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "results": [
+    {
+      "name": "Social Studies",
+      "subject": "Social Studies",
+      "chapter": "Rampur: A Village Economy",
+      "question": "The main production activity in Rampur is",
+      "correct_answer": "farming",
+      "incorrect_answers": [
+        "fishing",
+        "mining",
+        "weaving"
+      ]
+    },
+    {
+      "name": "Social Studies",
+      "subject": "Social Studies",
+      "chapter": "Rampur: A Village Economy",
+      "question": "Growing more than one crop on the same land in a year is called",
+      "correct_answer": "multiple cropping",
+      "incorrect_answers": [
+        "mono-cropping",
+        "shifting cultivation",
+        "dry farming"
+      ]
+    },
+    {
+      "name": "Social Studies",
+      "subject": "Social Studies",
+      "chapter": "Rampur: A Village Economy",
+      "question": "Which of these is fixed capital?",
+      "correct_answer": "Tractor",
+      "incorrect_answers": [
+        "Seeds",
+        "Cash in hand",
+        "Fertiliser"
+      ]
+    },
+    {
+      "name": "Social Studies",
+      "subject": "Social Studies",
+      "chapter": "Rampur: A Village Economy",
+      "question": "Which of these is working capital?",
+      "correct_answer": "Raw materials",
+      "incorrect_answers": [
+        "Buildings",
+        "Machines",
+        "Tube-wells"
+      ]
+    },
+    {
+      "name": "Social Studies",
+      "subject": "Social Studies",
+      "chapter": "Rampur: A Village Economy",
+      "question": "The Green Revolution in India increased the output mainly of",
+      "correct_answer": "wheat and rice",
+      "incorrect_answers": [
+        "tea and coffee",
+        "cotton and jute",
+        "fruit and flowers"
+      ]
+    },
+    {
+      "name": "Social Studies",
+      "subject": "Social Studies",
+      "chapter": "Rampur: A Village Economy",
+      "question": "The number of factors of production is",
+      "correct_answer": "four",
+      "incorrect_answers": [
+        "two",
+        "three",
+        "six"
+      ]
+    },
+    {
+      "name": "Social Studies",
+      "subject": "Social Studies",
+      "chapter": "Rampur: A Village Economy",
+      "question": "The part of the produce that a farmer sells after family needs is the",
+      "correct_answer": "surplus",
+      "incorrect_answers": [
+        "loan",
+        "capital",
+        "wage"
+      ]
+    },
+    {
+      "name": "Social Studies",
+      "subject": "Social Studies",
+      "chapter": "Rampur: A Village Economy",
+      "question": "The person who brings together land, labour and capital is the",
+      "correct_answer": "entrepreneur",
+      "incorrect_answers": [
+        "money lender",
+        "consumer",
+        "labourer"
+      ]
+    }
+  ]
+}

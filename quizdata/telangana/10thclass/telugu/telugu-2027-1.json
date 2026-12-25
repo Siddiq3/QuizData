@@ -1,0 +1,124 @@
+{
+  "results": [
+    {
+      "name": "Telugu",
+      "subject": "Telugu",
+      "chapter": "కవులు, రచయితలు",
+      "question": "'దానశీలము' పాఠ్యభాగ కవి ఎవరు?",
+      "correct_answer": "బమ్మెర పోతన",
+      "incorrect_answers": [
+        "శ్రీనాథుడు",
+        "నన్నయ",
+        "తిక్కన"
+      ]
+    },
+    {
+      "name": "Telugu",
+      "subject": "Telugu",
+      "chapter": "కవులు, రచయితలు",
+      "question": "'ఎవరి భాష వాళ్ళకు వినసొంపు' రచయిత ఎవరు?",
+      "correct_answer": "సామల సదాశివ",
+      "incorrect_answers": [
+        "దాశరథి కృష్ణమాచార్య",
+        "గూడూరి సీతారాం",
+        "ఆదిరాజు వీరభద్రరావు"
+      ]
+    },
+    {
+      "name": "Telugu",
+      "subject": "Telugu",
+      "chapter": "కవులు, రచయితలు",
+      "question": "'వీర తెలంగాణ' కవి ఎవరు?",
+      "correct_answer": "దాశరథి కృష్ణమాచార్య",
+      "incorrect_answers": [
+        "సి. నారాయణరెడ్డి",
+        "అలిశెట్టి ప్రభాకర్",
+        "కాళోజీ నారాయణరావు"
+      ]
+    },
+    {
+      "name": "Telugu",
+      "subject": "Telugu",
+      "chapter": "కవులు, రచయితలు",
+      "question": "'కొత్తబాట' రచయిత్రి ఎవరు?",
+      "correct_answer": "పాకాల యశోదారెడ్డి",
+      "incorrect_answers": [
+        "మొల్ల",
+        "ముద్దుపళని",
+        "రంగాజమ్మ"
+      ]
+    },
+    {
+      "name": "Telugu",
+      "subject": "Telugu",
+      "chapter": "కవులు, రచయితలు",
+      "question": "'నగరగీతం' కవి ఎవరు?",
+      "correct_answer": "అలిశెట్టి ప్రభాకర్",
+      "incorrect_answers": [
+        "శ్రీనాథుడు",
+        "బమ్మెర పోతన",
+        "దాశరథి కృష్ణమాచార్య"
+      ]
+    },
+    {
+      "name": "Telugu",
+      "subject": "Telugu",
+      "chapter": "కవులు, రచయితలు",
+      "question": "'జీవనభాష్యం' కవి ఎవరు?",
+      "correct_answer": "సి. నారాయణరెడ్డి",
+      "incorrect_answers": [
+        "అలిశెట్టి ప్రభాకర్",
+        "సామల సదాశివ",
+        "తిక్కన"
+      ]
+    },
+    {
+      "name": "Telugu",
+      "subject": "Telugu",
+      "chapter": "కవులు, రచయితలు",
+      "question": "'గోలకొండ పట్టణము' రచయిత ఎవరు?",
+      "correct_answer": "ఆదిరాజు వీరభద్రరావు",
+      "incorrect_answers": [
+        "సురవరం ప్రతాపరెడ్డి",
+        "గూడూరి సీతారాం",
+        "సామల సదాశివ"
+      ]
+    },
+    {
+      "name": "Telugu",
+      "subject": "Telugu",
+      "chapter": "కవులు, రచయితలు",
+      "question": "'భిక్ష' పాఠ్యభాగ కవి ఎవరు?",
+      "correct_answer": "శ్రీనాథుడు",
+      "incorrect_answers": [
+        "బమ్మెర పోతన",
+        "నన్నయ",
+        "ఎఱ్ఱన"
+      ]
+    },
+    {
+      "name": "Telugu",
+      "subject": "Telugu",
+      "chapter": "కవులు, రచయితలు",
+      "question": "'భూమిక' పాఠ్యభాగ రచయిత ఎవరు?",
+      "correct_answer": "గూడూరి సీతారాం",
+      "incorrect_answers": [
+        "పాకాల యశోదారెడ్డి",
+        "సి. నారాయణరెడ్డి",
+        "ఆదిరాజు వీరభద్రరావు"
+      ]
+    },
+    {
+      "name": "Telugu",
+      "subject": "Telugu",
+      "chapter": "కవులు, రచయితలు",
+      "question": "సి. నారాయణరెడ్డికి జ్ఞానపీఠ పురస్కారం తెచ్చిన కావ్యం ఏది?",
+      "correct_answer": "విశ్వంభర",
+      "incorrect_answers": [
+        "అగ్నిధార",
+        "నాగార్జునసాగరం",
+        "రుద్రవీణ"
+      ]
+    }
+  ]
+}

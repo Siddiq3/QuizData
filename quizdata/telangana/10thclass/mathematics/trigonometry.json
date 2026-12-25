@@ -4,1200 +4,384 @@
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Trigonometry",
-      "question": "Find sin 45°.",
-      "correct_answer": "1/√2",
-      "incorrect_answers": [
-        "√3/2",
-        "1/2",
-        "0"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Trigonometry",
-      "question": "Find sin 60°.",
-      "correct_answer": "√3/2",
-      "incorrect_answers": [
-        "1/2",
-        "1/√2",
-        "0"
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Trigonometry",
-      "question": "Find sin 30°.",
+      "question": "The value of sin 30° is",
       "correct_answer": "1/2",
       "incorrect_answers": [
         "√3/2",
-        "1/√2",
-        "0"
+        "1",
+        "1/√2"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies multi-step reasoning using correct assumptions, evidence, and verification? (Practice Set 4)",
-      "correct_answer": "Apply multi-step reasoning stepwise, validate constraints, and justify with chapter context.",
+      "question": "The value of tan 45° is",
+      "correct_answer": "1",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "0",
+        "√3",
+        "1/√3"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies Trigonometry using correct assumptions, evidence, and verification? (Practice Set 5)",
-      "correct_answer": "Apply Trigonometry stepwise, validate constraints, and justify with chapter context.",
+      "question": "The value of cos 60° is",
+      "correct_answer": "1/2",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "√3/2",
+        "0",
+        "1"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies Trigonometry framework using correct assumptions, evidence, and verification? (Practice Set 6)",
-      "correct_answer": "Apply Trigonometry framework stepwise, validate constraints, and justify with chapter context.",
+      "question": "The value of sin 90° is",
+      "correct_answer": "1",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "0",
+        "1/2",
+        "√3/2"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies Trigonometry application using correct assumptions, evidence, and verification? (Practice Set 7)",
-      "correct_answer": "Apply Trigonometry application stepwise, validate constraints, and justify with chapter context.",
+      "question": "The value of tan 60° is",
+      "correct_answer": "√3",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "1/√3",
+        "1",
+        "2"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies Trigonometry inference using correct assumptions, evidence, and verification? (Practice Set 8)",
-      "correct_answer": "Apply Trigonometry inference stepwise, validate constraints, and justify with chapter context.",
+      "question": "The value of cos 0° is",
+      "correct_answer": "1",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "0",
+        "1/2",
+        "not defined"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies conceptual understanding using correct assumptions, evidence, and verification? (Practice Set 9)",
-      "correct_answer": "Apply conceptual understanding stepwise, validate constraints, and justify with chapter context.",
+      "question": "sin²A + cos²A is equal to",
+      "correct_answer": "1",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "0",
+        "2",
+        "tan²A"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies application logic using correct assumptions, evidence, and verification? (Practice Set 10)",
-      "correct_answer": "Apply application logic stepwise, validate constraints, and justify with chapter context.",
+      "question": "sec²A − tan²A is equal to",
+      "correct_answer": "1",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "0",
+        "−1",
+        "2"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies error analysis using correct assumptions, evidence, and verification? (Practice Set 11)",
-      "correct_answer": "Apply error analysis stepwise, validate constraints, and justify with chapter context.",
+      "question": "1 + cot²A is equal to",
+      "correct_answer": "cosec²A",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "sec²A",
+        "tan²A",
+        "sin²A"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies multi-step reasoning using correct assumptions, evidence, and verification? (Practice Set 12)",
-      "correct_answer": "Apply multi-step reasoning stepwise, validate constraints, and justify with chapter context.",
+      "question": "sin (90° − A) is equal to",
+      "correct_answer": "cos A",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "sin A",
+        "tan A",
+        "sec A"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies Trigonometry using correct assumptions, evidence, and verification? (Practice Set 13)",
-      "correct_answer": "Apply Trigonometry stepwise, validate constraints, and justify with chapter context.",
+      "question": "sin A × cosec A is equal to",
+      "correct_answer": "1",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "0",
+        "tan A",
+        "cos A"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies Trigonometry framework using correct assumptions, evidence, and verification? (Practice Set 14)",
-      "correct_answer": "Apply Trigonometry framework stepwise, validate constraints, and justify with chapter context.",
+      "question": "The value of sin 60° cos 30° + cos 60° sin 30° is",
+      "correct_answer": "1",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "0",
+        "1/2",
+        "√3/2"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies Trigonometry application using correct assumptions, evidence, and verification? (Practice Set 15)",
-      "correct_answer": "Apply Trigonometry application stepwise, validate constraints, and justify with chapter context.",
+      "question": "If sin A = 12/13 and A is acute, then tan A is",
+      "correct_answer": "12/5",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "5/12",
+        "12/13",
+        "13/5"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies Trigonometry inference using correct assumptions, evidence, and verification? (Practice Set 16)",
-      "correct_answer": "Apply Trigonometry inference stepwise, validate constraints, and justify with chapter context.",
+      "question": "If tan A = 3/4 and A is acute, then sin A is",
+      "correct_answer": "3/5",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "5/3",
+        "3/4",
+        "5/4"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies conceptual understanding using correct assumptions, evidence, and verification? (Practice Set 17)",
-      "correct_answer": "Apply conceptual understanding stepwise, validate constraints, and justify with chapter context.",
+      "question": "If tan A = 4/3 and A is acute, then cos A is",
+      "correct_answer": "3/5",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "5/3",
+        "4/3",
+        "3/4"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies application logic using correct assumptions, evidence, and verification? (Practice Set 18)",
-      "correct_answer": "Apply application logic stepwise, validate constraints, and justify with chapter context.",
+      "question": "If cos A = 4/5 and A is acute, then tan A is",
+      "correct_answer": "3/4",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "4/3",
+        "4/5",
+        "5/4"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies error analysis using correct assumptions, evidence, and verification? (Practice Set 19)",
-      "correct_answer": "Apply error analysis stepwise, validate constraints, and justify with chapter context.",
+      "question": "If sin A = 15/17 and A is acute, then cos A is",
+      "correct_answer": "8/17",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "17/8",
+        "15/17",
+        "8/15"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies multi-step reasoning using correct assumptions, evidence, and verification? (Practice Set 20)",
-      "correct_answer": "Apply multi-step reasoning stepwise, validate constraints, and justify with chapter context.",
+      "question": "If tan A = 15/8 and A is acute, then sin A is",
+      "correct_answer": "15/17",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "17/15",
+        "15/8",
+        "17/8"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies Trigonometry using correct assumptions, evidence, and verification? (Practice Set 21)",
-      "correct_answer": "Apply Trigonometry stepwise, validate constraints, and justify with chapter context.",
+      "question": "If tan A = 12/5 and A is acute, then sin A is",
+      "correct_answer": "12/13",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "13/12",
+        "12/5",
+        "13/5"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies Trigonometry framework using correct assumptions, evidence, and verification? (Practice Set 22)",
-      "correct_answer": "Apply Trigonometry framework stepwise, validate constraints, and justify with chapter context.",
+      "question": "If cos A = 8/17 and A is acute, then sin A is",
+      "correct_answer": "15/17",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "17/15",
+        "8/17",
+        "17/8"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies Trigonometry application using correct assumptions, evidence, and verification? (Practice Set 23)",
-      "correct_answer": "Apply Trigonometry application stepwise, validate constraints, and justify with chapter context.",
+      "question": "If tan A = 15/8 and A is acute, then cos A is",
+      "correct_answer": "8/17",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "17/8",
+        "15/8",
+        "8/15"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies Trigonometry inference using correct assumptions, evidence, and verification? (Practice Set 24)",
-      "correct_answer": "Apply Trigonometry inference stepwise, validate constraints, and justify with chapter context.",
+      "question": "If cos A = 3/5 and A is acute, then tan A is",
+      "correct_answer": "4/3",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "3/4",
+        "3/5",
+        "5/3"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies conceptual understanding using correct assumptions, evidence, and verification? (Practice Set 25)",
-      "correct_answer": "Apply conceptual understanding stepwise, validate constraints, and justify with chapter context.",
+      "question": "If cos A = 12/13 and A is acute, then sin A is",
+      "correct_answer": "5/13",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "13/5",
+        "12/13",
+        "13/12"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies application logic using correct assumptions, evidence, and verification? (Practice Set 26)",
-      "correct_answer": "Apply application logic stepwise, validate constraints, and justify with chapter context.",
+      "question": "If tan A = 4/3 and A is acute, then sin A is",
+      "correct_answer": "4/5",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "5/4",
+        "4/3",
+        "5/3"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies error analysis using correct assumptions, evidence, and verification? (Practice Set 27)",
-      "correct_answer": "Apply error analysis stepwise, validate constraints, and justify with chapter context.",
+      "question": "If sin A = 4/5 and A is acute, then tan A is",
+      "correct_answer": "4/3",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "3/4",
+        "4/5",
+        "5/3"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies multi-step reasoning using correct assumptions, evidence, and verification? (Practice Set 28)",
-      "correct_answer": "Apply multi-step reasoning stepwise, validate constraints, and justify with chapter context.",
+      "question": "If tan A = 8/15 and A is acute, then cos A is",
+      "correct_answer": "15/17",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "17/15",
+        "8/15",
+        "15/8"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies Trigonometry using correct assumptions, evidence, and verification? (Practice Set 29)",
-      "correct_answer": "Apply Trigonometry stepwise, validate constraints, and justify with chapter context.",
+      "question": "If cos A = 5/13 and A is acute, then sin A is",
+      "correct_answer": "12/13",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "13/12",
+        "5/13",
+        "13/5"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies Trigonometry framework using correct assumptions, evidence, and verification? (Practice Set 30)",
-      "correct_answer": "Apply Trigonometry framework stepwise, validate constraints, and justify with chapter context.",
+      "question": "If cos A = 3/5 and A is acute, then sin A is",
+      "correct_answer": "4/5",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "5/4",
+        "3/5",
+        "5/3"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies Trigonometry application using correct assumptions, evidence, and verification? (Practice Set 31)",
-      "correct_answer": "Apply Trigonometry application stepwise, validate constraints, and justify with chapter context.",
+      "question": "If sin A = 4/5 and A is acute, then cos A is",
+      "correct_answer": "3/5",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "5/3",
+        "4/5",
+        "3/4"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies Trigonometry inference using correct assumptions, evidence, and verification? (Practice Set 32)",
-      "correct_answer": "Apply Trigonometry inference stepwise, validate constraints, and justify with chapter context.",
+      "question": "If sin A = 24/25 and A is acute, then cos A is",
+      "correct_answer": "7/25",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "25/7",
+        "24/25",
+        "7/24"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies conceptual understanding using correct assumptions, evidence, and verification? (Practice Set 33)",
-      "correct_answer": "Apply conceptual understanding stepwise, validate constraints, and justify with chapter context.",
+      "question": "If sin A = 8/17 and A is acute, then cos A is",
+      "correct_answer": "15/17",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "17/15",
+        "8/17",
+        "15/8"
       ]
     },
     {
       "name": "Mathematics",
       "subject": "Mathematics",
       "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies application logic using correct assumptions, evidence, and verification? (Practice Set 34)",
-      "correct_answer": "Apply application logic stepwise, validate constraints, and justify with chapter context.",
+      "question": "If cos A = 7/25 and A is acute, then sin A is",
+      "correct_answer": "24/25",
       "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies error analysis using correct assumptions, evidence, and verification? (Practice Set 35)",
-      "correct_answer": "Apply error analysis stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies multi-step reasoning using correct assumptions, evidence, and verification? (Practice Set 36)",
-      "correct_answer": "Apply multi-step reasoning stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies Trigonometry using correct assumptions, evidence, and verification? (Practice Set 37)",
-      "correct_answer": "Apply Trigonometry stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies Trigonometry framework using correct assumptions, evidence, and verification? (Practice Set 38)",
-      "correct_answer": "Apply Trigonometry framework stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies Trigonometry application using correct assumptions, evidence, and verification? (Practice Set 39)",
-      "correct_answer": "Apply Trigonometry application stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies Trigonometry inference using correct assumptions, evidence, and verification? (Practice Set 40)",
-      "correct_answer": "Apply Trigonometry inference stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies conceptual understanding using correct assumptions, evidence, and verification? (Practice Set 41)",
-      "correct_answer": "Apply conceptual understanding stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies application logic using correct assumptions, evidence, and verification? (Practice Set 42)",
-      "correct_answer": "Apply application logic stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies error analysis using correct assumptions, evidence, and verification? (Practice Set 43)",
-      "correct_answer": "Apply error analysis stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies multi-step reasoning using correct assumptions, evidence, and verification? (Practice Set 44)",
-      "correct_answer": "Apply multi-step reasoning stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies Trigonometry using correct assumptions, evidence, and verification? (Practice Set 45)",
-      "correct_answer": "Apply Trigonometry stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies Trigonometry framework using correct assumptions, evidence, and verification? (Practice Set 46)",
-      "correct_answer": "Apply Trigonometry framework stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies Trigonometry application using correct assumptions, evidence, and verification? (Practice Set 47)",
-      "correct_answer": "Apply Trigonometry application stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies Trigonometry inference using correct assumptions, evidence, and verification? (Practice Set 48)",
-      "correct_answer": "Apply Trigonometry inference stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies conceptual understanding using correct assumptions, evidence, and verification? (Practice Set 49)",
-      "correct_answer": "Apply conceptual understanding stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies application logic using correct assumptions, evidence, and verification? (Practice Set 50)",
-      "correct_answer": "Apply application logic stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies error analysis using correct assumptions, evidence, and verification? (Practice Set 51)",
-      "correct_answer": "Apply error analysis stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies multi-step reasoning using correct assumptions, evidence, and verification? (Practice Set 52)",
-      "correct_answer": "Apply multi-step reasoning stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies Trigonometry using correct assumptions, evidence, and verification? (Practice Set 53)",
-      "correct_answer": "Apply Trigonometry stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies Trigonometry framework using correct assumptions, evidence, and verification? (Practice Set 54)",
-      "correct_answer": "Apply Trigonometry framework stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies Trigonometry application using correct assumptions, evidence, and verification? (Practice Set 55)",
-      "correct_answer": "Apply Trigonometry application stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies Trigonometry inference using correct assumptions, evidence, and verification? (Practice Set 56)",
-      "correct_answer": "Apply Trigonometry inference stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies conceptual understanding using correct assumptions, evidence, and verification? (Practice Set 57)",
-      "correct_answer": "Apply conceptual understanding stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies application logic using correct assumptions, evidence, and verification? (Practice Set 58)",
-      "correct_answer": "Apply application logic stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies error analysis using correct assumptions, evidence, and verification? (Practice Set 59)",
-      "correct_answer": "Apply error analysis stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies multi-step reasoning using correct assumptions, evidence, and verification? (Practice Set 60)",
-      "correct_answer": "Apply multi-step reasoning stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies Trigonometry using correct assumptions, evidence, and verification? (Practice Set 61)",
-      "correct_answer": "Apply Trigonometry stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies Trigonometry framework using correct assumptions, evidence, and verification? (Practice Set 62)",
-      "correct_answer": "Apply Trigonometry framework stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies Trigonometry application using correct assumptions, evidence, and verification? (Practice Set 63)",
-      "correct_answer": "Apply Trigonometry application stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies Trigonometry inference using correct assumptions, evidence, and verification? (Practice Set 64)",
-      "correct_answer": "Apply Trigonometry inference stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies conceptual understanding using correct assumptions, evidence, and verification? (Practice Set 65)",
-      "correct_answer": "Apply conceptual understanding stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies application logic using correct assumptions, evidence, and verification? (Practice Set 66)",
-      "correct_answer": "Apply application logic stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies error analysis using correct assumptions, evidence, and verification? (Practice Set 67)",
-      "correct_answer": "Apply error analysis stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies multi-step reasoning using correct assumptions, evidence, and verification? (Practice Set 68)",
-      "correct_answer": "Apply multi-step reasoning stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies Trigonometry using correct assumptions, evidence, and verification? (Practice Set 69)",
-      "correct_answer": "Apply Trigonometry stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies Trigonometry framework using correct assumptions, evidence, and verification? (Practice Set 70)",
-      "correct_answer": "Apply Trigonometry framework stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies Trigonometry application using correct assumptions, evidence, and verification? (Practice Set 71)",
-      "correct_answer": "Apply Trigonometry application stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies Trigonometry inference using correct assumptions, evidence, and verification? (Practice Set 72)",
-      "correct_answer": "Apply Trigonometry inference stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies conceptual understanding using correct assumptions, evidence, and verification? (Practice Set 73)",
-      "correct_answer": "Apply conceptual understanding stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies application logic using correct assumptions, evidence, and verification? (Practice Set 74)",
-      "correct_answer": "Apply application logic stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies error analysis using correct assumptions, evidence, and verification? (Practice Set 75)",
-      "correct_answer": "Apply error analysis stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies multi-step reasoning using correct assumptions, evidence, and verification? (Practice Set 76)",
-      "correct_answer": "Apply multi-step reasoning stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies Trigonometry using correct assumptions, evidence, and verification? (Practice Set 77)",
-      "correct_answer": "Apply Trigonometry stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies Trigonometry framework using correct assumptions, evidence, and verification? (Practice Set 78)",
-      "correct_answer": "Apply Trigonometry framework stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies Trigonometry application using correct assumptions, evidence, and verification? (Practice Set 79)",
-      "correct_answer": "Apply Trigonometry application stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies Trigonometry inference using correct assumptions, evidence, and verification? (Practice Set 80)",
-      "correct_answer": "Apply Trigonometry inference stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies conceptual understanding using correct assumptions, evidence, and verification? (Practice Set 81)",
-      "correct_answer": "Apply conceptual understanding stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies application logic using correct assumptions, evidence, and verification? (Practice Set 82)",
-      "correct_answer": "Apply application logic stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies error analysis using correct assumptions, evidence, and verification? (Practice Set 83)",
-      "correct_answer": "Apply error analysis stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies multi-step reasoning using correct assumptions, evidence, and verification? (Practice Set 84)",
-      "correct_answer": "Apply multi-step reasoning stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies Trigonometry using correct assumptions, evidence, and verification? (Practice Set 85)",
-      "correct_answer": "Apply Trigonometry stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies Trigonometry framework using correct assumptions, evidence, and verification? (Practice Set 86)",
-      "correct_answer": "Apply Trigonometry framework stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies Trigonometry application using correct assumptions, evidence, and verification? (Practice Set 87)",
-      "correct_answer": "Apply Trigonometry application stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies Trigonometry inference using correct assumptions, evidence, and verification? (Practice Set 88)",
-      "correct_answer": "Apply Trigonometry inference stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies conceptual understanding using correct assumptions, evidence, and verification? (Practice Set 89)",
-      "correct_answer": "Apply conceptual understanding stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies application logic using correct assumptions, evidence, and verification? (Practice Set 90)",
-      "correct_answer": "Apply application logic stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies error analysis using correct assumptions, evidence, and verification? (Practice Set 91)",
-      "correct_answer": "Apply error analysis stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies multi-step reasoning using correct assumptions, evidence, and verification? (Practice Set 92)",
-      "correct_answer": "Apply multi-step reasoning stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies Trigonometry using correct assumptions, evidence, and verification? (Practice Set 93)",
-      "correct_answer": "Apply Trigonometry stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies Trigonometry framework using correct assumptions, evidence, and verification? (Practice Set 94)",
-      "correct_answer": "Apply Trigonometry framework stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies Trigonometry application using correct assumptions, evidence, and verification? (Practice Set 95)",
-      "correct_answer": "Apply Trigonometry application stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies Trigonometry inference using correct assumptions, evidence, and verification? (Practice Set 96)",
-      "correct_answer": "Apply Trigonometry inference stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies conceptual understanding using correct assumptions, evidence, and verification? (Practice Set 97)",
-      "correct_answer": "Apply conceptual understanding stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies application logic using correct assumptions, evidence, and verification? (Practice Set 98)",
-      "correct_answer": "Apply application logic stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies error analysis using correct assumptions, evidence, and verification? (Practice Set 99)",
-      "correct_answer": "Apply error analysis stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "subject": "Mathematics",
-      "chapter": "Trigonometry",
-      "question": "In \"Trigonometry\", which response applies multi-step reasoning using correct assumptions, evidence, and verification? (Practice Set 100)",
-      "correct_answer": "Apply multi-step reasoning stepwise, validate constraints, and justify with chapter context.",
-      "incorrect_answers": [
-        "Choose a memorised rule and skip condition checks.",
-        "Use an unrelated idea and finalise without evidence.",
-        "State a conclusion first and avoid verification."
+        "25/24",
+        "7/25",
+        "25/7"
       ]
     }
   ]

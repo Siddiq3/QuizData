@@ -1,0 +1,124 @@
+{
+  "results": [
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Control and Coordination",
+      "question": "The structural and functional unit of the nervous system is the",
+      "correct_answer": "neuron",
+      "incorrect_answers": [
+        "nephron",
+        "axon hillock",
+        "synapse"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Control and Coordination",
+      "question": "The junction between two neurons is called a",
+      "correct_answer": "synapse",
+      "incorrect_answers": [
+        "node",
+        "cyton",
+        "dendrite"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Control and Coordination",
+      "question": "The largest part of the human brain is the",
+      "correct_answer": "cerebrum",
+      "incorrect_answers": [
+        "cerebellum",
+        "medulla oblongata",
+        "midbrain"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Control and Coordination",
+      "question": "The part of the brain that maintains body balance is the",
+      "correct_answer": "cerebellum",
+      "incorrect_answers": [
+        "cerebrum",
+        "medulla oblongata",
+        "hypothalamus"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Control and Coordination",
+      "question": "The hormone that controls the blood sugar level is",
+      "correct_answer": "insulin",
+      "incorrect_answers": [
+        "thyroxine",
+        "adrenaline",
+        "testosterone"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Control and Coordination",
+      "question": "The hormone released in an emergency is",
+      "correct_answer": "adrenaline",
+      "incorrect_answers": [
+        "insulin",
+        "oestrogen",
+        "growth hormone"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Control and Coordination",
+      "question": "The gland called the 'master gland' is the",
+      "correct_answer": "pituitary",
+      "incorrect_answers": [
+        "thyroid",
+        "pancreas",
+        "adrenal"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Control and Coordination",
+      "question": "Growth of a shoot towards light is called",
+      "correct_answer": "phototropism",
+      "incorrect_answers": [
+        "geotropism",
+        "hydrotropism",
+        "thigmotropism"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Control and Coordination",
+      "question": "Which plant hormone helps fruits to ripen?",
+      "correct_answer": "Ethylene",
+      "incorrect_answers": [
+        "Auxin",
+        "Abscisic acid only",
+        "Cytokinin"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Control and Coordination",
+      "question": "Reflex actions are mainly controlled by the",
+      "correct_answer": "spinal cord",
+      "incorrect_answers": [
+        "cerebrum",
+        "heart",
+        "pancreas"
+      ]
+    }
+  ]
+}

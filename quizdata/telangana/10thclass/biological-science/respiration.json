@@ -1,0 +1,124 @@
+{
+  "results": [
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Respiration",
+      "question": "Exchange of gases in the lungs takes place in the",
+      "correct_answer": "alveoli",
+      "incorrect_answers": [
+        "trachea",
+        "bronchi",
+        "larynx"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Respiration",
+      "question": "The powerhouse of the cell is the",
+      "correct_answer": "mitochondrion",
+      "incorrect_answers": [
+        "chloroplast",
+        "nucleus",
+        "ribosome"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Respiration",
+      "question": "Anaerobic respiration in human muscles produces",
+      "correct_answer": "lactic acid",
+      "incorrect_answers": [
+        "ethanol",
+        "oxygen",
+        "citric acid"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Respiration",
+      "question": "Yeast respiring without oxygen produces ethanol and",
+      "correct_answer": "carbon dioxide",
+      "incorrect_answers": [
+        "oxygen",
+        "lactic acid",
+        "water only"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Respiration",
+      "question": "The flap that stops food from entering the windpipe is the",
+      "correct_answer": "epiglottis",
+      "incorrect_answers": [
+        "tongue",
+        "diaphragm",
+        "uvula of the ear"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Respiration",
+      "question": "The energy currency of the cell is",
+      "correct_answer": "ATP",
+      "incorrect_answers": [
+        "DNA",
+        "RNA",
+        "NADP alone"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Respiration",
+      "question": "Exchange of gases in leaves takes place mainly through",
+      "correct_answer": "stomata",
+      "incorrect_answers": [
+        "root hairs",
+        "xylem",
+        "petals"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Respiration",
+      "question": "Fish breathe through their",
+      "correct_answer": "gills",
+      "incorrect_answers": [
+        "lungs",
+        "skin only",
+        "spiracles"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Respiration",
+      "question": "The gas that turns lime water milky is",
+      "correct_answer": "carbon dioxide",
+      "incorrect_answers": [
+        "oxygen",
+        "nitrogen",
+        "hydrogen"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Respiration",
+      "question": "The pigment that carries oxygen in human blood is",
+      "correct_answer": "haemoglobin",
+      "incorrect_answers": [
+        "chlorophyll",
+        "melanin",
+        "bilirubin"
+      ]
+    }
+  ]
+}

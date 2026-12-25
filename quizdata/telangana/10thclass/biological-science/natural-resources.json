@@ -1,0 +1,124 @@
+{
+  "results": [
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Natural Resources",
+      "question": "Which of these is a renewable resource?",
+      "correct_answer": "Solar energy",
+      "incorrect_answers": [
+        "Coal",
+        "Petroleum",
+        "Natural gas"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Natural Resources",
+      "question": "Which of these is a fossil fuel?",
+      "correct_answer": "Coal",
+      "incorrect_answers": [
+        "Biogas",
+        "Wind",
+        "Solar energy"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Natural Resources",
+      "question": "Drip irrigation mainly helps to",
+      "correct_answer": "save water",
+      "incorrect_answers": [
+        "increase evaporation",
+        "cut trees",
+        "make soil salty"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Natural Resources",
+      "question": "Planting trees again on cleared forest land is called",
+      "correct_answer": "reforestation",
+      "incorrect_answers": [
+        "deforestation",
+        "erosion",
+        "mining"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Natural Resources",
+      "question": "Contour bunds are built to",
+      "correct_answer": "reduce soil erosion",
+      "incorrect_answers": [
+        "increase floods",
+        "store petrol",
+        "block sunlight"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Natural Resources",
+      "question": "Biodiesel can be made from the seeds of",
+      "correct_answer": "Jatropha",
+      "incorrect_answers": [
+        "Hibiscus",
+        "Tulsi",
+        "Rose"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Natural Resources",
+      "question": "Percolation tanks help to",
+      "correct_answer": "recharge groundwater",
+      "incorrect_answers": [
+        "make electricity",
+        "purify air",
+        "store grain"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Natural Resources",
+      "question": "Using resources carefully so that future generations also have them is",
+      "correct_answer": "sustainable development",
+      "incorrect_answers": [
+        "industrialisation",
+        "urbanisation",
+        "overexploitation"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Natural Resources",
+      "question": "Making new paper from waste paper is an example of",
+      "correct_answer": "recycling",
+      "incorrect_answers": [
+        "refusing",
+        "burning",
+        "dumping"
+      ]
+    },
+    {
+      "name": "Biological Science",
+      "subject": "Biological Science",
+      "chapter": "Natural Resources",
+      "question": "Which gas is the main part of biogas?",
+      "correct_answer": "Methane",
+      "incorrect_answers": [
+        "Oxygen",
+        "Nitrogen",
+        "Helium"
+      ]
+    }
+  ]
+}

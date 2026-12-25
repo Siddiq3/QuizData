@@ -1,0 +1,124 @@
+{
+  "results": [
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Principles of Metallurgy",
+      "question": "The rocky impurities present in an ore are called",
+      "correct_answer": "gangue",
+      "incorrect_answers": [
+        "flux",
+        "slag",
+        "alloy"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Principles of Metallurgy",
+      "question": "Bauxite is an ore of",
+      "correct_answer": "aluminium",
+      "incorrect_answers": [
+        "iron",
+        "copper",
+        "zinc"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Principles of Metallurgy",
+      "question": "Haematite is an ore of",
+      "correct_answer": "iron",
+      "incorrect_answers": [
+        "aluminium",
+        "mercury",
+        "lead"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Principles of Metallurgy",
+      "question": "Froth flotation is mainly used to concentrate",
+      "correct_answer": "sulphide ores",
+      "incorrect_answers": [
+        "oxide ores",
+        "carbonate ores",
+        "chloride ores"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Principles of Metallurgy",
+      "question": "Heating an ore strongly in the absence of air is called",
+      "correct_answer": "calcination",
+      "incorrect_answers": [
+        "roasting",
+        "smelting",
+        "poling"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Principles of Metallurgy",
+      "question": "Heating an ore strongly in a supply of air is called",
+      "correct_answer": "roasting",
+      "incorrect_answers": [
+        "calcination",
+        "distillation",
+        "leaching"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Principles of Metallurgy",
+      "question": "Which metal is found in nature in the free state?",
+      "correct_answer": "Gold",
+      "incorrect_answers": [
+        "Sodium",
+        "Magnesium",
+        "Aluminium"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Principles of Metallurgy",
+      "question": "A substance added to remove gangue as slag is called",
+      "correct_answer": "flux",
+      "incorrect_answers": [
+        "ore",
+        "catalyst",
+        "froth"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Principles of Metallurgy",
+      "question": "Coating iron with zinc to prevent rusting is called",
+      "correct_answer": "galvanising",
+      "incorrect_answers": [
+        "tinning",
+        "anodising",
+        "smelting"
+      ]
+    },
+    {
+      "name": "Physical Science",
+      "subject": "Physical Science",
+      "chapter": "Principles of Metallurgy",
+      "question": "Cinnabar is an ore of",
+      "correct_answer": "mercury",
+      "incorrect_answers": [
+        "copper",
+        "zinc",
+        "iron"
+      ]
+    }
+  ]
+}
