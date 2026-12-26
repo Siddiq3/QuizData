@@ -52,12 +52,12 @@
    "chapter": "5. Life Processes",
    "level": 1,
    "marks": 8,
-   "question": "Write the procedure followed by you to prove that carbon dioxide is essential for photosynthesis.",
+   "question": "Write the procedure to prove that carbon dioxide is essential for photosynthesis.",
    "options": null,
    "page": 12,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Aim: To show that CO₂ is needed for photosynthesis.\nMaterials: two healthy potted plants of the same size, two bell jars, glass plates, a watch glass with potassium hydroxide (KOH), Vaseline, iodine solution, alcohol.\nProcedure:\n• Keep both plants in a dark room for 3 days to destarch them.\n• Place each plant on a glass plate. Keep a watch glass of KOH next to one plant (KOH absorbs CO₂).\n• Cover both plants with bell jars and seal the bottoms with Vaseline (airtight).\n• Keep both in sunlight for a few hours.\n• Take one leaf from each plant and do the starch test (boil in water, then alcohol, then add iodine).\nObservation: the leaf from the plant with KOH does not turn blue-black; the leaf from the other plant turns blue-black.\nConclusion: without CO₂ no starch is made. So carbon dioxide is essential for photosynthesis.",
    "explanation": {
     "en": null,
     "te": null
@@ -69,12 +69,12 @@
    "chapter": "5. Life Processes",
    "level": 1,
    "marks": 4,
-   "question": "Ravi and Raju are close friends and are preparing for the SSC exams. Ravi thinks smoking relaxes him, but Raju says yoga is better. Who is incorrect? How can you make him aware of the truth?",
+   "question": "Ravi thinks smoking relaxes him, but Raju says yoga is better. Who is incorrect? How can you make him aware of the truth?",
    "options": null,
    "page": 12,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Ravi is incorrect.\nTell him the facts:\n• Tobacco smoke contains nicotine, tar and carbon monoxide. Nicotine is addictive and only gives a short false feeling of relief.\n• Smoke damages the cilia and alveoli of the lungs, causing bronchitis, breathlessness and lung cancer.\n• Carbon monoxide reduces the oxygen-carrying capacity of blood, so he will feel tired, not relaxed.\n• Yoga and breathing exercises improve lung capacity, reduce stress and help concentration — useful before exams.",
    "explanation": {
     "en": null,
     "te": null
@@ -86,12 +86,12 @@
    "chapter": "5. Life Processes",
    "level": 1,
    "marks": 4,
-   "question": "Radha said that plants do not excrete waste, but Raghu had a different opinion that plants can manage their waste. How do you resolve this conflict of opinion?",
+   "question": "Radha says plants do not excrete waste; Raghu says plants can manage their waste. Resolve this.",
    "options": null,
    "page": 12,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Raghu is correct. Plants produce wastes and get rid of them in different ways:\n• Extra water is removed by transpiration; oxygen (and CO₂ at night) through stomata.\n• Many wastes are stored in old leaves, which fall off, or in the bark.\n• Some wastes are stored as resins and gums, especially in old xylem.\n• Some wastes are released into the soil around the roots.",
    "explanation": {
     "en": null,
     "te": null
@@ -103,12 +103,12 @@
    "chapter": "5. Life Processes",
    "level": 1,
    "marks": 4,
-   "question": "Moksha said that photosynthesis occurred during daytime and respiration occurred only during night-time in plants, but Revathi had a different opinion on this. How do you resolve this conflict?",
+   "question": "Moksha says photosynthesis happens in the day and respiration only at night; Revathi disagrees. Resolve this.",
    "options": null,
    "page": 12,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Revathi is correct.\n• Photosynthesis needs sunlight, so it happens only in the daytime.\n• Respiration goes on all the time — day and night — in every living cell, because cells always need energy.\n• In daytime, photosynthesis is faster than respiration, so plants give out more oxygen than they use. At night only respiration happens, so plants give out CO₂.",
    "explanation": {
     "en": null,
     "te": null
@@ -120,12 +120,12 @@
    "chapter": "5. Life Processes",
    "level": 1,
    "marks": 4,
-   "question": "One student said digestion begins in the mouth; another student argued that digestion begins in the stomach. What is your opinion? How do you resolve this argument?",
+   "question": "One student says digestion begins in the mouth; another says it begins in the stomach. What is your opinion?",
    "options": null,
    "page": 12,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Digestion begins in the mouth.\n• Teeth break the food into small pieces (mechanical digestion).\n• Saliva contains salivary amylase, which starts breaking starch into sugar (chemical digestion).\n• In the stomach, digestion of proteins begins with pepsin, but carbohydrate digestion has already started in the mouth.\n• The saliva–starch experiment proves this.",
    "explanation": {
     "en": null,
     "te": null
@@ -137,12 +137,12 @@
    "chapter": "5. Life Processes",
    "level": 1,
    "marks": 4,
-   "question": "Ramesh said that plants need only carbon dioxide and no oxygen, whereas Priya said that plants require oxygen also. How do you resolve this conflict of opinion?",
+   "question": "Ramesh says plants need only CO₂ and no oxygen; Priya says plants need oxygen too. Resolve this.",
    "options": null,
    "page": 12,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Priya is correct.\n• Plants use CO₂ for photosynthesis to make food.\n• But like all living things, plant cells respire all the time. Respiration needs oxygen to break down glucose and release energy.\n• Roots also take oxygen from the air spaces in soil; that is why waterlogged plants can die.",
    "explanation": {
     "en": null,
     "te": null
@@ -159,7 +159,7 @@
    "page": 12,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Autotrophic: organisms make their own food. Heterotrophic: organisms depend on others for food.\nAutotrophic: needs chlorophyll and sunlight. Heterotrophic: no chlorophyll needed.\nAutotrophic: raw materials are CO₂ and water. Heterotrophic: food is taken ready-made from plants or animals.\nAutotrophic: these organisms are producers. Heterotrophic: these are consumers.\nExamples: green plants, algae — animals, fungi, Amoeba.",
    "explanation": {
     "en": null,
     "te": null
@@ -171,12 +171,12 @@
    "chapter": "5. Life Processes",
    "level": 1,
    "marks": 4,
-   "question": "Write the differences between aerobic respiration and anaerobic respiration.",
+   "question": "Write the differences between aerobic and anaerobic respiration.",
    "options": null,
    "page": 12,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Aerobic: takes place in the presence of oxygen. Anaerobic: takes place without oxygen.\nAerobic: glucose is broken down completely. Anaerobic: glucose is broken down partly.\nAerobic: end products are CO₂ and water. Anaerobic: ethanol and CO₂ (yeast) or lactic acid (muscles).\nAerobic: releases more energy. Anaerobic: releases less energy.\nAerobic: occurs in cytoplasm and mitochondria. Anaerobic: occurs only in the cytoplasm.",
    "explanation": {
     "en": null,
     "te": null
@@ -193,7 +193,7 @@
    "page": 12,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Arteries carry blood away from the heart. Veins carry blood to the heart.\nArteries carry oxygenated blood (except the pulmonary artery). Veins carry deoxygenated blood (except the pulmonary vein).\nArteries have thick, elastic walls. Veins have thin walls.\nArteries have no valves. Veins have valves to stop backflow.\nBlood in arteries flows under high pressure. Blood in veins flows under low pressure.",
    "explanation": {
     "en": null,
     "te": null
@@ -210,7 +210,7 @@
    "page": 12,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Xylem carries water and minerals. Phloem carries food (sugars) made in leaves.\nXylem transport is one way — from roots upwards. Phloem transport is in both directions.\nXylem is made mostly of dead cells (vessels and tracheids). Phloem is made of living cells (sieve tubes and companion cells).\nXylem transport is driven by transpiration pull and root pressure. Phloem transport (translocation) uses energy from ATP.",
    "explanation": {
     "en": null,
     "te": null
@@ -227,7 +227,7 @@
    "page": 12,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Blood is red because of haemoglobin. Lymph is colourless.\nBlood contains RBCs, WBCs and platelets. Lymph has no RBCs; it has lymphocytes.\nBlood flows in arteries, veins and capillaries. Lymph flows in lymph vessels.\nBlood carries oxygen, food and wastes. Lymph carries digested fats and drains extra tissue fluid back into blood.\nBlood flows fast, pumped by the heart. Lymph flows slowly.",
    "explanation": {
     "en": null,
     "te": null
@@ -244,7 +244,7 @@
    "page": 12,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Draw a stomatal pore between two bean-shaped guard cells, with epidermal cells around them.\nLabels: guard cells, stomatal pore, chloroplasts (in guard cells), nucleus, epidermal cells.\nDraw two views if possible: open stoma and closed stoma.",
    "explanation": {
     "en": null,
     "te": null
@@ -256,12 +256,12 @@
    "chapter": "5. Life Processes",
    "level": 1,
    "marks": 4,
-   "question": "Draw a neat labelled diagram of nutrition stages in Amoeba.",
+   "question": "Draw a neat labelled diagram of the stages of nutrition in Amoeba.",
    "options": null,
    "page": 12,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Draw 4 stages in a row:\n• (1) Amoeba with pseudopodia approaching a food particle.\n• (2) Pseudopodia surrounding the food.\n• (3) Food enclosed in a food vacuole.\n• (4) Food digested and undigested waste thrown out.\nLabels: pseudopodia, food particle, food vacuole, nucleus, cytoplasm.",
    "explanation": {
     "en": null,
     "te": null
@@ -278,7 +278,7 @@
    "page": 12,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Draw two bean-shaped kidneys, each with a ureter going down to the urinary bladder, and the urethra below the bladder.\nLabels: renal artery, renal vein, aorta, vena cava, left kidney, right kidney, ureter, urinary bladder, urethra.",
    "explanation": {
     "en": null,
     "te": null
@@ -295,7 +295,7 @@
    "page": 12,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "How does smoking or air pollution damage our lungs?\nWhich breathing exercises or habits keep the lungs strong?",
    "explanation": {
     "en": null,
     "te": null
@@ -307,12 +307,12 @@
    "chapter": "5. Life Processes",
    "level": 1,
    "marks": 2,
-   "question": "If you have a chance for an interview with a cardiologist what questions would you prepare?",
+   "question": "If you interview a cardiologist, what questions would you prepare?",
    "options": null,
    "page": 12,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "What food habits keep the heart healthy?\nWhat are the early signs of a heart attack, and how can we prevent heart disease?",
    "explanation": {
     "en": null,
     "te": null
@@ -329,7 +329,7 @@
    "page": 12,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "How much water should we drink every day for healthy kidneys?\nWhat causes kidney stones and kidney failure, and how can we prevent them?",
    "explanation": {
     "en": null,
     "te": null
@@ -346,7 +346,7 @@
    "page": 14,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "In the small intestine, bile from the liver breaks large fat globules into small droplets (emulsification).\nLipase from pancreatic juice and intestinal juice then breaks the fats into fatty acids and glycerol.",
    "explanation": {
     "en": null,
     "te": null
@@ -363,7 +363,7 @@
    "page": 14,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Heart — the pump.\nBlood vessels — arteries, veins and capillaries; and blood (plasma, RBCs, WBCs, platelets). Lymph also helps in transport.",
    "explanation": {
     "en": null,
     "te": null
@@ -380,7 +380,7 @@
    "page": 14,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Exchange of gases: CO₂ enters for photosynthesis and O₂ goes out (and the reverse in respiration).\nLoss of water vapour by transpiration, which helps pull water up from the roots.",
    "explanation": {
     "en": null,
     "te": null
@@ -397,7 +397,7 @@
    "page": 14,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Hydrochloric acid",
    "explanation": {
     "en": null,
     "te": null
@@ -414,7 +414,7 @@
    "page": 14,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Adenosine triphosphate",
    "explanation": {
     "en": null,
     "te": null
@@ -431,7 +431,7 @@
    "page": 14,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Adenosine diphosphate",
    "explanation": {
     "en": null,
     "te": null
@@ -448,7 +448,7 @@
    "page": 14,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Potassium hydroxide (it absorbs CO₂).",
    "explanation": {
     "en": null,
     "te": null
@@ -460,12 +460,12 @@
    "chapter": "5. Life Processes",
    "level": 1,
    "marks": 1,
-   "question": "The xylem in plants is responsible for transport of __________.",
+   "question": "The xylem in plants is responsible for transport of ______.",
    "options": null,
    "page": 14,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "water and minerals",
    "explanation": {
     "en": null,
     "te": null
@@ -477,12 +477,12 @@
    "chapter": "5. Life Processes",
    "level": 1,
    "marks": 1,
-   "question": "In which form is energy derived from the food stored in animals?",
+   "question": "In which form is energy from food stored in animals?",
    "options": null,
    "page": 14,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "As ATP in the cells (extra food is stored as glycogen and fat).",
    "explanation": {
     "en": null,
     "te": null
@@ -499,7 +499,7 @@
    "page": 14,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Sunlight, chlorophyll, carbon dioxide and water.",
    "explanation": {
     "en": null,
     "te": null
@@ -516,7 +516,7 @@
    "page": 14,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Glucose (carbohydrate), oxygen and water.",
    "explanation": {
     "en": null,
     "te": null
@@ -528,12 +528,12 @@
    "chapter": "5. Life Processes",
    "level": 1,
    "marks": 1,
-   "question": "Give examples for parasitic nutrition.",
+   "question": "Give examples of parasitic nutrition.",
    "options": null,
    "page": 14,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Cuscuta (dodder), tapeworm, lice.",
    "explanation": {
     "en": null,
     "te": null
@@ -545,12 +545,12 @@
    "chapter": "5. Life Processes",
    "level": 1,
    "marks": 1,
-   "question": "Name the enzymes that acts on proteins.",
+   "question": "Name the enzymes that act on proteins.",
    "options": null,
    "page": 14,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Pepsin (stomach) and trypsin (pancreatic juice).",
    "explanation": {
     "en": null,
     "te": null
@@ -567,7 +567,7 @@
    "page": 14,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Bile.",
    "explanation": {
     "en": null,
     "te": null
@@ -584,7 +584,7 @@
    "page": 14,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Holozoic nutrition.",
    "explanation": {
     "en": null,
     "te": null
@@ -601,7 +601,7 @@
    "page": 14,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Earthworm and frog.",
    "explanation": {
     "en": null,
     "te": null
@@ -618,7 +618,7 @@
    "page": 14,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "6CO₂ + 12H₂O → C₆H₁₂O₆ + 6O₂ + 6H₂O (in the presence of sunlight and chlorophyll)",
    "explanation": {
     "en": null,
     "te": null
@@ -630,12 +630,12 @@
    "chapter": "5. Life Processes",
    "level": 1,
    "marks": 1,
-   "question": "What are the fluids present in our body that help in transportation?",
+   "question": "What fluids in our body help in transportation?",
    "options": null,
    "page": 14,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Blood and lymph.",
    "explanation": {
     "en": null,
     "te": null
@@ -652,7 +652,7 @@
    "page": 14,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Nephron.",
    "explanation": {
     "en": null,
     "te": null
@@ -669,7 +669,7 @@
    "page": 14,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Guard cells.",
    "explanation": {
     "en": null,
     "te": null
@@ -719,14 +719,12 @@
    "chapter": "5. Life Processes",
    "level": 1,
    "marks": 1,
-   "question": "Identify the given picture and name the instrument:",
+   "question": "Identify the picture and name the instrument: a mercury column with a cuff and rubber bulb.",
    "options": null,
    "page": 14,
-   "flags": [
-    "needs-image"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Sphygmomanometer — used to measure blood pressure.",
    "explanation": {
     "en": null,
     "te": null
@@ -806,12 +804,12 @@
    "chapter": "5. Life Processes",
    "level": 1,
    "marks": 1,
-   "question": "A runner breathes normally while jogging, but he breathes rapidly and feels muscle cramps after sprinting. Why does this change occur in the situation?",
+   "question": "A runner breathes fast and gets muscle cramps after sprinting. Why?",
    "options": null,
    "page": 16,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Muscles need more energy than the oxygen supply allows, so they respire anaerobically and lactic acid builds up, causing cramps.",
    "explanation": {
     "en": null,
     "te": null
@@ -840,12 +838,12 @@
    "chapter": "5. Life Processes",
    "level": 2,
    "marks": 8,
-   "question": "Describe the procedure followed by you to prove that exhaled air has more carbon dioxide than inhaled air.",
+   "question": "Describe the procedure to prove that exhaled air has more carbon dioxide than inhaled air.",
    "options": null,
    "page": 16,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Aim: To show that exhaled air contains more CO₂.\nMaterials: two test tubes, fresh lime water, a syringe or pichkari, a drinking straw (or delivery tubes).\nProcedure:\n• Take equal amounts of fresh lime water in test tubes A and B.\n• Blow your exhaled breath through a straw into the lime water in tube A.\n• Pass ordinary air (inhaled air) through the lime water in tube B using a syringe or pichkari.\n• Note how quickly each tube turns milky.\nObservation: lime water in tube A turns milky very quickly; in tube B it takes a long time.\nConclusion: CO₂ turns lime water milky. Exhaled air turns it milky faster, so exhaled air has more carbon dioxide than inhaled air.",
    "explanation": {
     "en": null,
     "te": null
@@ -857,12 +855,12 @@
    "chapter": "5. Life Processes",
    "level": 2,
    "marks": 8,
-   "question": "Describe an activity followed by you to observe transpiration in plants.",
+   "question": "Describe an activity to observe transpiration in plants.",
    "options": null,
    "page": 16,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Aim: To show that plants lose water through their leaves.\nMaterials: a potted plant with leaves, a polythene bag, a thread, water.\nProcedure:\n• Water the potted plant.\n• Cover a leafy branch (or the whole plant above the soil) with a transparent polythene bag and tie it.\n• Keep the plant in sunlight for 2–3 hours.\n• As a control, cover a leafless stick in the same way.\nObservation: water droplets collect on the inner side of the bag over the leaves; none in the control.\nConclusion: plants lose water as vapour through the stomata of leaves. This is transpiration. It helps pull water up and cools the plant.",
    "explanation": {
     "en": null,
     "te": null
@@ -874,12 +872,12 @@
    "chapter": "5. Life Processes",
    "level": 2,
    "marks": 8,
-   "question": "What is fermentation? In which organism can we observe it? Write an activity to observe it?",
+   "question": "What is fermentation? In which organism can we observe it? Write an activity to observe it.",
    "options": null,
    "page": 16,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Fermentation: the breakdown of glucose without oxygen into ethanol and carbon dioxide, releasing a little energy. It is seen in yeast.\nMaterials: yeast, sugar solution, a conical flask, a delivery tube, a test tube with lime water.\nProcedure:\n• Dissolve sugar in water in the flask and add some yeast.\n• Close the flask with a cork having a delivery tube; dip the other end in lime water.\n• Keep the setup in a warm place for 1–2 days.\nObservation: bubbles pass into the lime water, which turns milky; the flask smells of alcohol.\nConclusion: yeast respires anaerobically and produces ethanol and CO₂: glucose → ethanol + carbon dioxide + energy.",
    "explanation": {
     "en": null,
     "te": null
@@ -891,12 +889,12 @@
    "chapter": "5. Life Processes",
    "level": 2,
    "marks": 4,
-   "question": "Riya said that Amoeba has holozoic nutrition, but Rafi said that humans have holozoic nutrition. Which statement is correct? Justify your answer.",
+   "question": "Riya says Amoeba has holozoic nutrition; Rafi says humans have holozoic nutrition. Which is correct?",
    "options": null,
    "page": 16,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Both statements are correct.\n• Holozoic nutrition means taking in solid food, then digesting, absorbing, using it and throwing out the waste.\n• Amoeba takes in food by pseudopodia into a food vacuole and digests it there.\n• Humans take food through the mouth and digest it in the alimentary canal.\n• So both are holozoic, though the organs are different.",
    "explanation": {
     "en": null,
     "te": null
@@ -908,12 +906,12 @@
    "chapter": "5. Life Processes",
    "level": 2,
    "marks": 4,
-   "question": "Seema said that all organ donation occurs just after the donor has died, but Rama said that some organs can be donated while the donor is alive. How do you resolve the conflict?",
+   "question": "Seema says organ donation occurs only after death; Rama says some organs can be donated by living people. Resolve this.",
    "options": null,
    "page": 16,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Rama is correct.\n• A living person can donate one kidney, a part of the liver, bone marrow and blood, because the body can manage with the rest.\n• Organs like the heart, lungs, corneas and both kidneys are donated after death (or brain death).\n• Organ donation saves lives; we should support it.",
    "explanation": {
     "en": null,
     "te": null
@@ -942,12 +940,12 @@
    "chapter": "5. Life Processes",
    "level": 2,
    "marks": 4,
-   "question": "Write the differences between single circulation and double circulation of blood.",
+   "question": "Write the differences between single and double circulation.",
    "options": null,
    "page": 16,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Single: blood passes through the heart once in one full cycle. Double: blood passes through the heart twice in one cycle.\nSingle: seen in fishes. Double: seen in birds and mammals.\nSingle: the heart has 2 chambers. Double: the heart has 4 chambers in birds and mammals.\nSingle: blood reaches the body at low pressure. Double: oxygenated and deoxygenated blood are kept fully separate, so the body gets oxygen efficiently.",
    "explanation": {
     "en": null,
     "te": null
@@ -959,12 +957,12 @@
    "chapter": "5. Life Processes",
    "level": 2,
    "marks": 4,
-   "question": "Write the difference between excretion in plants and animals.",
+   "question": "Write the differences between excretion in plants and animals.",
    "options": null,
    "page": 16,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Plants have no special excretory organs. Animals have excretory organs like kidneys.\nPlants store wastes in leaves, bark, resins and gums. Animals remove wastes as urine, sweat and CO₂.\nPlants remove extra water by transpiration. Animals remove water through urine and sweat.\nIn plants, excretion is slow. In animals, excretion is fast and regular.",
    "explanation": {
     "en": null,
     "te": null
@@ -981,7 +979,7 @@
    "page": 16,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Structure: alveoli are tiny balloon-like air sacs in the lungs. Nephrons are tiny tubules in the kidneys, each with a Bowman's capsule and glomerulus.\nBoth have very thin walls and are surrounded by a dense network of blood capillaries.\nFunction: alveoli exchange gases — O₂ into blood and CO₂ out. Nephrons filter blood and form urine.\nBoth give a very large surface area for exchange (millions of alveoli and about a million nephrons in each kidney).",
    "explanation": {
     "en": null,
     "te": null
@@ -998,7 +996,7 @@
    "page": 16,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Draw the alimentary canal from mouth to anus with the glands beside it.\nLabels: mouth, salivary glands, oesophagus, liver, gall bladder, stomach, pancreas, small intestine, large intestine, appendix, rectum, anus.",
    "explanation": {
     "en": null,
     "te": null
@@ -1015,7 +1013,7 @@
    "page": 16,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Draw a cup-shaped Bowman's capsule holding a knot of capillaries, followed by a long coiled tubule opening into a collecting duct.\nLabels: Bowman's capsule, glomerulus, afferent arteriole (from renal artery), efferent arteriole, tubule, capillary network, collecting duct.",
    "explanation": {
     "en": null,
     "te": null
@@ -1027,12 +1025,12 @@
    "chapter": "5. Life Processes",
    "level": 2,
    "marks": 2,
-   "question": "Write two questions you want to ask a physician to know more about haemoglobin.",
+   "question": "Write two questions to ask a physician about haemoglobin.",
    "options": null,
    "page": 16,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "What is the normal haemoglobin level for teenagers?\nWhich foods help increase haemoglobin and prevent anaemia?",
    "explanation": {
     "en": null,
     "te": null
@@ -1049,7 +1047,7 @@
    "page": 18,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Extra water and gases are removed through stomata by transpiration and diffusion.\nOther wastes are stored in old leaves (which fall off), bark, or as resins and gums, or released into the soil.",
    "explanation": {
     "en": null,
     "te": null
@@ -1066,7 +1064,7 @@
    "page": 18,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "A machine used for dialysis when the kidneys fail.\nBlood is passed through tubes in a dialysing fluid; wastes like urea diffuse out and the clean blood is returned to the body.",
    "explanation": {
     "en": null,
     "te": null
@@ -1078,12 +1076,12 @@
    "chapter": "5. Life Processes",
    "level": 2,
    "marks": 2,
-   "question": "Why are the walls of the ventricles thicker than atria?",
+   "question": "Why are the walls of the ventricles thicker than the atria?",
    "options": null,
    "page": 18,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Ventricles have to pump blood with high force to the whole body and lungs.\nAtria only push blood into the ventricles nearby, so they need thinner walls.",
    "explanation": {
     "en": null,
     "te": null
@@ -1095,12 +1093,12 @@
    "chapter": "5. Life Processes",
    "level": 2,
    "marks": 2,
-   "question": "Write the process of digestion in amoeba.",
+   "question": "Write the process of digestion in Amoeba.",
    "options": null,
    "page": 18,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Amoeba surrounds the food with pseudopodia and takes it into a food vacuole.\nEnzymes digest the food inside the vacuole; digested food diffuses into the cytoplasm and the waste is thrown out.",
    "explanation": {
     "en": null,
     "te": null
@@ -1112,12 +1110,12 @@
    "chapter": "5. Life Processes",
    "level": 2,
    "marks": 1,
-   "question": "Write the formula of Glucose.",
+   "question": "Write the formula of glucose.",
    "options": null,
    "page": 18,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "C₆H₁₂O₆",
    "explanation": {
     "en": null,
     "te": null
@@ -1129,12 +1127,12 @@
    "chapter": "5. Life Processes",
    "level": 2,
    "marks": 1,
-   "question": "In which form are carbohydrates are stored in plants?",
+   "question": "In which form are carbohydrates stored in plants?",
    "options": null,
    "page": 18,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Starch.",
    "explanation": {
     "en": null,
     "te": null
@@ -1151,7 +1149,7 @@
    "page": 18,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Ethanol and CO₂ (in yeast) or lactic acid (in muscles), with a little energy.",
    "explanation": {
     "en": null,
     "te": null
@@ -1168,7 +1166,7 @@
    "page": 18,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Ethanol and carbon dioxide.",
    "explanation": {
     "en": null,
     "te": null
@@ -1185,7 +1183,7 @@
    "page": 18,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Xylem and phloem.",
    "explanation": {
     "en": null,
     "te": null
@@ -1197,12 +1195,12 @@
    "chapter": "5. Life Processes",
    "level": 2,
    "marks": 1,
-   "question": "Which process is involved in the removal of waste in unicellular organisms?",
+   "question": "Which process removes waste in unicellular organisms?",
    "options": null,
    "page": 18,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Diffusion through the cell surface.",
    "explanation": {
     "en": null,
     "te": null
@@ -1214,12 +1212,12 @@
    "chapter": "5. Life Processes",
    "level": 2,
    "marks": 1,
-   "question": "What are the nitrogenous waste products removed from the blood by the kidneys?",
+   "question": "What nitrogenous wastes are removed from the blood by the kidneys?",
    "options": null,
    "page": 18,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Urea and uric acid.",
    "explanation": {
     "en": null,
     "te": null
@@ -1248,12 +1246,12 @@
    "chapter": "5. Life Processes",
    "level": 2,
    "marks": 1,
-   "question": "Some desert plants take up carbon dioxide at night and keep their stomata closed during the day to prevent water loss. How do you relate this to photosynthesis?",
+   "question": "Some desert plants take up CO₂ at night and keep stomata closed in the day. Relate this to photosynthesis.",
    "options": null,
    "page": 18,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "They store the CO₂ taken at night and use it in photosynthesis during the day, so they can make food while saving water.",
    "explanation": {
     "en": null,
     "te": null
@@ -1282,12 +1280,12 @@
    "chapter": "5. Life Processes",
    "level": 2,
    "marks": 1,
-   "question": "Goats have a longer small intestine, whereas tigers have a shorter small intestine. How do you relate this to their food habits?",
+   "question": "Goats have a longer small intestine than tigers. Relate this to their food habits.",
    "options": null,
    "page": 18,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Goats eat grass, whose cellulose takes a long time to digest, so they need a longer intestine. Tigers eat meat, which digests easily.",
    "explanation": {
     "en": null,
     "te": null
@@ -1299,12 +1297,12 @@
    "chapter": "6. Control And Coordination",
    "level": 1,
    "marks": 8,
-   "question": "Describe the procedure you followed to demonstrate phototropism in plants?",
+   "question": "Describe the procedure to demonstrate phototropism in plants.",
    "options": null,
    "page": 18,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Aim: To show that plant shoots grow towards light.\nMaterials: a potted seedling (or seeds in a pot), a cardboard box with a small hole on one side, water.\nProcedure:\n• Grow a seedling in a pot until it is a few centimetres tall.\n• Place it inside the box so that light enters only through the small hole on one side.\n• Water it and leave it for 4–5 days.\n• Open the box and observe the direction of the shoot.\nObservation: the shoot bends and grows towards the hole (light). The roots grow away from the light.\nConclusion: the shoot shows positive phototropism. Auxin moves to the shaded side and makes those cells grow longer, so the shoot bends towards light.",
    "explanation": {
     "en": null,
     "te": null
@@ -1316,12 +1314,12 @@
    "chapter": "6. Control And Coordination",
    "level": 1,
    "marks": 8,
-   "question": "How is the structure of neuron suitable for the transmission of information? Analyze your answer?",
+   "question": "How is the structure of a neuron suitable for transmitting information? Analyse.",
    "options": null,
    "page": 18,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "A neuron is the structural and functional unit of the nervous system. Its parts suit its work:\n• Dendrites: many branched fibres that pick up information (stimuli) from other neurons or receptors.\n• Cell body (cyton): has the nucleus; it receives the signal from the dendrites and sends it on.\n• Axon: a long fibre that carries the impulse quickly to distant parts, sometimes up to a metre long.\n• Myelin sheath around the axon insulates it and speeds up the impulse.\n• Nerve endings at the end of the axon release chemicals into the synapse, passing the signal to the next neuron.\nSo information moves one way: dendrite → cell body → axon → nerve ending → next neuron, as an electrical impulse that becomes a chemical signal at the synapse.\n(Draw a neuron and label dendrites, cell body, nucleus, axon, myelin sheath, nerve endings.)",
    "explanation": {
     "en": null,
     "te": null
@@ -1333,12 +1331,12 @@
    "chapter": "6. Control And Coordination",
    "level": 1,
    "marks": 8,
-   "question": "How do you analyze the differences between stimulus and response?",
+   "question": "Analyse the differences between stimulus and response.",
    "options": null,
    "page": 18,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Stimulus: a change in the surroundings (or inside the body) that an organism can detect. Response: the reaction of the organism to that change.\nA stimulus is detected by receptors (sense organs). A response is produced by effectors (muscles or glands).\nA stimulus comes first. The response comes after it.\nExamples:\n• Touching a hot object (stimulus) → pulling the hand back (response).\n• Bright light (stimulus) → pupil becomes small (response).\n• Touch (stimulus) → leaves of touch-me-not fold (response).\n• Light from one side (stimulus) → shoot bends towards it (response).\nLiving things survive because they respond correctly to stimuli; coordination between the nervous and hormonal systems makes this possible.",
    "explanation": {
     "en": null,
     "te": null
@@ -1355,7 +1353,7 @@
    "page": 18,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "A synapse is the small gap between the nerve ending of one neuron and the dendrite of the next neuron.\nWhat happens:\n• The electrical impulse reaches the end of the axon.\n• The nerve ending releases chemicals (neurotransmitters).\n• These chemicals cross the gap and start a new electrical impulse in the dendrite of the next neuron.\n• So the signal is passed on in one direction only.",
    "explanation": {
     "en": null,
     "te": null
@@ -1367,12 +1365,12 @@
    "chapter": "6. Control And Coordination",
    "level": 1,
    "marks": 4,
-   "question": "What are the differences between voluntary actions and involuntary actions?",
+   "question": "What are the differences between voluntary and involuntary actions?",
    "options": null,
    "page": 18,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Voluntary actions are done by our will. Involuntary actions happen without our will.\nVoluntary actions are controlled by the cerebrum (forebrain). Involuntary actions are controlled by the mid-brain and hind-brain (medulla).\nVoluntary actions can be started or stopped as we wish. Involuntary actions cannot be controlled consciously.\nExamples: walking, writing, talking — heartbeat, breathing, salivation.",
    "explanation": {
     "en": null,
     "te": null
@@ -1389,7 +1387,7 @@
    "page": 18,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "A receptor detects a stimulus. An effector carries out the response.\nReceptors are in sense organs (eye, ear, nose, tongue, skin). Effectors are muscles and glands.\nReceptors send impulses through sensory neurons. Effectors receive impulses through motor neurons.\nExample: skin feels heat (receptor) — arm muscle pulls the hand away (effector).",
    "explanation": {
     "en": null,
     "te": null
@@ -1401,12 +1399,12 @@
    "chapter": "6. Control And Coordination",
    "level": 1,
    "marks": 4,
-   "question": "Write the differences between Reflex actions and Involuntary actions.",
+   "question": "Write the differences between reflex actions and involuntary actions.",
    "options": null,
    "page": 18,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Reflex actions are sudden responses to a stimulus. Involuntary actions are continuous body activities.\nReflex actions are mostly controlled by the spinal cord. Involuntary actions are controlled by the mid-brain and medulla.\nReflex actions are very quick and protect us from danger. Involuntary actions are slower and keep the body working.\nExamples: pulling the hand from a hot object, knee jerk — heartbeat, breathing, digestion.",
    "explanation": {
     "en": null,
     "te": null
@@ -1423,7 +1421,7 @@
    "page": 18,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Responses to danger would be slow, because signals would have to travel to the brain and back. We could get hurt before reacting.\nThe brain would be overloaded; quick reflexes by the spinal cord and control by hormones save time and work.",
    "explanation": {
     "en": null,
     "te": null
@@ -1440,7 +1438,7 @@
    "page": 18,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "The shoot will not bend towards light, because the tip makes auxin.\nWithout auxin, the shoot stops growing longer and does not show phototropism.",
    "explanation": {
     "en": null,
     "te": null
@@ -1457,7 +1455,7 @@
    "page": 18,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "It cannot do photosynthesis, so it uses up its stored food.\nThe stem becomes long, thin and weak, the leaves turn yellow (no chlorophyll), and finally the plant may die.",
    "explanation": {
     "en": null,
     "te": null
@@ -1474,7 +1472,7 @@
    "page": 18,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "The person loses body balance and posture.\nVoluntary actions like walking in a straight line, riding a bicycle or picking up a pencil become shaky and imprecise.",
    "explanation": {
     "en": null,
     "te": null
@@ -1491,7 +1489,7 @@
    "page": 18,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "The stem bends and grows upwards (negative geotropism).\nThe roots bend and grow downwards (positive geotropism).",
    "explanation": {
     "en": null,
     "te": null
@@ -1508,7 +1506,7 @@
    "page": 20,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Where are auxins made in a plant, and how do they help the shoot bend towards light?\nWhat happens to plant growth if auxins are removed or added?",
    "explanation": {
     "en": null,
     "te": null
@@ -1525,7 +1523,7 @@
    "page": 20,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Why does a lack of insulin increase blood sugar and cause diabetes?\nHow can diabetes be controlled through diet, exercise and medicine?",
    "explanation": {
     "en": null,
     "te": null
@@ -1537,12 +1535,12 @@
    "chapter": "6. Control And Coordination",
    "level": 1,
    "marks": 2,
-   "question": "What questions would you ask your teacher to know more about reflex actions?",
+   "question": "What questions would you ask your teacher about reflex actions?",
    "options": null,
    "page": 20,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Why are reflex actions controlled by the spinal cord and not the brain?\nWhat is the path of a reflex arc from the stimulus to the response?",
    "explanation": {
     "en": null,
     "te": null
@@ -1554,12 +1552,12 @@
    "chapter": "6. Control And Coordination",
    "level": 1,
    "marks": 2,
-   "question": "“All body functions were controlled only by the brain.” Do you agree? Support your answer.",
+   "question": "\"All body functions are controlled only by the brain.\" Do you agree?",
    "options": null,
    "page": 20,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "No. Reflex actions are controlled by the spinal cord.\nMany functions like growth, sugar level and metabolism are controlled by hormones from endocrine glands.",
    "explanation": {
     "en": null,
     "te": null
@@ -1588,12 +1586,12 @@
    "chapter": "6. Control And Coordination",
    "level": 1,
    "marks": 2,
-   "question": "The 10th class science club students are interested to participate in a science fest in their school by showing different tropic movements of plants. How should they prepare for this fest?",
+   "question": "Science club students want to show tropic movements at a science fest. How should they prepare?",
    "options": null,
    "page": 20,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Grow seedlings a week earlier: one in a box with a hole (phototropism), one kept horizontal (geotropism), one near water (hydrotropism), and a climber near a stick (thigmotropism).\nLabel each model, keep charts explaining auxin, and divide members to explain each experiment.",
    "explanation": {
     "en": null,
     "te": null
@@ -1605,12 +1603,12 @@
    "chapter": "6. Control And Coordination",
    "level": 1,
    "marks": 2,
-   "question": "NGC club students want to grow some plants showing tropic movements in their school garden. How do they prepare their garden to get better results?",
+   "question": "Eco club students want to grow plants showing tropic movements in the school garden. How do they prepare?",
    "options": null,
    "page": 20,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Plant climbers (beans, gourds) beside sticks or a fence to show thigmotropism; plant some near a wall with light from one side to show phototropism.\nWater regularly, observe daily, record changes with photos, and put labels for visitors.",
    "explanation": {
     "en": null,
     "te": null
@@ -1624,15 +1622,15 @@
    "marks": 1,
    "question": "The structural and functional unit of the nervous system is",
    "options": [
-    "Brain.",
-    "Neuron.",
-    "Spinal cord.",
-    "Nerve."
+    "Brain",
+    "Neuron",
+    "Spinal cord",
+    "Nerve"
    ],
    "page": 20,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "B) Neuron",
    "explanation": {
     "en": null,
     "te": null
@@ -1644,17 +1642,17 @@
    "chapter": "6. Control And Coordination",
    "level": 1,
    "marks": 1,
-   "question": "Which part of the brain control thinking and reasoning?",
+   "question": "Which part of the brain controls thinking and reasoning?",
    "options": [
-    "Cerebellum.",
+    "Cerebellum",
     "Medulla oblongata",
-    "Cerebrum.",
-    "Hypothalamus."
+    "Cerebrum",
+    "Hypothalamus"
    ],
    "page": 20,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "C) Cerebrum",
    "explanation": {
     "en": null,
     "te": null
@@ -1666,7 +1664,7 @@
    "chapter": "6. Control And Coordination",
    "level": 1,
    "marks": 1,
-   "question": "The gap between the two neurons.",
+   "question": "The gap between two neurons is",
    "options": [
     "Axon",
     "Synapse",
@@ -1676,7 +1674,7 @@
    "page": 20,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "B) Synapse",
    "explanation": {
     "en": null,
     "te": null
@@ -1688,17 +1686,17 @@
    "chapter": "6. Control And Coordination",
    "level": 1,
    "marks": 1,
-   "question": "Which part of the brain maintains the posture and balance of the body as well as precision of voluntary actions?",
+   "question": "Which part of the brain maintains posture, balance and precision of voluntary actions?",
    "options": [
     "Cerebrum",
     "Cerebellum",
     "Hypothalamus",
-    "Diencephalon."
+    "Diencephalon"
    ],
    "page": 20,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "B) Cerebellum",
    "explanation": {
     "en": null,
     "te": null
@@ -1710,7 +1708,7 @@
    "chapter": "6. Control And Coordination",
    "level": 1,
    "marks": 1,
-   "question": "If a potted plant in kept in a dark room with a single small window letting in sunlight, the shoot bends towards the light which plant hormone is primarily responsible for this growth?",
+   "question": "A potted plant in a dark room bends towards a small window. Which hormone is mainly responsible?",
    "options": [
     "Auxin",
     "Gibberellin",
@@ -1720,7 +1718,7 @@
    "page": 20,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "A) Auxin",
    "explanation": {
     "en": null,
     "te": null
@@ -1732,7 +1730,7 @@
    "chapter": "6. Control And Coordination",
    "level": 1,
    "marks": 1,
-   "question": "A climber plant grows by coiling around a nearby stick. Which stimulus causes this response?",
+   "question": "A climber coils around a stick. Which stimulus causes this?",
    "options": [
     "Light",
     "Water",
@@ -1742,7 +1740,7 @@
    "page": 20,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "C) Touch",
    "explanation": {
     "en": null,
     "te": null
@@ -1754,7 +1752,7 @@
    "chapter": "6. Control And Coordination",
    "level": 1,
    "marks": 1,
-   "question": "A potted plant in placed near a window. After a few days, its stem bends towards the sun light, which hormone is mainly responsible for this response?",
+   "question": "A plant near a window bends towards sunlight. Which hormone is mainly responsible?",
    "options": [
     "ABA",
     "Gibberellin",
@@ -1764,7 +1762,7 @@
    "page": 20,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "C) Auxin",
    "explanation": {
     "en": null,
     "te": null
@@ -1776,9 +1774,9 @@
    "chapter": "6. Control And Coordination",
    "level": 1,
    "marks": 1,
-   "question": "Which hormone deficiency leads to high blood sugar levels and diabetes?",
+   "question": "Which hormone deficiency leads to high blood sugar and diabetes?",
    "options": [
-    "Thyroxin",
+    "Thyroxine",
     "Adrenaline",
     "Growth hormone",
     "Insulin"
@@ -1786,7 +1784,7 @@
    "page": 20,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "D) Insulin",
    "explanation": {
     "en": null,
     "te": null
@@ -1798,17 +1796,17 @@
    "chapter": "6. Control And Coordination",
    "level": 1,
    "marks": 1,
-   "question": "Which of the following is the male sex hormone?",
+   "question": "Which is the male sex hormone?",
    "options": [
     "Testosterone",
     "Estrogen",
     "Progesterone",
-    "Thyroxin"
+    "Thyroxine"
    ],
    "page": 20,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "A) Testosterone",
    "explanation": {
     "en": null,
     "te": null
@@ -1820,9 +1818,9 @@
    "chapter": "6. Control And Coordination",
    "level": 1,
    "marks": 1,
-   "question": "Estrogen is a hormone secreted by which female reproductive organ?",
+   "question": "Estrogen is secreted by which female organ?",
    "options": [
-    "uterus",
+    "Uterus",
     "Fallopian tube",
     "Ovary",
     "Pituitary gland"
@@ -1830,7 +1828,7 @@
    "page": 20,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "C) Ovary",
    "explanation": {
     "en": null,
     "te": null
@@ -1842,12 +1840,12 @@
    "chapter": "6. Control And Coordination",
    "level": 1,
    "marks": 1,
-   "question": "Peripheral nervous system consists of _________________ and _________________",
+   "question": "The peripheral nervous system consists of ______ and ______.",
    "options": null,
    "page": 22,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "cranial nerves and spinal nerves",
    "explanation": {
     "en": null,
     "te": null
@@ -1859,12 +1857,12 @@
    "chapter": "6. Control And Coordination",
    "level": 1,
    "marks": 1,
-   "question": "Central Nervous system consists of _________________ and _____________________",
+   "question": "The central nervous system consists of ______ and ______.",
    "options": null,
    "page": 22,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "brain and spinal cord",
    "explanation": {
     "en": null,
     "te": null
@@ -1876,12 +1874,12 @@
    "chapter": "6. Control And Coordination",
    "level": 1,
    "marks": 1,
-   "question": "A quick sudden, immediate response of the body to certain stimuli is __________________",
+   "question": "A quick, sudden, automatic response of the body to a stimulus is ______.",
    "options": null,
    "page": 22,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "a reflex action",
    "explanation": {
     "en": null,
     "te": null
@@ -1893,12 +1891,12 @@
    "chapter": "6. Control And Coordination",
    "level": 1,
    "marks": 1,
-   "question": "The main thinking part of the brain is ______________________",
+   "question": "The main thinking part of the brain is ______.",
    "options": null,
    "page": 22,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "the cerebrum (forebrain)",
    "explanation": {
     "en": null,
     "te": null
@@ -1910,12 +1908,12 @@
    "chapter": "6. Control And Coordination",
    "level": 1,
    "marks": 1,
-   "question": "Involuntary actions are controlled by the ___________________ and _____________",
+   "question": "Involuntary actions are controlled by the ______ and ______.",
    "options": null,
    "page": 22,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "mid-brain and hind-brain (medulla)",
    "explanation": {
     "en": null,
     "te": null
@@ -1927,12 +1925,12 @@
    "chapter": "6. Control And Coordination",
    "level": 1,
    "marks": 1,
-   "question": "The movement of a plant part in response to a chemical stimulus is ___________________",
+   "question": "The movement of a plant part in response to a chemical stimulus is ______.",
    "options": null,
    "page": 22,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "chemotropism",
    "explanation": {
     "en": null,
     "te": null
@@ -1944,12 +1942,12 @@
    "chapter": "6. Control And Coordination",
    "level": 1,
    "marks": 1,
-   "question": "Plant roots show negative _____________ because they grow away from light.",
+   "question": "Plant roots show negative ______ because they grow away from light.",
    "options": null,
    "page": 22,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "phototropism",
    "explanation": {
     "en": null,
     "te": null
@@ -1961,12 +1959,12 @@
    "chapter": "6. Control And Coordination",
    "level": 1,
    "marks": 1,
-   "question": "_________ and __________ hormones help in the growth of the stem of a plant.",
+   "question": "______ and ______ hormones help in the growth of the stem.",
    "options": null,
    "page": 22,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Auxins and gibberellins",
    "explanation": {
     "en": null,
     "te": null
@@ -1978,12 +1976,12 @@
    "chapter": "6. Control And Coordination",
    "level": 1,
    "marks": 1,
-   "question": "Deficiency of growth hormone in childhood leads to ______________________",
+   "question": "Deficiency of growth hormone in childhood leads to ______.",
    "options": null,
    "page": 22,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "dwarfism",
    "explanation": {
     "en": null,
     "te": null
@@ -1995,12 +1993,12 @@
    "chapter": "6. Control And Coordination",
    "level": 1,
    "marks": 1,
-   "question": "Blood Sugar levels are regulated by _____________________ gland.",
+   "question": "Blood sugar levels are regulated by the ______ gland.",
    "options": null,
    "page": 22,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "pancreas",
    "explanation": {
     "en": null,
     "te": null
@@ -2012,12 +2010,12 @@
    "chapter": "6. Control And Coordination",
    "level": 2,
    "marks": 8,
-   "question": "Compare and contrast nervous and hormonal co-ordination mechanism in animals.",
+   "question": "Compare and contrast nervous and hormonal coordination in animals.",
    "options": null,
    "page": 22,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Similarity: both control and coordinate body activities so the body works as one unit.\nDifferences:\n• Nervous: messages are electrical impulses. Hormonal: messages are chemicals (hormones).\n• Nervous: carried by neurons. Hormonal: carried by blood.\n• Nervous: very fast response. Hormonal: slow response.\n• Nervous: effect is short-lived. Hormonal: effect lasts longer.\n• Nervous: reaches a specific organ directly. Hormonal: hormones travel all over the body but act only on target organs.\n• Nervous: controlled by brain, spinal cord and nerves. Hormonal: controlled by endocrine glands (pituitary, thyroid, pancreas, adrenal, testes, ovaries).\n• Examples: pulling the hand away from heat — growth (growth hormone), blood sugar (insulin).\nBoth work together; for example, in danger the nervous system acts at once, and adrenaline from the adrenal gland prepares the body to fight or run.",
    "explanation": {
     "en": null,
     "te": null
@@ -2029,12 +2027,12 @@
    "chapter": "6. Control And Coordination",
    "level": 2,
    "marks": 8,
-   "question": "How does chemical co-ordination occur in plants.",
+   "question": "How does chemical coordination occur in plants?",
    "options": null,
    "page": 22,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Plants have no nervous system; they coordinate using plant hormones (phytohormones), which act at a distance from where they are made.\nAuxins:\n• Made at the shoot tip. Help cells grow longer.\n• Cause the shoot to bend towards light (phototropism).\nGibberellins: help the stem grow taller and help seeds germinate.\nCytokinins: promote cell division; found in fruits and seeds.\nAbscisic acid (ABA): inhibits growth, causes wilting and falling of leaves, keeps seeds dormant, closes stomata during water stress.\nPlants also show movements: tropic (directional growth towards or away from light, gravity, water, touch, chemicals) and nastic (non-directional, like touch-me-not leaves folding).\nSo, by balancing growth-promoting and growth-inhibiting hormones, plants respond to their surroundings.",
    "explanation": {
     "en": null,
     "te": null
@@ -2051,7 +2049,7 @@
    "page": 22,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Protection:\n• The brain is inside a bony box called the cranium (skull).\n• It is covered by three membranes called meninges.\n• Cerebrospinal fluid between the membranes acts as a shock absorber.\nStructure: the brain has three main parts.\n• Fore-brain: the cerebrum is the main thinking part; it controls intelligence, memory, speech, voluntary actions and senses like sight, hearing and smell. The hypothalamus controls hunger, thirst and body temperature.\n• Mid-brain: controls involuntary actions such as reflex movement of eyes and head.\n• Hind-brain: cerebellum keeps body balance, posture and precision of voluntary actions; medulla controls involuntary actions like heartbeat, breathing, blood pressure, salivation and vomiting; pons regulates breathing.\n(Draw the human brain and label cerebrum, cerebellum, medulla, pons, mid-brain, hypothalamus, pituitary gland, spinal cord.)",
    "explanation": {
     "en": null,
     "te": null
@@ -2063,12 +2061,12 @@
    "chapter": "6. Control And Coordination",
    "level": 2,
    "marks": 8,
-   "question": "Analyse the various components of a reflex arc and their functions.",
+   "question": "Analyse the components of a reflex arc and their functions.",
    "options": null,
    "page": 22,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "A reflex arc is the pathway of a reflex action. Example: touching a hot object.\nComponents:\n• Receptor (skin): detects the heat (stimulus).\n• Sensory neuron: carries the impulse from the receptor to the spinal cord.\n• Relay neuron (in the spinal cord): connects the sensory neuron to the motor neuron and also sends a message to the brain.\n• Motor neuron: carries the impulse from the spinal cord to the muscle.\n• Effector (muscle): contracts and pulls the hand away (response).\nPath: Stimulus → Receptor → Sensory neuron → Spinal cord (relay neuron) → Motor neuron → Effector → Response.\nImportance: the response is very quick because the spinal cord acts without waiting for the brain; this protects the body from harm.\n(Draw a reflex arc with these labels.)",
    "explanation": {
     "en": null,
     "te": null
@@ -2080,12 +2078,12 @@
    "chapter": "6. Control And Coordination",
    "level": 2,
    "marks": 4,
-   "question": "What are the differences between Reflex action and Walking?",
+   "question": "What are the differences between a reflex action and walking?",
    "options": null,
    "page": 22,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "A reflex action is involuntary. Walking is voluntary.\nA reflex action is controlled by the spinal cord. Walking is controlled by the brain (cerebrum, with balance from the cerebellum).\nA reflex action is automatic, sudden and very quick. Walking is done by our will and can be started or stopped.\nExample: knee jerk or pulling the hand from heat — walking, running, writing.",
    "explanation": {
     "en": null,
     "te": null
@@ -2097,12 +2095,12 @@
    "chapter": "6. Control And Coordination",
    "level": 2,
    "marks": 2,
-   "question": "What will be the consequences if iodine is deficient in our daily food for a long time?",
+   "question": "What will happen if iodine is lacking in our food for a long time?",
    "options": null,
    "page": 22,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "The thyroid cannot make enough thyroxine, so the neck swells — a disease called goitre.\nMetabolism slows down; in children it can affect growth and mental development.",
    "explanation": {
     "en": null,
     "te": null
@@ -2114,12 +2112,12 @@
    "chapter": "6. Control And Coordination",
    "level": 2,
    "marks": 2,
-   "question": "If you meet a doctor what type of questions would you ask about Pancreas related problem?",
+   "question": "What questions would you ask a doctor about pancreas-related problems?",
    "options": null,
    "page": 22,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Why does the pancreas sometimes stop making enough insulin?\nHow can diabetes be prevented or managed through diet and exercise?",
    "explanation": {
     "en": null,
     "te": null
@@ -2131,12 +2129,12 @@
    "chapter": "6. Control And Coordination",
    "level": 2,
    "marks": 2,
-   "question": "A group of students is performing the phototropism experiment. Explain how dividing responsibilities among members improves the reliability of the experiment.",
+   "question": "A group performs the phototropism experiment. How does dividing responsibilities improve reliability?",
    "options": null,
    "page": 22,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "One member sets up the box and seedlings, one waters at the same time daily, one measures and records the bending, and one takes photos.\nEach step is done carefully and checked by another member, so results are accurate and errors are reduced.",
    "explanation": {
     "en": null,
     "te": null
@@ -2165,12 +2163,12 @@
    "chapter": "6. Control And Coordination",
    "level": 2,
    "marks": 2,
-   "question": "A group of students conducts anti – smoking campaign targeted at teenagers. Explain how dividing responsibilities among the students.",
+   "question": "A group conducts an anti-smoking campaign for teenagers. Explain how to divide responsibilities.",
    "options": null,
    "page": 22,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Some members prepare posters and slogans on the harm of smoking to lungs and heart; some prepare a skit or short talk.\nOthers collect facts from a doctor, organise the venue, and some speak to parents and shopkeepers about not selling to minors.",
    "explanation": {
     "en": null,
     "te": null
@@ -2182,12 +2180,12 @@
    "chapter": "6. Control And Coordination",
    "level": 2,
    "marks": 2,
-   "question": "In community health camp students observed a rise in adult – onset diabetes. What life style awareness should be spread by the students?",
+   "question": "In a health camp, students saw a rise in adult-onset diabetes. What lifestyle awareness should they spread?",
    "options": null,
    "page": 22,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Eat a balanced diet with less sugar, fried food and junk food; eat more vegetables and whole grains.\nExercise daily, keep a healthy weight, avoid smoking and stress, and check blood sugar regularly.",
    "explanation": {
     "en": null,
     "te": null
@@ -2199,7 +2197,7 @@
    "chapter": "6. Control And Coordination",
    "level": 2,
    "marks": 1,
-   "question": "Involuntary actions such as blood pressure, salivation and Vomiting are controlled by which part of the brain.",
+   "question": "Involuntary actions like blood pressure, salivation and vomiting are controlled by",
    "options": [
     "Forebrain",
     "Cerebellum",
@@ -2209,7 +2207,7 @@
    "page": 22,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "D) Medulla",
    "explanation": {
     "en": null,
     "te": null
@@ -2221,7 +2219,7 @@
    "chapter": "6. Control And Coordination",
    "level": 2,
    "marks": 1,
-   "question": "Which of the following plant hormone inhibits plant growth?",
+   "question": "Which plant hormone inhibits growth?",
    "options": [
     "Auxin",
     "ABA",
@@ -2231,7 +2229,7 @@
    "page": 22,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "B) ABA (abscisic acid)",
    "explanation": {
     "en": null,
     "te": null
@@ -2243,17 +2241,17 @@
    "chapter": "6. Control And Coordination",
    "level": 2,
    "marks": 1,
-   "question": "A doctor taps below a patient’s knee cap to check the knee jerk response. Which Biological process is being tested?",
+   "question": "A doctor taps below the knee cap to check the knee jerk. Which process is tested?",
    "options": [
-    "Hormonal co-ordination",
-    "Reflex action.",
+    "Hormonal coordination",
+    "Reflex action",
     "Voluntary movement",
     "Knee strength"
    ],
    "page": 22,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "B) Reflex action",
    "explanation": {
     "en": null,
     "te": null
@@ -2265,12 +2263,12 @@
    "chapter": "6. Control And Coordination",
    "level": 2,
    "marks": 1,
-   "question": "In ‘X’ in the following pathway. Receptors → Sensory neuron → X → Motor neuron → Effector organ.",
+   "question": "Find X: Receptor → Sensory neuron → X → Motor neuron → Effector.",
    "options": null,
    "page": 24,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "X = Spinal cord (relay neuron).",
    "explanation": {
     "en": null,
     "te": null
@@ -2282,12 +2280,12 @@
    "chapter": "6. Control And Coordination",
    "level": 2,
    "marks": 1,
-   "question": "The precision of voluntary actions like walking in a straight line, riding a bicycle are controlled by __________________________",
+   "question": "The precision of voluntary actions like walking straight or riding a bicycle is controlled by ______.",
    "options": null,
    "page": 24,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "the cerebellum",
    "explanation": {
     "en": null,
     "te": null
@@ -2299,12 +2297,12 @@
    "chapter": "6. Control And Coordination",
    "level": 2,
    "marks": 1,
-   "question": "Directional growth in plants in response to an external stimulus are called _____________",
+   "question": "Directional growth of plants in response to an external stimulus is called ______.",
    "options": null,
    "page": 24,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "tropism (tropic movement)",
    "explanation": {
     "en": null,
     "te": null
@@ -2316,12 +2314,12 @@
    "chapter": "6. Control And Coordination",
    "level": 2,
    "marks": 1,
-   "question": "Menstrual cycle is regulated by _______________ and __________________ hormones.",
+   "question": "The menstrual cycle is regulated by ______ and ______ hormones.",
    "options": null,
    "page": 24,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "estrogen and progesterone",
    "explanation": {
     "en": null,
     "te": null
@@ -2333,12 +2331,12 @@
    "chapter": "7. How Do Organisms Reproduce?",
    "level": 1,
    "marks": 8,
-   "question": "Describe the procedure you followed in your laboratory to observe spore formation in Rhizopus.",
+   "question": "Describe the procedure to observe spore formation in Rhizopus.",
    "options": null,
    "page": 24,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Aim: To observe spores of bread mould (Rhizopus).\nMaterials: a slice of bread, water, a closed box or plate, a needle, glass slide, cover slip, a microscope.\nProcedure:\n• Moisten a slice of bread and keep it in a cool, damp, dark place for 2–3 days.\n• A white cotton-like growth with black dots appears on it.\n• Take a little of the growth with a needle, place it on a slide in a drop of water, cover with a cover slip.\n• Observe under the microscope.\nObservation: thread-like hyphae and upright stalks with round black heads called sporangia, which contain many tiny spores.\nConclusion: Rhizopus reproduces asexually by spore formation. When the sporangium bursts, spores spread and grow into new moulds in moist places.",
    "explanation": {
     "en": null,
     "te": null
@@ -2350,12 +2348,12 @@
    "chapter": "7. How Do Organisms Reproduce?",
    "level": 1,
    "marks": 8,
-   "question": "Write the procedure to observe budding in Yeast.",
+   "question": "Write the procedure to observe budding in yeast.",
    "options": null,
    "page": 24,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Aim: To observe budding in yeast.\nMaterials: yeast powder, sugar, water, a test tube or beaker, a dropper, glass slide, cover slip, microscope.\nProcedure:\n• Dissolve some sugar in warm water and add a pinch of yeast.\n• Keep it in a warm place for an hour.\n• Put a drop of this solution on a slide, cover it and observe under the microscope.\nObservation: small outgrowths (buds) are seen on many yeast cells; some buds have their own buds, forming a chain.\nConclusion: yeast reproduces asexually by budding. A bud grows from the parent cell, gets a nucleus and separates to live as a new yeast cell.",
    "explanation": {
     "en": null,
     "te": null
@@ -2367,12 +2365,12 @@
    "chapter": "7. How Do Organisms Reproduce?",
    "level": 1,
    "marks": 4,
-   "question": "Draw a neat labelled diagram showing fertilization process in flower",
+   "question": "Draw a neat labelled diagram showing fertilisation in a flower.",
    "options": null,
    "page": 24,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Draw the pistil (carpel) with pollen grains on the stigma and a pollen tube growing down the style into the ovary up to an ovule.\nLabels: pollen grains, stigma, pollen tube, style, ovary, ovule, female germ cell (egg), male germ cell.",
    "explanation": {
     "en": null,
     "te": null
@@ -2389,7 +2387,7 @@
    "page": 24,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Labels: testis, scrotum, vas deferens, seminal vesicle, prostate gland, urethra, penis, urinary bladder, ureter.",
    "explanation": {
     "en": null,
     "te": null
@@ -2406,7 +2404,7 @@
    "page": 24,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Labels: ovary, oviduct (fallopian tube), funnel of oviduct, uterus, cervix, vagina.",
    "explanation": {
     "en": null,
     "te": null
@@ -2418,12 +2416,12 @@
    "chapter": "7. How Do Organisms Reproduce?",
    "level": 1,
    "marks": 4,
-   "question": "Draw a neat labelled diagram of the L.S. of flower.",
+   "question": "Draw a neat labelled diagram of the L.S. of a flower.",
    "options": null,
    "page": 24,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Labels: sepal, petal, stamen (anther and filament), pistil (stigma, style, ovary), ovule, thalamus (receptacle), pedicel.",
    "explanation": {
     "en": null,
     "te": null
@@ -2440,7 +2438,7 @@
    "page": 24,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "\"Know the facts, stop the spread — AIDS can be prevented.\"\n\"Fight AIDS, not people living with it.\"",
    "explanation": {
     "en": null,
     "te": null
@@ -2452,12 +2450,12 @@
    "chapter": "7. How Do Organisms Reproduce?",
    "level": 1,
    "marks": 2,
-   "question": "Write two slogans to create awareness about the harmful effects of female foeticide",
+   "question": "Write two slogans on the harmful effects of female foeticide.",
    "options": null,
    "page": 24,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "\"Kill the girl child today, lose a mother tomorrow.\"\n\"Save the girl child, save the future.\"",
    "explanation": {
     "en": null,
     "te": null
@@ -2469,12 +2467,12 @@
    "chapter": "7. How Do Organisms Reproduce?",
    "level": 1,
    "marks": 2,
-   "question": "Write two slogans to promote girl child and oppose female foeticide.",
+   "question": "Write two slogans to promote the girl child and oppose female foeticide.",
    "options": null,
    "page": 24,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "\"Beti Bachao, Beti Padhao — save her, teach her.\"\n\"A daughter is a blessing, not a burden.\"",
    "explanation": {
     "en": null,
     "te": null
@@ -2486,12 +2484,12 @@
    "chapter": "7. How Do Organisms Reproduce?",
    "level": 1,
    "marks": 2,
-   "question": "Write two slogans against child marriages (or) underage marriages.",
+   "question": "Write two slogans against child marriages.",
    "options": null,
    "page": 24,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "\"Books in hand, not wedding rings.\"\n\"Let her grow, then let her go — say no to child marriage.\"",
    "explanation": {
     "en": null,
     "te": null
@@ -2503,12 +2501,12 @@
    "chapter": "7. How Do Organisms Reproduce?",
    "level": 1,
    "marks": 1,
-   "question": "Write the full form of HIV",
+   "question": "Write the full form of HIV.",
    "options": null,
    "page": 24,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Human Immunodeficiency Virus",
    "explanation": {
     "en": null,
     "te": null
@@ -2520,12 +2518,12 @@
    "chapter": "7. How Do Organisms Reproduce?",
    "level": 1,
    "marks": 1,
-   "question": "Write the full form of AIDS",
+   "question": "Write the full form of AIDS.",
    "options": null,
    "page": 24,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Acquired Immuno Deficiency Syndrome",
    "explanation": {
     "en": null,
     "te": null
@@ -2537,12 +2535,12 @@
    "chapter": "7. How Do Organisms Reproduce?",
    "level": 1,
    "marks": 1,
-   "question": "Write a non-surgical contraceptive method used in females",
+   "question": "Write a non-surgical contraceptive method used by females.",
    "options": null,
    "page": 24,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Oral contraceptive pills (or copper-T / loop).",
    "explanation": {
     "en": null,
     "te": null
@@ -2554,12 +2552,12 @@
    "chapter": "7. How Do Organisms Reproduce?",
    "level": 1,
    "marks": 1,
-   "question": "A large germ cell with food reserves is ___________.",
+   "question": "A large germ cell with stored food is ______.",
    "options": null,
    "page": 24,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "the female germ cell (egg / ovum)",
    "explanation": {
     "en": null,
     "te": null
@@ -2571,12 +2569,12 @@
    "chapter": "7. How Do Organisms Reproduce?",
    "level": 1,
    "marks": 1,
-   "question": "A small germ cell with motility is ___________.",
+   "question": "A small germ cell that can move is ______.",
    "options": null,
    "page": 24,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "the male germ cell (sperm)",
    "explanation": {
     "en": null,
     "te": null
@@ -2588,12 +2586,12 @@
    "chapter": "7. How Do Organisms Reproduce?",
    "level": 1,
    "marks": 1,
-   "question": "Name the hormone secreted by testes",
+   "question": "Name the hormone secreted by the testes.",
    "options": null,
    "page": 24,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Testosterone",
    "explanation": {
     "en": null,
     "te": null
@@ -2605,12 +2603,12 @@
    "chapter": "7. How Do Organisms Reproduce?",
    "level": 1,
    "marks": 1,
-   "question": "Name one sexually transmitted disease",
+   "question": "Name one sexually transmitted disease.",
    "options": null,
    "page": 24,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "AIDS (also syphilis, gonorrhoea).",
    "explanation": {
     "en": null,
     "te": null
@@ -2622,12 +2620,12 @@
    "chapter": "7. How Do Organisms Reproduce?",
    "level": 1,
    "marks": 1,
-   "question": "What is fertilization?",
+   "question": "What is fertilisation?",
    "options": null,
    "page": 24,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "The fusion of the male germ cell and the female germ cell to form a zygote.",
    "explanation": {
     "en": null,
     "te": null
@@ -2644,7 +2642,7 @@
    "page": 24,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Stamens (pollen grains — male) and pistil (ovules — female).",
    "explanation": {
     "en": null,
     "te": null
@@ -2661,7 +2659,7 @@
    "page": 24,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "About nine months (about 280 days).",
    "explanation": {
     "en": null,
     "te": null
@@ -2673,12 +2671,12 @@
    "chapter": "7. How Do Organisms Reproduce?",
    "level": 1,
    "marks": 1,
-   "question": "Name an organism in which binary fission is seen",
+   "question": "Name an organism in which binary fission is seen.",
    "options": null,
    "page": 24,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Amoeba (also Paramecium, Leishmania).",
    "explanation": {
     "en": null,
     "te": null
@@ -2690,12 +2688,12 @@
    "chapter": "7. How Do Organisms Reproduce?",
    "level": 1,
    "marks": 1,
-   "question": "Name an organism in which budding is seen",
+   "question": "Name an organism in which budding is seen.",
    "options": null,
    "page": 24,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Hydra (also yeast).",
    "explanation": {
     "en": null,
     "te": null
@@ -2707,12 +2705,12 @@
    "chapter": "7. How Do Organisms Reproduce?",
    "level": 1,
    "marks": 1,
-   "question": "Name the plant which can reproduce through leaf buds",
+   "question": "Name the plant that reproduces through leaf buds.",
    "options": null,
    "page": 24,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Bryophyllum",
    "explanation": {
     "en": null,
     "te": null
@@ -2724,12 +2722,12 @@
    "chapter": "7. How Do Organisms Reproduce?",
    "level": 1,
    "marks": 1,
-   "question": "Name the organism in which spore formation is seen",
+   "question": "Name an organism in which spore formation is seen.",
    "options": null,
    "page": 24,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Rhizopus (bread mould)",
    "explanation": {
     "en": null,
     "te": null
@@ -2746,7 +2744,7 @@
    "page": 24,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "In the anther of the stamen.",
    "explanation": {
     "en": null,
     "te": null
@@ -2758,14 +2756,12 @@
    "chapter": "7. How Do Organisms Reproduce?",
    "level": 1,
    "marks": 1,
-   "question": "Identify this picture and write the name of the plant",
+   "question": "Identify the picture (a leaf with small plantlets growing along its edges) and name the plant.",
    "options": null,
    "page": 26,
-   "flags": [
-    "needs-image"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Vegetative propagation by leaf buds — Bryophyllum.",
    "explanation": {
     "en": null,
     "te": null
@@ -2777,12 +2773,12 @@
    "chapter": "7. How Do Organisms Reproduce?",
    "level": 1,
    "marks": 1,
-   "question": "Identify the part ‘A’ & ‘B’",
+   "question": "Identify parts 'A' and 'B' of the germinating seed.",
    "options": null,
    "page": 26,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "A — plumule (future shoot); B — radicle (future root).",
    "explanation": {
     "en": null,
     "te": null
@@ -2794,12 +2790,12 @@
    "chapter": "7. How Do Organisms Reproduce?",
    "level": 1,
    "marks": 1,
-   "question": "Ovules are present in which part of the flower.",
+   "question": "Ovules are present in which part of the flower?",
    "options": null,
    "page": 26,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "In the ovary of the pistil.",
    "explanation": {
     "en": null,
     "te": null
@@ -2811,12 +2807,12 @@
    "chapter": "7. How Do Organisms Reproduce?",
    "level": 1,
    "marks": 1,
-   "question": "Name the organism that reproduces through regeneration.",
+   "question": "Name an organism that reproduces by regeneration.",
    "options": null,
    "page": 26,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Planaria (also Hydra).",
    "explanation": {
     "en": null,
     "te": null
@@ -2828,12 +2824,17 @@
    "chapter": "7. How Do Organisms Reproduce?",
    "level": 1,
    "marks": 1,
-   "question": "A student observes that pollen from a flower lands on the stigma of the same flower which of the following is correct? () A. Cross pollination B. Self pollination C. Fruit formation D. Seed formation",
-   "options": null,
+   "question": "Pollen from a flower lands on the stigma of the same flower. Which is correct?",
+   "options": [
+    "Cross-pollination",
+    "Self-pollination",
+    "Fruit formation",
+    "Seed formation"
+   ],
    "page": 26,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "B) Self-pollination",
    "explanation": {
     "en": null,
     "te": null
@@ -2862,12 +2863,12 @@
    "chapter": "7. How Do Organisms Reproduce?",
    "level": 2,
    "marks": 8,
-   "question": "Describe the procedure to grow new plants vegetatively using a potato",
+   "question": "Describe the procedure to grow new plants vegetatively from a potato.",
    "options": null,
    "page": 26,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Aim: To grow new plants from a potato tuber.\nMaterials: a potato with \"eyes\", a knife, a pot or tray with moist soil, water.\nProcedure:\n• Observe the small notches called eyes on the potato; each eye has buds.\n• Cut the potato into pieces so that each piece has at least one eye.\n• Leave the pieces in the air for a day so the cut surface dries.\n• Plant the pieces 5–8 cm deep in moist soil with the eye facing up. Water regularly.\nObservation: in 1–2 weeks, green shoots grow up from the eyes and roots grow down.\nConclusion: the potato (a stem tuber) reproduces by vegetative propagation. New plants are exactly like the parent, and grow faster than from seeds.",
    "explanation": {
     "en": null,
     "te": null
@@ -2879,12 +2880,12 @@
    "chapter": "7. How Do Organisms Reproduce?",
    "level": 2,
    "marks": 8,
-   "question": "Describe the procedure followed by you to grow a money plant vegetatively.",
+   "question": "Describe the procedure to grow a money plant vegetatively.",
    "options": null,
    "page": 26,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Aim: To grow a money plant from a stem cutting.\nMaterials: a healthy money plant, a knife or scissors, a glass jar or bottle with water (or a pot with soil).\nProcedure:\n• Cut a piece of stem about 15–20 cm long with at least one or two nodes (where leaves join the stem).\n• Remove the lowest leaves.\n• Place the cutting in water (or plant in moist soil) so that the node is under water/soil.\n• Keep it in a shady, bright place and change the water every few days.\nObservation: after about a week, roots appear from the node, and new leaves grow later.\nConclusion: the money plant grows by vegetative propagation from stem cuttings. A cutting without a node does not root, showing that buds and roots come from the nodes.",
    "explanation": {
     "en": null,
     "te": null
@@ -2896,12 +2897,12 @@
    "chapter": "7. How Do Organisms Reproduce?",
    "level": 2,
    "marks": 8,
-   "question": "Describe the procedure followed by you to observe spirogyra filaments in pond water",
+   "question": "Describe the procedure to observe Spirogyra filaments in pond water.",
    "options": null,
    "page": 26,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Aim: To observe Spirogyra and its fragmentation.\nMaterials: green slimy threads from pond water, a Petri dish, needle, glass slide, cover slip, microscope.\nProcedure:\n• Collect green, thread-like algae from a pond or water tank.\n• Put a few threads in a drop of water on a slide, spread them with a needle and cover with a cover slip.\n• Observe under the microscope.\nObservation: long unbranched filaments made of many cells; each cell has spiral ribbon-shaped chloroplasts.\nConclusion: this is Spirogyra. When a filament breaks into pieces, each piece grows into a new filament. This asexual reproduction is called fragmentation.",
    "explanation": {
     "en": null,
     "te": null
@@ -2913,12 +2914,12 @@
    "chapter": "7. How Do Organisms Reproduce?",
    "level": 2,
    "marks": 4,
-   "question": "Draw a neat labelled diagram of the budding process seen in Hydra",
+   "question": "Draw a neat labelled diagram of budding in Hydra.",
    "options": null,
    "page": 26,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Draw 3–4 stages: a Hydra with a small bulge, the bulge growing into a bud with tentacles, and the bud separating as a new Hydra.\nLabels: parent Hydra, bud, tentacles, developing bud, new Hydra (detached).",
    "explanation": {
     "en": null,
     "te": null
@@ -2930,12 +2931,12 @@
    "chapter": "7. How Do Organisms Reproduce?",
    "level": 2,
    "marks": 4,
-   "question": "Draw a neat labelled diagram showing stages of binary fission in Amoeba",
+   "question": "Draw a neat labelled diagram of binary fission in Amoeba.",
    "options": null,
    "page": 26,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Draw 4 stages: a single Amoeba; nucleus dividing; cytoplasm dividing with a constriction in the middle; two daughter Amoebae.\nLabels: nucleus, cytoplasm, dividing nucleus, constriction, daughter cells.",
    "explanation": {
     "en": null,
     "te": null
@@ -2947,12 +2948,12 @@
    "chapter": "7. How Do Organisms Reproduce?",
    "level": 2,
    "marks": 2,
-   "question": "Write two slogans to create awareness about good touch and bad touch.",
+   "question": "Write two slogans on good touch and bad touch.",
    "options": null,
    "page": 26,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "\"My body is mine — say NO, run, and tell someone you trust.\"\n\"Good touch makes you safe, bad touch is never your fault — speak up.\"",
    "explanation": {
     "en": null,
     "te": null
@@ -2964,12 +2965,12 @@
    "chapter": "7. How Do Organisms Reproduce?",
    "level": 2,
    "marks": 2,
-   "question": "Write two slogans to create awareness regarding drug abuse.",
+   "question": "Write two slogans against drug abuse.",
    "options": null,
    "page": 26,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "\"Say yes to life, no to drugs.\"\n\"Drugs give a high for a moment and a low for a lifetime.\"",
    "explanation": {
     "en": null,
     "te": null
@@ -2981,12 +2982,12 @@
    "chapter": "7. How Do Organisms Reproduce?",
    "level": 2,
    "marks": 1,
-   "question": "Name the structure that supplies nutrients to the embryo during pregnancy",
+   "question": "Name the structure that supplies nutrients to the embryo during pregnancy.",
    "options": null,
    "page": 26,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Placenta",
    "explanation": {
     "en": null,
     "te": null
@@ -2998,12 +2999,12 @@
    "chapter": "7. How Do Organisms Reproduce?",
    "level": 2,
    "marks": 1,
-   "question": "Write full form of DNA",
+   "question": "Write the full form of DNA.",
    "options": null,
    "page": 26,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Deoxyribonucleic acid",
    "explanation": {
     "en": null,
     "te": null
@@ -3015,12 +3016,12 @@
    "chapter": "7. How Do Organisms Reproduce?",
    "level": 2,
    "marks": 1,
-   "question": "Which surgical contraceptive method is followed in females?",
+   "question": "Which surgical contraceptive method is used in females?",
    "options": null,
    "page": 26,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Tubectomy (blocking the fallopian tubes)",
    "explanation": {
     "en": null,
     "te": null
@@ -3037,7 +3038,7 @@
    "page": 26,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Vasectomy (blocking the vas deferens)",
    "explanation": {
     "en": null,
     "te": null
@@ -3054,7 +3055,7 @@
    "page": 26,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Seminal vesicles and the prostate gland.",
    "explanation": {
     "en": null,
     "te": null
@@ -3066,12 +3067,12 @@
    "chapter": "7. How Do Organisms Reproduce?",
    "level": 2,
    "marks": 1,
-   "question": "The testes are located outside the body in a sac called ___________.",
+   "question": "The testes are located outside the body in a sac called ______.",
    "options": null,
    "page": 26,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "the scrotum",
    "explanation": {
     "en": null,
     "te": null
@@ -3083,12 +3084,12 @@
    "chapter": "8. Heredity",
    "level": 1,
    "marks": 8,
-   "question": "Explain Mendel’s Monohybrid Cross experiment with the Punnett square. (OR) “Traits may be dominant or recessive”. Analyse the statement as per Mendel’s experiments.",
+   "question": "Explain Mendel's monohybrid cross with a Punnett square. (Or) \"Traits may be dominant or recessive.\" Analyse.",
    "options": null,
    "page": 28,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Mendel crossed pure tall pea plants (TT) with pure dwarf pea plants (tt), studying one pair of contrasting traits — this is a monohybrid cross.\nParents: TT (tall) × tt (dwarf). Gametes: T and t.\nF1 generation: all plants are Tt — all tall. The dwarf trait did not appear, so tall is dominant and dwarf is recessive.\nF1 self-pollinated: Tt × Tt. Gametes: T, t and T, t.\nPunnett square (F2):\n• T × T → TT (tall)\n• T × t → Tt (tall)\n• t × T → Tt (tall)\n• t × t → tt (dwarf)\nPhenotypic ratio: 3 tall : 1 dwarf. Genotypic ratio: 1 TT : 2 Tt : 1 tt.\nConclusion: a trait that shows itself in F1 is dominant; one that is hidden in F1 but reappears in F2 is recessive. Each trait is controlled by a pair of factors (genes), and only one factor from each parent goes into each gamete.",
    "explanation": {
     "en": null,
     "te": null
@@ -3100,12 +3101,12 @@
    "chapter": "8. Heredity",
    "level": 1,
    "marks": 8,
-   "question": "Explain Sex Determination in human beings. (OR) Male / Father is responsible for sex determination of baby. Do you agree? If so analyze in detail.",
+   "question": "Explain sex determination in human beings. (Or) Is the father responsible for the sex of the baby? Analyse.",
    "options": null,
    "page": 28,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Humans have 23 pairs of chromosomes: 22 pairs of autosomes and 1 pair of sex chromosomes.\nFemales have two X chromosomes (XX). Males have one X and one Y chromosome (XY).\nGametes:\n• All eggs (ova) carry 22 + X.\n• Half the sperms carry 22 + X, and half carry 22 + Y.\nFertilisation:\n• If a sperm with X fertilises the egg → XX → girl.\n• If a sperm with Y fertilises the egg → XY → boy.\nSo the chance of a boy or a girl is 50% each.\nYes, I agree: the sex of the child depends on which sperm (X or Y) from the father fertilises the egg. The mother always gives an X, so blaming the mother for the sex of the baby is wrong.\n(Draw the chart: parents XX × XY → gametes X; X and Y → offspring XX girl and XY boy.)",
    "explanation": {
     "en": null,
     "te": null
@@ -3117,12 +3118,12 @@
    "chapter": "8. Heredity",
    "level": 1,
    "marks": 8,
-   "question": "Explain Mendel’s Dihybrid Cross experiment with the Punnett square. (OR) “Traits are inherited independently.” Analyse the statement as per Mendel’s experiments.",
+   "question": "Explain Mendel's dihybrid cross with a Punnett square. (Or) \"Traits are inherited independently.\" Analyse.",
    "options": null,
    "page": 28,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Mendel crossed pea plants differing in two traits: round yellow seeds (RRYY) and wrinkled green seeds (rryy).\nF1: all plants had round yellow seeds (RrYy). Round and yellow are dominant.\nF1 self-crossed: RrYy × RrYy. Each parent makes four kinds of gametes: RY, Ry, rY, ry.\nA 4 × 4 Punnett square gives 16 combinations in F2:\n• Round yellow: 9\n• Round green: 3\n• Wrinkled yellow: 3\n• Wrinkled green: 1\nPhenotypic ratio 9 : 3 : 3 : 1.\nNew combinations (round green and wrinkled yellow) appear that were not in the parents. This shows that seed shape and seed colour are inherited independently of each other — the law of independent assortment.",
    "explanation": {
     "en": null,
     "te": null
@@ -3139,7 +3140,7 @@
    "page": 28,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Autosomes: chromosomes that control body characters other than sex; humans have 22 pairs.\nSex chromosomes (allosomes): the pair that decides the sex of a person — XX in females and XY in males.",
    "explanation": {
     "en": null,
     "te": null
@@ -3151,12 +3152,12 @@
    "chapter": "8. Heredity",
    "level": 1,
    "marks": 2,
-   "question": "What are the contrasting visible characters observed in the pea plant by Mendel?",
+   "question": "What contrasting visible characters of the pea plant did Mendel observe?",
    "options": null,
    "page": 28,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Tall/dwarf plant, round/wrinkled seed, yellow/green seed, violet/white flower.\nAlso green/yellow pod, inflated/constricted pod, and axial/terminal flower position (seven pairs in all).",
    "explanation": {
     "en": null,
     "te": null
@@ -3168,12 +3169,12 @@
    "chapter": "8. Heredity",
    "level": 1,
    "marks": 2,
-   "question": "What are sex chromosomes? State the combination of sex chromosomes present in the human males and females.",
+   "question": "What are sex chromosomes? State their combination in human males and females.",
    "options": null,
    "page": 28,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Sex chromosomes are the chromosomes that determine the sex of an individual.\nFemales: XX. Males: XY.",
    "explanation": {
     "en": null,
     "te": null
@@ -3190,7 +3191,7 @@
    "page": 28,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "In some reptiles, the temperature at which the eggs are kept decides the sex of the young.\nIn snails, individuals can change their sex, so sex is not determined genetically.",
    "explanation": {
     "en": null,
     "te": null
@@ -3202,12 +3203,12 @@
    "chapter": "8. Heredity",
    "level": 1,
    "marks": 2,
-   "question": "Trait ‘A’ exists in 10% of a population of an asexually reproducing species and Trait ‘B’ exists in 60% of the same population. Which trait existed first in the population? Why?",
+   "question": "Trait A is in 10% and trait B in 60% of an asexually reproducing population. Which trait existed first? Why?",
    "options": null,
    "page": 28,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Trait B existed first.\nIn asexual reproduction there are very few variations, so an older trait has had more time to pass on and spread to more individuals.",
    "explanation": {
     "en": null,
     "te": null
@@ -3224,7 +3225,7 @@
    "page": 28,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "3 : 1",
    "explanation": {
     "en": null,
     "te": null
@@ -3241,7 +3242,7 @@
    "page": 28,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "1 : 2 : 1",
    "explanation": {
     "en": null,
     "te": null
@@ -3258,7 +3259,7 @@
    "page": 28,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "9 : 3 : 3 : 1",
    "explanation": {
     "en": null,
     "te": null
@@ -3270,12 +3271,17 @@
    "chapter": "8. Heredity",
    "level": 1,
    "marks": 1,
-   "question": "Male germ cell contains ………….. a. 22+ X b. 22+ Y c. 22+ XY d. Option a or b",
-   "options": null,
+   "question": "A male germ cell contains",
+   "options": [
+    "22 + X",
+    "22 + Y",
+    "22 + XY",
+    "Option a or b"
+   ],
    "page": 28,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "D) Option a or b (a sperm carries 22 + X or 22 + Y)",
    "explanation": {
     "en": null,
     "te": null
@@ -3292,7 +3298,7 @@
    "page": 28,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Differences between individuals of the same species, including between parents and offspring.",
    "explanation": {
     "en": null,
     "te": null
@@ -3309,7 +3315,7 @@
    "page": 28,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Eye colour, height, skin colour, free or attached earlobes.",
    "explanation": {
     "en": null,
     "te": null
@@ -3321,17 +3327,17 @@
    "chapter": "8. Heredity",
    "level": 1,
    "marks": 1,
-   "question": "Female germ cell contains …………..",
+   "question": "A female germ cell contains",
    "options": [
-    "22+ X",
-    "22+ XX",
-    "22+ Y",
+    "22 + X",
+    "22 + XX",
+    "22 + Y",
     "All the above"
    ],
    "page": 28,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "A) 22 + X",
    "explanation": {
     "en": null,
     "te": null
@@ -3343,12 +3349,12 @@
    "chapter": "8. Heredity",
    "level": 1,
    "marks": 1,
-   "question": "Which type of reproduction produces a maximum number of successful variations?",
+   "question": "Which type of reproduction produces the most successful variations?",
    "options": null,
    "page": 28,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Sexual reproduction.",
    "explanation": {
     "en": null,
     "te": null
@@ -3365,7 +3371,7 @@
    "page": 28,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Gregor Johann Mendel",
    "explanation": {
     "en": null,
     "te": null
@@ -3377,12 +3383,12 @@
    "chapter": "8. Heredity",
    "level": 1,
    "marks": 1,
-   "question": "In the genotype ‘T’, identify the recessive allele.",
+   "question": "In the genotype 'Tt', identify the recessive allele.",
    "options": null,
    "page": 28,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "t",
    "explanation": {
     "en": null,
     "te": null
@@ -3394,12 +3400,12 @@
    "chapter": "8. Heredity",
    "level": 1,
    "marks": 1,
-   "question": "In the genotype ‘RrYy’, identify the dominant alleles.",
+   "question": "In the genotype 'RrYy', identify the dominant alleles.",
    "options": null,
    "page": 28,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "R and Y",
    "explanation": {
     "en": null,
     "te": null
@@ -3411,12 +3417,12 @@
    "chapter": "8. Heredity",
    "level": 2,
    "marks": 8,
-   "question": "Explain how traits get expressed in organisms with an example. (OR) Explain the role of genes in inheritance.",
+   "question": "Explain how traits are expressed in organisms with an example. (Or) Explain the role of genes in inheritance.",
    "options": null,
    "page": 30,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "A gene is a section of DNA on a chromosome. It carries the information to make a particular protein.\nHow a trait is expressed — example: height of a plant.\n• A gene makes an enzyme (a protein).\n• This enzyme controls the making of a plant hormone (gibberellin) that makes the stem grow.\n• If the gene works well, enough enzyme and hormone are made, and the plant is tall.\n• If the gene is changed, less enzyme is made, less hormone forms, and the plant is short.\nSo genes control traits by controlling which proteins are made.\nRole in inheritance:\n• Each organism has two copies of every gene, one from each parent.\n• Gametes carry only one copy of each gene.\n• At fertilisation the two copies come together again, so traits pass from parents to offspring.\n• Dominant genes show their effect even with one copy; recessive genes show only when both copies are recessive.",
    "explanation": {
     "en": null,
     "te": null
@@ -3428,12 +3434,12 @@
    "chapter": "8. Heredity",
    "level": 2,
    "marks": 8,
-   "question": "How is the equal genetic contribution of male and female parents ensured in the progeny?",
+   "question": "How is equal genetic contribution of the male and female parents ensured in the progeny?",
    "options": null,
    "page": 30,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Every body cell has two sets of chromosomes — one set from the mother and one from the father. In humans: 46 chromosomes (23 pairs).\nGerm cells are formed by meiosis (reduction division), so each gamete gets only one chromosome from each pair — 23 chromosomes (one set).\nAt fertilisation, a sperm (23) fuses with an egg (23), and the zygote gets 46 chromosomes again.\nSo the child gets exactly half its chromosomes and genes from the father and half from the mother.\nThis keeps the chromosome number the same in every generation and ensures equal contribution from both parents.",
    "explanation": {
     "en": null,
     "te": null
@@ -3445,12 +3451,12 @@
    "chapter": "8. Heredity",
    "level": 2,
    "marks": 2,
-   "question": "Define dominant and recessive traits based on Mendel’s experiments.",
+   "question": "Define dominant and recessive traits based on Mendel's experiments.",
    "options": null,
    "page": 30,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Dominant trait: the trait that appears in the F1 generation (e.g. tallness).\nRecessive trait: the trait that stays hidden in F1 and appears only in F2 when both factors are recessive (e.g. dwarfness).",
    "explanation": {
     "en": null,
     "te": null
@@ -3462,12 +3468,12 @@
    "chapter": "8. Heredity",
    "level": 2,
    "marks": 2,
-   "question": "What is a gene? How do genes control traits in living organisms?",
+   "question": "What is a gene? How do genes control traits?",
    "options": null,
    "page": 30,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "A gene is a segment of DNA on a chromosome that carries information for one trait.\nGenes control the making of specific proteins (enzymes and hormones), and these proteins produce the trait.",
    "explanation": {
     "en": null,
     "te": null
@@ -3484,7 +3490,7 @@
    "page": 30,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Offspring get genes from two different parents, giving new combinations.\nDuring gamete formation, chromosomes mix in different ways, and DNA copying errors also add variations.",
    "explanation": {
     "en": null,
     "te": null
@@ -3496,12 +3502,12 @@
    "chapter": "8. Heredity",
    "level": 2,
    "marks": 1,
-   "question": "Give two examles of organisms in which sex determination is not genetical.",
+   "question": "Give two examples of organisms in which sex determination is not genetic.",
    "options": null,
    "page": 30,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Some reptiles (turtles, crocodiles) and snails.",
    "explanation": {
     "en": null,
     "te": null
@@ -3513,12 +3519,12 @@
    "chapter": "8. Heredity",
    "level": 2,
    "marks": 1,
-   "question": "Name the information source for making proteins in the cells.",
+   "question": "Name the information source for making proteins in cells.",
    "options": null,
    "page": 30,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "DNA (genes)",
    "explanation": {
     "en": null,
     "te": null
@@ -3530,12 +3536,12 @@
    "chapter": "8. Heredity",
    "level": 2,
    "marks": 1,
-   "question": "What will be the sex of a child, if sperm carrying ‘Y’ chromosome fertilizes ovum?",
+   "question": "What will be the sex of a child if a sperm carrying a 'Y' chromosome fertilises the ovum?",
    "options": null,
    "page": 30,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Male (boy) — XY.",
    "explanation": {
     "en": null,
     "te": null
@@ -3547,12 +3553,12 @@
    "chapter": "13. Our Environment",
    "level": 1,
    "marks": 4,
-   "question": "“The use of disposable paper cups is environmentally preferable to plastic cups or clay cups for serving tea in trains.” Support the statement.",
+   "question": "\"Disposable paper cups are environmentally better than plastic cups for serving tea in trains.\" Support the statement.",
    "options": null,
    "page": 30,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Paper is biodegradable; used paper cups are broken down by decomposers and do not stay in the environment.\nPlastic is non-biodegradable; it stays for hundreds of years, blocks drains and harms animals that eat it.\nPlastic can release harmful chemicals when hot tea is poured or when it is burnt.\n(Clay cups, kulhads, are also biodegradable, but making very large numbers uses a lot of fertile topsoil. So paper cups are a convenient choice for trains.)",
    "explanation": {
     "en": null,
     "te": null
@@ -3564,12 +3570,12 @@
    "chapter": "13. Our Environment",
    "level": 1,
    "marks": 4,
-   "question": "“Pesticide residues in our food items cannot be completely removed by surface washing.” Support the statement using the concept of Biological Magnification.",
+   "question": "\"Pesticide residues in food cannot be removed completely by washing.\" Support this using biological magnification.",
    "options": null,
    "page": 30,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Many pesticides are non-biodegradable. Rain washes them into soil and water bodies.\nPlants absorb them with water and minerals, so the chemicals enter the plant body — not just the surface.\nThey pass along the food chain and get more concentrated at each higher level. This is biological magnification.\nBecause the chemical is inside the tissues of grains, vegetables and milk, surface washing cannot remove all of it. Humans, at the top of the food chain, collect the highest amount.",
    "explanation": {
     "en": null,
     "te": null
@@ -3581,12 +3587,12 @@
    "chapter": "13. Our Environment",
    "level": 1,
    "marks": 4,
-   "question": "“The amount of energy transferred from one trophic level to another in a food chain gradually decreases.” Justify the statement.",
+   "question": "\"The energy transferred from one trophic level to the next decreases gradually.\" Justify.",
    "options": null,
    "page": 30,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Producers capture only about 1% of the sunlight falling on them.\nAt each trophic level, most energy is used for life processes (respiration, movement) and lost as heat.\nOnly about 10% of the energy is passed on to the next level (10% law). Example: 1000 J in plants → 100 J in herbivores → 10 J in carnivores.\nSo energy keeps decreasing at each step, and food chains usually have only 3–4 levels.",
    "explanation": {
     "en": null,
     "te": null
@@ -3598,12 +3604,12 @@
    "chapter": "13. Our Environment",
    "level": 1,
    "marks": 4,
-   "question": "“The depletion of the atmospheric ozone layer poses a severe threat to the health of living organisms on Earth.” — Justify the statement.",
+   "question": "\"Depletion of the ozone layer is a severe threat to living organisms.\" Justify.",
    "options": null,
    "page": 30,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "The ozone layer in the upper atmosphere absorbs harmful ultraviolet (UV) rays from the Sun.\nIf ozone decreases, more UV rays reach the Earth. They cause skin cancer, cataracts and weaken the immune system.\nUV rays also damage plants and tiny marine producers (phytoplankton), which affects food chains.\nOzone is depleted mainly by CFCs used in refrigerators and aerosol sprays. So protecting the ozone layer protects all life.",
    "explanation": {
     "en": null,
     "te": null
@@ -3615,12 +3621,12 @@
    "chapter": "13. Our Environment",
    "level": 1,
    "marks": 4,
-   "question": "Suggest any two methods to help in reducing the problem of waste disposal",
+   "question": "Suggest two methods to reduce the problem of waste disposal.",
    "options": null,
    "page": 30,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Segregate waste: keep biodegradable (kitchen) waste and non-biodegradable (plastic, metal, glass) waste separately; compost the biodegradable part.\nFollow reduce, reuse and recycle: use cloth bags, refill bottles, and give plastic, paper and metal to recyclers.",
    "explanation": {
     "en": null,
     "te": null
@@ -3632,12 +3638,12 @@
    "chapter": "13. Our Environment",
    "level": 1,
    "marks": 4,
-   "question": "Suggest a few environmentally friendly practices to reduce waste in your locality",
+   "question": "Suggest a few environment-friendly practices to reduce waste in your locality.",
    "options": null,
    "page": 30,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Use cloth or jute bags instead of plastic bags.\nSet up a community compost pit for kitchen and garden waste.\nCollect dry waste separately for recycling.\nAvoid single-use plastics and disposable plates; use steel plates at functions.",
    "explanation": {
     "en": null,
     "te": null
@@ -3649,12 +3655,12 @@
    "chapter": "13. Our Environment",
    "level": 1,
    "marks": 4,
-   "question": "What precautions do you suggest to reduce the biodegradable wastes?",
+   "question": "What precautions do you suggest to reduce biodegradable waste?",
    "options": null,
    "page": 30,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Cook and serve only as much food as needed; store food properly.\nGive extra food to the needy before it spoils.\nCompost vegetable peels and leftover food or use them in a biogas plant.\nBuy fruits and vegetables in the amounts that can be used fresh.",
    "explanation": {
     "en": null,
     "te": null
@@ -3666,12 +3672,12 @@
    "chapter": "13. Our Environment",
    "level": 1,
    "marks": 4,
-   "question": "Suggest what methods could be applied to reduce our intake of pesticides?",
+   "question": "Suggest methods to reduce our intake of pesticides.",
    "options": null,
    "page": 30,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Wash fruits and vegetables well in clean running water, soak them in salt water, and peel when possible.\nPrefer organic food grown without chemical pesticides.\nEncourage farmers to use bio-pesticides like neem extract and natural pest control.\nGrow some vegetables at home in a kitchen garden.",
    "explanation": {
     "en": null,
     "te": null
@@ -3688,7 +3694,7 @@
    "page": 30,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Use CFC-free refrigerators and air conditioners.\nAvoid aerosol sprays that contain CFCs.\nDispose of old fridges and ACs through authorised centres so gases do not leak.\nSupport laws like the Montreal Protocol and plant more trees.",
    "explanation": {
     "en": null,
     "te": null
@@ -3700,12 +3706,12 @@
    "chapter": "13. Our Environment",
    "level": 1,
    "marks": 4,
-   "question": "Contribute some safe methods to maintain non-biodegradable substances generated in your house?",
+   "question": "Suggest safe methods to manage non-biodegradable waste generated at home.",
    "options": null,
    "page": 30,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Keep a separate bin for dry waste (plastic, glass, metal) and hand it over to recyclers.\nReuse bottles, containers and bags as much as possible.\nNever burn plastic or throw it in drains; give e-waste and batteries to authorised collectors.\nBuy products with less packaging.",
    "explanation": {
     "en": null,
     "te": null
@@ -3717,12 +3723,12 @@
    "chapter": "13. Our Environment",
    "level": 1,
    "marks": 2,
-   "question": "Write two slogans on “Prevention of food wastage”",
+   "question": "Write two slogans on preventing food wastage.",
    "options": null,
    "page": 30,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "\"Waste not food, someone is hungry.\"\n\"Take what you can eat, eat what you take.\"",
    "explanation": {
     "en": null,
     "te": null
@@ -3734,12 +3740,12 @@
    "chapter": "13. Our Environment",
    "level": 1,
    "marks": 2,
-   "question": "Write two slogans to promote awareness in your classmates about eco-friendly activities",
+   "question": "Write two slogans on eco-friendly activities.",
    "options": null,
    "page": 30,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "\"Go green, keep it clean.\"\n\"Reduce, reuse, recycle — save the Earth.\"",
    "explanation": {
     "en": null,
     "te": null
@@ -3751,12 +3757,12 @@
    "chapter": "13. Our Environment",
    "level": 1,
    "marks": 2,
-   "question": "Write two slogans to create awareness on ozone depletion.",
+   "question": "Write two slogans on ozone depletion.",
    "options": null,
    "page": 30,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "\"Save the ozone, save our skin.\"\n\"No to CFCs, yes to a safe sky.\"",
    "explanation": {
     "en": null,
     "te": null
@@ -3768,12 +3774,12 @@
    "chapter": "13. Our Environment",
    "level": 1,
    "marks": 2,
-   "question": "Write two slogans to create awareness on waste management",
+   "question": "Write two slogans on waste management.",
    "options": null,
    "page": 30,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "\"Segregate today for a cleaner tomorrow.\"\n\"Wet waste green bin, dry waste blue bin.\"",
    "explanation": {
     "en": null,
     "te": null
@@ -3790,7 +3796,7 @@
    "page": 32,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Dead plants and animals and their wastes would pile up and not decay.\nNutrients would not return to the soil, so plants would not grow well and the whole ecosystem would suffer.",
    "explanation": {
     "en": null,
     "te": null
@@ -3802,12 +3808,12 @@
    "chapter": "13. Our Environment",
    "level": 1,
    "marks": 2,
-   "question": "What would happen if all the producers are removed from an ecosystem?",
+   "question": "What would happen if all producers were removed from an ecosystem?",
    "options": null,
    "page": 32,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "There would be no food or energy for herbivores, so they would die.\nThen carnivores would also die, and the whole food chain would collapse.",
    "explanation": {
     "en": null,
     "te": null
@@ -3819,14 +3825,12 @@
    "chapter": "13. Our Environment",
    "level": 1,
    "marks": 1,
-   "question": "Identify the given picture.",
+   "question": "Identify the picture: grass → grasshopper → frog → snake → eagle.",
    "options": null,
    "page": 32,
-   "flags": [
-    "needs-image"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "A food chain.",
    "explanation": {
     "en": null,
     "te": null
@@ -3838,14 +3842,12 @@
    "chapter": "13. Our Environment",
    "level": 1,
    "marks": 1,
-   "question": "Identify the producer shown in the food chain.",
+   "question": "Identify the producer in the food chain.",
    "options": null,
    "page": 32,
-   "flags": [
-    "needs-image"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Grass",
    "explanation": {
     "en": null,
     "te": null
@@ -3857,14 +3859,12 @@
    "chapter": "13. Our Environment",
    "level": 1,
    "marks": 1,
-   "question": "Identify the primary consumer?",
+   "question": "Identify the primary consumer.",
    "options": null,
    "page": 32,
-   "flags": [
-    "needs-image"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Grasshopper",
    "explanation": {
     "en": null,
     "te": null
@@ -3879,11 +3879,9 @@
    "question": "Which organism is the secondary consumer?",
    "options": null,
    "page": 32,
-   "flags": [
-    "needs-image"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Frog",
    "explanation": {
     "en": null,
     "te": null
@@ -3898,11 +3896,9 @@
    "question": "Identify the tertiary consumer.",
    "options": null,
    "page": 32,
-   "flags": [
-    "needs-image"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Snake",
    "explanation": {
     "en": null,
     "te": null
@@ -3917,11 +3913,9 @@
    "question": "Which organism occupies the highest trophic level?",
    "options": null,
    "page": 32,
-   "flags": [
-    "needs-image"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Eagle",
    "explanation": {
     "en": null,
     "te": null
@@ -3933,14 +3927,12 @@
    "chapter": "13. Our Environment",
    "level": 1,
    "marks": 1,
-   "question": "Observe the information given in the picture and find out the source of energy for herbivores.",
+   "question": "What is the source of energy for herbivores in the picture?",
    "options": null,
    "page": 32,
-   "flags": [
-    "needs-image"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Green plants (grass), which get energy from sunlight.",
    "explanation": {
     "en": null,
     "te": null
@@ -3955,11 +3947,9 @@
    "question": "In which direction does energy flow?",
    "options": null,
    "page": 32,
-   "flags": [
-    "needs-image"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "One way — from producers to herbivores to carnivores (from grass towards the eagle).",
    "explanation": {
     "en": null,
     "te": null
@@ -3990,14 +3980,12 @@
    "chapter": "13. Our Environment",
    "level": 1,
    "marks": 1,
-   "question": "Identify the organisms that occupy the first trophic level.",
+   "question": "Identify the organisms at the first trophic level.",
    "options": null,
    "page": 32,
-   "flags": [
-    "needs-image"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Producers (green plants).",
    "explanation": {
     "en": null,
     "te": null
@@ -4009,14 +3997,12 @@
    "chapter": "13. Our Environment",
    "level": 1,
    "marks": 1,
-   "question": "Identify the organisms that occupy the top trophic level.",
+   "question": "Identify the organisms at the top trophic level.",
    "options": null,
    "page": 32,
-   "flags": [
-    "needs-image"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Tertiary consumers (top carnivores).",
    "explanation": {
     "en": null,
     "te": null
@@ -4047,14 +4033,12 @@
    "chapter": "13. Our Environment",
    "level": 1,
    "marks": 1,
-   "question": "What can you conclude regarding the energy availability at each trophic level, from the information given in the picture. Observe the direction of the arrows. What do the arrows represent?",
+   "question": "What do you conclude about energy at each trophic level? What do the arrows show?",
    "options": null,
    "page": 32,
-   "flags": [
-    "needs-image"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Energy decreases at each higher level (only about 10% passes on). The arrows show the one-way flow of energy.",
    "explanation": {
     "en": null,
     "te": null
@@ -4066,14 +4050,12 @@
    "chapter": "13. Our Environment",
    "level": 1,
    "marks": 1,
-   "question": "Observe the given diagram and identify the source of energy shown at the bottom.",
+   "question": "What is the source of energy shown at the bottom of the diagram?",
    "options": null,
    "page": 32,
-   "flags": [
-    "needs-image"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "The Sun (sunlight).",
    "explanation": {
     "en": null,
     "te": null
@@ -4085,14 +4067,12 @@
    "chapter": "13. Our Environment",
    "level": 1,
    "marks": 1,
-   "question": "Find out a,b and c, related to which ecosystems.",
+   "question": "Find out which ecosystems the food chains a, b and c belong to.",
    "options": null,
    "page": 34,
-   "flags": [
-    "needs-image"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "(a) Forest (plants → deer → tiger) (b) Grassland (grass → grasshopper → frog → snake → eagle) (c) Pond/aquatic (water plants → small water animals → fish → crane).",
    "explanation": {
     "en": null,
     "te": null
@@ -4104,14 +4084,12 @@
    "chapter": "13. Our Environment",
    "level": 1,
    "marks": 1,
-   "question": "What is shown in the picture?",
+   "question": "What is shown in the picture of many interconnected food chains?",
    "options": null,
    "page": 34,
-   "flags": [
-    "needs-image"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "A food web.",
    "explanation": {
     "en": null,
     "te": null
@@ -4123,14 +4101,12 @@
    "chapter": "13. Our Environment",
    "level": 1,
    "marks": 1,
-   "question": "Which process is shown in the picture? O + O2 → O3",
+   "question": "Which process is shown? O + O₂ → O₃",
    "options": null,
    "page": 34,
-   "flags": [
-    "needs-image"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Formation of ozone.",
    "explanation": {
     "en": null,
     "te": null
@@ -4145,11 +4121,9 @@
    "question": "What is the source of energy for producers?",
    "options": null,
    "page": 34,
-   "flags": [
-    "needs-image"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Sunlight.",
    "explanation": {
     "en": null,
     "te": null
@@ -4161,14 +4135,12 @@
    "chapter": "13. Our Environment",
    "level": 1,
    "marks": 1,
-   "question": "How much percent of solar energy do terrestrial plants capture and utilise from sunlight that falls on them?",
+   "question": "What percentage of solar energy falling on terrestrial plants do they capture and use?",
    "options": null,
    "page": 34,
-   "flags": [
-    "needs-image"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "About 1%.",
    "explanation": {
     "en": null,
     "te": null
@@ -4180,14 +4152,12 @@
    "chapter": "13. Our Environment",
    "level": 1,
    "marks": 1,
-   "question": "How much energy is transferred from one trophic level to the next trophic level of an ecosystem?",
+   "question": "How much energy passes from one trophic level to the next?",
    "options": null,
    "page": 34,
-   "flags": [
-    "needs-image"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "About 10%.",
    "explanation": {
     "en": null,
     "te": null
@@ -4202,11 +4172,9 @@
    "question": "What are the abiotic components of an ecosystem?",
    "options": null,
    "page": 34,
-   "flags": [
-    "needs-image"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Non-living factors: sunlight, temperature, air, water, soil and minerals.",
    "explanation": {
     "en": null,
     "te": null
@@ -4221,11 +4189,9 @@
    "question": "What are the biotic components of an ecosystem?",
    "options": null,
    "page": 34,
-   "flags": [
-    "needs-image"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Living things: producers, consumers and decomposers.",
    "explanation": {
     "en": null,
     "te": null
@@ -4240,11 +4206,9 @@
    "question": "Expand UNEP.",
    "options": null,
    "page": 34,
-   "flags": [
-    "needs-image"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "United Nations Environment Programme",
    "explanation": {
     "en": null,
     "te": null
@@ -4259,11 +4223,9 @@
    "question": "Expand CFC.",
    "options": null,
    "page": 34,
-   "flags": [
-    "needs-image"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Chlorofluorocarbon",
    "explanation": {
     "en": null,
     "te": null
@@ -4275,14 +4237,12 @@
    "chapter": "13. Our Environment",
    "level": 1,
    "marks": 1,
-   "question": "What is the chemical name of O3.",
+   "question": "What is the chemical name of O₃?",
    "options": null,
    "page": 34,
-   "flags": [
-    "needs-image"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Ozone (trioxygen).",
    "explanation": {
     "en": null,
     "te": null
@@ -4342,19 +4302,17 @@
    "chapter": "13. Our Environment",
    "level": 1,
    "marks": 1,
-   "question": "In the 1980s, the ozone layer around the Earth started to diminish. The countries started to change their strategies. The main switching strategy followed by the Nations to mitigate the issue was",
+   "question": "In the 1980s the ozone layer started to thin. What main strategy did nations follow?",
    "options": [
-    "To reduce the release of CO‚ by planting trees.",
-    "To reduce the usage of electricity to reduce the release of harmful gases.",
-    "To use alternatives for refrigerators.",
-    "To change the fuels in vehicles"
+    "Plant trees to reduce CO₂",
+    "Reduce electricity use",
+    "Use alternatives in refrigerators",
+    "Change vehicle fuels"
    ],
    "page": 36,
-   "flags": [
-    "needs-image"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "C) Use alternatives (CFC-free gases) in refrigerators — the Montreal Protocol.",
    "explanation": {
     "en": null,
     "te": null
@@ -4366,19 +4324,17 @@
    "chapter": "13. Our Environment",
    "level": 1,
    "marks": 1,
-   "question": "What probable better changes can a coffee shop owner apply when he came to be aware of the adversities of plastics?",
+   "question": "What better change can a coffee shop owner make after learning about the harm of plastics?",
    "options": [
-    "He can replace the plastic tables with metal ones.",
-    "He can switch to clay cups from plastic cups.",
-    "He can use plastic material for packing food.",
-    "He can use reusable plastic cups."
+    "Metal tables",
+    "Clay cups instead of plastic cups",
+    "Plastic packing",
+    "Reusable plastic cups"
    ],
    "page": 36,
-   "flags": [
-    "needs-image"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "B) Switch to clay cups from plastic cups.",
    "explanation": {
     "en": null,
     "te": null
@@ -4390,12 +4346,12 @@
    "chapter": "13. Our Environment",
    "level": 2,
    "marks": 4,
-   "question": "“Non-biodegradable pesticides applied to crops result in the accumulation of toxic chemicals at the highest concentration in the human body.” Do you agree? Support your statement.",
+   "question": "\"Non-biodegradable pesticides on crops end up at the highest concentration in the human body.\" Do you agree? Support.",
    "options": null,
    "page": 36,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Yes, I agree.\nNon-biodegradable pesticides are not broken down. They enter soil and water and are taken up by plants.\nThey pass from plants to herbivores to carnivores and collect in the body fat at each level.\nTheir concentration increases at every trophic level (biological magnification).\nHumans are at the top of many food chains (eating grains, vegetables, milk, fish and meat), so they collect the highest amount.",
    "explanation": {
     "en": null,
     "te": null
@@ -4407,12 +4363,12 @@
    "chapter": "13. Our Environment",
    "level": 2,
    "marks": 4,
-   "question": "What eco-friendly precautions and practices should be adopted at home for proper garbage management?",
+   "question": "What eco-friendly practices should be adopted at home for proper garbage management?",
    "options": null,
    "page": 36,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Separate wet, dry and hazardous waste in different bins.\nCompost kitchen waste at home.\nGive paper, plastic, glass and metal to recyclers.\nKeep batteries, medicines and e-waste separate for safe disposal.",
    "explanation": {
     "en": null,
     "te": null
@@ -4424,12 +4380,12 @@
    "chapter": "13. Our Environment",
    "level": 2,
    "marks": 4,
-   "question": "Most of the waste substances which are generated everyday are non-biodegradable and they cause both health and environmental issues. Suggest some solutions to get rid of these wastes.",
+   "question": "Most daily waste is non-biodegradable and causes health and environmental problems. Suggest solutions.",
    "options": null,
    "page": 36,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Reduce: avoid single-use plastic and products with heavy packaging.\nReuse: use containers, bottles and bags many times; repair things instead of throwing them.\nRecycle: send plastic, glass, metal and paper for recycling.\nDispose safely: never burn plastic; give e-waste to authorised centres.",
    "explanation": {
     "en": null,
     "te": null
@@ -4441,12 +4397,12 @@
    "chapter": "13. Our Environment",
    "level": 2,
    "marks": 4,
-   "question": "Suggest some methods to prevent effects of Bio magnification caused by pesticides.",
+   "question": "Suggest methods to prevent the effects of biological magnification caused by pesticides.",
    "options": null,
    "page": 36,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Use organic farming and bio-pesticides like neem instead of chemical pesticides.\nUse only approved pesticides in the correct amount, and follow the waiting period before harvest.\nUse integrated pest management, e.g. natural predators of pests.\nBan persistent pesticides like DDT, and create awareness among farmers.",
    "explanation": {
     "en": null,
     "te": null
@@ -4458,12 +4414,12 @@
    "chapter": "13. Our Environment",
    "level": 2,
    "marks": 4,
-   "question": "What precautions and measures should be taken to prevent the depletion of the ozone layer?",
+   "question": "What precautions should be taken to prevent depletion of the ozone layer?",
    "options": null,
    "page": 36,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Stop using CFCs; buy CFC-free refrigerators and ACs.\nAvoid aerosol sprays; use pump sprays.\nService ACs and fridges to prevent gas leaks, and dispose of them through authorised centres.\nFollow international agreements like the Montreal Protocol.",
    "explanation": {
     "en": null,
     "te": null
@@ -4475,12 +4431,12 @@
    "chapter": "13. Our Environment",
    "level": 2,
    "marks": 2,
-   "question": "What would happen if all the predators/ carnivores are removed from an ecosystem?",
+   "question": "What would happen if all predators/carnivores were removed from an ecosystem?",
    "options": null,
    "page": 38,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Herbivores would increase rapidly with nothing to control them.\nThey would overgraze and destroy plants, and finally many herbivores would starve — the ecosystem would be unbalanced.",
    "explanation": {
     "en": null,
     "te": null
@@ -4492,12 +4448,12 @@
    "chapter": "13. Our Environment",
    "level": 2,
    "marks": 2,
-   "question": "What questions do you ask to know more about ozone depletion?",
+   "question": "What questions would you ask to know more about ozone depletion?",
    "options": null,
    "page": 38,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Which chemicals damage the ozone layer, and how?\nWhat can we do at home to protect the ozone layer?",
    "explanation": {
     "en": null,
     "te": null
@@ -4509,12 +4465,12 @@
    "chapter": "13. Our Environment",
    "level": 2,
    "marks": 2,
-   "question": "What are the questions you would ask to know about electronic waste management?",
+   "question": "What questions would you ask about electronic waste management?",
    "options": null,
    "page": 38,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Which harmful metals are present in e-waste, and how do they affect health?\nWhere should we give old phones, batteries and computers for safe recycling?",
    "explanation": {
     "en": null,
     "te": null
@@ -4526,12 +4482,12 @@
    "chapter": "13. Our Environment",
    "level": 2,
    "marks": 1,
-   "question": "Identify the biodegradable substance among the following. Lead, Plastic, Cotton",
+   "question": "Identify the biodegradable substance: lead, plastic, cotton.",
    "options": null,
    "page": 38,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Cotton",
    "explanation": {
     "en": null,
     "te": null
@@ -4543,12 +4499,12 @@
    "chapter": "13. Our Environment",
    "level": 2,
    "marks": 1,
-   "question": "Identify the non-biodegradable substance among the following. Cow dung, kitchen waste, Mercury",
+   "question": "Identify the non-biodegradable substance: cow dung, kitchen waste, mercury.",
    "options": null,
    "page": 38,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Mercury",
    "explanation": {
     "en": null,
     "te": null
@@ -4565,7 +4521,7 @@
    "page": 38,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Bacteria and fungi.",
    "explanation": {
     "en": null,
     "te": null
@@ -4577,12 +4533,12 @@
    "chapter": "13. Our Environment",
    "level": 2,
    "marks": 1,
-   "question": "Autotrophs: Producers ; Heterotrophs: ___________",
+   "question": "Autotrophs : producers ; heterotrophs : ______",
    "options": null,
    "page": 38,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "consumers",
    "explanation": {
     "en": null,
     "te": null
@@ -4594,12 +4550,12 @@
    "chapter": "13. Our Environment",
    "level": 2,
    "marks": 1,
-   "question": "Producers → Herbivores → ___________",
+   "question": "Producers → Herbivores → ______",
    "options": null,
    "page": 38,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Carnivores",
    "explanation": {
     "en": null,
     "te": null
@@ -4611,12 +4567,12 @@
    "chapter": "13. Our Environment",
    "level": 2,
    "marks": 1,
-   "question": "Producers → ___________ → Secondary Consumers",
+   "question": "Producers → ______ → Secondary consumers",
    "options": null,
    "page": 38,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Primary consumers (herbivores)",
    "explanation": {
     "en": null,
     "te": null

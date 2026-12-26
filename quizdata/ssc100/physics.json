@@ -21,12 +21,12 @@
    "chapter": "1. Chemical Reactions And Equations",
    "level": 1,
    "marks": 8,
-   "question": "Write the types of chemical reactions. Explain with an example",
+   "question": "Write the types of chemical reactions. Explain with an example.",
    "options": null,
    "page": 14,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "1. Combination reaction: two or more substances combine to form one product.\n• CaO + H₂O → Ca(OH)₂ (quick lime + water → slaked lime)\n2. Decomposition reaction: one substance breaks into two or more simpler substances.\n• 2FeSO₄ →(heat) Fe₂O₃ + SO₂ + SO₃\n3. Displacement reaction: a more reactive element displaces a less reactive element from its compound.\n• Fe + CuSO₄ → FeSO₄ + Cu\n4. Double displacement reaction: two compounds exchange their ions.\n• Na₂SO₄ + BaCl₂ → BaSO₄↓ + 2NaCl (white precipitate)\n5. Oxidation–reduction (redox) reaction: one substance gains oxygen while another loses oxygen.\n• CuO + H₂ → Cu + H₂O",
    "explanation": {
     "en": null,
     "te": null
@@ -38,12 +38,12 @@
    "chapter": "1. Chemical Reactions And Equations",
    "level": 1,
    "marks": 8,
-   "question": "Balance the following chemical equations. i) HNO3 + Ca(OH)2 → Ca(NO3)2 + H2O ii) NaOH + H2SO4 → Na2SO4 + H2O iii) NaCl + AgNO3 → AgCl + NaNO3 iv) BaCl2 + H2SO4 → BaSO4 + HCl",
+   "question": "Balance the following chemical equations. i) HNO₃ + Ca(OH)₂ → Ca(NO₃)₂ + H₂O ii) NaOH + H₂SO₄ → Na₂SO₄ + H₂O iii) NaCl + AgNO₃ → AgCl + NaNO₃ iv) BaCl₂ + H₂SO₄ → BaSO₄ + HCl",
    "options": null,
    "page": 14,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "i) 2HNO₃ + Ca(OH)₂ → Ca(NO₃)₂ + 2H₂O\nii) 2NaOH + H₂SO₄ → Na₂SO₄ + 2H₂O\niii) NaCl + AgNO₃ → AgCl + NaNO₃ (already balanced)\niv) BaCl₂ + H₂SO₄ → BaSO₄ + 2HCl",
    "explanation": {
     "en": null,
     "te": null
@@ -57,15 +57,15 @@
    "marks": 8,
    "question": "Balance the following chemical equations.",
    "options": [
-    "Ca (OH)2 + CO2 → CaCO3+H2O",
-    "Zn+ AgNO3 → Zn (NO3) 2+ Ag",
-    "Al + CuCl2 → Al Cl3 + Cu",
-    "BaCl2 +K2SO4 → BaSO4 + KCl."
+    "Ca(OH)₂ + CO₂ → CaCO₃ + H₂O",
+    "Zn + AgNO₃ → Zn(NO₃)₂ + Ag",
+    "Al + CuCl₂ → AlCl₃ + Cu",
+    "BaCl₂ + K₂SO₄ → BaSO₄ + KCl"
    ],
    "page": 14,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "i) Ca(OH)₂ + CO₂ → CaCO₃ + H₂O (already balanced)\nii) Zn + 2AgNO₃ → Zn(NO₃)₂ + 2Ag\niii) 2Al + 3CuCl₂ → 2AlCl₃ + 3Cu\niv) BaCl₂ + K₂SO₄ → BaSO₄ + 2KCl",
    "explanation": {
     "en": null,
     "te": null
@@ -79,15 +79,15 @@
    "marks": 8,
    "question": "Balance the following chemical equations.",
    "options": [
-    "H2 + N2 → NH3",
-    "H2S+O2 → H2O +SO2",
-    "BaCl2 + Al2 (SO4)3 → AlCl3 + BaSO4",
-    "K+ H2O → KOH+H2"
+    "Ca(OH)₂ + CO₂ → CaCO₃ + H₂O",
+    "Zn + AgNO₃ → Zn(NO₃)₂ + Ag",
+    "Al + CuCl₂ → AlCl₃ + Cu",
+    "BaCl₂ + K₂SO₄ → BaSO₄ + KCl"
    ],
    "page": 14,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "i) Ca(OH)₂ + CO₂ → CaCO₃ + H₂O (already balanced)\nii) Zn + 2AgNO₃ → Zn(NO₃)₂ + 2Ag\niii) 2Al + 3CuCl₂ → 2AlCl₃ + 3Cu\niv) BaCl₂ + K₂SO₄ → BaSO₄ + 2KCl",
    "explanation": {
     "en": null,
     "te": null
@@ -104,7 +104,7 @@
    "page": 14,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Displacement reaction:\n• One element displaces another element from its compound.\n• Only one compound takes part; the other reactant is an element.\n• A more reactive metal pushes out a less reactive metal.\n• Example: Fe + CuSO₄ → FeSO₄ + Cu (blue solution turns light green)\nDouble displacement reaction:\n• Two compounds exchange their ions.\n• Both reactants are compounds.\n• Usually a precipitate is formed.\n• Example: Na₂SO₄ + BaCl₂ → BaSO₄↓ + 2NaCl (white precipitate)",
    "explanation": {
     "en": null,
     "te": null
@@ -121,7 +121,7 @@
    "page": 14,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Ravi's method. Sandpaper removes the layer of magnesium oxide, so the ribbon burns easily.",
    "explanation": {
     "en": null,
     "te": null
@@ -138,7 +138,7 @@
    "page": 14,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Anitha. By the law of conservation of mass, atoms are neither created nor destroyed, so equations must be balanced.",
    "explanation": {
     "en": null,
     "te": null
@@ -150,12 +150,12 @@
    "chapter": "1. Chemical Reactions And Equations",
    "level": 1,
    "marks": 1,
-   "question": "Arun: Rusting requires both air and moisture. Rohit: Moisture is not necessary for rusting. Whose opinion is correct? 4 Ravi says, \"Rusting of iron is a physical change.\" How would you guide him by asking one question?",
+   "question": "Arun: Rusting requires both air and moisture. Rohit: Moisture is not necessary for rusting. Whose opinion is correct?",
    "options": null,
    "page": 14,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Arun. Iron rusts only when both air (oxygen) and water are present.",
    "explanation": {
     "en": null,
     "te": null
@@ -172,7 +172,7 @@
    "page": 16,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "\"Is mass created or lost in a chemical reaction?\"",
    "explanation": {
     "en": null,
     "te": null
@@ -184,12 +184,12 @@
    "chapter": "1. Chemical Reactions And Equations",
    "level": 1,
    "marks": 1,
-   "question": "What happens when iron nail is exposed to moisture and air?",
+   "question": "What happens when an iron nail is exposed to moisture and air?",
    "options": null,
    "page": 16,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "It rusts. A reddish-brown layer of hydrated iron oxide (Fe₂O₃·xH₂O) forms on it.",
    "explanation": {
     "en": null,
     "te": null
@@ -206,7 +206,7 @@
    "page": 16,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Nitrogen does not react with the food, so it prevents oxidation and rancidity.",
    "explanation": {
     "en": null,
     "te": null
@@ -223,7 +223,7 @@
    "page": 16,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Light decomposes hydrogen peroxide; a coloured bottle keeps light out.",
    "explanation": {
     "en": null,
     "te": null
@@ -235,12 +235,12 @@
    "chapter": "1. Chemical Reactions And Equations",
    "level": 1,
    "marks": 1,
-   "question": "Suggest two chemicals to your friend to perform a displacement reaction?",
+   "question": "Suggest two chemicals to your friend to perform a displacement reaction.",
    "options": null,
    "page": 16,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Iron nail (Fe) and copper sulphate solution (CuSO₄).",
    "explanation": {
     "en": null,
     "te": null
@@ -257,7 +257,7 @@
    "page": 16,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "They are the least reactive metals, so they do not react with air and moisture.",
    "explanation": {
     "en": null,
     "te": null
@@ -274,7 +274,7 @@
    "page": 16,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Paint stops air and moisture from touching the iron, so it prevents rusting.",
    "explanation": {
     "en": null,
     "te": null
@@ -291,7 +291,7 @@
    "page": 16,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "To keep air (oxygen) out and slow down oxidation, so the food does not become rancid.",
    "explanation": {
     "en": null,
     "te": null
@@ -308,7 +308,7 @@
    "page": 16,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Painting, oiling or greasing, or galvanising (coating with zinc).",
    "explanation": {
     "en": null,
     "te": null
@@ -320,12 +320,12 @@
    "chapter": "1. Chemical Reactions And Equations",
    "level": 1,
    "marks": 1,
-   "question": "A magnesium ribbon is burnt in the presence of oxygen to give magnesium oxide. Rewrite the above reaction as chemical equation.",
+   "question": "A magnesium ribbon is burnt in the presence of oxygen to give magnesium oxide. Rewrite the above reaction as a chemical equation.",
    "options": null,
    "page": 16,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "2Mg + O₂ → 2MgO",
    "explanation": {
     "en": null,
     "te": null
@@ -342,7 +342,7 @@
    "page": 16,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Iron is more reactive than copper, so it displaces copper and forms green iron sulphate: Fe + CuSO₄ → FeSO₄ + Cu.",
    "explanation": {
     "en": null,
     "te": null
@@ -359,7 +359,7 @@
    "page": 16,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "i) Corrosion: a metal is slowly eaten away by air, moisture or acids around it. Example: rusting of iron — iron forms reddish-brown Fe₂O₃·xH₂O; silver turns black.\nii) Rancidity: oily or fatty food gets oxidised and its smell and taste change. Example: chips kept open for days smell bad. Prevented by airtight packing, nitrogen flushing or antioxidants.\niii) Oxidation: gain of oxygen or loss of hydrogen. Example: 2Cu + O₂ → 2CuO (copper is oxidised).\niv) Reduction: loss of oxygen or gain of hydrogen. Example: CuO + H₂ → Cu + H₂O (CuO is reduced to Cu).",
    "explanation": {
     "en": null,
     "te": null
@@ -371,12 +371,12 @@
    "chapter": "1. Chemical Reactions And Equations",
    "level": 2,
    "marks": 8,
-   "question": "Balance the following chemical equations. i) CH4 + O2 → CO2 + H2O ii) Fe + H2O → Fe3O4 + H2 iii) Zn + HCl → ZnCl2 + H2 iv) Pb (NO3)2 → PbO + NO2 + O2",
+   "question": "Balance the following chemical equations. i) CH₄ + O₂ → CO₂ + H₂O ii) Fe + H₂O → Fe₃O₄ + H₂ iii) Zn + HCl → ZnCl₂ + H₂ iv) Pb(NO₃)₂ → PbO + NO₂ + O₂",
    "options": null,
    "page": 16,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "i) CH₄ + 2O₂ → CO₂ + 2H₂O\nii) 3Fe + 4H₂O → Fe₃O₄ + 4H₂\niii) Zn + 2HCl → ZnCl₂ + H₂\niv) 2Pb(NO₃)₂ → 2PbO + 4NO₂ + O₂",
    "explanation": {
     "en": null,
     "te": null
@@ -398,7 +398,7 @@
    "page": 16,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "i) Ca(OH)₂ + CO₂ → CaCO₃ + H₂O\nii) Zn + 2AgNO₃ → Zn(NO₃)₂ + 2Ag\niii) 2Al + 3CuCl₂ → 2AlCl₃ + 3Cu\niv) BaCl₂ + K₂SO₄ → BaSO₄ + 2KCl",
    "explanation": {
     "en": null,
     "te": null
@@ -415,7 +415,7 @@
    "page": 16,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Respiration is an exothermic process; the heat released warms the air we breathe out.",
    "explanation": {
     "en": null,
     "te": null
@@ -427,12 +427,12 @@
    "chapter": "1. Chemical Reactions And Equations",
    "level": 2,
    "marks": 1,
-   "question": "A solution of substance 'x' is used for white washing. What is `x'?",
+   "question": "A solution of substance 'x' is used for white washing. What is 'x'?",
    "options": null,
    "page": 16,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Calcium oxide (quick lime), CaO. Its solution in water is slaked lime, Ca(OH)₂.",
    "explanation": {
     "en": null,
     "te": null
@@ -449,7 +449,7 @@
    "page": 16,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "2H₂ + O₂ → 2H₂O (or CaO + H₂O → Ca(OH)₂)",
    "explanation": {
     "en": null,
     "te": null
@@ -461,12 +461,12 @@
    "chapter": "1. Chemical Reactions And Equations",
    "level": 2,
    "marks": 1,
-   "question": "Identify the substances that are oxidized and the substances that are reduced in the fol- lowing reaction. CuO + H2 → Cu + H2O",
+   "question": "Identify the substances that are oxidised and reduced in the reaction CuO + H₂ → Cu + H₂O.",
    "options": null,
    "page": 16,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "H₂ is oxidised (to H₂O); CuO is reduced (to Cu).",
    "explanation": {
     "en": null,
     "te": null
@@ -478,12 +478,12 @@
    "chapter": "1. Chemical Reactions And Equations",
    "level": 2,
    "marks": 1,
-   "question": "When calcium oxide reacts with water, heat is evolved. This reaction is known as……..",
+   "question": "When calcium oxide reacts with water, heat is evolved. This reaction is known as ……",
    "options": null,
    "page": 18,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "An exothermic (combination) reaction.",
    "explanation": {
     "en": null,
     "te": null
@@ -495,12 +495,12 @@
    "chapter": "1. Chemical Reactions And Equations",
    "level": 2,
    "marks": 1,
-   "question": "Combine the symbols Ca,C and O to get the formula of substance which gives the wall a shiny white finish in white washing?",
+   "question": "Combine the symbols Ca, C and O to get the formula of the substance which gives the wall a shiny white finish in white washing.",
    "options": null,
    "page": 18,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "CaCO₃ (calcium carbonate)",
    "explanation": {
     "en": null,
     "te": null
@@ -512,7 +512,7 @@
    "chapter": "1. Chemical Reactions And Equations",
    "level": 2,
    "marks": 1,
-   "question": "A group of students is preparing fried snacks for distribution in a school exhibition. Different suggestions are given to prevent rancidity of fried snacks. Which suggestion should the group agree upon after discussion?",
+   "question": "A group of students is preparing fried snacks for a school exhibition. Which suggestion to prevent rancidity should the group agree upon?",
    "options": [
     "Keep the snacks under sunlight.",
     "Pack the snacks in airtight packets.",
@@ -522,7 +522,7 @@
    "page": 18,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "B) Pack the snacks in airtight packets.",
    "explanation": {
     "en": null,
     "te": null
@@ -539,7 +539,7 @@
    "page": 18,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "\"In which reaction does one substance break into simpler substances, and in which does one element push another out of a compound?\"",
    "explanation": {
     "en": null,
     "te": null
@@ -551,12 +551,12 @@
    "chapter": "1. Chemical Reactions And Equations",
    "level": 2,
    "marks": 1,
-   "question": "Ravi wants to protect the iron gate of his house from rusting. What would you suggest to him to prevent corrosion?",
+   "question": "Ravi wants to protect the iron gate of his house from rusting. What would you suggest?",
    "options": null,
    "page": 18,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Paint the gate regularly (or galvanise it).",
    "explanation": {
     "en": null,
     "te": null
@@ -568,12 +568,12 @@
    "chapter": "1. Chemical Reactions And Equations",
    "level": 2,
    "marks": 1,
-   "question": "A student wants to obtain copper from a copper sulphate solution using a more reactive metal. What would you suggest to the student?",
+   "question": "A student wants to obtain copper from copper sulphate solution using a more reactive metal. What would you suggest?",
    "options": null,
    "page": 18,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Dip an iron nail (or zinc) in the solution; copper gets deposited.",
    "explanation": {
     "en": null,
     "te": null
@@ -585,7 +585,7 @@
    "chapter": "1. Chemical Reactions And Equations",
    "level": 2,
    "marks": 1,
-   "question": "A group of students is discussing whether chemical equations need to be balanced. Dif- ferent opinions are given. Which opinion should the group agree upon after discussion?",
+   "question": "Students are discussing whether chemical equations need to be balanced. Which opinion should the group agree upon?",
    "options": [
     "Balancing is optional.",
     "Only equations involving gases need to be balanced.",
@@ -595,7 +595,7 @@
    "page": 18,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "C) Chemical equations should be balanced according to the law of conservation of mass.",
    "explanation": {
     "en": null,
     "te": null
@@ -607,7 +607,7 @@
    "chapter": "1. Chemical Reactions And Equations",
    "level": 2,
    "marks": 1,
-   "question": "A group of students is discussing the conditions necessary for rusting of iron. Which conclusion should the group agree upon after discussion?",
+   "question": "Students are discussing the conditions necessary for rusting of iron. Which conclusion should the group agree upon?",
    "options": [
     "Rusting requires only sunlight.",
     "Rusting requires only water.",
@@ -617,7 +617,7 @@
    "page": 18,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "C) Rusting requires both air and moisture.",
    "explanation": {
     "en": null,
     "te": null
@@ -629,17 +629,17 @@
    "chapter": "1. Chemical Reactions And Equations",
    "level": 2,
    "marks": 1,
-   "question": "A group of students observes a magnesium ribbon burning with a bright light and form- ing a new substance. Which conclusion should the group agree upon?",
+   "question": "Students observe a magnesium ribbon burning with a bright light and forming a new substance. Which conclusion should the group agree upon?",
    "options": [
     "It is only a physical change.",
     "It is a chemical change.",
     "No change has occurred.",
-    "Only the shape has changed"
+    "Only the shape has changed."
    ],
    "page": 18,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "B) It is a chemical change.",
    "explanation": {
     "en": null,
     "te": null
@@ -719,12 +719,12 @@
    "chapter": "2. Acids, Bases And Salts",
    "level": 1,
    "marks": 4,
-   "question": "Arun observes that an acidic solution turns blue litmus red. His friend Ravi says that an acid will turn every indicator red. 1) Whose statement is correct? 2) How does blue litmus paper changes in an HCl solution? 3) How does phenolphthalein changes in an acidic solution? 4) Name one olfactory indicator.",
+   "question": "Arun observes that an acidic solution turns blue litmus red. His friend Ravi says that an acid will turn every indicator red. 1) Whose statement is correct? 2) How does blue litmus change in HCl solution? 3) How does phenolphthalein change in an acidic solution? 4) Name one olfactory indicator.",
    "options": null,
    "page": 20,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "1) Arun's statement is correct; acids do not turn every indicator red.\n2) Blue litmus turns red.\n3) Phenolphthalein stays colourless.\n4) Onion (also vanilla essence or clove oil).",
    "explanation": {
     "en": null,
     "te": null
@@ -736,14 +736,12 @@
    "chapter": "2. Acids, Bases And Salts",
    "level": 1,
    "marks": 4,
-   "question": "Meena is given three colourless solutions labelled A, B and C. Their pH values are 3, 7 and 10 respectively. 1) Which solution is acidic? 2) Which solution is neutral? 3) Which solution is basic? 4) Which solution has the highest concentration of hydrogen ions?",
+   "question": "Meena is given three colourless solutions A, B and C with pH 3, 7 and 10. 1) Which is acidic? 2) Which is neutral? 3) Which is basic? 4) Which has the highest concentration of hydrogen ions?",
    "options": null,
    "page": 20,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "1) A (pH 3) is acidic.\n2) B (pH 7) is neutral.\n3) C (pH 10) is basic.\n4) A — the lower the pH, the more H⁺ ions.",
    "explanation": {
     "en": null,
     "te": null
@@ -755,12 +753,12 @@
    "chapter": "2. Acids, Bases And Salts",
    "level": 1,
    "marks": 1,
-   "question": "A farmer finds that the soil in a field is too acidic for proper plant growth. What type of substance could be added to the soil to reduce its acidity?",
+   "question": "A farmer finds that the soil is too acidic for plant growth. What could be added to reduce its acidity?",
    "options": null,
    "page": 20,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "A base such as quick lime (CaO), slaked lime (Ca(OH)₂) or chalk (CaCO₃).",
    "explanation": {
     "en": null,
     "te": null
@@ -777,7 +775,7 @@
    "page": 20,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "pH 7.",
    "explanation": {
     "en": null,
     "te": null
@@ -789,12 +787,12 @@
    "chapter": "2. Acids, Bases And Salts",
    "level": 1,
    "marks": 1,
-   "question": "A student is given a solution and wants to find out whether it is acidic or basic. Which simple test can the student perform?",
+   "question": "A student wants to find out whether a solution is acidic or basic. Which simple test can be performed?",
    "options": null,
    "page": 20,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Litmus test: acid turns blue litmus red; base turns red litmus blue.",
    "explanation": {
     "en": null,
     "te": null
@@ -806,12 +804,12 @@
    "chapter": "2. Acids, Bases And Salts",
    "level": 1,
    "marks": 1,
-   "question": "Sai observes that a solution turns blue litmus red. What can Sai conclude about the solu- tion?",
+   "question": "Sai observes that a solution turns blue litmus red. What can Sai conclude?",
    "options": null,
    "page": 20,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "The solution is acidic.",
    "explanation": {
     "en": null,
     "te": null
@@ -840,12 +838,12 @@
    "chapter": "2. Acids, Bases And Salts",
    "level": 1,
    "marks": 1,
-   "question": "Meena says, \"A substance with pH 7 is always acidic.\" What question would you ask Meena to help her correct her misconception?",
+   "question": "Meena says, \"A substance with pH 7 is always acidic.\" What question would you ask her?",
    "options": null,
    "page": 20,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "\"What is the pH of pure water, and is pure water acidic?\" (pH 7 is neutral.)",
    "explanation": {
     "en": null,
     "te": null
@@ -857,12 +855,12 @@
    "chapter": "2. Acids, Bases And Salts",
    "level": 1,
    "marks": 1,
-   "question": "Aditya says, \"A base always has a pH less than 7.\" What question would you ask Aditya to help identify the misconception?",
+   "question": "Aditya says, \"A base always has a pH less than 7.\" What question would you ask him?",
    "options": null,
    "page": 20,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "\"What is the pH of soap solution or sodium hydroxide?\" (Bases have pH more than 7.)",
    "explanation": {
     "en": null,
     "te": null
@@ -874,12 +872,12 @@
    "chapter": "2. Acids, Bases And Salts",
    "level": 1,
    "marks": 1,
-   "question": "Pavan: Adding water to an acid completely removes its acidic nature. Kiran: Adding water to an acid only dilutes it safely. Who is correct?",
+   "question": "Pavan: Adding water to an acid completely removes its acidic nature. Kiran: Adding water to an acid only dilutes it. Who is correct?",
    "options": null,
    "page": 22,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Kiran. Water only lowers the concentration of H⁺ ions; the solution is still acidic.",
    "explanation": {
     "en": null,
     "te": null
@@ -891,12 +889,12 @@
    "chapter": "2. Acids, Bases And Salts",
    "level": 1,
    "marks": 1,
-   "question": "Ravi: Concentrated acid should be added slowly to water while diluting it. Hari: Water should be added slowly to concentrated acid while diluting it. Who is correct? 10...................... gas is released on the reaction of zinc granules with dilute sulphuric acid.",
+   "question": "Ravi: Concentrated acid should be added slowly to water while diluting it. Hari: Water should be added slowly to concentrated acid. Who is correct?",
    "options": null,
    "page": 22,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Ravi. Mixing gives out a lot of heat; adding water to acid can make it splash.",
    "explanation": {
     "en": null,
     "te": null
@@ -908,12 +906,12 @@
    "chapter": "2. Acids, Bases And Salts",
    "level": 1,
    "marks": 1,
-   "question": "What type of reaction takes place in the stomach when an antacid tablet is consumed.",
+   "question": "What type of reaction takes place in the stomach when an antacid tablet is consumed?",
    "options": null,
    "page": 22,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Neutralisation reaction.",
    "explanation": {
     "en": null,
     "te": null
@@ -925,12 +923,12 @@
    "chapter": "2. Acids, Bases And Salts",
    "level": 1,
    "marks": 1,
-   "question": "Bases which are soluble in water are called........................",
+   "question": "Bases which are soluble in water are called ………",
    "options": null,
    "page": 22,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Alkalis",
    "explanation": {
     "en": null,
     "te": null
@@ -942,12 +940,12 @@
    "chapter": "2. Acids, Bases And Salts",
    "level": 1,
    "marks": 1,
-   "question": "Complete the following equation. Acid + Base → Salt +...........................",
+   "question": "Complete the equation: Acid + Base → Salt + ………",
    "options": null,
    "page": 22,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Water",
    "explanation": {
     "en": null,
     "te": null
@@ -964,7 +962,7 @@
    "page": 22,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "CaOCl₂",
    "explanation": {
     "en": null,
     "te": null
@@ -976,12 +974,12 @@
    "chapter": "2. Acids, Bases And Salts",
    "level": 2,
    "marks": 4,
-   "question": "A student observes that when an acid is added to a basic solution, the pH value gradually approaches 7. 1) What is the name of the reaction taking place? 2) What happens when an acid and a base are mixed? 3) What are the usual products formed in this reaction? 4) Give one example of a neutralisation reaction in daily life.",
+   "question": "When an acid is added to a basic solution, the pH gradually approaches 7. 1) Name the reaction. 2) What happens when an acid and a base are mixed? 3) What are the products? 4) Give one daily-life example.",
    "options": null,
    "page": 22,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "1) Neutralisation reaction.\n2) They cancel each other's effect; H⁺ and OH⁻ ions join to form water.\n3) Salt and water: NaOH + HCl → NaCl + H₂O.\n4) Taking an antacid for acidity (or applying baking soda on an ant bite).",
    "explanation": {
     "en": null,
     "te": null
@@ -993,12 +991,12 @@
    "chapter": "2. Acids, Bases And Salts",
    "level": 2,
    "marks": 4,
-   "question": "Sowmya observes that a cake becomes soft and spongy when baking powder (baking soda + tartaric acid) is used during its preparation. 1) Name the gas responsible for making the cake rise. 2) Which substance releases this gas on heating? 3) Write the chemical formula of baking soda. 4) Mention one other use of baking soda.",
+   "question": "A cake becomes soft and spongy when baking powder (baking soda + tartaric acid) is used. 1) Name the gas that makes the cake rise. 2) Which substance releases this gas on heating? 3) Write the formula of baking soda. 4) Mention one other use of baking soda.",
    "options": null,
    "page": 22,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "1) Carbon dioxide (CO₂).\n2) Sodium hydrogen carbonate (baking soda).\n3) NaHCO₃\n4) In antacids, or in soda-acid fire extinguishers.",
    "explanation": {
     "en": null,
     "te": null
@@ -1010,15 +1008,12 @@
    "chapter": "2. Acids, Bases And Salts",
    "level": 2,
    "marks": 4,
-   "question": "A milkman adds a very little amount of baking soda to fresh milk.",
-   "options": [
-    "Why does he shift the nature of fresh milk to slightly alkaline?",
-    "Why does this milk take a long time to set as curd?"
-   ],
+   "question": "A milkman adds a very little amount of baking soda to fresh milk. a) Why does he shift the nature of fresh milk to slightly alkaline? b) Why does this milk take a long time to set as curd?",
+   "options": null,
    "page": 22,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "a) Slightly alkaline milk does not turn sour quickly, so it stays fresh for longer.\nb) Curd forms when lactic acid is produced; the alkali first has to be neutralised by this acid, so setting takes longer.",
    "explanation": {
     "en": null,
     "te": null
@@ -1030,12 +1025,12 @@
    "chapter": "2. Acids, Bases And Salts",
    "level": 2,
    "marks": 4,
-   "question": "Fresh milk has a pH of 6. How do you think the pH will change as it turns into curd? Explain your answer.",
+   "question": "Fresh milk has a pH of 6. How will the pH change as it turns into curd? Explain.",
    "options": null,
    "page": 22,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "The pH will decrease (go below 6).\nWhen milk turns into curd, bacteria produce lactic acid.\nMore acid means more H⁺ ions, so the solution becomes more acidic and its pH falls.",
    "explanation": {
     "en": null,
     "te": null
@@ -1047,12 +1042,12 @@
    "chapter": "2. Acids, Bases And Salts",
    "level": 2,
    "marks": 4,
-   "question": "Why does tooth decay start when the pH of the mouth is lower than 5.5",
+   "question": "Why does tooth decay start when the pH of the mouth is lower than 5.5?",
    "options": null,
    "page": 22,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Bacteria in the mouth break down sugar and food particles and produce acids.\nWhen the pH falls below 5.5, this acid starts to dissolve tooth enamel (calcium hydroxyapatite).\nSo the teeth begin to decay.\nBrushing with toothpaste, which is basic, neutralises the acid and prevents decay.",
    "explanation": {
     "en": null,
     "te": null
@@ -1064,12 +1059,12 @@
    "chapter": "2. Acids, Bases And Salts",
    "level": 2,
    "marks": 4,
-   "question": "How does the flow of acid rain into a river make the survival of aquatic life in a river difficult?",
+   "question": "How does the flow of acid rain into a river make the survival of aquatic life difficult?",
    "options": null,
    "page": 22,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Acid rain has a pH below 5.6.\nWhen it flows into a river, it lowers the pH of the river water.\nFish and other aquatic animals can live only in a narrow pH range (about 7 to 7.8).\nSo in more acidic water many organisms cannot survive.",
    "explanation": {
     "en": null,
     "te": null
@@ -1081,12 +1076,12 @@
    "chapter": "2. Acids, Bases And Salts",
    "level": 2,
    "marks": 4,
-   "question": "A student finds that the pH of a solution is 3. Suggest one way to neutralize it.",
+   "question": "A student finds that the pH of a solution is 3. Suggest one way to neutralise it.",
    "options": null,
    "page": 24,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "pH 3 means the solution is acidic.\nAdd a weak base such as baking soda (NaHCO₃) little by little.\nCheck with pH paper until the pH becomes 7.\nThe acid and base form salt and water — neutralisation.",
    "explanation": {
     "en": null,
     "te": null
@@ -1103,7 +1098,7 @@
    "page": 24,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Washing soda (Na₂CO₃·10H₂O): 1) removes permanent hardness of water; 2) used in glass, soap and paper industries.\nBaking soda (NaHCO₃): 1) used in baking powder to make cakes soft and spongy; 2) used in antacids and soda-acid fire extinguishers.",
    "explanation": {
     "en": null,
     "te": null
@@ -1115,12 +1110,12 @@
    "chapter": "2. Acids, Bases And Salts",
    "level": 2,
    "marks": 4,
-   "question": "Give two important uses of Bleaching powder and Plaster of Paris.",
+   "question": "Give two important uses of bleaching powder and Plaster of Paris.",
    "options": null,
    "page": 24,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Bleaching powder (CaOCl₂): 1) disinfects drinking water; 2) bleaches cotton and linen in the textile industry.\nPlaster of Paris (CaSO₄·½H₂O): 1) supports fractured bones; 2) used to make toys, decorative items and smooth wall surfaces.",
    "explanation": {
     "en": null,
     "te": null
@@ -1137,7 +1132,7 @@
    "page": 24,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Our body works within pH 7.0–7.8; outside this range we fall ill.\nAntacids neutralise excess stomach acid during indigestion.\nToothpaste (basic) neutralises acid in the mouth and prevents tooth decay.\nFarmers check soil pH and add lime or manure for good crops; baking soda relieves bee and ant stings.",
    "explanation": {
     "en": null,
     "te": null
@@ -1149,12 +1144,12 @@
    "chapter": "2. Acids, Bases And Salts",
    "level": 2,
    "marks": 1,
-   "question": "Chinni wants to remove the acidic effect of an ant bite. What type of substance can be applied to neutralise the acid?",
+   "question": "Chinni wants to remove the acidic effect of an ant bite. What type of substance can be applied?",
    "options": null,
    "page": 24,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "A mild base such as baking soda solution.",
    "explanation": {
     "en": null,
     "te": null
@@ -1166,12 +1161,12 @@
    "chapter": "2. Acids, Bases And Salts",
    "level": 2,
    "marks": 1,
-   "question": "Ravi wants to prepare bleaching powder from chlorine. Which compound should be allowed to react with chlorine?",
+   "question": "Ravi wants to prepare bleaching powder from chlorine. Which compound should react with chlorine?",
    "options": null,
    "page": 24,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Dry slaked lime, Ca(OH)₂.",
    "explanation": {
     "en": null,
     "te": null
@@ -1183,12 +1178,12 @@
    "chapter": "2. Acids, Bases And Salts",
    "level": 2,
    "marks": 1,
-   "question": "A food manufacturer wants to increase the shelf life of packaged chips. Which gas should be filled inside the packet to reduce rancidity?",
+   "question": "A food manufacturer wants to increase the shelf life of packaged chips. Which gas should be filled inside the packet?",
    "options": null,
    "page": 24,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Nitrogen.",
    "explanation": {
     "en": null,
     "te": null
@@ -1205,7 +1200,7 @@
    "page": 24,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Baking soda (sodium hydrogen carbonate, NaHCO₃).",
    "explanation": {
     "en": null,
     "te": null
@@ -1217,12 +1212,12 @@
    "chapter": "2. Acids, Bases And Salts",
    "level": 2,
    "marks": 1,
-   "question": "A municipality wants to disinfect a large quantity of water before supplying it to the pub- lic. Which chemical should be selected?",
+   "question": "A municipality wants to disinfect a large quantity of water before supply. Which chemical should be selected?",
    "options": null,
    "page": 24,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Bleaching powder (CaOCl₂).",
    "explanation": {
     "en": null,
     "te": null
@@ -1234,12 +1229,12 @@
    "chapter": "2. Acids, Bases And Salts",
    "level": 2,
    "marks": 1,
-   "question": "Group A argues that all salt solutions are neutral, while Group B argues that salt solutions can be acidic, basic or neutral. Whose argument is correct?",
+   "question": "Group A says all salt solutions are neutral; Group B says salt solutions can be acidic, basic or neutral. Whose argument is correct?",
    "options": null,
    "page": 24,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Group B. Example: NaCl is neutral, NH₄Cl is acidic, Na₂CO₃ is basic.",
    "explanation": {
     "en": null,
     "te": null
@@ -1251,12 +1246,12 @@
    "chapter": "2. Acids, Bases And Salts",
    "level": 2,
    "marks": 1,
-   "question": "Group A argues that acids turn red litmus blue, while Group B argues that acids turn blue litmus red. Whose argument is correct?",
+   "question": "Group A says acids turn red litmus blue; Group B says acids turn blue litmus red. Whose argument is correct?",
    "options": null,
    "page": 24,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Group B.",
    "explanation": {
     "en": null,
     "te": null
@@ -1273,7 +1268,7 @@
    "page": 24,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Washing soda (Na₂CO₃·10H₂O); it removes the calcium and magnesium salts that cause hardness.",
    "explanation": {
     "en": null,
     "te": null
@@ -1285,12 +1280,12 @@
    "chapter": "2. Acids, Bases And Salts",
    "level": 2,
    "marks": 1,
-   "question": "Ravi's mother wants to store pickle in a copper vessel. What would you suggest to her to keep the food safe?",
+   "question": "Ravi's mother wants to store pickle in a copper vessel. What would you suggest?",
    "options": null,
    "page": 24,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Do not use copper; the acid in pickle reacts with copper. Use a glass or porcelain jar.",
    "explanation": {
     "en": null,
     "te": null
@@ -1302,12 +1297,12 @@
    "chapter": "2. Acids, Bases And Salts",
    "level": 2,
    "marks": 1,
-   "question": "What is a neutralization reaction?",
+   "question": "What is a neutralisation reaction?",
    "options": null,
    "page": 24,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "The reaction of an acid with a base to form salt and water.",
    "explanation": {
     "en": null,
     "te": null
@@ -1319,12 +1314,12 @@
    "chapter": "2. Acids, Bases And Salts",
    "level": 2,
    "marks": 1,
-   "question": "What is the common name of the compound CaOCl2?",
+   "question": "What is the common name of the compound CaOCl₂?",
    "options": null,
    "page": 24,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Bleaching powder.",
    "explanation": {
     "en": null,
     "te": null
@@ -1336,7 +1331,7 @@
    "chapter": "2. Acids, Bases And Salts",
    "level": 2,
    "marks": 1,
-   "question": "A solution turns red litmus blue, its pH is likely to be ()",
+   "question": "A solution turns red litmus blue. Its pH is likely to be",
    "options": [
     "1",
     "4",
@@ -1344,11 +1339,9 @@
     "10"
    ],
    "page": 24,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "D) 10",
    "explanation": {
     "en": null,
     "te": null
@@ -1365,7 +1358,7 @@
    "page": 24,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "CaSO₄·½H₂O",
    "explanation": {
     "en": null,
     "te": null
@@ -1377,7 +1370,7 @@
    "chapter": "2. Acids, Bases And Salts",
    "level": 2,
    "marks": 1,
-   "question": "Which one of the following types of medicines is used for treating indigestion? ()",
+   "question": "Which one of the following types of medicines is used for treating indigestion?",
    "options": [
     "Antibiotic",
     "Analgesic",
@@ -1385,11 +1378,9 @@
     "Antiseptic"
    ],
    "page": 24,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "C) Antacid",
    "explanation": {
     "en": null,
     "te": null
@@ -1401,12 +1392,12 @@
    "chapter": "2. Acids, Bases And Salts",
    "level": 2,
    "marks": 1,
-   "question": "The pH of a neutral solution is................",
+   "question": "The pH of a neutral solution is ………",
    "options": null,
    "page": 24,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "7",
    "explanation": {
     "en": null,
     "te": null
@@ -1418,12 +1409,12 @@
    "chapter": "2. Acids, Bases And Salts",
    "level": 2,
    "marks": 1,
-   "question": "The process of mixing an acid or base with water is called..................",
+   "question": "The process of mixing an acid or base with water is called ………",
    "options": null,
    "page": 24,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Dilution.",
    "explanation": {
     "en": null,
     "te": null
@@ -1435,12 +1426,12 @@
    "chapter": "2. Acids, Bases And Salts",
    "level": 2,
    "marks": 1,
-   "question": "The nature of Magnesium hydroxide is......................",
+   "question": "The nature of magnesium hydroxide is ………",
    "options": null,
    "page": 24,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Basic (it is a weak base / alkali).",
    "explanation": {
     "en": null,
     "te": null
@@ -1452,12 +1443,12 @@
    "chapter": "2. Acids, Bases And Salts",
    "level": 2,
    "marks": 1,
-   "question": "The pH value of a solution is 10. What colour does Methyl Orange shows in this solution?",
+   "question": "The pH of a solution is 10. What colour does methyl orange show in it?",
    "options": null,
    "page": 26,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Yellow.",
    "explanation": {
     "en": null,
     "te": null
@@ -1471,15 +1462,15 @@
    "marks": 1,
    "question": "Which of the following is not an olfactory indicator?",
    "options": [
-    "Clove Oil",
-    "Groundnut Oil",
+    "Clove oil",
+    "Groundnut oil",
     "Onion",
     "Vanilla essence"
    ],
    "page": 26,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "B) Groundnut oil",
    "explanation": {
     "en": null,
     "te": null
@@ -1508,12 +1499,12 @@
    "chapter": "2. Acids, Bases And Salts",
    "level": 2,
    "marks": 1,
-   "question": "What is the colour of phenolphthalein indicator in basic solution?",
+   "question": "What is the colour of phenolphthalein in a basic solution?",
    "options": null,
    "page": 26,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Pink.",
    "explanation": {
     "en": null,
     "te": null
@@ -1525,7 +1516,7 @@
    "chapter": "2. Acids, Bases And Salts",
    "level": 2,
    "marks": 1,
-   "question": "While preparing a dilute sulphuric acid solution, a group of students decides to follow the correct laboratory procedure. Which action should they perform together?",
+   "question": "While preparing dilute sulphuric acid, which action should the group perform together?",
    "options": [
     "Add water slowly to concentrated acid.",
     "Add concentrated acid slowly to water.",
@@ -1535,7 +1526,7 @@
    "page": 26,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "B) Add concentrated acid slowly to water.",
    "explanation": {
     "en": null,
     "te": null
@@ -1547,14 +1538,12 @@
    "chapter": "3. Metals And Non-Metals",
    "level": 1,
    "marks": 8,
-   "question": "Explain the experimental procedure to investigate the conditions under which iron rusts? Or Suggest an activity to investigate that the presence of air and water are essential for corrosion.",
+   "question": "Explain the experimental procedure to investigate the conditions under which iron rusts. (Or) Suggest an activity to show that air and water are both essential for corrosion.",
    "options": null,
    "page": 26,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Aim: To show that iron rusts only when both air and water are present.\nMaterials: three test tubes A, B, C; clean iron nails; tap water; boiled distilled water; oil; anhydrous calcium chloride; corks.\nProcedure:\n• Test tube A: put iron nails in ordinary tap water (air + water present).\n• Test tube B: put nails in boiled distilled water and add a layer of oil on top (no air).\n• Test tube C: put nails with anhydrous calcium chloride, which absorbs moisture (dry air, no water).\n• Close all three with corks and leave them for a few days.\nObservation: nails in A rust; nails in B and C do not rust.\nConclusion: both air (oxygen) and water (moisture) are necessary for rusting of iron.",
    "explanation": {
     "en": null,
     "te": null
@@ -1566,14 +1555,12 @@
    "chapter": "3. Metals And Non-Metals",
    "level": 1,
    "marks": 8,
-   "question": "Explain the experimental procedure which proves that metals are good conductors of heat? Or How can you show that metals are good conductors of heat with the help of an activity?",
+   "question": "Explain an activity which proves that metals are good conductors of heat.",
    "options": null,
    "page": 26,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Aim: To show that metals conduct heat.\nMaterials: an aluminium or copper wire/rod, a stand with clamp, a candle or burner, wax, small pins.\nProcedure:\n• Clamp the metal wire to a stand.\n• Fix a few pins on the wire with wax at different distances.\n• Heat one end of the wire with a candle or burner.\nObservation: the wax melts one by one and the pins fall, first the one nearest to the flame.\nConclusion: heat travels along the metal from the hot end to the other end, so metals are good conductors of heat.",
    "explanation": {
     "en": null,
     "te": null
@@ -1590,7 +1577,7 @@
    "page": 26,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "A more reactive metal displaces a less reactive metal from its salt solution. This is a displacement reaction.\nActivity: take a clean iron nail and dip it in blue copper sulphate solution in a test tube for about 20 minutes.\nObservation: a reddish-brown coating of copper forms on the nail, and the blue solution turns light green.\nEquation: Fe + CuSO₄ → FeSO₄ + Cu\nIf a copper wire is placed in iron sulphate solution, no change occurs, because copper is less reactive than iron.\nConclusion: metals can be arranged in a reactivity series; a metal higher in the series displaces one lower in it.",
    "explanation": {
     "en": null,
     "te": null
@@ -1602,12 +1589,12 @@
    "chapter": "3. Metals And Non-Metals",
    "level": 1,
    "marks": 8,
-   "question": "Describe an activity on metals reacting with water. (Action of steam on a metal)",
+   "question": "Describe an activity on metals reacting with water (action of steam on a metal).",
    "options": null,
    "page": 26,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Aim: To study the reaction of a metal with steam.\nMaterials: boiling tube with water and glass wool, metal sample (iron filings or zinc), burner, delivery tube, trough of water, gas jar.\nProcedure:\n• Place the metal in a horizontal tube and heat a boiling tube of water to make steam.\n• Pass the steam over the heated metal.\n• Collect the gas coming out through the delivery tube over water in a gas jar.\nObservation: the gas burns with a pop sound when a burning splinter is brought near — it is hydrogen.\nEquation: 3Fe + 4H₂O(steam) → Fe₃O₄ + 4H₂\nConclusion: metals like iron, zinc and aluminium do not react with cold water but react with steam to form metal oxide and hydrogen. (Sodium and potassium react violently even with cold water.)",
    "explanation": {
     "en": null,
     "te": null
@@ -1619,12 +1606,12 @@
    "chapter": "3. Metals And Non-Metals",
    "level": 1,
    "marks": 1,
-   "question": "Arun: Metals are generally good conductors of electricity. Rohit: Metals are generally poor conductors of electricity. Whose opinion is correct?",
+   "question": "Arun: Metals are generally good conductors of electricity. Rohit: Metals are generally poor conductors. Whose opinion is correct?",
    "options": null,
    "page": 26,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Arun.",
    "explanation": {
     "en": null,
     "te": null
@@ -1641,7 +1628,7 @@
    "page": 26,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Sowmya. Sodium is stored in kerosene.",
    "explanation": {
     "en": null,
     "te": null
@@ -1658,7 +1645,7 @@
    "page": 28,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Vijay. Zinc is more reactive than copper.",
    "explanation": {
     "en": null,
     "te": null
@@ -1670,12 +1657,12 @@
    "chapter": "3. Metals And Non-Metals",
    "level": 1,
    "marks": 1,
-   "question": "Aditya has the misconception that non-metals never conduct electricity. What question would you ask to help the student reconsider this idea?",
+   "question": "Aditya thinks non-metals never conduct electricity. What question would you ask him?",
    "options": null,
    "page": 28,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "\"Why is graphite used as an electrode in cells?\" (Graphite, a non-metal, conducts electricity.)",
    "explanation": {
     "en": null,
     "te": null
@@ -1692,7 +1679,7 @@
    "page": 28,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Diamond.",
    "explanation": {
     "en": null,
     "te": null
@@ -1709,7 +1696,7 @@
    "page": 28,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Silver.",
    "explanation": {
     "en": null,
     "te": null
@@ -1726,7 +1713,7 @@
    "page": 28,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Bromine.",
    "explanation": {
     "en": null,
     "te": null
@@ -1743,7 +1730,7 @@
    "page": 28,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Zinc.",
    "explanation": {
     "en": null,
     "te": null
@@ -1760,7 +1747,7 @@
    "page": 28,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Sodium and potassium (also lithium).",
    "explanation": {
     "en": null,
     "te": null
@@ -1777,7 +1764,7 @@
    "page": 28,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Roasting",
    "explanation": {
     "en": null,
     "te": null
@@ -1794,7 +1781,7 @@
    "page": 28,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Aluminium",
    "explanation": {
     "en": null,
     "te": null
@@ -1811,7 +1798,7 @@
    "page": 28,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Copper and zinc",
    "explanation": {
     "en": null,
     "te": null
@@ -1833,7 +1820,7 @@
    "page": 28,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "B) Cinnabar (HgS)",
    "explanation": {
     "en": null,
     "te": null
@@ -1855,7 +1842,7 @@
    "page": 28,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "C) Aluminium",
    "explanation": {
     "en": null,
     "te": null
@@ -1877,7 +1864,7 @@
    "page": 28,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "B) Aluminium",
    "explanation": {
     "en": null,
     "te": null
@@ -1894,7 +1881,7 @@
    "page": 28,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Rusting (corrosion of iron).",
    "explanation": {
     "en": null,
     "te": null
@@ -1911,7 +1898,7 @@
    "page": 28,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Malleability (metals can be beaten into shapes).",
    "explanation": {
     "en": null,
     "te": null
@@ -1928,7 +1915,7 @@
    "page": 30,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Aim: To show that metals conduct electricity.\nMaterials: a cell or battery, a bulb in a holder, connecting wires, crocodile clips, samples of metals (iron nail, aluminium foil, copper wire) and non-metals (sulphur, coal piece).\nProcedure:\n• Connect the cell, bulb and wires in a circuit with a gap between two clips (terminals A and B).\n• Place each sample between A and B one by one.\nObservation: the bulb glows when a metal is placed between the clips; it does not glow with sulphur.\nConclusion: metals are good conductors of electricity; most non-metals are not (graphite is an exception).",
    "explanation": {
     "en": null,
     "te": null
@@ -1974,12 +1961,12 @@
    "chapter": "3. Metals And Non-Metals",
    "level": 2,
    "marks": 8,
-   "question": "Write the physical properties of metals and non-metals and provide examples of exceptions?",
+   "question": "Write the physical properties of metals and non-metals and give examples of exceptions.",
    "options": null,
    "page": 30,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Metals:\n• Lustrous (shiny) — exception: none commonly; iodine (a non-metal) is also lustrous.\n• Hard — exception: sodium and potassium are soft.\n• Malleable and ductile — gold and silver are the most malleable.\n• Good conductors of heat and electricity — lead and mercury are poor conductors of heat.\n• Solid at room temperature with high melting points — mercury is liquid; gallium and caesium melt in the palm.\n• Sonorous (make a ringing sound).\nNon-metals:\n• Dull — exception: iodine is lustrous.\n• Brittle, not malleable or ductile — diamond is the hardest natural substance.\n• Poor conductors — exception: graphite conducts electricity.\n• Solids or gases — bromine is a liquid.",
    "explanation": {
     "en": null,
     "te": null
@@ -1991,15 +1978,12 @@
    "chapter": "3. Metals And Non-Metals",
    "level": 2,
    "marks": 8,
-   "question": "Write any two advantages of",
-   "options": [
-    "Thermite process",
-    "Prevention of corrosion"
-   ],
+   "question": "Write any two advantages of i) the thermite process ii) prevention of corrosion.",
+   "options": null,
    "page": 30,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "i) Thermite process (Fe₂O₃ + 2Al → 2Fe + Al₂O₃ + heat):\n• So much heat is released that iron is obtained in molten form.\n• It is used to join (weld) broken railway tracks and cracked machine parts.\nii) Prevention of corrosion:\n• Metal articles (bridges, ships, railings) last longer and remain strong.\n• It saves money spent on repair and replacement.",
    "explanation": {
     "en": null,
     "te": null
@@ -2011,12 +1995,12 @@
    "chapter": "3. Metals And Non-Metals",
    "level": 2,
    "marks": 1,
-   "question": "Aditya has the misconception that all metals are hard. What question would you ask to help him to examine his idea?",
+   "question": "Aditya thinks all metals are hard. What question would you ask him?",
    "options": null,
    "page": 30,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "\"Can you cut sodium or potassium with a knife?\"",
    "explanation": {
     "en": null,
     "te": null
@@ -2028,12 +2012,12 @@
    "chapter": "3. Metals And Non-Metals",
    "level": 2,
    "marks": 1,
-   "question": "Chinni has the misconception that all non-metals have a dull appearance. What question would you ask to help her to examine her idea?",
+   "question": "Chinni thinks all non-metals are dull. What question would you ask her?",
    "options": null,
    "page": 30,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "\"Have you seen iodine crystals shine?\"",
    "explanation": {
     "en": null,
     "te": null
@@ -2116,7 +2100,7 @@
    "page": 30,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Mercury.",
    "explanation": {
     "en": null,
     "te": null
@@ -2128,12 +2112,12 @@
    "chapter": "3. Metals And Non-Metals",
    "level": 2,
    "marks": 1,
-   "question": "Which metal is coated on iron in galvanization?",
+   "question": "Which metal is coated on iron in galvanisation?",
    "options": null,
    "page": 30,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Zinc.",
    "explanation": {
     "en": null,
     "te": null
@@ -2150,7 +2134,7 @@
    "page": 30,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Solder (an alloy of lead and tin) has a low melting point, so it melts easily and joins the wires.",
    "explanation": {
     "en": null,
     "te": null
@@ -2167,7 +2151,7 @@
    "page": 30,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Metal oxides that react with both acids and bases to give salt and water, e.g. Al₂O₃, ZnO.",
    "explanation": {
     "en": null,
     "te": null
@@ -2179,12 +2163,12 @@
    "chapter": "3. Metals And Non-Metals",
    "level": 2,
    "marks": 1,
-   "question": "Name two metals which are found in nature in the free state.",
+   "question": "Name two metals found in nature in the free state.",
    "options": null,
    "page": 30,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Gold and platinum (also silver).",
    "explanation": {
     "en": null,
     "te": null
@@ -2196,17 +2180,17 @@
    "chapter": "3. Metals And Non-Metals",
    "level": 2,
    "marks": 1,
-   "question": "Formula of cinnabar is:",
+   "question": "Formula of cinnabar is",
    "options": [
-    "HgSO4",
-    "HgS2",
+    "HgSO₄",
+    "HgS₂",
     "HgS",
-    "None of these."
+    "None of these"
    ],
    "page": 32,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "C) HgS",
    "explanation": {
     "en": null,
     "te": null
@@ -2218,7 +2202,7 @@
    "chapter": "3. Metals And Non-Metals",
    "level": 2,
    "marks": 1,
-   "question": "Sudha believed all metals react with water. Which metal’s recation with water would help correct her misconception?",
+   "question": "Sudha believed all metals react with water. Which metal's reaction with water would correct her misconception?",
    "options": [
     "Sodium",
     "Potassium",
@@ -2228,7 +2212,7 @@
    "page": 32,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "C) Gold",
    "explanation": {
     "en": null,
     "te": null
@@ -2248,11 +2232,9 @@
     "Phosphorus"
    ],
    "page": 32,
-   "flags": [
-    "needs-image"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "B) Graphite",
    "explanation": {
     "en": null,
     "te": null
@@ -2264,7 +2246,7 @@
    "chapter": "3. Metals And Non-Metals",
    "level": 2,
    "marks": 1,
-   "question": "Radha says iron can displace copper from copper sulphate solution, while Sudha says copper can displace iron from iron sulphate solution. Whose statement is correct?",
+   "question": "Radha says iron can displace copper from copper sulphate solution; Sudha says copper can displace iron from iron sulphate solution. Whose statement is correct?",
    "options": [
     "Radha only",
     "Sudha only",
@@ -2274,7 +2256,7 @@
    "page": 32,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "A) Radha only",
    "explanation": {
     "en": null,
     "te": null
@@ -2286,7 +2268,7 @@
    "chapter": "3. Metals And Non-Metals",
    "level": 2,
    "marks": 1,
-   "question": "Two students are having a conversation. One says \"All metal oxides are basic.\" The other says \"Some metal oxides react with both acids and bases.\" Who is correct?",
+   "question": "One student says \"All metal oxides are basic.\" The other says \"Some metal oxides react with both acids and bases.\" Who is correct?",
    "options": [
     "First student only",
     "Second student only",
@@ -2294,11 +2276,9 @@
     "Neither student"
    ],
    "page": 32,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "B) Second student only (amphoteric oxides like Al₂O₃, ZnO)",
    "explanation": {
     "en": null,
     "te": null
@@ -2310,7 +2290,7 @@
    "chapter": "3. Metals And Non-Metals",
    "level": 2,
    "marks": 1,
-   "question": "During an experiment, a student observes hydrogen gas evolving when zinc reacts with dilute sulphuric acid. What does this indicate?",
+   "question": "A student observes hydrogen gas evolving when zinc reacts with dilute sulphuric acid. What does this indicate?",
    "options": [
     "Zinc is less reactive than hydrogen.",
     "Zinc is more reactive than hydrogen.",
@@ -2318,11 +2298,9 @@
     "Zinc is inert."
    ],
    "page": 32,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "B) Zinc is more reactive than hydrogen.",
    "explanation": {
     "en": null,
     "te": null
@@ -2336,15 +2314,15 @@
    "marks": 1,
    "question": "Which pair is correctly matched?",
    "options": [
-    "Galvanisation - Prevents rusting of iron",
-    "Calcination - Purifies gold",
-    "Alloying - Extracts aluminium",
-    "Roasting - Prevents corrosion"
+    "Galvanisation – prevents rusting of iron",
+    "Calcination – purifies gold",
+    "Alloying – extracts aluminium",
+    "Roasting – prevents corrosion"
    ],
    "page": 32,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "A) Galvanisation – prevents rusting of iron",
    "explanation": {
     "en": null,
     "te": null
@@ -2356,17 +2334,17 @@
    "chapter": "3. Metals And Non-Metals",
    "level": 2,
    "marks": 1,
-   "question": "Ramu learns that silver is the best conductor of electricity. He wonders why copper and aluminium are commonly used for electrical wiring instead of silver. What is the most appropriate reason?",
+   "question": "Silver is the best conductor of electricity. Why are copper and aluminium used for wiring instead?",
    "options": [
-    "Copper and aluminium conduct electricity better than silver.",
-    "Copper and aluminium are cheaper, have good electrical conductivity, and are more practical for wiring.",
+    "Copper and aluminium conduct better than silver.",
+    "Copper and aluminium are cheaper, conduct well and are more practical for wiring.",
     "Silver cannot be made into wires.",
-    "Silver is a poor conductor of electricity."
+    "Silver is a poor conductor."
    ],
    "page": 32,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "B) Copper and aluminium are cheaper, conduct well and are more practical for wiring.",
    "explanation": {
     "en": null,
     "te": null
@@ -2378,7 +2356,7 @@
    "chapter": "3. Metals And Non-Metals",
    "level": 2,
    "marks": 1,
-   "question": "Which non-metal is an essential plant nutrient and is commonly used in fertilisers?",
+   "question": "Which non-metal is an essential plant nutrient used in fertilisers?",
    "options": [
     "Oxygen",
     "Nitrogen",
@@ -2388,7 +2366,7 @@
    "page": 32,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "B) Nitrogen",
    "explanation": {
     "en": null,
     "te": null
@@ -2417,12 +2395,12 @@
    "chapter": "4. Carbon And Its Compounds",
    "level": 1,
    "marks": 8,
-   "question": "Complete the table of alkanes, alkenes and alkynes based on the number of carbon atoms. Number of Carbons ALKANES ALKENES ALKYNES in Hydrocarbon 2 Acetylene 3 Propene 4 Butane 5 Pentyne",
+   "question": "Complete the table of alkanes, alkenes and alkynes based on the number of carbon atoms (2 to 5).",
    "options": null,
    "page": 34,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "2 carbons: ethane C₂H₆ · ethene C₂H₄ · ethyne (acetylene) C₂H₂\n3 carbons: propane C₃H₈ · propene C₃H₆ · propyne C₃H₄\n4 carbons: butane C₄H₁₀ · butene C₄H₈ · butyne C₄H₆\n5 carbons: pentane C₅H₁₂ · pentene C₅H₁₀ · pentyne C₅H₈",
    "explanation": {
     "en": null,
     "te": null
@@ -2434,15 +2412,12 @@
    "chapter": "4. Carbon And Its Compounds",
    "level": 1,
    "marks": 8,
-   "question": "Explain the following",
-   "options": [
-    "The addition reactions of unsaturated hydrocarbons.",
-    "The substitution reactions of saturated hydrocarbons."
-   ],
+   "question": "Explain the cleansing action of soap.",
+   "options": null,
    "page": 34,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Soap is the sodium or potassium salt of a long-chain fatty acid.\nA soap molecule has two ends: an ionic end that is hydrophilic (attracted to water) and a long hydrocarbon tail that is hydrophobic (attracted to oil).\nWhen soap is dissolved in water, the tails stick into the oily dirt and the ionic ends stay in water.\nThe molecules arrange themselves in a cluster called a micelle, with the oily dirt trapped in the centre.\nThe micelles stay suspended in water as an emulsion.\nWhen we rinse the cloth with water, the micelles and the dirt are washed away.\n(Draw a micelle: oil drop in the centre, tails pointing in, ionic heads facing the water.)",
    "explanation": {
     "en": null,
     "te": null
@@ -2473,12 +2448,12 @@
    "chapter": "4. Carbon And Its Compounds",
    "level": 1,
    "marks": 8,
-   "question": "Distinguish between Soap and Detergent.",
+   "question": "Distinguish between soap and detergent.",
    "options": null,
    "page": 34,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Soap: sodium/potassium salt of long-chain carboxylic (fatty) acids. Detergent: ammonium or sulphonate salts of long-chain carboxylic acids.\nSoap does not work well in hard water — forms scum. Detergent works well in both hard and soft water.\nSoap is made from vegetable oils and animal fats. Detergent is made from petroleum products.\nSoap is biodegradable. Many detergents are not biodegradable and cause water pollution.\nSoap is used for bathing and washing. Detergent is used in shampoos and washing clothes.",
    "explanation": {
     "en": null,
     "te": null
@@ -2490,12 +2465,12 @@
    "chapter": "4. Carbon And Its Compounds",
    "level": 1,
    "marks": 2,
-   "question": "Number of covalent bonds present in C2H6 is ___________.",
+   "question": "Number of covalent bonds present in C₂H₆ is ______.",
    "options": null,
    "page": 34,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "7 (6 C–H bonds + 1 C–C bond).",
    "explanation": {
     "en": null,
     "te": null
@@ -2507,12 +2482,12 @@
    "chapter": "4. Carbon And Its Compounds",
    "level": 1,
    "marks": 2,
-   "question": "Akash has ethanol and ethanoic acid and wants to prepare a useful product with a pleasant smell. What product should be prepared? Name the reaction involved.",
+   "question": "Akash has ethanol and ethanoic acid and wants to prepare a product with a pleasant smell. What should be prepared? Name the reaction.",
    "options": null,
    "page": 34,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "An ester (ethyl ethanoate), which smells sweet.\nReaction: esterification — CH₃COOH + C₂H₅OH →(conc. H₂SO₄) CH₃COOC₂H₅ + H₂O.",
    "explanation": {
     "en": null,
     "te": null
@@ -2524,12 +2499,12 @@
    "chapter": "4. Carbon And Its Compounds",
    "level": 1,
    "marks": 2,
-   "question": "Write the name and formula of the compound formed when a – CH3 group is attached to i) – OH ii) –COOH",
+   "question": "Write the name and formula of the compound formed when a –CH₃ group is attached to i) –OH ii) –COOH.",
    "options": null,
    "page": 34,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "i) Methanol, CH₃OH\nii) Ethanoic acid (acetic acid), CH₃COOH",
    "explanation": {
     "en": null,
     "te": null
@@ -2541,12 +2516,12 @@
    "chapter": "4. Carbon And Its Compounds",
    "level": 1,
    "marks": 2,
-   "question": "What are the two properties of carbon that lead to the huge number of carbon compounds?",
+   "question": "What are the two properties of carbon that lead to a huge number of carbon compounds?",
    "options": null,
    "page": 34,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Catenation: carbon atoms join with each other to form long chains, branches and rings.\nTetravalency: carbon has a valency of 4, so it bonds with many other atoms (H, O, N, Cl).",
    "explanation": {
     "en": null,
     "te": null
@@ -2563,7 +2538,7 @@
    "page": 34,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Burning of a substance in oxygen, giving heat and light.\nExample: CH₄ + 2O₂ → CO₂ + 2H₂O + heat + light.",
    "explanation": {
     "en": null,
     "te": null
@@ -2580,7 +2555,7 @@
    "page": 34,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Allotropy: one element existing in different physical forms with the same chemical properties.\nAllotropes of carbon: diamond, graphite and fullerene (C₆₀).",
    "explanation": {
     "en": null,
     "te": null
@@ -2592,12 +2567,12 @@
    "chapter": "4. Carbon And Its Compounds",
    "level": 1,
    "marks": 2,
-   "question": "Name the following functional groups: i) – CHO ii) > C=O",
+   "question": "Name the following functional groups: i) –CHO ii) >C=O",
    "options": null,
    "page": 36,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "i) Aldehyde\nii) Ketone",
    "explanation": {
     "en": null,
     "te": null
@@ -2609,12 +2584,12 @@
    "chapter": "4. Carbon And Its Compounds",
    "level": 1,
    "marks": 2,
-   "question": "Write the molecular formula of an alkane when the number of carbon atoms is i) n =2, ii) n = 4",
+   "question": "Write the molecular formula of an alkane when i) n = 2 ii) n = 4.",
    "options": null,
    "page": 36,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "i) C₂H₆ (ethane)\nii) C₄H₁₀ (butane)",
    "explanation": {
     "en": null,
     "te": null
@@ -2631,7 +2606,7 @@
    "page": 36,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Saturated: methane (CH₄), ethane (C₂H₆).\nUnsaturated: ethene (C₂H₄), ethyne (C₂H₂).",
    "explanation": {
     "en": null,
     "te": null
@@ -2643,12 +2618,12 @@
    "chapter": "4. Carbon And Its Compounds",
    "level": 1,
    "marks": 2,
-   "question": "Write the name and molecular formula of two saturated hydrocarbons that can be used as fuels?",
+   "question": "Write the name and molecular formula of two saturated hydrocarbons that can be used as fuels.",
    "options": null,
    "page": 36,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Methane, CH₄ (CNG / biogas)\nButane, C₄H₁₀ (LPG)",
    "explanation": {
     "en": null,
     "te": null
@@ -2665,7 +2640,7 @@
    "page": 36,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Vegetable oils are unsaturated; adding hydrogen with a nickel catalyst makes them saturated.\nSaturated fat is solid (ghee) and does not turn rancid quickly.",
    "explanation": {
     "en": null,
     "te": null
@@ -2677,12 +2652,12 @@
    "chapter": "4. Carbon And Its Compounds",
    "level": 1,
    "marks": 2,
-   "question": "Ethanol is made to react with different substances. Name the products formed when it reacts with: i) concentrated H2SO4 ii) Sodium metal.",
+   "question": "Ethanol is made to react with different substances. Name the products formed with i) concentrated H₂SO₄ ii) sodium metal.",
    "options": null,
    "page": 36,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "i) Ethene and water (C₂H₅OH →(hot conc. H₂SO₄) CH₂=CH₂ + H₂O)\nii) Sodium ethoxide and hydrogen gas (2Na + 2C₂H₅OH → 2C₂H₅ONa + H₂)",
    "explanation": {
     "en": null,
     "te": null
@@ -2699,7 +2674,7 @@
    "page": 36,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Add bromine water: an unsaturated compound decolourises the reddish-brown bromine water; a saturated one does not.\nAlso, unsaturated compounds burn with a yellow sooty flame; saturated ones burn with a clean blue flame.",
    "explanation": {
     "en": null,
     "te": null
@@ -2711,12 +2686,12 @@
    "chapter": "4. Carbon And Its Compounds",
    "level": 1,
    "marks": 1,
-   "question": "Sony proposes to make a sweet-smelling compound from ethanol and acetic acid. Which reaction should be carried out?",
+   "question": "Sony wants to make a sweet-smelling compound from ethanol and acetic acid. Which reaction should be carried out?",
    "options": null,
    "page": 36,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Esterification.",
    "explanation": {
     "en": null,
     "te": null
@@ -2733,7 +2708,7 @@
    "page": 36,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Octane: CH₃–CH₂–CH₂–CH₂–CH₂–CH₂–CH₂–CH₃ (C₈H₁₈)",
    "explanation": {
     "en": null,
     "te": null
@@ -2750,7 +2725,7 @@
    "page": 36,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Aldehyde (–CHO).",
    "explanation": {
     "en": null,
     "te": null
@@ -2762,19 +2737,17 @@
    "chapter": "4. Carbon And Its Compounds",
    "level": 1,
    "marks": 1,
-   "question": "Which of the following undergoes substitution reaction? ()",
+   "question": "Which of the following undergoes substitution reaction?",
    "options": [
-    "CH4",
-    "C3H6",
-    "C2H2",
-    "C8H4"
+    "CH₄",
+    "C₃H₆",
+    "C₂H₂",
+    "C₈H₄"
    ],
    "page": 36,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "A) CH₄",
    "explanation": {
     "en": null,
     "te": null
@@ -2786,19 +2759,17 @@
    "chapter": "4. Carbon And Its Compounds",
    "level": 1,
    "marks": 1,
-   "question": "Which of the following hydrocarbons undergoes addition reaction? ()",
+   "question": "Which of the following hydrocarbons undergoes addition reaction?",
    "options": [
-    "C2H6",
-    "C3H8",
-    "C3H6",
-    "CH4"
+    "C₂H₆",
+    "C₃H₈",
+    "C₃H₆",
+    "CH₄"
    ],
    "page": 36,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "C) C₃H₆",
    "explanation": {
     "en": null,
     "te": null
@@ -2810,19 +2781,17 @@
    "chapter": "4. Carbon And Its Compounds",
    "level": 1,
    "marks": 1,
-   "question": "Identify the alkene among the following hydrocarbons: ()",
+   "question": "Identify the alkene among the following hydrocarbons.",
    "options": [
-    "C2H6",
-    "C3H8",
-    "C3H6",
-    "CH4"
+    "C₂H₆",
+    "C₃H₈",
+    "C₃H₆",
+    "CH₄"
    ],
    "page": 36,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "C) C₃H₆",
    "explanation": {
     "en": null,
     "te": null
@@ -2834,12 +2803,12 @@
    "chapter": "4. Carbon And Its Compounds",
    "level": 1,
    "marks": 1,
-   "question": "The general formula of alkanes is Cn H2n+2. Write the first member of alkanes.",
+   "question": "The general formula of alkanes is CₙH₂ₙ₊₂. Write the first member of alkanes.",
    "options": null,
    "page": 36,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Methane, CH₄.",
    "explanation": {
     "en": null,
     "te": null
@@ -2856,7 +2825,7 @@
    "page": 36,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Butane (C₄H₁₀).",
    "explanation": {
     "en": null,
     "te": null
@@ -2868,12 +2837,12 @@
    "chapter": "4. Carbon And Its Compounds",
    "level": 1,
    "marks": 1,
-   "question": "Which compound is formed when two carbon atoms are linked by a single bond and six hydrogen atoms are added?",
+   "question": "Which compound is formed when two carbon atoms are linked by a single bond with six hydrogen atoms?",
    "options": null,
    "page": 36,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Ethane (C₂H₆).",
    "explanation": {
     "en": null,
     "te": null
@@ -2890,7 +2859,7 @@
    "page": 36,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "By hydrogenation: adding hydrogen in the presence of a nickel catalyst.",
    "explanation": {
     "en": null,
     "te": null
@@ -2902,12 +2871,12 @@
    "chapter": "4. Carbon And Its Compounds",
    "level": 1,
    "marks": 1,
-   "question": "Give any example of an unsaturated hydrocarbon.",
+   "question": "Give an example of an unsaturated hydrocarbon.",
    "options": null,
    "page": 36,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Ethene (C₂H₄).",
    "explanation": {
     "en": null,
     "te": null
@@ -2919,12 +2888,12 @@
    "chapter": "4. Carbon And Its Compounds",
    "level": 1,
    "marks": 1,
-   "question": "How many hydrogen atoms are present in Butane?",
+   "question": "How many hydrogen atoms are present in butane?",
    "options": null,
    "page": 36,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "10.",
    "explanation": {
     "en": null,
     "te": null
@@ -2941,7 +2910,7 @@
    "page": 36,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "A double covalent bond (C=C).",
    "explanation": {
     "en": null,
     "te": null
@@ -2958,7 +2927,7 @@
    "page": 36,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Physical properties:\n• Smell: ethanol has a pleasant (alcohol) smell; ethanoic acid smells like vinegar.\n• Melting point: ethanol −114 °C; ethanoic acid 17 °C, so it freezes in winter (glacial acetic acid).\n• Taste/nature: ethanol is neutral; ethanoic acid is sour.\nChemical properties:\n• Litmus: ethanol has no effect; ethanoic acid turns blue litmus red.\n• With sodium hydrogen carbonate: ethanol — no reaction; ethanoic acid gives brisk effervescence of CO₂ (CH₃COOH + NaHCO₃ → CH₃COONa + H₂O + CO₂).\n• With sodium: both give hydrogen gas.\n• Together they form a sweet-smelling ester (esterification).",
    "explanation": {
     "en": null,
     "te": null
@@ -2970,12 +2939,12 @@
    "chapter": "4. Carbon And Its Compounds",
    "level": 2,
    "marks": 8,
-   "question": "Explain the nature of the covalent bond using the bond formation in CH3Cl?",
+   "question": "Explain the nature of the covalent bond using the bond formation in CH₃Cl.",
    "options": null,
    "page": 36,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "A covalent bond is formed by sharing a pair of electrons between two atoms.\nCarbon (2, 4) has 4 valence electrons; it needs 4 more to complete its octet.\nEach hydrogen has 1 electron; chlorine (2, 8, 7) has 7 valence electrons and needs 1.\nIn CH₃Cl, carbon shares one electron pair with each of three hydrogen atoms and one pair with chlorine.\nSo carbon forms four single covalent bonds: three C–H and one C–Cl.\nNow carbon has 8 electrons, each hydrogen has 2 and chlorine has 8 — all are stable.\nCovalent compounds like this have low melting and boiling points and do not conduct electricity, because no ions are formed.\n(Draw the electron dot structure: C in the centre, 3 H and 1 Cl around it, each sharing a pair of dots.)",
    "explanation": {
     "en": null,
     "te": null
@@ -2987,12 +2956,12 @@
    "chapter": "4. Carbon And Its Compounds",
    "level": 2,
    "marks": 8,
-   "question": "Write the differences between saturated and unsaturated hydrocarbons?",
+   "question": "Write the differences between saturated and unsaturated hydrocarbons.",
    "options": null,
    "page": 36,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Saturated: only single bonds between carbon atoms. Unsaturated: at least one double or triple bond.\nSaturated: alkanes, CₙH₂ₙ₊₂. Unsaturated: alkenes CₙH₂ₙ and alkynes CₙH₂ₙ₋₂.\nSaturated: less reactive. Unsaturated: more reactive.\nSaturated: undergo substitution reactions. Unsaturated: undergo addition reactions.\nSaturated: burn with a clean blue flame. Unsaturated: burn with a yellow sooty flame.\nSaturated: do not decolourise bromine water. Unsaturated: decolourise bromine water.\nExamples: methane, ethane — ethene, ethyne.",
    "explanation": {
     "en": null,
     "te": null
@@ -3004,12 +2973,12 @@
    "chapter": "4. Carbon And Its Compounds",
    "level": 2,
    "marks": 8,
-   "question": "Differentiate between alkanes, alkenes, and alkynes.",
+   "question": "Differentiate between alkanes, alkenes and alkynes.",
    "options": null,
    "page": 36,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Bond: alkanes — only single C–C bonds; alkenes — one C=C double bond; alkynes — one C≡C triple bond.\nGeneral formula: CₙH₂ₙ₊₂ · CₙH₂ₙ · CₙH₂ₙ₋₂.\nSuffix: -ane · -ene · -yne.\nType: saturated · unsaturated · unsaturated.\nReactions: substitution · addition · addition.\nFirst member: methane CH₄ · ethene C₂H₄ · ethyne C₂H₂.\nFlame: clean blue · sooty yellow · sooty yellow.",
    "explanation": {
     "en": null,
     "te": null
@@ -3021,12 +2990,12 @@
    "chapter": "4. Carbon And Its Compounds",
    "level": 2,
    "marks": 2,
-   "question": "Sudha is given the name propan-1-ol and wants to draw its structure. Write the structure and identify the functional group.",
+   "question": "Sudha is given the name propan-1-ol. Write its structure and identify the functional group.",
    "options": null,
    "page": 38,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "CH₃–CH₂–CH₂–OH\nFunctional group: alcohol (–OH).",
    "explanation": {
     "en": null,
     "te": null
@@ -3038,12 +3007,12 @@
    "chapter": "4. Carbon And Its Compounds",
    "level": 2,
    "marks": 2,
-   "question": "Sreekanth needs a form of carbon that can conduct electricity. Which allotrope should be selected? Why?",
+   "question": "Sreekanth needs a form of carbon that can conducts electricity. Which allotrope should be selected? Why?",
    "options": null,
    "page": 38,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Graphite.\nEach carbon in graphite bonds with only three others, so one electron per atom is free to move and carry current.",
    "explanation": {
     "en": null,
     "te": null
@@ -3060,7 +3029,7 @@
    "page": 38,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Saturated hydrocarbons have only single bonds between carbon atoms — e.g. ethane, C₂H₆.\nUnsaturated hydrocarbons have a double or triple bond — e.g. ethene, C₂H₄.",
    "explanation": {
     "en": null,
     "te": null
@@ -3077,7 +3046,7 @@
    "page": 38,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "n-butane: CH₃–CH₂–CH₂–CH₃\nIsobutane (2-methylpropane): CH₃–CH(CH₃)–CH₃",
    "explanation": {
     "en": null,
     "te": null
@@ -3094,7 +3063,7 @@
    "page": 38,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Carbon compounds are covalent; they do not form ions.\nWith no free ions or electrons to carry charge, they do not conduct electricity.",
    "explanation": {
     "en": null,
     "te": null
@@ -3106,12 +3075,12 @@
    "chapter": "4. Carbon And Its Compounds",
    "level": 2,
    "marks": 2,
-   "question": "Ethanoic acid is treated in two different ways. Name the product formed when it is treated with i) Ethanol ii) Sodium Hydroxide",
+   "question": "Ethanoic acid is treated in two ways. Name the product formed with i) ethanol ii) sodium hydroxide.",
    "options": null,
    "page": 38,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "i) Ethyl ethanoate (an ester) and water.\nii) Sodium ethanoate (sodium acetate) and water.",
    "explanation": {
     "en": null,
     "te": null
@@ -3123,12 +3092,12 @@
    "chapter": "4. Carbon And Its Compounds",
    "level": 2,
    "marks": 2,
-   "question": "Explain why carbon forms a large number of compounds. Give any two reasons.",
+   "question": "Explain why carbon forms a large number of compounds. Give two reasons.",
    "options": null,
    "page": 38,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Catenation: carbon atoms bond with other carbon atoms to form long chains, branches and rings.\nTetravalency: carbon has valency 4 and forms strong bonds with H, O, N, S and halogens.",
    "explanation": {
     "en": null,
     "te": null
@@ -3140,12 +3109,12 @@
    "chapter": "4. Carbon And Its Compounds",
    "level": 2,
    "marks": 2,
-   "question": "Why is a flame of unsaturated hydrocarbons smoky? How can we test for unsaturation?",
+   "question": "Why is the flame of unsaturated hydrocarbons smoky? How can we test for unsaturation?",
    "options": null,
    "page": 38,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "They have a higher percentage of carbon, so the carbon does not burn completely and forms soot.\nTest: unsaturated compounds decolourise bromine water.",
    "explanation": {
     "en": null,
     "te": null
@@ -3157,12 +3126,12 @@
    "chapter": "4. Carbon And Its Compounds",
    "level": 2,
    "marks": 2,
-   "question": "Write the chemical equation for esterification reaction. Name the ester formed from ethanol and ethanoic acid.",
+   "question": "Write the chemical equation for the esterification reaction. Name the ester formed from ethanol and ethanoic acid.",
    "options": null,
    "page": 38,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "CH₃COOH + C₂H₅OH →(conc. H₂SO₄) CH₃COOC₂H₅ + H₂O\nEster: ethyl ethanoate.",
    "explanation": {
     "en": null,
     "te": null
@@ -3179,7 +3148,7 @@
    "page": 38,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Soap forms scum in hard water and does not clean well; detergent works in hard water too.\nSoap is biodegradable; many detergents are not.",
    "explanation": {
     "en": null,
     "te": null
@@ -3196,7 +3165,7 @@
    "page": 38,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "A series of carbon compounds with the same functional group, in which each member differs from the next by a –CH₂– unit.\nCharacteristics: same general formula and similar chemical properties; physical properties (like boiling point) change gradually with molecular mass.",
    "explanation": {
     "en": null,
     "te": null
@@ -3208,7 +3177,7 @@
    "chapter": "4. Carbon And Its Compounds",
    "level": 2,
    "marks": 1,
-   "question": "The property of carbon to form chains, branched chains and rings is called:",
+   "question": "The property of carbon to form chains, branched chains and rings is called",
    "options": [
     "Allotropy",
     "Catenation",
@@ -3218,7 +3187,7 @@
    "page": 38,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "B) Catenation",
    "explanation": {
     "en": null,
     "te": null
@@ -3230,19 +3199,17 @@
    "chapter": "4. Carbon And Its Compounds",
    "level": 2,
    "marks": 1,
-   "question": "General formula of alkenes is: ()",
+   "question": "General formula of alkenes is",
    "options": [
-    "CnH2n+2",
-    "CnH2n",
-    "CnH2n-2",
-    "CnH2n+1"
+    "CₙH₂ₙ₊₂",
+    "CₙH₂ₙ",
+    "CₙH₂ₙ₋₂",
+    "CₙH₂ₙ₊₁"
    ],
    "page": 38,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "B) CₙH₂ₙ",
    "explanation": {
     "en": null,
     "te": null
@@ -3254,7 +3221,7 @@
    "chapter": "4. Carbon And Its Compounds",
    "level": 2,
    "marks": 1,
-   "question": "Which of the following is not an allotrope of carbon? ()",
+   "question": "Which of the following is not an allotrope of carbon?",
    "options": [
     "Diamond",
     "Graphite",
@@ -3262,12 +3229,9 @@
     "Methane"
    ],
    "page": 38,
-   "flags": [
-    "needs-image",
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "D) Methane",
    "explanation": {
     "en": null,
     "te": null
@@ -3279,7 +3243,7 @@
    "chapter": "4. Carbon And Its Compounds",
    "level": 2,
    "marks": 1,
-   "question": "IUPAC name of CH3CH2OH is: ()",
+   "question": "IUPAC name of CH₃CH₂OH is",
    "options": [
     "Methanol",
     "Ethanol",
@@ -3287,11 +3251,9 @@
     "Ethanoic acid"
    ],
    "page": 38,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "B) Ethanol",
    "explanation": {
     "en": null,
     "te": null
@@ -3303,19 +3265,17 @@
    "chapter": "4. Carbon And Its Compounds",
    "level": 2,
    "marks": 1,
-   "question": "Which of the following belongs to the same homologous series? ()",
+   "question": "Which of the following belong to the same homologous series?",
    "options": [
-    "CH4 and C2H4",
-    "C2H6 and C3H8",
-    "C2H2 and C3H6",
-    "CH3OH and HCHO"
+    "CH₄ and C₂H₄",
+    "C₂H₆ and C₃H₈",
+    "C₂H₂ and C₃H₆",
+    "CH₃OH and HCHO"
    ],
    "page": 38,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "B) C₂H₆ and C₃H₈",
    "explanation": {
     "en": null,
     "te": null
@@ -3327,7 +3287,7 @@
    "chapter": "4. Carbon And Its Compounds",
    "level": 2,
    "marks": 1,
-   "question": "Functional group present in CH3COOH is: ()",
+   "question": "Functional group present in CH₃COOH is",
    "options": [
     "Alcohol",
     "Aldehyde",
@@ -3335,11 +3295,9 @@
     "Carboxylic acid"
    ],
    "page": 38,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "D) Carboxylic acid",
    "explanation": {
     "en": null,
     "te": null
@@ -3351,19 +3309,17 @@
    "chapter": "4. Carbon And Its Compounds",
    "level": 2,
    "marks": 1,
-   "question": "On adding sodium to ethanol, gas evolved is: ()",
+   "question": "On adding sodium to ethanol, the gas evolved is",
    "options": [
-    "H2",
-    "O2",
-    "CO2",
-    "CH4"
+    "H₂",
+    "O₂",
+    "CO₂",
+    "CH₄"
    ],
    "page": 38,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "A) H₂",
    "explanation": {
     "en": null,
     "te": null
@@ -3380,7 +3336,7 @@
    "page": 38,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Carbon in the centre with four hydrogen atoms around it; each C–H bond is one shared pair of electrons (4 shared pairs, 8 electrons around carbon).",
    "explanation": {
     "en": null,
     "te": null
@@ -3397,7 +3353,7 @@
    "page": 38,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Carbon cannot easily gain or lose 4 electrons, so it shares electrons.",
    "explanation": {
     "en": null,
     "te": null
@@ -3414,7 +3370,7 @@
    "page": 38,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Nickel (or palladium).",
    "explanation": {
     "en": null,
     "te": null
@@ -3431,7 +3387,7 @@
    "page": 38,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Oxygen is added (using alkaline KMnO₄ or acidified K₂Cr₂O₇), so it is oxidation.",
    "explanation": {
     "en": null,
     "te": null
@@ -3443,12 +3399,12 @@
    "chapter": "4. Carbon And Its Compounds",
    "level": 2,
    "marks": 1,
-   "question": "Write the IUPAC name of CH3-O-CH3",
+   "question": "Write the IUPAC name of CH₃–O–CH₃.",
    "options": null,
    "page": 38,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Methoxymethane (dimethyl ether).",
    "explanation": {
     "en": null,
     "te": null
@@ -3460,12 +3416,12 @@
    "chapter": "9. Light Reflection And Refraction",
    "level": 1,
    "marks": 4,
-   "question": "A student is given a convex mirror of radius of curvature 32 cm. The student wants to determine its focal length and predict the nature of the image formed by it. i) Which relation should be used to find the focal length? ii) Calculate the focal length. iii) What sign should be assigned to the focal length using the Sign Convention? iv) What can be inferred about the nature of the image formed by a convex mirror?",
+   "question": "A student is given a convex mirror of radius of curvature 32 cm. i) Which relation gives the focal length? ii) Calculate the focal length. iii) What sign is given to the focal length? iv) What is the nature of the image formed by a convex mirror?",
    "options": null,
    "page": 40,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "i) f = R/2\nii) f = 32/2 = 16 cm\niii) Positive (+16 cm), because the focus of a convex mirror lies behind the mirror.\niv) The image is always virtual, erect and diminished, formed behind the mirror between P and F.",
    "explanation": {
     "en": null,
     "te": null
@@ -3477,12 +3433,12 @@
    "chapter": "9. Light Reflection And Refraction",
    "level": 1,
    "marks": 4,
-   "question": "A student is given an unknown spherical mirror. When parallel light rays are incident on it, the reflected rays meet at a point 15 cm in front of the mirror. Answer the following questions: i) Identify the type of mirror. ii) What is the point at which the reflected rays meet called? iii) Find its focal length. iv) Calculate its radius of curvature.",
+   "question": "Parallel rays falling on an unknown spherical mirror meet at a point 15 cm in front of it. i) Identify the mirror. ii) What is the point called? iii) Find its focal length. iv) Calculate its radius of curvature.",
    "options": null,
    "page": 40,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "i) Concave mirror (it converges the rays in front of it).\nii) Principal focus (F).\niii) f = 15 cm (−15 cm by sign convention).\niv) R = 2f = 2 × 15 = 30 cm.",
    "explanation": {
     "en": null,
     "te": null
@@ -3494,12 +3450,12 @@
    "chapter": "9. Light Reflection And Refraction",
    "level": 1,
    "marks": 4,
-   "question": "A student is asked to select suitable mirrors for four different purposes: i) To obtain a powerful parallel beam in a vehicle head light ii) To see an enlarged image of the face iii) To see an enlarged image of a tooth iv) To see a wider area behind a vehicle Identify the suitable mirror for each purpose and give the reason for any two choices.",
+   "question": "Select suitable mirrors for: i) a powerful parallel beam in a vehicle headlight ii) an enlarged image of the face iii) an enlarged image of a tooth iv) a wider view behind a vehicle. Give reasons for any two.",
    "options": null,
    "page": 40,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "i) Concave mirror ii) Concave mirror iii) Concave mirror iv) Convex mirror\nReason (i): a bulb kept at the focus of a concave mirror gives a strong parallel beam of light.\nReason (iv): a convex mirror always gives an erect, diminished image, so it shows a much wider area behind the vehicle.",
    "explanation": {
     "en": null,
     "te": null
@@ -3511,14 +3467,12 @@
    "chapter": "9. Light Reflection And Refraction",
    "level": 1,
    "marks": 4,
-   "question": "A convex lens has a focal length of 20 cm. An object is placed at the following. distances from the optical centre of the lens. Identify the type of image formed in each case. Object distance 60 cm Type of image formed 60 cm 40 cm 30 cm 10 cm",
+   "question": "A convex lens has focal length 20 cm. Identify the type of image when the object is at 60 cm, 40 cm, 30 cm and 10 cm.",
    "options": null,
    "page": 40,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Here F = 20 cm and 2F = 40 cm.\n60 cm (beyond 2F₁): real, inverted, diminished — between F₂ and 2F₂.\n40 cm (at 2F₁): real, inverted, same size — at 2F₂.\n30 cm (between F₁ and 2F₁): real, inverted, enlarged — beyond 2F₂.\n10 cm (between F₁ and O): virtual, erect, enlarged — on the same side as the object.",
    "explanation": {
     "en": null,
     "te": null
@@ -3583,14 +3537,12 @@
    "chapter": "9. Light Reflection And Refraction",
    "level": 1,
    "marks": 4,
-   "question": "Arun wants to create a virtual and erect image by using following lenses or mirrors: Lens / mirror Object to be placed at Concave mirror Convex mirror Concave lens Convex lens",
+   "question": "Arun wants a virtual and erect image. Where should the object be placed for a concave mirror, convex mirror, concave lens and convex lens?",
    "options": null,
    "page": 42,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Concave mirror: between the pole P and focus F.\nConvex mirror: anywhere in front of the mirror.\nConcave lens: anywhere in front of the lens.\nConvex lens: between the focus F₁ and the optical centre O.",
    "explanation": {
     "en": null,
     "te": null
@@ -3602,12 +3554,12 @@
    "chapter": "9. Light Reflection And Refraction",
    "level": 1,
    "marks": 4,
-   "question": "Reflection of light has many useful applications. Suggest any four examples where refraction is used in daily life.",
+   "question": "Suggest any four examples where refraction is used in daily life.",
    "options": null,
    "page": 42,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Spectacles correct defects of vision using lenses.\nA magnifying glass (convex lens) makes small letters look bigger.\nCameras, microscopes and telescopes use lenses to form images.\nA pool or tank of water looks shallower than it really is; a pencil in water looks bent (used to explain everyday observations).\nGlass prisms split white light into colours (dispersion).",
    "explanation": {
     "en": null,
     "te": null
@@ -3619,15 +3571,12 @@
    "chapter": "9. Light Reflection And Refraction",
    "level": 1,
    "marks": 4,
-   "question": "If the radius of curvature of the mirror is double of the focal length, then complete the following table: f (in cm) R (in cm) 12 ______ 24 ______ ______ 15 ______ 20",
+   "question": "If the radius of curvature is double the focal length, complete: f = 12 cm, R = __; f = 24 cm, R = __; f = __, R = 15 cm; f = __, R = 20 cm.",
    "options": null,
    "page": 42,
-   "flags": [
-    "needs-image",
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Using R = 2f:\n• f = 12 cm → R = 24 cm\n• f = 24 cm → R = 48 cm\n• R = 15 cm → f = 7.5 cm\n• R = 20 cm → f = 10 cm",
    "explanation": {
     "en": null,
     "te": null
@@ -3639,14 +3588,12 @@
    "chapter": "9. Light Reflection And Refraction",
    "level": 1,
    "marks": 4,
-   "question": "Observe the table and answer the following questions: Material medium Air ice Ruby Benzene Refractive Index 1.0003 1.31 1.71 1.50 (Note: speed of light in Vacuum is 3 × 108 m/s) (i) What is the speed of light in Ruby? (ii) Calculate the speed of light in air? (iii) In which material medium light travels faster? (iv) In which material medium the speed of light is the lowest?",
+   "question": "Refractive indices: air 1.0003, ice 1.31, ruby 1.71, benzene 1.50. (c = 3 × 10⁸ m/s) i) Speed of light in ruby? ii) Speed of light in air? iii) In which medium does light travel fastest? iv) In which is it slowest?",
    "options": null,
    "page": 42,
-   "flags": [
-    "needs-image"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "v = c/n\ni) Ruby: v = 3 × 10⁸ / 1.71 ≈ 1.75 × 10⁸ m/s\nii) Air: v = 3 × 10⁸ / 1.0003 ≈ 2.999 × 10⁸ m/s (almost equal to c)\niii) Air (lowest refractive index).\niv) Ruby (highest refractive index).",
    "explanation": {
     "en": null,
     "te": null
@@ -3678,12 +3625,12 @@
    "chapter": "9. Light Reflection And Refraction",
    "level": 1,
    "marks": 2,
-   "question": "In a science activity, Group A says that the angle of incidence is always greater than the angle of reflection, while Group B says that both angles are equal. Which group is correct? Why?",
+   "question": "Group A says the angle of incidence is always greater than the angle of reflection; Group B says both are equal. Which group is correct? Why?",
    "options": null,
    "page": 44,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Group B.\nBy the first law of reflection, the angle of incidence is always equal to the angle of reflection.",
    "explanation": {
     "en": null,
     "te": null
@@ -3695,12 +3642,12 @@
    "chapter": "9. Light Reflection And Refraction",
    "level": 1,
    "marks": 2,
-   "question": "A student was unable to obtain an image on the screen and concluded that the concave mirror used was defective. Is this conclusion always correct? Explain.",
+   "question": "A student could not get an image on the screen and concluded that the concave mirror was defective. Is this always correct? Explain.",
    "options": null,
    "page": 44,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "No.\nIf the object is between P and F, a concave mirror forms a virtual image behind it, which cannot be caught on a screen. If the object is at F, the image is at infinity. So the mirror may be fine; the object position should be changed.",
    "explanation": {
     "en": null,
     "te": null
@@ -3712,12 +3659,12 @@
    "chapter": "9. Light Reflection And Refraction",
    "level": 1,
    "marks": 2,
-   "question": "Two students disagree about the mirror used as a vehicle rear-view mirror. One prefers a plane mirror, while the other prefers a convex mirror. Whose opinion is correct? Why?",
+   "question": "One student prefers a plane mirror as a rear-view mirror; the other prefers a convex mirror. Whose opinion is correct? Why?",
    "options": null,
    "page": 44,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "The student who prefers the convex mirror.\nA convex mirror always gives an erect, diminished image, so the driver sees a much wider area of traffic behind.",
    "explanation": {
     "en": null,
     "te": null
@@ -3729,12 +3676,12 @@
    "chapter": "9. Light Reflection And Refraction",
    "level": 1,
    "marks": 2,
-   "question": "\"Light travels at the same speed in any medium\". Varun made this statement during a discussion. Formulate two questions that would guide him to realise his misconception.",
+   "question": "\"Light travels at the same speed in any medium,\" said Varun. Frame two questions that would help him correct this idea.",
    "options": null,
    "page": 44,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Why does a pencil look bent when it is partly dipped in water?\nIf the speed is the same everywhere, why do different materials have different refractive indices (n = c/v)?",
    "explanation": {
     "en": null,
     "te": null
@@ -3746,12 +3693,12 @@
    "chapter": "9. Light Reflection And Refraction",
    "level": 1,
    "marks": 2,
-   "question": "Design a simple experiment to show refraction using materials available at home.",
+   "question": "Design a simple experiment to show refraction using materials at home.",
    "options": null,
    "page": 44,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Put a coin at the bottom of an empty steel glass and move back until the coin just disappears from view.\nWithout moving, ask a friend to pour water slowly into the glass. The coin becomes visible again, because light from the coin bends (refracts) when it comes out of water into air.",
    "explanation": {
     "en": null,
     "te": null
@@ -3763,12 +3710,12 @@
    "chapter": "9. Light Reflection And Refraction",
    "level": 1,
    "marks": 2,
-   "question": "Why do we prefer a Convex mirror as a rearview mirror in vehicles?",
+   "question": "Why do we prefer a convex mirror as a rear-view mirror in vehicles?",
    "options": null,
    "page": 44,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "It always forms an erect image.\nThe image is diminished, so it gives a wider field of view of the traffic behind.",
    "explanation": {
     "en": null,
     "te": null
@@ -3780,12 +3727,12 @@
    "chapter": "9. Light Reflection And Refraction",
    "level": 1,
    "marks": 2,
-   "question": "Predict and write about the world without lenses.",
+   "question": "Predict and write about a world without lenses.",
    "options": null,
    "page": 44,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "People with weak eyesight could not use spectacles, and many could not read or work properly.\nThere would be no cameras, microscopes, telescopes or projectors, so science, medicine and photography would not develop as they have.",
    "explanation": {
     "en": null,
     "te": null
@@ -3797,12 +3744,12 @@
    "chapter": "9. Light Reflection And Refraction",
    "level": 1,
    "marks": 1,
-   "question": "Pavan: A concave mirror can form both real and virtual images. Naveen: A concave mirror can form only real images. Whose opinion is correct?",
+   "question": "Pavan: A concave mirror can form both real and virtual images. Naveen: It forms only real images. Whose opinion is correct?",
    "options": null,
    "page": 44,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Pavan.",
    "explanation": {
     "en": null,
     "te": null
@@ -3814,12 +3761,12 @@
    "chapter": "9. Light Reflection And Refraction",
    "level": 1,
    "marks": 1,
-   "question": "Ravi: A convex lens has positive focal length. Kiran: A convex lens has negative focal length. Whose opinion is correct?",
+   "question": "Ravi: A convex lens has positive focal length. Kiran: It has negative focal length. Whose opinion is correct?",
    "options": null,
    "page": 44,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Ravi.",
    "explanation": {
     "en": null,
     "te": null
@@ -3831,12 +3778,12 @@
    "chapter": "9. Light Reflection And Refraction",
    "level": 1,
    "marks": 1,
-   "question": "A student has the misconception that a concave lens always converges light rays. What question would help the student reconsider this idea?",
+   "question": "A student thinks a concave lens always converges light rays. What question would help him reconsider?",
    "options": null,
    "page": 44,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "\"Why do parallel rays spread out after passing through a concave lens, appearing to come from its focus?\"",
    "explanation": {
     "en": null,
     "te": null
@@ -3848,12 +3795,12 @@
    "chapter": "9. Light Reflection And Refraction",
    "level": 1,
    "marks": 1,
-   "question": "Keerti: Concave mirror should be used as rearview mirror Vasu: Convex mirror should be used as rearview mirror Whose statement is correct?",
+   "question": "Keerti: Concave mirror should be used as a rear-view mirror. Vasu: Convex mirror should be used. Whose statement is correct?",
    "options": null,
    "page": 44,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Vasu.",
    "explanation": {
     "en": null,
     "te": null
@@ -3865,12 +3812,12 @@
    "chapter": "9. Light Reflection And Refraction",
    "level": 1,
    "marks": 1,
-   "question": "I am a point on a lens. When a light ray passes through me it will not deviate. Who am I?",
+   "question": "I am a point on a lens. A ray passing through me does not deviate. Who am I?",
    "options": null,
    "page": 44,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Optical centre (O).",
    "explanation": {
     "en": null,
     "te": null
@@ -3882,12 +3829,12 @@
    "chapter": "9. Light Reflection And Refraction",
    "level": 1,
    "marks": 1,
-   "question": "Find the radius of curvature of a Convex mirror whose focal length is 16 cm.",
+   "question": "Find the radius of curvature of a convex mirror whose focal length is 16 cm.",
    "options": null,
    "page": 44,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "R = 2f = 2 × 16 = 32 cm.",
    "explanation": {
     "en": null,
     "te": null
@@ -3899,12 +3846,12 @@
    "chapter": "9. Light Reflection And Refraction",
    "level": 1,
    "marks": 1,
-   "question": "Find the power of a Convex lens having a focal length of 50 cm.",
+   "question": "Find the power of a convex lens of focal length 50 cm.",
    "options": null,
    "page": 44,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "P = 1/f = 1/0.5 m = +2 D.",
    "explanation": {
     "en": null,
     "te": null
@@ -3916,17 +3863,12 @@
    "chapter": "9. Light Reflection And Refraction",
    "level": 2,
    "marks": 4,
-   "question": "Chandra and Srinu observe a ray of light travelling from air into glass. Chandra: \"The ray bends towards the normal.\" Srinu: \"The ray bends away from the normal.\"",
-   "options": [
-    "Which student's observation is correct?",
-    "Why does the ray bend in this direction?",
-    "What happens to the speed of light when it enters glass from air?",
-    "Compare the refractive indices of glass and air. Which medium has the higher refractive index?"
-   ],
+   "question": "A ray travels from air into glass. Chandra: \"It bends towards the normal.\" Srinu: \"It bends away from the normal.\" i) Who is correct? ii) Why does it bend this way? iii) What happens to the speed of light in glass? iv) Which medium has the higher refractive index?",
+   "options": null,
    "page": 46,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "i) Chandra.\nii) Light goes from a rarer medium (air) to a denser medium (glass), so it slows down and bends towards the normal.\niii) The speed decreases (about 2 × 10⁸ m/s in glass).\niv) Glass (about 1.5) has a higher refractive index than air (about 1.0003).",
    "explanation": {
     "en": null,
     "te": null
@@ -3998,12 +3940,12 @@
    "chapter": "9. Light Reflection And Refraction",
    "level": 2,
    "marks": 4,
-   "question": "An object is placed beyond 2F by a convex lens, where should be the object move to get: (i) real and enlarged image (ii) real and same sized image (iii) virtual and an enlarged image (iv) highly diminished and point sized",
+   "question": "An object is beyond 2F of a convex lens. Where should it be moved to get: i) a real, enlarged image ii) a real, same-sized image iii) a virtual, enlarged image iv) a highly diminished, point-sized image?",
    "options": null,
    "page": 46,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "i) Between F₁ and 2F₁\nii) At 2F₁\niii) Between F₁ and the optical centre O\niv) At infinity (very far from the lens)",
    "explanation": {
     "en": null,
     "te": null
@@ -4015,14 +3957,12 @@
    "chapter": "9. Light Reflection And Refraction",
    "level": 2,
    "marks": 4,
-   "question": "Vivek wants to create an enlarged image by using following lenses or mirrors: Lens / mirror Object to be placed at Concave mirror Convex mirror Concave lens Convex lens",
+   "question": "Vivek wants an enlarged image. Where should the object be placed for a concave mirror, convex mirror, concave lens and convex lens?",
    "options": null,
    "page": 46,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Concave mirror: between C and F (real, enlarged) or between P and F (virtual, enlarged).\nConvex mirror: not possible — it always forms a diminished image.\nConcave lens: not possible — it always forms a diminished image.\nConvex lens: between F₁ and 2F₁ (real, enlarged) or between F₁ and O (virtual, enlarged).",
    "explanation": {
     "en": null,
     "te": null
@@ -4034,15 +3974,12 @@
    "chapter": "9. Light Reflection And Refraction",
    "level": 2,
    "marks": 4,
-   "question": "Observe the table and answer the following questions: Material medium Air Water Benzene Diamond Speed of light in the medium (m/s) 3 × 108 2.26 × 108 2 × 108 1.24 × 108 (Note: speed of light in Vacuum is 3 × 108 m/s) (i) In which material medium light travels faster? (ii) In which material medium light travels slowly? (iii) Which material medium has the least refractive index? (iv) Calculate the refractive index of Benzene?",
+   "question": "Speed of light: air 3 × 10⁸, water 2.26 × 10⁸, benzene 2 × 10⁸, diamond 1.24 × 10⁸ m/s. i) Where does light travel fastest? ii) Slowest? iii) Which medium has the least refractive index? iv) Calculate the refractive index of benzene.",
    "options": null,
    "page": 48,
-   "flags": [
-    "needs-image",
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "i) Air\nii) Diamond\niii) Air\niv) n = c/v = (3 × 10⁸)/(2 × 10⁸) = 1.5",
    "explanation": {
     "en": null,
     "te": null
@@ -4074,12 +4011,12 @@
    "chapter": "9. Light Reflection And Refraction",
    "level": 2,
    "marks": 2,
-   "question": "Aditya has two convex lenses having focal lengths 20 cm and 50 cm. If he wants to select lens with high power which lens should he select?",
+   "question": "Aditya has convex lenses of focal length 20 cm and 50 cm. Which has the higher power?",
    "options": null,
    "page": 48,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "P = 1/f: 20 cm → 1/0.2 = 5 D; 50 cm → 1/0.5 = 2 D.\nHe should select the 20 cm lens. Shorter focal length means higher power.",
    "explanation": {
     "en": null,
     "te": null
@@ -4091,12 +4028,12 @@
    "chapter": "9. Light Reflection And Refraction",
    "level": 2,
    "marks": 2,
-   "question": "A group has two lenses of powers +2 D and –2 D. They need a lens that converges light. Which lens should they select? Why?",
+   "question": "A group has lenses of power +2 D and −2 D. They need a lens that converges light. Which should they select? Why?",
    "options": null,
    "page": 48,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "The +2 D lens.\nPositive power means a convex lens, which is a converging lens. (−2 D is a concave, diverging lens.)",
    "explanation": {
     "en": null,
     "te": null
@@ -4108,12 +4045,12 @@
    "chapter": "9. Light Reflection And Refraction",
    "level": 2,
    "marks": 2,
-   "question": "Consider the following sentences: Sai: The speed of light in benzene is more than air. Chinni: The speed of light in air is more than benzene. Whose statement is correct?",
+   "question": "Sai: The speed of light in benzene is more than in air. Chinni: The speed of light in air is more than in benzene. Whose statement is correct?",
    "options": null,
    "page": 48,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Chinni.\nBenzene is optically denser (n = 1.5), so light travels slower in it than in air.",
    "explanation": {
     "en": null,
     "te": null
@@ -4125,12 +4062,12 @@
    "chapter": "9. Light Reflection And Refraction",
    "level": 2,
    "marks": 2,
-   "question": "\"The speed of light doesn't depend on refractive index of medium\". Ashok made this statement during a discussion. Formulate two probing questions that would guide him to realize his misconception.",
+   "question": "\"The speed of light doesn't depend on the refractive index of a medium,\" said Ashok. Frame two questions to correct him.",
    "options": null,
    "page": 48,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "If n = c/v, what happens to v when n increases?\nWhy does light travel slower in diamond (n = 2.42) than in water (n = 1.33)?",
    "explanation": {
     "en": null,
     "te": null
@@ -4142,12 +4079,12 @@
    "chapter": "9. Light Reflection And Refraction",
    "level": 2,
    "marks": 2,
-   "question": "Mention a device that uses a Concave mirror. State its purpose.",
+   "question": "Mention a device that uses a concave mirror and state its purpose.",
    "options": null,
    "page": 48,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Torch or vehicle headlight: the bulb is kept at the focus to get a powerful parallel beam.\n(Also: shaving mirror to see an enlarged face; dentist's mirror; solar furnace to concentrate sunlight.)",
    "explanation": {
     "en": null,
     "te": null
@@ -4164,7 +4101,7 @@
    "page": 48,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Use a convex lens as a magnifying glass.\nKeep the object between the focus and the optical centre; the lens forms a virtual, erect and enlarged image.",
    "explanation": {
     "en": null,
     "te": null
@@ -4176,12 +4113,12 @@
    "chapter": "9. Light Reflection And Refraction",
    "level": 2,
    "marks": 2,
-   "question": "While observing a classmate's experiment with a Convex lens, you notice that the image on the screen becomes larger and then suddenly disappears as the object is moved towards the lens. Predict the position of the object with respect to the lens.",
+   "question": "With a convex lens, the image on the screen gets larger and then suddenly disappears as the object is moved towards the lens. Predict the object position.",
    "options": null,
    "page": 48,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "The image grows as the object moves from 2F₁ towards F₁.\nIt disappears when the object reaches F₁ (image at infinity) or comes between F₁ and O, where the image is virtual and cannot form on a screen.",
    "explanation": {
     "en": null,
     "te": null
@@ -4193,12 +4130,12 @@
    "chapter": "9. Light Reflection And Refraction",
    "level": 2,
    "marks": 2,
-   "question": "Why should we avoid looking directly at the Sun through a magnifying glass?",
+   "question": "Why should we avoid looking at the Sun through a magnifying glass?",
    "options": null,
    "page": 48,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "A convex lens converges sunlight to a very bright, hot point.\nThis can burn the retina and permanently damage the eye.",
    "explanation": {
     "en": null,
     "te": null
@@ -4215,7 +4152,7 @@
    "page": 50,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "The image is the same size as the object (m = 1).\nThe + sign shows the image is virtual and erect.",
    "explanation": {
     "en": null,
     "te": null
@@ -4227,12 +4164,12 @@
    "chapter": "9. Light Reflection And Refraction",
    "level": 2,
    "marks": 2,
-   "question": "What happens to a light ray travels from denser medium to rarer medium?",
+   "question": "What happens to a light ray travelling from a denser medium to a rarer medium?",
    "options": null,
    "page": 50,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "It speeds up.\nIt bends away from the normal (angle of refraction is greater than the angle of incidence).",
    "explanation": {
     "en": null,
     "te": null
@@ -4244,12 +4181,12 @@
    "chapter": "9. Light Reflection And Refraction",
    "level": 2,
    "marks": 2,
-   "question": "Write any two applications of Concave mirrors?",
+   "question": "Write any two applications of concave mirrors.",
    "options": null,
    "page": 50,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Torches, searchlights and vehicle headlights (parallel beam).\nShaving mirrors and dentists' mirrors (enlarged image); also solar furnaces.",
    "explanation": {
     "en": null,
     "te": null
@@ -4261,12 +4198,12 @@
    "chapter": "9. Light Reflection And Refraction",
    "level": 2,
    "marks": 2,
-   "question": "Write any two applications of Convex mirrors?",
+   "question": "Write any two applications of convex mirrors.",
    "options": null,
    "page": 50,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Rear-view (side) mirrors of vehicles.\nMirrors at sharp road bends and in shops for security, as they give a wide view.",
    "explanation": {
     "en": null,
     "te": null
@@ -4278,12 +4215,12 @@
    "chapter": "9. Light Reflection And Refraction",
    "level": 2,
    "marks": 1,
-   "question": "Srinu has the misconception that a virtual image can be obtained on a screen. What question would help the student identify the condition required for an image to be obtained on a screen?",
+   "question": "Srinu thinks a virtual image can be obtained on a screen. What question would help him?",
    "options": null,
    "page": 50,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "\"Do the light rays actually meet at the place of a virtual image?\" (Only a real image, where rays actually meet, can be taken on a screen.)",
    "explanation": {
     "en": null,
     "te": null
@@ -4295,17 +4232,17 @@
    "chapter": "9. Light Reflection And Refraction",
    "level": 2,
    "marks": 1,
-   "question": "A group is choosing a mirror for shaving purpose. Some members suggest a plane mirror, while others suggest a concave mirror. Which image property should they consider?",
+   "question": "For a shaving mirror, some suggest a plane mirror and others a concave mirror. Which property should they consider?",
    "options": [
-    "The ability to form a diminished image",
-    "The ability to form a magnified and erect image",
-    "The ability to form a real and inverted image",
-    "The ability to provide a wider field of view"
+    "Forms a diminished image",
+    "Forms a magnified and erect image",
+    "Forms a real and inverted image",
+    "Gives a wider field of view"
    ],
    "page": 50,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "B) Forms a magnified and erect image",
    "explanation": {
     "en": null,
     "te": null
@@ -4317,12 +4254,12 @@
    "chapter": "9. Light Reflection And Refraction",
    "level": 2,
    "marks": 1,
-   "question": "Srinu said \"power of my spectacles is 80cm\". Ask him a question to correct his miscon- ception.",
+   "question": "Srinu said \"the power of my spectacles is 80 cm.\" Ask him a question to correct his misconception.",
    "options": null,
    "page": 50,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "\"Is power measured in centimetres, or in dioptres (D)?\"",
    "explanation": {
     "en": null,
     "te": null
@@ -4334,12 +4271,12 @@
    "chapter": "9. Light Reflection And Refraction",
    "level": 2,
    "marks": 1,
-   "question": "The power of a lens is -4.0 D. What is the nature of lens?",
+   "question": "The power of a lens is −4.0 D. What is the nature of the lens?",
    "options": null,
    "page": 50,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Concave (diverging) lens, f = −25 cm.",
    "explanation": {
     "en": null,
     "te": null
@@ -4351,7 +4288,7 @@
    "chapter": "9. Light Reflection And Refraction",
    "level": 2,
    "marks": 1,
-   "question": "A doctor has prescribed a corrective lens of power +1.5 D. Find the focal length of lens.",
+   "question": "A doctor prescribes a lens of power +1.5 D. Find the focal length.",
    "options": [
     "0.66 m",
     "0.66 cm",
@@ -4361,7 +4298,7 @@
    "page": 50,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "A) 0.66 m (f = 1/1.5 ≈ 0.67 m, convex lens)",
    "explanation": {
     "en": null,
     "te": null
@@ -4373,12 +4310,12 @@
    "chapter": "9. Light Reflection And Refraction",
    "level": 2,
    "marks": 1,
-   "question": "Write lens formula.",
+   "question": "Write the lens formula.",
    "options": null,
    "page": 50,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "1/v − 1/u = 1/f",
    "explanation": {
     "en": null,
     "te": null
@@ -4390,12 +4327,12 @@
    "chapter": "9. Light Reflection And Refraction",
    "level": 2,
    "marks": 1,
-   "question": "Write the formula for Magnification.",
+   "question": "Write the formula for magnification.",
    "options": null,
    "page": 50,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "m = h′/h. For a mirror m = −v/u; for a lens m = v/u.",
    "explanation": {
     "en": null,
     "te": null
@@ -4407,15 +4344,12 @@
    "chapter": "10. The Human Eye And The Colorful World",
    "level": 1,
    "marks": 8,
-   "question": "What is Myopia? Explain how the eye defect myopia can be corrected. Explain with a suitable diagram. (OR) Aditya is unable to clearly see letters that are far away from him. Identify the vision defect he has and explain how it can be corrected.",
+   "question": "What is myopia? Explain how it is corrected, with a diagram. (Or) Aditya cannot see far-away letters clearly. Identify the defect and explain its correction.",
    "options": null,
    "page": 52,
-   "flags": [
-    "needs-image",
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Myopia (near-sightedness): a person can see nearby objects clearly but not distant objects. Aditya has myopia.\nCauses:\n• Excessive curvature of the eye lens (focal length too short).\n• Elongation of the eyeball.\nBecause of this, the image of a distant object is formed in front of the retina, not on it. The far point is less than infinity.\nCorrection: a concave lens of suitable power is used. It diverges the rays slightly so that they appear to come from the far point, and the image forms on the retina.\nDiagrams to draw: (a) far point of a myopic eye, (b) image formed in front of the retina, (c) correction with a concave lens — image on the retina.",
    "explanation": {
     "en": null,
     "te": null
@@ -4427,15 +4361,12 @@
    "chapter": "10. The Human Eye And The Colorful World",
    "level": 1,
    "marks": 8,
-   "question": "What is hypermetropia? Explain how it can be corrected with a suitable diagram. (OR) Sai is unable to clearly see letters that are close to him. Identify the vision defect he has and explain how it can be corrected?",
+   "question": "What is hypermetropia? Explain how it is corrected, with a diagram. (Or) Sai cannot see nearby letters clearly. Identify the defect and explain its correction.",
    "options": null,
    "page": 52,
-   "flags": [
-    "needs-image",
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Hypermetropia (far-sightedness): a person can see distant objects clearly but not nearby objects. Sai has hypermetropia.\nThe near point is farther than the normal 25 cm.\nCauses:\n• The focal length of the eye lens is too long.\n• The eyeball is too short.\nLight from a nearby object is focused behind the retina.\nCorrection: a convex lens of suitable power is used. It converges the rays, so the image forms on the retina.\nDiagrams to draw: (a) near point of a hypermetropic eye, (b) image formed behind the retina, (c) correction with a convex lens.",
    "explanation": {
     "en": null,
     "te": null
@@ -4447,12 +4378,12 @@
    "chapter": "10. The Human Eye And The Colorful World",
    "level": 1,
    "marks": 8,
-   "question": "Explain the following. i) Twinkling of stars ii) formation of a rainbow",
+   "question": "Explain: i) twinkling of stars ii) formation of a rainbow.",
    "options": null,
    "page": 52,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "i) Twinkling of stars:\n• Starlight passes through layers of air with different temperatures and densities, so it is refracted continuously (atmospheric refraction).\n• Stars are very far away and act as point sources of light.\n• As the air keeps changing, the apparent position of the star shifts slightly and the amount of light reaching our eye flickers.\n• So the star appears to twinkle. Planets are closer and act as extended sources, so they do not twinkle.\nii) Rainbow:\n• A rainbow is a natural spectrum seen in the sky after rain, always in the direction opposite to the Sun.\n• Tiny water droplets in the air act like small prisms.\n• Sunlight entering a droplet is refracted and dispersed, then reflected internally, and refracted again as it comes out.\n• Due to dispersion and internal reflection, the colours reach our eyes — red on the outer side and violet on the inner side.",
    "explanation": {
     "en": null,
     "te": null
@@ -4464,12 +4395,12 @@
    "chapter": "10. The Human Eye And The Colorful World",
    "level": 1,
    "marks": 8,
-   "question": "Explain the following i) scattering of light ii) dispersion of light iii) presbyopia iv) power of accommodation of the eye lens",
+   "question": "Explain: i) scattering of light ii) dispersion of light iii) presbyopia iv) power of accommodation.",
    "options": null,
    "page": 52,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "i) Scattering: when light hits tiny particles of dust, smoke or air molecules, it spreads out in different directions. Very fine particles scatter blue light (short wavelength) more than red. The blue sky and the Tyndall effect are due to scattering.\nii) Dispersion: splitting of white light into its seven colours (VIBGYOR) when it passes through a glass prism. It happens because each colour bends by a different angle — violet bends the most, red the least.\niii) Presbyopia: with age, the ciliary muscles weaken and the eye lens loses flexibility, so the near point moves farther away and nearby objects look blurred. It is corrected with bifocal lenses (concave upper part for distance, convex lower part for reading).\niv) Power of accommodation: the ability of the eye lens to change its focal length (using ciliary muscles) so that both near and far objects are seen clearly. For a normal eye, we can see from 25 cm to infinity.",
    "explanation": {
     "en": null,
     "te": null
@@ -4481,12 +4412,12 @@
    "chapter": "10. The Human Eye And The Colorful World",
    "level": 1,
    "marks": 1,
-   "question": "A person cannot see distant objects clearly. Keerthi says that the person has hypermetropia, while Bhavani says that the person has myopia. Whose assessment is correct?",
+   "question": "A person cannot see distant objects clearly. Keerthi says he has hypermetropia; Bhavani says myopia. Whose assessment is correct?",
    "options": null,
    "page": 52,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Bhavani.",
    "explanation": {
     "en": null,
     "te": null
@@ -4498,12 +4429,12 @@
    "chapter": "10. The Human Eye And The Colorful World",
    "level": 1,
    "marks": 1,
-   "question": "During an observation of the deviation of white light through a glass prism: Amar: Red light undergoes the maximum deviation. Kiran: Violet light undergoes the maximum deviation. Whose observation is correct?",
+   "question": "Amar: Red light deviates the most through a prism. Kiran: Violet light deviates the most. Whose observation is correct?",
    "options": null,
    "page": 52,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Kiran.",
    "explanation": {
     "en": null,
     "te": null
@@ -4515,7 +4446,7 @@
    "chapter": "10. The Human Eye And The Colorful World",
    "level": 1,
    "marks": 1,
-   "question": "A person can clearly see nearby objects but not distant objects. This defect is called:",
+   "question": "A person can see nearby objects clearly but not distant objects. This defect is",
    "options": [
     "Hypermetropia",
     "Myopia",
@@ -4525,7 +4456,7 @@
    "page": 52,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "B) Myopia",
    "explanation": {
     "en": null,
     "te": null
@@ -4537,7 +4468,7 @@
    "chapter": "10. The Human Eye And The Colorful World",
    "level": 1,
    "marks": 1,
-   "question": "The ability of the eye lens to change its focal length is known as:",
+   "question": "The ability of the eye lens to change its focal length is called",
    "options": [
     "Refraction",
     "Accommodation",
@@ -4547,7 +4478,7 @@
    "page": 52,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "B) Accommodation",
    "explanation": {
     "en": null,
     "te": null
@@ -4569,7 +4500,7 @@
    "page": 52,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "D) Red",
    "explanation": {
     "en": null,
     "te": null
@@ -4581,19 +4512,17 @@
    "chapter": "10. The Human Eye And The Colorful World",
    "level": 1,
    "marks": 1,
-   "question": "The retina acts as the:",
+   "question": "The retina acts as the",
    "options": [
     "Lens of the eye",
-    "Screen where image is formed",
+    "Screen where the image is formed",
     "Colour filter",
     "Transparent covering"
    ],
    "page": 54,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "B) Screen where the image is formed",
    "explanation": {
     "en": null,
     "te": null
@@ -4615,7 +4544,7 @@
    "page": 54,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "B) Convex lens",
    "explanation": {
     "en": null,
     "te": null
@@ -4627,9 +4556,9 @@
    "chapter": "10. The Human Eye And The Colorful World",
    "level": 1,
    "marks": 1,
-   "question": "The least distance of distinct vision for a healthy young adult is…",
+   "question": "The least distance of distinct vision for a healthy young adult is",
    "options": [
-    "25 m.",
+    "25 m",
     "2.5 cm",
     "25 cm",
     "2.5 m"
@@ -4637,7 +4566,7 @@
    "page": 54,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "C) 25 cm",
    "explanation": {
     "en": null,
     "te": null
@@ -4649,7 +4578,7 @@
    "chapter": "10. The Human Eye And The Colorful World",
    "level": 1,
    "marks": 1,
-   "question": "The change in focal length of an eye lens is caused by an action of the…",
+   "question": "The change in focal length of the eye lens is caused by the action of the",
    "options": [
     "Cornea",
     "Iris",
@@ -4659,7 +4588,7 @@
    "page": 54,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "D) Ciliary muscles",
    "explanation": {
     "en": null,
     "te": null
@@ -4671,7 +4600,7 @@
    "chapter": "10. The Human Eye And The Colorful World",
    "level": 1,
    "marks": 1,
-   "question": "The human eye forms the image of an object on its…",
+   "question": "The human eye forms the image of an object on its",
    "options": [
     "cornea",
     "iris",
@@ -4681,7 +4610,7 @@
    "page": 54,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "D) retina",
    "explanation": {
     "en": null,
     "te": null
@@ -4693,12 +4622,12 @@
    "chapter": "10. The Human Eye And The Colorful World",
    "level": 1,
    "marks": 1,
-   "question": "Which constituent colour of white light undergoes the maximum deviation when passing through the glass prism?",
+   "question": "Which colour of white light deviates the most through a glass prism?",
    "options": null,
    "page": 54,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Violet.",
    "explanation": {
     "en": null,
     "te": null
@@ -4710,12 +4639,12 @@
    "chapter": "10. The Human Eye And The Colorful World",
    "level": 1,
    "marks": 1,
-   "question": "Myopia is corrected using a __________ lens.",
+   "question": "Myopia is corrected using a ______ lens.",
    "options": null,
    "page": 54,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "concave",
    "explanation": {
     "en": null,
     "te": null
@@ -4727,12 +4656,12 @@
    "chapter": "10. The Human Eye And The Colorful World",
    "level": 1,
    "marks": 1,
-   "question": "What is meant by least distance of distinct vision?",
+   "question": "What is meant by the least distance of distinct vision?",
    "options": null,
    "page": 54,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "The minimum distance at which the eye sees objects clearly without strain — about 25 cm for a normal eye (near point).",
    "explanation": {
     "en": null,
     "te": null
@@ -4744,12 +4673,12 @@
    "chapter": "10. The Human Eye And The Colorful World",
    "level": 1,
    "marks": 1,
-   "question": "The splitting of white light into different colours is called __________.",
+   "question": "The splitting of white light into different colours is called ______.",
    "options": null,
    "page": 54,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "dispersion",
    "explanation": {
     "en": null,
     "te": null
@@ -4761,12 +4690,12 @@
    "chapter": "10. The Human Eye And The Colorful World",
    "level": 1,
    "marks": 1,
-   "question": "The blue colour of the sky is due to __________ of sunlight.",
+   "question": "The blue colour of the sky is due to ______ of sunlight.",
    "options": null,
    "page": 54,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "scattering",
    "explanation": {
     "en": null,
     "te": null
@@ -4778,12 +4707,12 @@
    "chapter": "10. The Human Eye And The Colorful World",
    "level": 1,
    "marks": 1,
-   "question": "The coloured part of the eye is called the __________.",
+   "question": "The coloured part of the eye is called the ______.",
    "options": null,
    "page": 54,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "iris",
    "explanation": {
     "en": null,
     "te": null
@@ -4795,12 +4724,12 @@
    "chapter": "10. The Human Eye And The Colorful World",
    "level": 1,
    "marks": 1,
-   "question": "A change the curvature of the eye lens can change its_____",
+   "question": "Changing the curvature of the eye lens changes its ______.",
    "options": null,
    "page": 54,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "focal length",
    "explanation": {
     "en": null,
     "te": null
@@ -4812,12 +4741,12 @@
    "chapter": "10. The Human Eye And The Colorful World",
    "level": 1,
    "marks": 1,
-   "question": "The formation of a rainbow is due to___",
+   "question": "The formation of a rainbow is due to ______.",
    "options": null,
    "page": 54,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "dispersion (along with refraction and internal reflection) of sunlight by water droplets",
    "explanation": {
     "en": null,
     "te": null
@@ -4829,12 +4758,12 @@
    "chapter": "10. The Human Eye And The Colorful World",
    "level": 1,
    "marks": 1,
-   "question": "The twinkling of stars is due to__",
+   "question": "The twinkling of stars is due to ______.",
    "options": null,
    "page": 54,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "atmospheric refraction",
    "explanation": {
     "en": null,
     "te": null
@@ -4851,7 +4780,7 @@
    "page": 54,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Real, inverted and diminished image on the retina.",
    "explanation": {
     "en": null,
     "te": null
@@ -4868,7 +4797,7 @@
    "page": 54,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Myopia.",
    "explanation": {
     "en": null,
     "te": null
@@ -4885,7 +4814,7 @@
    "page": 54,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Hypermetropia.",
    "explanation": {
     "en": null,
     "te": null
@@ -4897,12 +4826,12 @@
    "chapter": "10. The Human Eye And The Colorful World",
    "level": 1,
    "marks": 1,
-   "question": "A back bench student in the classroom cannot see the blackboard clearly. What type of eye defect does he have?",
+   "question": "A student on the back bench cannot see the blackboard clearly. What eye defect does he have?",
    "options": null,
    "page": 54,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Myopia (near-sightedness).",
    "explanation": {
     "en": null,
     "te": null
@@ -4914,12 +4843,12 @@
    "chapter": "10. The Human Eye And The Colorful World",
    "level": 2,
    "marks": 8,
-   "question": "Explain the following. i) Ciliary muscles ii) Atmospheric refraction",
+   "question": "Explain: i) ciliary muscles ii) atmospheric refraction.",
    "options": null,
    "page": 56,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "i) Ciliary muscles:\n• They hold the eye lens and change its curvature, and so its focal length.\n• Distant object: muscles relax, the lens becomes thin, focal length increases.\n• Near object: muscles contract, the lens becomes thick, focal length decreases.\n• This adjustment is called accommodation. With age the muscles weaken, causing presbyopia.\nii) Atmospheric refraction:\n• The atmosphere has layers of air of different density and temperature, so light bends as it passes through them.\n• Twinkling of stars: the apparent position and brightness of a star keep changing.\n• Early sunrise and delayed sunset: we see the Sun about 2 minutes before it actually rises and 2 minutes after it actually sets.\n• The Sun looks flattened near the horizon, and objects seen through hot air above a fire appear to waver.",
    "explanation": {
     "en": null,
     "te": null
@@ -4939,11 +4868,9 @@
     "To produce light"
    ],
    "page": 56,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "B) To focus light on the retina",
    "explanation": {
     "en": null,
     "te": null
@@ -4955,7 +4882,7 @@
    "chapter": "10. The Human Eye And The Colorful World",
    "level": 2,
    "marks": 1,
-   "question": "Why does the Sun appear reddish during sunrise?",
+   "question": "Why does the Sun appear reddish at sunrise?",
    "options": [
     "Reflection of sunlight",
     "Scattering of shorter wavelengths",
@@ -4963,11 +4890,9 @@
     "Dispersion by water droplets"
    ],
    "page": 56,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "B) Scattering of shorter wavelengths (blue light is scattered away on the long path; red reaches us)",
    "explanation": {
     "en": null,
     "te": null
@@ -4979,7 +4904,7 @@
    "chapter": "10. The Human Eye And The Colorful World",
    "level": 2,
    "marks": 1,
-   "question": "The colour of the sky appears blue mainly because:",
+   "question": "The colour of the sky appears blue mainly because of",
    "options": [
     "Reflection by the atmosphere",
     "Scattering of blue light",
@@ -4987,11 +4912,9 @@
     "Dispersion by dust"
    ],
    "page": 56,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "B) Scattering of blue light",
    "explanation": {
     "en": null,
     "te": null
@@ -5029,15 +4952,15 @@
    "marks": 1,
    "question": "Rani: Stars twinkle because of atmospheric refraction. Suresh: Planets twinkle because of atmospheric refraction. Whose statement is correct?",
    "options": [
-    "Only Rani's statement is correct.",
-    "Only Suresh's statement is correct.",
-    "Both Rani's and Suresh's statements are correct.",
-    "Both Rani's and Suresh's statements are incorrect."
+    "Only Rani's",
+    "Only Suresh's",
+    "Both",
+    "Neither"
    ],
    "page": 56,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "A) Only Rani's",
    "explanation": {
     "en": null,
     "te": null
@@ -5071,17 +4994,17 @@
    "chapter": "10. The Human Eye And The Colorful World",
    "level": 2,
    "marks": 1,
-   "question": "A student group is discussing on the least distance of distinct vision of a person with normal eyesight. Which observation should the group agree upon after discussion?",
+   "question": "What should the group agree about the least distance of distinct vision of a normal eye?",
    "options": [
-    "A normal eye can see objects clearly only beyond 50 cm.",
-    "A normal eye can see objects clearly only beyond 25 cm.",
-    "A normal eye can see objects clearly only before 10 cm.",
-    "A normal eye can see objects clearly only before 25 cm."
+    "Clear only beyond 50 cm",
+    "Clear only beyond 25 cm",
+    "Clear only before 10 cm",
+    "Clear only before 25 cm"
    ],
    "page": 58,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "B) A normal eye sees objects clearly only beyond 25 cm.",
    "explanation": {
     "en": null,
     "te": null
@@ -5093,12 +5016,12 @@
    "chapter": "10. The Human Eye And The Colorful World",
    "level": 2,
    "marks": 1,
-   "question": "The ability of the eye to focus both near and distant objects is called __________.",
+   "question": "The ability of the eye to focus both near and distant objects is called ______.",
    "options": null,
    "page": 58,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "accommodation",
    "explanation": {
     "en": null,
     "te": null
@@ -5132,7 +5055,7 @@
    "page": 58,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Blue/violet (shortest wavelength). In the sky we see blue.",
    "explanation": {
     "en": null,
     "te": null
@@ -5149,7 +5072,7 @@
    "page": 58,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Red.",
    "explanation": {
     "en": null,
     "te": null
@@ -5161,12 +5084,12 @@
    "chapter": "10. The Human Eye And The Colorful World",
    "level": 2,
    "marks": 1,
-   "question": "A person with a myopic eye cannot see objects beyond 1.2 m. distinctly. What type of corrective lens is needed?",
+   "question": "A myopic person cannot see beyond 1.2 m. What corrective lens is needed?",
    "options": null,
    "page": 58,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "A concave lens of focal length −1.2 m (power ≈ −0.83 D).",
    "explanation": {
     "en": null,
     "te": null
@@ -5178,12 +5101,12 @@
    "chapter": "10. The Human Eye And The Colorful World",
    "level": 2,
    "marks": 1,
-   "question": "What is meant by cataract?",
+   "question": "What is a cataract?",
    "options": null,
    "page": 58,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "The eye lens becomes milky and cloudy in old age, causing partial or total loss of vision. It is treated by surgery.",
    "explanation": {
     "en": null,
     "te": null
@@ -5200,7 +5123,7 @@
    "page": 58,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "A defect in old age where the near point moves away because the ciliary muscles weaken and the lens becomes less flexible. Corrected by bifocal lenses.",
    "explanation": {
     "en": null,
     "te": null
@@ -5212,12 +5135,12 @@
    "chapter": "10. The Human Eye And The Colorful World",
    "level": 2,
    "marks": 1,
-   "question": "What is the far Point and near point of the human eye with normal vision?",
+   "question": "What are the far point and near point of a normal eye?",
    "options": null,
    "page": 58,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Far point: infinity. Near point: 25 cm.",
    "explanation": {
     "en": null,
     "te": null
@@ -5229,12 +5152,12 @@
    "chapter": "10. The Human Eye And The Colorful World",
    "level": 2,
    "marks": 1,
-   "question": "What is the direction of a rainbow formation? What is the position of red colour in the rainbow?",
+   "question": "In which direction does a rainbow form? Where is red in the rainbow?",
    "options": null,
    "page": 58,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Opposite to the Sun. Red is on the outer (top) side.",
    "explanation": {
     "en": null,
     "te": null
@@ -5246,12 +5169,12 @@
    "chapter": "10. The Human Eye And The Colorful World",
    "level": 2,
    "marks": 1,
-   "question": "A person has hypermetropia and can see nearby objects clearly only up to 1 m. Calculate the power of the lens required to enable the person to see objects clearly at the normal near point of 25 cm.",
+   "question": "A hypermetropic person sees nearby objects clearly only up to 1 m. Find the power of the lens needed to see at the normal near point of 25 cm.",
    "options": null,
    "page": 58,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "u = −25 cm, v = −100 cm\n1/f = 1/v − 1/u = −1/100 + 1/25 = 3/100, so f = 33.3 cm = 0.333 m\nP = 1/f = +3 D (convex lens).",
    "explanation": {
     "en": null,
     "te": null
@@ -5268,7 +5191,7 @@
    "page": 58,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Red has the longest wavelength and is scattered the least by fog and smoke, so it can be seen from far away.",
    "explanation": {
     "en": null,
     "te": null
@@ -5280,12 +5203,12 @@
    "chapter": "10. The Human Eye And The Colorful World",
    "level": 2,
    "marks": 1,
-   "question": "Two students have different opinions about the state of the ciliary muscles when viewing a distant object. Pavani says, \"The ciliary muscles relax,\" Bhavani says, \"The ciliary muscles contract.\" Whose opinion is correct?",
+   "question": "Pavani: Ciliary muscles relax when viewing a distant object. Bhavani: They contract. Whose opinion is correct?",
    "options": null,
    "page": 58,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Pavani.",
    "explanation": {
     "en": null,
     "te": null
@@ -5297,12 +5220,12 @@
    "chapter": "11. Electricity",
    "level": 1,
    "marks": 8,
-   "question": "Deduce the expression for the equivalent resistance of three resistors connected in parallel in an electric circuit. (or) Explain the derivation of 1/ R = 1/R1 + 1/R2 +1/R3",
+   "question": "Derive the equivalent resistance of three resistors connected in parallel: 1/R = 1/R₁ + 1/R₂ + 1/R₃.",
    "options": null,
    "page": 58,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Connect resistors R₁, R₂ and R₃ in parallel between points A and B, and connect them to a battery of potential difference V.\nIn a parallel connection, the potential difference across each resistor is the same, V.\nThe total current I divides into I₁, I₂ and I₃ through the three resistors:\n• I = I₁ + I₂ + I₃ … (1)\nBy Ohm's law, I₁ = V/R₁, I₂ = V/R₂, I₃ = V/R₃.\nIf R is the equivalent resistance, I = V/R.\nPutting these in (1): V/R = V/R₁ + V/R₂ + V/R₃\nDividing by V: 1/R = 1/R₁ + 1/R₂ + 1/R₃\nSo the reciprocal of the equivalent resistance equals the sum of the reciprocals of the individual resistances. The equivalent resistance is less than the smallest resistance.",
    "explanation": {
     "en": null,
     "te": null
@@ -5314,12 +5237,12 @@
    "chapter": "11. Electricity",
    "level": 1,
    "marks": 8,
-   "question": "Deduce the expression for the equivalent resistance of three resistors connected in series in an electric circuit. (OR) Explain the derivation of R = R1 + R2 + R3",
+   "question": "Derive the equivalent resistance of three resistors connected in series: R = R₁ + R₂ + R₃.",
    "options": null,
    "page": 58,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Connect R₁, R₂ and R₃ end to end (in series) with a battery, an ammeter and a key.\nIn series, the same current I flows through every resistor.\nThe total potential difference V equals the sum of the potential differences across each resistor:\n• V = V₁ + V₂ + V₃ … (1)\nBy Ohm's law, V₁ = IR₁, V₂ = IR₂, V₃ = IR₃.\nIf R is the equivalent resistance, V = IR.\nPutting these in (1): IR = IR₁ + IR₂ + IR₃\nDividing by I: R = R₁ + R₂ + R₃\nSo in series the equivalent resistance is the sum of the individual resistances, and it is greater than any one of them.",
    "explanation": {
     "en": null,
     "te": null
@@ -5331,12 +5254,12 @@
    "chapter": "11. Electricity",
    "level": 1,
    "marks": 8,
-   "question": "Define the following: i) Electric current ii) Potential difference iii) Ohm's law iv) Electric power",
+   "question": "Define: i) electric current ii) potential difference iii) Ohm's law iv) electric power.",
    "options": null,
    "page": 58,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "i) Electric current: the rate of flow of electric charge through a conductor. I = Q/t. SI unit: ampere (A).\nii) Potential difference: the work done to move a unit positive charge from one point to another in a circuit. V = W/Q. SI unit: volt (V).\niii) Ohm's law: at constant temperature, the current through a conductor is directly proportional to the potential difference across its ends. V ∝ I, so V = IR.\niv) Electric power: the rate at which electrical energy is used or consumed. P = VI = I²R = V²/R. SI unit: watt (W).",
    "explanation": {
     "en": null,
     "te": null
@@ -5365,12 +5288,12 @@
    "chapter": "11. Electricity",
    "level": 1,
    "marks": 2,
-   "question": "Ramu is using two wires made of the same material. The first wire is longer than the second wire. If the same potential difference is applied across both wires, which wire would you expect to have a lower electric current? Give a reason.",
+   "question": "Two wires of the same material: the first is longer. With the same potential difference, which carries less current? Why?",
    "options": null,
    "page": 60,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "The longer wire.\nResistance is directly proportional to length (R = ρl/A), so the longer wire has more resistance and, by I = V/R, less current.",
    "explanation": {
     "en": null,
     "te": null
@@ -5399,12 +5322,12 @@
    "chapter": "11. Electricity",
    "level": 1,
    "marks": 2,
-   "question": "Design a circuit consisting of a battery, two resistors, a plug key and an ammeter. All are connected in series.",
+   "question": "Design a circuit with a battery, two resistors, a plug key and an ammeter, all in series.",
    "options": null,
    "page": 60,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Connect the positive terminal of the battery → plug key → resistor R₁ → resistor R₂ → ammeter (+ to −) → back to the negative terminal of the battery, in a single closed loop.\nThere is only one path for the current, so the same current flows through all parts. (Draw using standard symbols.)",
    "explanation": {
     "en": null,
     "te": null
@@ -5435,12 +5358,12 @@
    "chapter": "11. Electricity",
    "level": 1,
    "marks": 2,
-   "question": "Rani wants to change the resistance of a conductor. List any two factors that affect the resistance of a conductor.",
+   "question": "Sony wants to reduce the resistance of a wire. List two changes.",
    "options": null,
    "page": 60,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Decrease its length.\nIncrease its thickness (area of cross-section), or use a material of lower resistivity such as copper.",
    "explanation": {
     "en": null,
     "te": null
@@ -5503,12 +5426,12 @@
    "chapter": "11. Electricity",
    "level": 1,
    "marks": 2,
-   "question": "Why is the tungsten used for the filament of electric lamps?",
+   "question": "Why is tungsten used for filaments of electric lamps?",
    "options": null,
    "page": 60,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Tungsten has a very high melting point (about 3380 °C), so it does not melt when it glows white-hot.\nIt has high resistivity and gives out light at high temperatures.",
    "explanation": {
     "en": null,
     "te": null
@@ -5520,12 +5443,12 @@
    "chapter": "11. Electricity",
    "level": 1,
    "marks": 2,
-   "question": "Why are copper and aluminium wires usually employed for electricity transmission?",
+   "question": "Why are copper and aluminium wires used for electricity transmission?",
    "options": null,
    "page": 60,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "They have very low resistivity, so they are good conductors and lose little energy as heat.\nThey are ductile, and aluminium is light and cheap.",
    "explanation": {
     "en": null,
     "te": null
@@ -5537,12 +5460,12 @@
    "chapter": "11. Electricity",
    "level": 1,
    "marks": 2,
-   "question": "Why should we connect electric appliances in parallel in a household circuit? What happens if they are connected in series?",
+   "question": "Why should household appliances be connected in parallel? What happens if they are connected in series?",
    "options": null,
    "page": 60,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "In parallel each appliance gets the full mains voltage, can be switched on or off separately, and draws its own current.\nIn series the voltage is shared, so appliances would not work properly, and if one fails the whole circuit breaks.",
    "explanation": {
     "en": null,
     "te": null
@@ -5554,12 +5477,12 @@
    "chapter": "11. Electricity",
    "level": 1,
    "marks": 2,
-   "question": "List any two electrical appliances used in daily life that generate heat.",
+   "question": "List any two electrical appliances that produce heat.",
    "options": null,
    "page": 60,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Electric iron and electric heater (also toaster, geyser, kettle).",
    "explanation": {
     "en": null,
     "te": null
@@ -5571,12 +5494,12 @@
    "chapter": "11. Electricity",
    "level": 1,
    "marks": 1,
-   "question": "Mohan wants to control the current in a circuit without changing the battery. Which device should he use?",
+   "question": "Mohan wants to control the current without changing the battery. Which device should he use?",
    "options": null,
    "page": 60,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "A rheostat (variable resistance).",
    "explanation": {
     "en": null,
     "te": null
@@ -5588,12 +5511,12 @@
    "chapter": "11. Electricity",
    "level": 1,
    "marks": 1,
-   "question": "Aditya wants to measure the current flowing through a bulb. How should he connect an ammeter?",
+   "question": "How should Aditya connect an ammeter to measure the current through a bulb?",
    "options": null,
    "page": 60,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "In series with the bulb.",
    "explanation": {
     "en": null,
     "te": null
@@ -5605,12 +5528,12 @@
    "chapter": "11. Electricity",
    "level": 1,
    "marks": 1,
-   "question": "Ashok wants to measure the potential difference across a bulb. Which instrument should he use?",
+   "question": "Which instrument should Ashok use to measure the potential difference across a bulb?",
    "options": null,
    "page": 62,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "A voltmeter, connected in parallel across the bulb.",
    "explanation": {
     "en": null,
     "te": null
@@ -5622,12 +5545,12 @@
    "chapter": "11. Electricity",
    "level": 1,
    "marks": 1,
-   "question": "Why are the electric bulbs filled with nitrogen and argon gases?",
+   "question": "Why are electric bulbs filled with nitrogen and argon?",
    "options": null,
    "page": 62,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "These chemically inactive gases stop the hot tungsten filament from oxidising (burning), so the bulb lasts longer.",
    "explanation": {
     "en": null,
     "te": null
@@ -5639,12 +5562,12 @@
    "chapter": "11. Electricity",
    "level": 1,
    "marks": 1,
-   "question": "Srinu connects two resistors in series to a battery and observes that the current in the circuit decreases. Explain this observation using Ohm's law.",
+   "question": "Srinu connects two resistors in series and the current decreases. Explain using Ohm's law.",
    "options": null,
    "page": 62,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "In series, the total resistance increases (R = R₁ + R₂). Since I = V/R, at the same voltage the current decreases.",
    "explanation": {
     "en": null,
     "te": null
@@ -5656,17 +5579,17 @@
    "chapter": "11. Electricity",
    "level": 1,
    "marks": 1,
-   "question": "During a laboratory experiment, Reshma observes that the current through a conductor increases in the same proportion as the potential difference. Which condition makes this observation valid?",
+   "question": "Current through a conductor increases in the same proportion as the potential difference. Which condition makes this valid?",
    "options": [
-    "The conductor is heated continuously.",
-    "The temperature of the conductor remains constant.",
-    "The length of the conductor is changed.",
-    "The conductor is replaced with another material."
+    "Conductor is heated continuously",
+    "Temperature remains constant",
+    "Length is changed",
+    "Material is replaced"
    ],
    "page": 62,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "B) The temperature of the conductor remains constant.",
    "explanation": {
     "en": null,
     "te": null
@@ -5678,12 +5601,12 @@
    "chapter": "11. Electricity",
    "level": 1,
    "marks": 1,
-   "question": "A circuit requires an equivalent resistance of less than 2Ω, but you have only two 3Ω resistors. How would you connect them to meet the requirement?",
+   "question": "You need an equivalent resistance less than 2 Ω but have only two 3 Ω resistors. How will you connect them?",
    "options": null,
    "page": 62,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "In parallel: 1/R = 1/3 + 1/3 = 2/3, so R = 1.5 Ω.",
    "explanation": {
     "en": null,
     "te": null
@@ -5695,12 +5618,12 @@
    "chapter": "11. Electricity",
    "level": 1,
    "marks": 1,
-   "question": "Ravi suggests connecting all the appliances in a house in series, while Meena insists they should be connected in parallel. Whose suggestion would you support? Why",
+   "question": "Ravi suggests series connection for house appliances; Meena insists on parallel. Whose suggestion do you support? Why?",
    "options": null,
    "page": 62,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Meena's. In parallel each appliance gets the same voltage and works independently.",
    "explanation": {
     "en": null,
     "te": null
@@ -5712,17 +5635,17 @@
    "chapter": "11. Electricity",
    "level": 1,
    "marks": 1,
-   "question": "What is the S.I. unit of resistivity?",
+   "question": "What is the SI unit of resistivity?",
    "options": [
     "Ohm",
     "Ohm-metre",
-    "Ohm / metre",
+    "Ohm/metre",
     "Ohm square metre"
    ],
    "page": 62,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "B) Ohm-metre (Ω m)",
    "explanation": {
     "en": null,
     "te": null
@@ -5734,12 +5657,12 @@
    "chapter": "11. Electricity",
    "level": 1,
    "marks": 1,
-   "question": "Draw the symbol of Rheostat.",
+   "question": "Draw the symbol of a rheostat.",
    "options": null,
    "page": 62,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "A resistor symbol (zigzag line or rectangle) with an arrow drawn across it or touching it — showing variable resistance.",
    "explanation": {
     "en": null,
     "te": null
@@ -5751,12 +5674,12 @@
    "chapter": "11. Electricity",
    "level": 1,
    "marks": 1,
-   "question": "Latha believes that increasing the length of a conductor is the only method to increase its resistance. What question would you ask to encourage her to reconsider her idea using scientific evidence?",
+   "question": "Latha thinks increasing the length is the only way to increase resistance. What question would you ask her?",
    "options": null,
    "page": 62,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "\"What happens to the resistance if you use a thinner wire of the same length?\"",
    "explanation": {
     "en": null,
     "te": null
@@ -5768,12 +5691,12 @@
    "chapter": "11. Electricity",
    "level": 2,
    "marks": 8,
-   "question": "Define Ohm's law. Explain an experiment to verify Ohm's law.",
+   "question": "State Ohm's law. Explain an experiment to verify it.",
    "options": null,
    "page": 62,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Ohm's law: at constant temperature, the current through a conductor is directly proportional to the potential difference across its ends. V = IR.\nMaterials: a nichrome wire (resistor), ammeter, voltmeter, plug key, connecting wires, four 1.5 V cells.\nProcedure:\n• Set up the circuit: cell, plug key, ammeter and nichrome wire in series; the voltmeter in parallel across the nichrome wire.\n• Use one cell first and note the ammeter reading I and voltmeter reading V.\n• Repeat with two, three and four cells.\n• Find V/I for each reading.\nObservation: V/I is almost the same each time.\nGraph: plot V on the y-axis against I on the x-axis. It is a straight line passing through the origin.\nConclusion: V ∝ I, which verifies Ohm's law. The constant ratio V/I is the resistance R.",
    "explanation": {
     "en": null,
     "te": null
@@ -5785,12 +5708,12 @@
    "chapter": "11. Electricity",
    "level": 2,
    "marks": 8,
-   "question": "Explain the factors affecting Resistance.",
+   "question": "Explain the factors affecting resistance.",
    "options": null,
    "page": 62,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "1) Length (l): resistance is directly proportional to length. A longer wire has more resistance (R ∝ l).\n2) Area of cross-section (A): resistance is inversely proportional to area. A thicker wire has less resistance (R ∝ 1/A).\n3) Nature of the material: different materials have different resistivity (ρ). Copper and silver have low resistivity; nichrome has high resistivity.\n4) Temperature: for metals, resistance increases with temperature.\nCombining: R = ρ l/A, where ρ is the resistivity of the material.",
    "explanation": {
     "en": null,
     "te": null
@@ -5802,12 +5725,12 @@
    "chapter": "11. Electricity",
    "level": 2,
    "marks": 8,
-   "question": "Difference between Resistance and Resistivity.",
+   "question": "Distinguish between resistance and resistivity.",
    "options": null,
    "page": 62,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Resistance is the opposition a conductor offers to the flow of current. Resistivity is the resistance of a conductor of unit length and unit area of cross-section.\nResistance: R = V/I. Resistivity: ρ = RA/l.\nResistance depends on length, area, material and temperature. Resistivity depends only on the material and temperature.\nUnit of resistance: ohm (Ω). Unit of resistivity: ohm-metre (Ω m).\nExample: a long and a short copper wire have different resistances but the same resistivity.",
    "explanation": {
     "en": null,
     "te": null
@@ -5819,12 +5742,12 @@
    "chapter": "11. Electricity",
    "level": 2,
    "marks": 8,
-   "question": "Derive H= i2Rt",
+   "question": "Derive H = I²Rt (Joule's law of heating).",
    "options": null,
    "page": 62,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Consider a current I flowing through a resistor R for time t, with a potential difference V across it.\nCharge flowing in time t: Q = It.\nWork done to move charge Q through potential difference V: W = VQ = VIt.\nThis work is converted into heat in the resistor: H = VIt.\nBy Ohm's law V = IR, so H = (IR)It = I²Rt.\nSo the heat produced is directly proportional to (i) the square of the current, (ii) the resistance and (iii) the time. This is Joule's law of heating.",
    "explanation": {
     "en": null,
     "te": null
@@ -5836,14 +5759,12 @@
    "chapter": "11. Electricity",
    "level": 2,
    "marks": 2,
-   "question": "Gopal is designing an experiment to verify Ohm's law. Which graph should be drawn to show the relationship between voltage and electric current? What should the graph look like?",
+   "question": "Which graph shows the relation between voltage and current in Ohm's law? What does it look like?",
    "options": null,
    "page": 62,
-   "flags": [
-    "needs-image"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "A V–I graph (V on the y-axis, I on the x-axis).\nIt is a straight line passing through the origin; its slope gives the resistance.",
    "explanation": {
     "en": null,
     "te": null
@@ -5872,12 +5793,12 @@
    "chapter": "11. Electricity",
    "level": 2,
    "marks": 2,
-   "question": "Why are coils of electric toasters and electric irons made of an alloy rather than a pure metal?",
+   "question": "Why are coils of electric toasters and irons made of an alloy rather than a pure metal?",
    "options": null,
    "page": 64,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Alloys (like nichrome) have higher resistivity, so they produce more heat.\nThey do not oxidise (burn) easily at high temperatures.",
    "explanation": {
     "en": null,
     "te": null
@@ -5889,12 +5810,12 @@
    "chapter": "11. Electricity",
    "level": 2,
    "marks": 2,
-   "question": "A current of 0.5 A is drawn by a filament of an electric bulb for 10 minutes. Find the amount of electric charge that flows through the circuit.",
+   "question": "A bulb filament draws 0.5 A for 10 minutes. Find the charge that flows.",
    "options": null,
    "page": 64,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Q = It = 0.5 A × (10 × 60) s = 300 C.",
    "explanation": {
     "en": null,
     "te": null
@@ -5911,7 +5832,7 @@
    "page": 64,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "The cord is made of copper, which has very low resistance, so very little heat is produced in it.\nThe element (nichrome) has high resistance, so it produces a lot of heat (H = I²Rt) and glows.",
    "explanation": {
     "en": null,
     "te": null
@@ -5923,14 +5844,12 @@
    "chapter": "11. Electricity",
    "level": 2,
    "marks": 2,
-   "question": "An electric iron of resistance 20 Ω takes a current of 5 A. Calculate the heat developed in 30 s.",
+   "question": "An electric iron of resistance 20 Ω takes a current of 5 A. Calculate the heat produced in 30 s.",
    "options": null,
    "page": 64,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "H = I²Rt = 5² × 20 × 30 = 25 × 600 = 15000 J (1.5 × 10⁴ J).",
    "explanation": {
     "en": null,
     "te": null
@@ -5942,14 +5861,12 @@
    "chapter": "11. Electricity",
    "level": 2,
    "marks": 2,
-   "question": "How can three resistors of resistances 2 Ω, 3 Ω, and 6 Ω be connected to give a total resistance of (a) 4 Ω, (b) 1 Ω?",
+   "question": "How can resistors of 2 Ω, 3 Ω and 6 Ω be connected to give a total of (a) 4 Ω (b) 1 Ω?",
    "options": null,
    "page": 64,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "(a) 3 Ω and 6 Ω in parallel: (3 × 6)/(3 + 6) = 2 Ω; then 2 Ω in series with it: 2 + 2 = 4 Ω.\n(b) All three in parallel: 1/R = 1/2 + 1/3 + 1/6 = (3 + 2 + 1)/6 = 1, so R = 1 Ω.",
    "explanation": {
     "en": null,
     "te": null
@@ -5961,12 +5878,12 @@
    "chapter": "11. Electricity",
    "level": 2,
    "marks": 1,
-   "question": "Two wires, one thin and one thick, are made of the same material and have the same length. Which wire should be selected to obtain a greater electric current at the same potential difference?",
+   "question": "A thin and a thick wire of the same material and length: which gives more current at the same potential difference?",
    "options": null,
    "page": 64,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "The thick wire (less resistance).",
    "explanation": {
     "en": null,
     "te": null
@@ -5978,12 +5895,12 @@
    "chapter": "11. Electricity",
    "level": 2,
    "marks": 1,
-   "question": "Aditya says, \"If the voltage is doubled, the current will also double.\" Under what condi- tion is this statement true?",
+   "question": "Aditya says, \"If the voltage is doubled, the current will also double.\" When is this true?",
    "options": null,
    "page": 64,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "When the temperature (and so the resistance) of the conductor stays constant.",
    "explanation": {
     "en": null,
     "te": null
@@ -5995,12 +5912,12 @@
    "chapter": "11. Electricity",
    "level": 2,
    "marks": 1,
-   "question": "Reshma said, \"The current flowing through a conductor is directly proportional to the potential difference across it.\" What condition must be satisfied for this statement to be valid?",
+   "question": "Reshma said current is directly proportional to potential difference. What condition must be satisfied?",
    "options": null,
    "page": 64,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "The temperature and other physical conditions of the conductor must remain constant.",
    "explanation": {
     "en": null,
     "te": null
@@ -6012,12 +5929,12 @@
    "chapter": "11. Electricity",
    "level": 2,
    "marks": 1,
-   "question": "What is the lowest total resistance possible with the coils of 4 Ω, 8 Ω, 12 Ω?",
+   "question": "What is the lowest total resistance possible with coils of 4 Ω, 8 Ω and 12 Ω?",
    "options": null,
    "page": 64,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "All in parallel: 1/R = 1/4 + 1/8 + 1/12 = (6 + 3 + 2)/24 = 11/24, so R = 24/11 ≈ 2.18 Ω.",
    "explanation": {
     "en": null,
     "te": null
@@ -6029,15 +5946,12 @@
    "chapter": "12. Magnetic Effects Of Electric Current",
    "level": 1,
    "marks": 8,
-   "question": "Explain the procedure to show that a compass needle is deflected on passing an electric current through a metallic conductor (Oersted's experiment). (OR) Explain an activity to demonstrate that a magnetic field is produced around a current- carrying wire? (OR) Describe an activity to show that a current-carrying wire behaves like a magnet with the help of diagram.",
+   "question": "Explain an activity to show that a compass needle is deflected when current passes through a metal wire (Oersted's experiment). (Or) Show that a magnetic field is produced around a current-carrying wire.",
    "options": null,
    "page": 64,
-   "flags": [
-    "needs-image",
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Aim: To show that an electric current produces a magnetic field.\nMaterials: a thick copper wire, a battery (1.5 V cells), a plug key, a small compass, connecting wires.\nProcedure:\n• Connect the copper wire XY in series with the battery and the plug key.\n• Place the wire straight above and parallel to the compass needle.\n• Insert the key to pass current through the wire.\n• Then reverse the direction of the current.\nObservation:\n• When current flows, the compass needle is deflected.\n• When the current is reversed, the needle deflects in the opposite direction.\n• When the key is removed, the needle returns to its original position.\nConclusion: a current-carrying wire produces a magnetic field around it, i.e. it behaves like a magnet. Electricity and magnetism are related. (H. C. Oersted, 1820)\nDraw: the wire XY above the compass connected to battery and key.",
    "explanation": {
     "en": null,
     "te": null
@@ -6049,12 +5963,12 @@
    "chapter": "12. Magnetic Effects Of Electric Current",
    "level": 1,
    "marks": 8,
-   "question": "Describe an activity on the force experienced by a current-carrying conductor placed in a magnetic field.",
+   "question": "Describe an activity on the force experienced by a current-carrying conductor in a magnetic field.",
    "options": null,
    "page": 64,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Aim: To show that a current-carrying conductor in a magnetic field experiences a force.\nMaterials: a small aluminium rod, a strong horseshoe magnet, a battery, a plug key, connecting wires, a stand.\nProcedure:\n• Suspend the aluminium rod horizontally from a stand using connecting wires.\n• Place the horseshoe magnet so that the rod lies between its poles, with the magnetic field directed upwards.\n• Pass current through the rod from one end to the other.\nObservation:\n• The rod is displaced (pushed) to one side.\n• When the current is reversed, the rod moves in the opposite direction.\n• When the magnet's poles are interchanged, the direction of motion also reverses.\nConclusion: a current-carrying conductor placed in a magnetic field experiences a force. The force is greatest when the current is at right angles to the field. Its direction is given by Fleming's left-hand rule.",
    "explanation": {
     "en": null,
     "te": null
@@ -6066,12 +5980,12 @@
    "chapter": "12. Magnetic Effects Of Electric Current",
    "level": 1,
    "marks": 8,
-   "question": "Describe, with the help of an activity, how to draw the magnetic field lines around a bar magnet.",
+   "question": "Describe an activity to draw magnetic field lines around a bar magnet.",
    "options": null,
    "page": 64,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Aim: To draw the magnetic field lines of a bar magnet using a compass.\nMaterials: a bar magnet, a small compass, a white sheet of paper, drawing board, pins and a pencil.\nProcedure:\n• Fix the paper on the board and place the bar magnet in the centre. Mark its outline.\n• Place the compass near the north pole of the magnet. Mark the positions of both ends of the needle.\n• Move the compass so that its south end is at the point where the north end was. Mark again.\n• Continue step by step until you reach the south pole of the magnet. Join the points with a smooth curve.\n• Repeat from different starting points to draw several lines.\nObservation: the curves start at the north pole and end at the south pole.\nConclusion:\n• Field lines emerge from the north pole and merge at the south pole outside the magnet (inside, they go from south to north). They are closed curves.\n• The lines are closer near the poles, where the field is strongest.\n• No two field lines cross each other.",
    "explanation": {
     "en": null,
     "te": null
@@ -6083,12 +5997,12 @@
    "chapter": "12. Magnetic Effects Of Electric Current",
    "level": 1,
    "marks": 8,
-   "question": "Explain the following 1. Ampere's right hand thumb rule 2. Fleming's left hand rule 3. Short circuit 4. Applications of the magnetic effects of electric current.",
+   "question": "Explain: i) the right-hand thumb rule ii) Fleming's left-hand rule iii) short circuit iv) applications of the magnetic effect of electric current.",
    "options": null,
    "page": 66,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "i) Right-hand thumb rule: hold a current-carrying straight conductor in your right hand with the thumb pointing in the direction of the current. Then the curled fingers show the direction of the magnetic field lines around it.\nii) Fleming's left-hand rule: stretch the thumb, forefinger and middle finger of the left hand mutually perpendicular. If the forefinger points along the magnetic field and the middle finger along the current, the thumb gives the direction of the force (motion) on the conductor.\niii) Short circuit: when the live wire and the neutral wire come into direct contact (due to damaged insulation or a fault), the resistance becomes very low and a very large current flows. This can cause sparks and fire. A fuse or MCB protects against it.\niv) Applications: electric motors, electric fans, electromagnets (cranes, electric bells), loudspeakers, galvanometers, and MRI machines.",
    "explanation": {
     "en": null,
     "te": null
@@ -6100,12 +6014,12 @@
    "chapter": "12. Magnetic Effects Of Electric Current",
    "level": 2,
    "marks": 8,
-   "question": "Describe an activity to show the direction of magnetic field lines produced by a current- carrying conductor.",
+   "question": "Describe an activity to show the direction of magnetic field lines produced by a current-carrying conductor.",
    "options": null,
    "page": 66,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Aim: To find the direction of the magnetic field around a straight current-carrying conductor.\nMaterials: a battery, a variable resistance (rheostat), an ammeter, a plug key, a thick straight copper wire, a cardboard sheet, a small compass.\nProcedure:\n• Pass the copper wire vertically through the centre of a horizontal cardboard sheet.\n• Connect it in series with the battery, rheostat, ammeter and key.\n• Pass current upwards through the wire and place the compass at different points on the cardboard. Note the direction of the north end of the needle.\n• Reverse the current (downwards) and observe again.\nObservation: the needle sets along circles around the wire. When the current is reversed, the needle points in the opposite direction.\nConclusion: the field lines are concentric circles, and their direction depends on the direction of the current. It follows the right-hand thumb rule — anticlockwise when seen from above for upward current.",
    "explanation": {
     "en": null,
     "te": null
@@ -6122,7 +6036,7 @@
    "page": 66,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Aim: To study the pattern of magnetic field lines around a straight wire.\nMaterials: a thick copper wire, a cardboard sheet, iron filings, a battery (12 V), a rheostat, an ammeter, a plug key, a compass.\nProcedure:\n• Pass the copper wire vertically through the centre of a rectangular cardboard and connect it to the battery, rheostat, ammeter and key in series.\n• Sprinkle iron filings evenly on the cardboard.\n• Close the key and tap the cardboard gently a few times.\n• Place a compass on a circle to find the direction of the field.\nObservation:\n• The iron filings arrange themselves in concentric circles around the wire.\n• The compass shows the field direction; it reverses when the current reverses.\nConclusion:\n• The field lines around a straight wire are concentric circles centred on the wire.\n• The field is stronger close to the wire and when the current is larger.\n• The direction is given by the right-hand thumb rule.",
    "explanation": {
     "en": null,
     "te": null
@@ -6139,7 +6053,7 @@
    "page": 66,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Aim: To study the magnetic field due to a circular loop.\nMaterials: a cardboard with two holes, insulated copper wire, a battery, a rheostat, a plug key, iron filings.\nProcedure:\n• Pass the wire through the two holes in the cardboard to make a circular coil, with its plane perpendicular to the cardboard.\n• Connect the ends to the battery, rheostat and key in series.\n• Sprinkle iron filings on the cardboard, close the key and tap the cardboard gently.\nObservation:\n• Near the wire, the filings form concentric circles around each point where the wire passes through.\n• Towards the centre of the loop, the circles become larger and the lines become almost straight and parallel.\nConclusion:\n• At the centre of the loop, the field lines are nearly straight and perpendicular to the plane of the loop.\n• The field strength increases with the current and with the number of turns of the coil.\n• Each part of the loop gives field lines in the same direction inside the loop, so they add up.",
    "explanation": {
     "en": null,
     "te": null

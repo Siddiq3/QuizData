@@ -27,14 +27,12 @@
    "chapter": "1. Real Numbers",
    "level": 1,
    "marks": 8,
-   "question": "Select an irrational number of type a then prove that 5 + 2 a is irrational.",
+   "question": "Select an irrational number of type √a, then prove that 5 + 2√a is irrational.",
    "options": null,
    "page": 14,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Take a = 3. We know √3 is irrational. We prove 5 + 2√3 is irrational.\nSuppose 5 + 2√3 is rational. Then 5 + 2√3 = p/q, where p, q are integers, q ≠ 0 and p, q are co-prime.\n2√3 = p/q − 5 = (p − 5q)/q\n√3 = (p − 5q)/2q\nSince p and q are integers, (p − 5q)/2q is rational. So √3 would be rational.\nThis contradicts the fact that √3 is irrational. So our assumption is wrong.\nTherefore 5 + 2√3 is irrational.",
    "explanation": {
     "en": null,
     "te": null
@@ -46,14 +44,12 @@
    "chapter": "1. Real Numbers",
    "level": 1,
    "marks": 8,
-   "question": "Select an irrational number of type x then prove that 3 – 2 x is an irrational number..",
+   "question": "Select an irrational number of type √x, then prove that 3 − 2√x is irrational.",
    "options": null,
    "page": 14,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Take x = 5. √5 is irrational. We prove 3 − 2√5 is irrational.\nSuppose 3 − 2√5 = p/q (p, q integers, q ≠ 0, co-prime).\n2√5 = 3 − p/q = (3q − p)/q\n√5 = (3q − p)/2q\nThe right side is rational, so √5 would be rational — a contradiction, because √5 is irrational.\nTherefore 3 − 2√5 is irrational.",
    "explanation": {
     "en": null,
     "te": null
@@ -65,14 +61,12 @@
    "chapter": "1. Real Numbers",
    "level": 1,
    "marks": 8,
-   "question": "Choose a suitable value of p such that 2 p – 5 is irrational and prove it.",
+   "question": "Choose a suitable value of p such that 2√p − 5 is irrational and prove it.",
    "options": null,
    "page": 14,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Take p = 2. √2 is irrational. We prove 2√2 − 5 is irrational.\nSuppose 2√2 − 5 = a/b (a, b integers, b ≠ 0, co-prime).\n2√2 = a/b + 5 = (a + 5b)/b\n√2 = (a + 5b)/2b\nThe right side is rational, so √2 would be rational — a contradiction.\nTherefore 2√2 − 5 is irrational.",
    "explanation": {
     "en": null,
     "te": null
@@ -84,14 +78,12 @@
    "chapter": "1. Real Numbers",
    "level": 1,
    "marks": 8,
-   "question": "Choose a suitable value of p such that p is irrational and prove it.",
+   "question": "Choose a suitable value of p such that √p is irrational and prove it.",
    "options": null,
    "page": 14,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Take p = 2. We prove √2 is irrational.\nSuppose √2 is rational. Then √2 = a/b, where a, b are co-prime integers and b ≠ 0.\nSquaring: 2 = a²/b², so a² = 2b².\nSo 2 divides a², and hence 2 divides a (if a prime divides a², it divides a). Let a = 2c.\nThen (2c)² = 2b² → 4c² = 2b² → b² = 2c².\nSo 2 divides b², hence 2 divides b.\nNow 2 divides both a and b, so they are not co-prime. This contradicts our assumption.\nTherefore √2 is irrational.",
    "explanation": {
     "en": null,
     "te": null
@@ -103,14 +95,12 @@
    "chapter": "1. Real Numbers",
    "level": 1,
    "marks": 8,
-   "question": "Given 3 is irrational show that 2 5 3− is irrational by using method of contradiction.",
+   "question": "Given √3 is irrational, show that 2 − 5√3 is irrational by the method of contradiction.",
    "options": null,
    "page": 14,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Suppose 2 − 5√3 is rational: 2 − 5√3 = a/b (a, b integers, b ≠ 0, co-prime).\n5√3 = 2 − a/b = (2b − a)/b\n√3 = (2b − a)/5b\nThe right side is rational, so √3 would be rational. This contradicts the given fact that √3 is irrational.\nTherefore 2 − 5√3 is irrational.",
    "explanation": {
     "en": null,
     "te": null
@@ -127,7 +117,7 @@
    "page": 14,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Every composite number can be expressed as a product of primes, and this factorisation is unique, apart from the order of the prime factors.",
    "explanation": {
     "en": null,
     "te": null
@@ -149,7 +139,7 @@
    "page": 14,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "B) 2³ × 3² (8 × 9 = 72)",
    "explanation": {
     "en": null,
     "te": null
@@ -169,11 +159,9 @@
     "1"
    ],
    "page": 14,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "B) 10 (30 = 2 × 3 × 5, 40 = 2³ × 5)",
    "explanation": {
     "en": null,
     "te": null
@@ -185,7 +173,7 @@
    "chapter": "1. Real Numbers",
    "level": 1,
    "marks": 1,
-   "question": "LCM of 12, 15, and 20 is",
+   "question": "LCM of 12, 15 and 20 is",
    "options": [
     "30",
     "40",
@@ -193,11 +181,9 @@
     "60"
    ],
    "page": 14,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "D) 60 (2² × 3 × 5)",
    "explanation": {
     "en": null,
     "te": null
@@ -209,14 +195,12 @@
    "chapter": "1. Real Numbers",
    "level": 2,
    "marks": 8,
-   "question": "Select an irrational number of type p then prove that p is also an irrational number..",
+   "question": "Select an irrational number of type √p, then prove that 1/√p is also irrational.",
    "options": null,
    "page": 14,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Take p = 2. √2 is irrational. We prove 1/√2 is irrational.\nSuppose 1/√2 is rational: 1/√2 = a/b (a, b integers, a ≠ 0, b ≠ 0).\nThen √2 = b/a.\nb/a is rational, so √2 would be rational — a contradiction.\nTherefore 1/√2 is irrational.",
    "explanation": {
     "en": null,
     "te": null
@@ -228,14 +212,12 @@
    "chapter": "1. Real Numbers",
    "level": 2,
    "marks": 8,
-   "question": "Select p and q as two distinct prime numbers, prove that p + q is an irrational number..",
+   "question": "Select p and q as two distinct prime numbers, and prove that p + √q is irrational.",
    "options": null,
    "page": 14,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Take p = 2 and q = 3. We prove 2 + √3 is irrational (√3 is irrational because 3 is prime).\nSuppose 2 + √3 = a/b (a, b integers, b ≠ 0, co-prime).\n√3 = a/b − 2 = (a − 2b)/b\nThe right side is rational, so √3 would be rational — a contradiction.\nTherefore 2 + √3 is irrational.",
    "explanation": {
     "en": null,
     "te": null
@@ -247,14 +229,12 @@
    "chapter": "1. Real Numbers",
    "level": 2,
    "marks": 8,
-   "question": "Choose a non- perfect square number x, then prove that x cannot be written in the form p q (where p, q ∈Z, q ≠ 0)",
+   "question": "Choose a non-perfect square number x, then prove that √x cannot be written in the form p/q (p, q ∈ Z, q ≠ 0).",
    "options": null,
    "page": 14,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Take x = 3 (not a perfect square). We prove √3 ≠ p/q.\nSuppose √3 = p/q, with p, q co-prime integers and q ≠ 0.\nSquaring: 3 = p²/q², so p² = 3q².\nSo 3 divides p², hence 3 divides p. Let p = 3r.\nThen 9r² = 3q² → q² = 3r², so 3 divides q², hence 3 divides q.\nNow 3 divides both p and q — this contradicts that p and q are co-prime.\nTherefore √3 cannot be written as p/q; it is irrational.",
    "explanation": {
     "en": null,
     "te": null
@@ -266,14 +246,12 @@
    "chapter": "1. Real Numbers",
    "level": 2,
    "marks": 8,
-   "question": "Select an irrational number of type n then prove that 3 n + 2 is irrational",
+   "question": "Select an irrational number of type √n, then prove that 3√n + 2 is irrational.",
    "options": null,
    "page": 14,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Take n = 2. √2 is irrational. We prove 3√2 + 2 is irrational.\nSuppose 3√2 + 2 = a/b (a, b integers, b ≠ 0, co-prime).\n3√2 = a/b − 2 = (a − 2b)/b\n√2 = (a − 2b)/3b\nThe right side is rational, so √2 would be rational — a contradiction.\nTherefore 3√2 + 2 is irrational.",
    "explanation": {
     "en": null,
     "te": null
@@ -285,7 +263,7 @@
    "chapter": "1. Real Numbers",
    "level": 2,
    "marks": 1,
-   "question": "If p and q are two positive integers such that p = a b² and q = a²b, then HCF(p, q) =",
+   "question": "If p = ab² and q = a²b, then HCF(p, q) =",
    "options": [
     "a",
     "b",
@@ -295,7 +273,7 @@
    "page": 14,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "C) ab",
    "explanation": {
     "en": null,
     "te": null
@@ -307,12 +285,12 @@
    "chapter": "1. Real Numbers",
    "level": 2,
    "marks": 1,
-   "question": "If p and q are two positive integers such that p is a multiple of q, then find (i) HCF(p, q) (ii) LCM(p, q).",
+   "question": "If p is a multiple of q, find (i) HCF(p, q) (ii) LCM(p, q).",
    "options": null,
    "page": 14,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "(i) HCF = q (ii) LCM = p",
    "explanation": {
     "en": null,
     "te": null
@@ -324,12 +302,12 @@
    "chapter": "1. Real Numbers",
    "level": 2,
    "marks": 1,
-   "question": "If a and b are two co-prime numbers, then find (i) HCF(a, b) (ii) LCM(a, b).",
+   "question": "If a and b are co-prime, find (i) HCF(a, b) (ii) LCM(a, b).",
    "options": null,
    "page": 14,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "(i) HCF = 1 (ii) LCM = ab",
    "explanation": {
     "en": null,
     "te": null
@@ -351,7 +329,7 @@
    "page": 16,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "B) 2³ × 3 × 5",
    "explanation": {
     "en": null,
     "te": null
@@ -371,11 +349,9 @@
     "1512"
    ],
    "page": 16,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "B) 3024 (LCM = 336 × 54 ÷ 6)",
    "explanation": {
     "en": null,
     "te": null
@@ -395,11 +371,9 @@
     "4"
    ],
    "page": 16,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "D) 4 (x = 2 × 36 ÷ 18)",
    "explanation": {
     "en": null,
     "te": null
@@ -411,7 +385,7 @@
    "chapter": "1. Real Numbers",
    "level": 2,
    "marks": 1,
-   "question": "If n ∈ , then 8n cannot end with the digit",
+   "question": "If n ∈ N, then 8ⁿ cannot end with the digit",
    "options": [
     "2",
     "4",
@@ -419,11 +393,9 @@
     "8"
    ],
    "page": 16,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "C) 0 (8ⁿ = 2³ⁿ has no factor 5)",
    "explanation": {
     "en": null,
     "te": null
@@ -445,7 +417,7 @@
    "page": 16,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "B) c²",
    "explanation": {
     "en": null,
     "te": null
@@ -457,19 +429,17 @@
    "chapter": "1. Real Numbers",
    "level": 2,
    "marks": 1,
-   "question": "Which of the following is an irrational number?",
+   "question": "Which of the following is irrational?",
    "options": [
-    "50 2×",
-    "1.2",
-    "()2 2 1+",
-    "()() 3 2 3 2+ −"
+    "√50 × √2",
+    "1.2̄",
+    "(√2 + 1)²",
+    "(√3 + √2)(√3 − √2)"
    ],
    "page": 16,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "C) (√2 + 1)² = 3 + 2√2. (A = 10, B is a recurring decimal, D = 1 are rational.)",
    "explanation": {
     "en": null,
     "te": null
@@ -484,14 +454,14 @@
    "question": "Which of the following is a composite number?",
    "options": [
     "6² + 1",
-    "2 × 3 × 4 – 1",
+    "2 × 3 × 4 − 1",
     "4 × 5 + 6 × 7",
     "101"
    ],
    "page": 16,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "C) 4 × 5 + 6 × 7 = 62 = 2 × 31",
    "explanation": {
     "en": null,
     "te": null
@@ -503,12 +473,12 @@
    "chapter": "1. Real Numbers",
    "level": 2,
    "marks": 1,
-   "question": "p is a prime number and if p divides a², then p also divides _______.",
+   "question": "p is a prime number and if p divides a², then p also divides ______.",
    "options": null,
    "page": 16,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "a",
    "explanation": {
     "en": null,
     "te": null
@@ -520,14 +490,12 @@
    "chapter": "2. Polynomials",
    "level": 1,
    "marks": 4,
-   "question": "By observing the given graph, answer the following questions: i) What is the shape of the graph given in the figure? ii) How many zeroes are there for that polynomial which represents the graph? iii)Write the zeroes of that polynomial. iv)Find the product of zeroes of that polynomial.",
+   "question": "The graph of a polynomial is an upward parabola cutting the x-axis at −2 and 3. i) What is the shape of the graph? ii) How many zeroes are there? iii) Write the zeroes. iv) Find the product of zeroes.",
    "options": null,
    "page": 16,
-   "flags": [
-    "needs-image"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "i) Parabola opening upwards (quadratic polynomial).\nii) 2 zeroes (it cuts the x-axis at two points).\niii) −2 and 3.\niv) Product = (−2) × 3 = −6.",
    "explanation": {
     "en": null,
     "te": null
@@ -558,12 +526,12 @@
    "chapter": "2. Polynomials",
    "level": 1,
    "marks": 2,
-   "question": "Create a quadratic polynomial whose sum and product of zeroes are 4 and 1 respectively.",
+   "question": "Create a quadratic polynomial whose sum and product of zeroes are 4 and 1.",
    "options": null,
    "page": 18,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "p(x) = x² − (sum)x + product = x² − 4x + 1",
    "explanation": {
     "en": null,
     "te": null
@@ -575,12 +543,12 @@
    "chapter": "2. Polynomials",
    "level": 1,
    "marks": 2,
-   "question": "Create a quadratic polynomial whose zeroes are -3 and 2.",
+   "question": "Create a quadratic polynomial whose zeroes are −3 and 2.",
    "options": null,
    "page": 18,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Sum = −3 + 2 = −1, product = −6.\np(x) = x² − (−1)x + (−6) = x² + x − 6",
    "explanation": {
     "en": null,
     "te": null
@@ -597,7 +565,7 @@
    "page": 18,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "x³ + 2x + 1",
    "explanation": {
     "en": null,
     "te": null
@@ -609,12 +577,12 @@
    "chapter": "2. Polynomials",
    "level": 1,
    "marks": 1,
-   "question": "Create a quadratic polynomial in variable ‘x’ with coefficient of x² is -2 and having two terms only.",
+   "question": "Create a quadratic polynomial in x with coefficient of x² as −2 and having two terms only.",
    "options": null,
    "page": 18,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "−2x² + 3",
    "explanation": {
     "en": null,
     "te": null
@@ -626,12 +594,12 @@
    "chapter": "2. Polynomials",
    "level": 1,
    "marks": 1,
-   "question": "Create a cubic polynomial with three terms in a variable ‘x’.",
+   "question": "Create a cubic polynomial with three terms in x.",
    "options": null,
    "page": 18,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "x³ − 4x² + 5",
    "explanation": {
     "en": null,
     "te": null
@@ -663,15 +631,12 @@
    "chapter": "2. Polynomials",
    "level": 2,
    "marks": 4,
-   "question": "Given the graph of y = p(x), where p(x) = ax² + bx + c and α β (α < β) are the zeroes of p(x), answer the following questions: (i) What is the shape of p(x)? (ii) How many real zeroes does p(x) have? (iii) What can you say about coefficient ‘a’? (iv) What is the name of the polynomial represented in this graph?",
+   "question": "The graph of p(x) = ax² + bx + c is an upward parabola lying fully above the x-axis. i) Shape? ii) How many real zeroes? iii) What about a? iv) Name the polynomial.",
    "options": null,
    "page": 18,
-   "flags": [
-    "needs-image",
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "i) Parabola opening upwards.\nii) No real zeroes (it does not meet the x-axis).\niii) a > 0 (positive).\niv) Quadratic polynomial.",
    "explanation": {
     "en": null,
     "te": null
@@ -683,12 +648,12 @@
    "chapter": "2. Polynomials",
    "level": 2,
    "marks": 2,
-   "question": "Create a quadratic polynomial, whose sum and product of zeroes are equal.",
+   "question": "Create a quadratic polynomial whose sum and product of zeroes are equal.",
    "options": null,
    "page": 18,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Take sum = product = 2.\np(x) = x² − 2x + 2",
    "explanation": {
     "en": null,
     "te": null
@@ -700,12 +665,12 @@
    "chapter": "2. Polynomials",
    "level": 2,
    "marks": 2,
-   "question": "Create two different linear polynomials in variable ‘x’ whose zero is -2.",
+   "question": "Create two different linear polynomials in x whose zero is −2.",
    "options": null,
    "page": 18,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "x + 2 and 3x + 6 (both become 0 at x = −2).",
    "explanation": {
     "en": null,
     "te": null
@@ -717,14 +682,12 @@
    "chapter": "2. Polynomials",
    "level": 2,
    "marks": 2,
-   "question": "Prepare a quadratic polynomial whose zeroes are α and β, if α + β = 3 and αβ = 2. 3 1",
+   "question": "Prepare a quadratic polynomial whose zeroes are α and β, if α + β = 3 and αβ = 2.",
    "options": null,
    "page": 18,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "p(x) = x² − 3x + 2",
    "explanation": {
     "en": null,
     "te": null
@@ -736,14 +699,12 @@
    "chapter": "2. Polynomials",
    "level": 2,
    "marks": 2,
-   "question": "Generate a quadratic polynomial whose sum and product of its zeroes are 4− and 2.",
+   "question": "Generate a quadratic polynomial whose sum and product of zeroes are −3/4 and 1/2.",
    "options": null,
    "page": 18,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "p(x) = x² − (−3/4)x + 1/2 = x² + (3/4)x + 1/2\nMultiplying by 4: 4x² + 3x + 2",
    "explanation": {
     "en": null,
     "te": null
@@ -760,7 +721,7 @@
    "page": 18,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "x³ − 1",
    "explanation": {
     "en": null,
     "te": null
@@ -777,7 +738,7 @@
    "page": 18,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "ax² + bx + c, where a, b, c are real numbers and a ≠ 0.",
    "explanation": {
     "en": null,
     "te": null
@@ -789,12 +750,12 @@
    "chapter": "2. Polynomials",
    "level": 2,
    "marks": 1,
-   "question": "Generate a cubic polynomial in variable ‘y’.",
+   "question": "Generate a cubic polynomial in variable y.",
    "options": null,
    "page": 18,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "y³ + 2y² − y + 4",
    "explanation": {
     "en": null,
     "te": null
@@ -806,12 +767,12 @@
    "chapter": "2. Polynomials",
    "level": 2,
    "marks": 1,
-   "question": "Generate a quadratic polynomial with constant term as 5.",
+   "question": "Generate a quadratic polynomial with constant term 5.",
    "options": null,
    "page": 18,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "x² + 3x + 5",
    "explanation": {
     "en": null,
     "te": null
@@ -823,12 +784,12 @@
    "chapter": "2. Polynomials",
    "level": 2,
    "marks": 1,
-   "question": "Draw a rough diagram for the graph of a linear polynomial.",
+   "question": "Draw a rough diagram of the graph of a linear polynomial.",
    "options": null,
    "page": 20,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "A straight line that cuts the x-axis at exactly one point (e.g. y = 2x + 3 cuts it at −3/2).",
    "explanation": {
     "en": null,
     "te": null
@@ -840,12 +801,12 @@
    "chapter": "2. Polynomials",
    "level": 2,
    "marks": 1,
-   "question": "Draw a rough diagram for the graph of a quadratic polynomial which has no real zeroes.",
+   "question": "Draw a rough diagram of the graph of a quadratic polynomial which has no real zeroes.",
    "options": null,
    "page": 20,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "An upward parabola lying completely above the x-axis (e.g. y = x² + 1), not touching it.",
    "explanation": {
     "en": null,
     "te": null
@@ -857,12 +818,12 @@
    "chapter": "2. Polynomials",
    "level": 2,
    "marks": 1,
-   "question": "Generate a quadratic polynomial whose product of its zeroes is 0.",
+   "question": "Generate a quadratic polynomial whose product of zeroes is 0.",
    "options": null,
    "page": 20,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "x² − 3x (zeroes 0 and 3)",
    "explanation": {
     "en": null,
     "te": null
@@ -874,12 +835,12 @@
    "chapter": "2. Polynomials",
    "level": 2,
    "marks": 1,
-   "question": "Generate a quadratic polynomial whose sum of its zeroes is 0.",
+   "question": "Generate a quadratic polynomial whose sum of zeroes is 0.",
    "options": null,
    "page": 20,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "x² − 4 (zeroes 2 and −2)",
    "explanation": {
     "en": null,
     "te": null
@@ -891,12 +852,12 @@
    "chapter": "3. Pair Of Linear Equations In Two Variables",
    "level": 1,
    "marks": 8,
-   "question": "Draw the graphs of the equations x – y + 1 = 0 and 3x + 2y – 12 = 0. Determine the coordinates of the vertices of the triangle formed by these lines and the x-axis, and shade the triangular region.",
+   "question": "Draw the graphs of x − y + 1 = 0 and 3x + 2y − 12 = 0. Find the vertices of the triangle formed by these lines and the x-axis, and shade it.",
    "options": null,
    "page": 20,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Line 1: x − y + 1 = 0 → y = x + 1. Points: (−1, 0), (0, 1), (2, 3).\nLine 2: 3x + 2y − 12 = 0 → y = (12 − 3x)/2. Points: (4, 0), (0, 6), (2, 3).\nPlot the points and draw both lines. They meet at (2, 3).\nLine 1 meets the x-axis at (−1, 0); line 2 meets the x-axis at (4, 0).\nVertices of the triangle: (−1, 0), (4, 0) and (2, 3). Shade the region between the two lines and the x-axis.\n(Area = ½ × base 5 × height 3 = 7.5 sq. units.)",
    "explanation": {
     "en": null,
     "te": null
@@ -931,15 +892,12 @@
    "chapter": "3. Pair Of Linear Equations In Two Variables",
    "level": 1,
    "marks": 8,
-   "question": "5 pencils and 7 pens together cost 50, whereas 7 pencils and 5 pens together cost 46. Find the cost of one pencil and that of one pen using graphical method.",
+   "question": "5 pencils and 7 pens together cost ₹50, whereas 7 pencils and 5 pens cost ₹46. Find the cost of one pencil and one pen graphically.",
    "options": null,
    "page": 20,
-   "flags": [
-    "needs-image",
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Let one pencil = ₹x and one pen = ₹y.\n5x + 7y = 50 … (1) and 7x + 5y = 46 … (2)\nTable for (1), y = (50 − 5x)/7: (3, 5), (10, 0), (−4, 10).\nTable for (2), y = (46 − 7x)/5: (3, 5), (8, −2), (−2, 12).\nPlot and draw both lines. They meet at (3, 5).\nSo one pencil costs ₹3 and one pen costs ₹5.\nCheck: 5(3) + 7(5) = 50 ✓; 7(3) + 5(5) = 46 ✓",
    "explanation": {
     "en": null,
     "te": null
@@ -951,12 +909,12 @@
    "chapter": "3. Pair Of Linear Equations In Two Variables",
    "level": 1,
    "marks": 2,
-   "question": "For what value of k will the equations 2x + 3y = 4 and (k + 2)x + 6y = 3k + 2 represent coincident lines?",
+   "question": "For what value of k will 2x + 3y = 4 and (k + 2)x + 6y = 3k + 2 represent coincident lines?",
    "options": null,
    "page": 20,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Coincident: a₁/a₂ = b₁/b₂ = c₁/c₂\n2/(k + 2) = 3/6 = 4/(3k + 2)\nFrom 2/(k + 2) = 1/2: k + 2 = 4, so k = 2.\nCheck: 4/(3·2 + 2) = 4/8 = 1/2 ✓. So k = 2.",
    "explanation": {
     "en": null,
     "te": null
@@ -968,14 +926,12 @@
    "chapter": "3. Pair Of Linear Equations In Two Variables",
    "level": 1,
    "marks": 2,
-   "question": "Under what condition will 5x + 2y = k and 10x + 4y = 3 have infinitely many solutions? Hence, find the value of k. a b c",
+   "question": "Under what condition will 5x + 2y = k and 10x + 4y = 3 have infinitely many solutions? Find k.",
    "options": null,
    "page": 20,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Condition: a₁/a₂ = b₁/b₂ = c₁/c₂\n5/10 = 2/4 = k/3 → 1/2 = k/3 → k = 3/2.",
    "explanation": {
     "en": null,
     "te": null
@@ -987,14 +943,12 @@
    "chapter": "3. Pair Of Linear Equations In Two Variables",
    "level": 1,
    "marks": 2,
-   "question": "On comparing the ratios 1 1,a b and 1 c, find out whether the lines representing the 2 2 2 following pair of linear equations intersect at a point, parallel, or coincident: 2x + 3y = 7 and 6x + 5y = 21",
+   "question": "Compare the ratios a₁/a₂, b₁/b₂ and c₁/c₂ and find whether 2x + 3y = 7 and 6x + 5y = 21 intersect, are parallel or coincident.",
    "options": null,
    "page": 20,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "a₁/a₂ = 2/6 = 1/3, b₁/b₂ = 3/5\n1/3 ≠ 3/5, so a₁/a₂ ≠ b₁/b₂. The lines intersect at a point (unique solution).",
    "explanation": {
     "en": null,
     "te": null
@@ -1006,12 +960,12 @@
    "chapter": "3. Pair Of Linear Equations In Two Variables",
    "level": 1,
    "marks": 2,
-   "question": "For what value of k will the lines 5x + ky = 3 and 15x + 6y = 9 coincide?",
+   "question": "For what value of k will 5x + ky = 3 and 15x + 6y = 9 coincide?",
    "options": null,
    "page": 20,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "5/15 = k/6 = 3/9 → 1/3 = k/6 → k = 2.",
    "explanation": {
     "en": null,
     "te": null
@@ -1040,12 +994,12 @@
    "chapter": "3. Pair Of Linear Equations In Two Variables",
    "level": 1,
    "marks": 1,
-   "question": "Create an equation of a line parallel to the given line 2x + 3y – 6 = 0.",
+   "question": "Create an equation of a line parallel to 2x + 3y − 6 = 0.",
    "options": null,
    "page": 20,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "2x + 3y + 5 = 0 (same a and b, different c).",
    "explanation": {
     "en": null,
     "te": null
@@ -1057,12 +1011,12 @@
    "chapter": "3. Pair Of Linear Equations In Two Variables",
    "level": 1,
    "marks": 1,
-   "question": "Generate an equation of a line coincident with the given line 5x – 6y + 7 = 0.",
+   "question": "Generate an equation of a line coincident with 5x − 6y + 7 = 0.",
    "options": null,
    "page": 20,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "10x − 12y + 14 = 0 (multiply by 2).",
    "explanation": {
     "en": null,
     "te": null
@@ -1074,12 +1028,12 @@
    "chapter": "3. Pair Of Linear Equations In Two Variables",
    "level": 1,
    "marks": 1,
-   "question": "Generate an equation of a line which is intersecting to the given line 7x – 9y + 2 = 0.",
+   "question": "Generate an equation of a line intersecting 7x − 9y + 2 = 0.",
    "options": null,
    "page": 20,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "x + y − 1 = 0 (since 7/1 ≠ −9/1).",
    "explanation": {
     "en": null,
     "te": null
@@ -1091,14 +1045,12 @@
    "chapter": "3. Pair Of Linear Equations In Two Variables",
    "level": 1,
    "marks": 1,
-   "question": "Generate a linear equation in two variables for the following situations: i) The cost of 5 pens and 12 pencils together is 110. ii) The cost of a fountain pen is 5 more than twice the cost of a ballpoint pen. iii) Two batsmen together scored 200 runs in a cricket match.",
+   "question": "Generate linear equations: i) 5 pens and 12 pencils cost ₹110 ii) a fountain pen costs ₹5 more than twice a ballpoint pen iii) two batsmen together scored 200 runs.",
    "options": null,
    "page": 22,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "i) 5x + 12y = 110 (pen ₹x, pencil ₹y)\nii) x = 2y + 5 (fountain pen ₹x, ballpoint pen ₹y)\niii) x + y = 200",
    "explanation": {
     "en": null,
     "te": null
@@ -1110,12 +1062,12 @@
    "chapter": "3. Pair Of Linear Equations In Two Variables",
    "level": 1,
    "marks": 1,
-   "question": "Create an equation that which is coincide to 7x – 4y + 9 = 0 in which y is the subject.",
+   "question": "Create an equation coincident with 7x − 4y + 9 = 0 in which y is the subject.",
    "options": null,
    "page": 22,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "y = (7x + 9)/4",
    "explanation": {
     "en": null,
     "te": null
@@ -1132,7 +1084,7 @@
    "page": 22,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "x + y = 5 and x − y = 1 (solution x = 3, y = 2).",
    "explanation": {
     "en": null,
     "te": null
@@ -1149,7 +1101,7 @@
    "page": 22,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "x + 2y = 4 and 2x + 4y = 8.",
    "explanation": {
     "en": null,
     "te": null
@@ -1186,15 +1138,12 @@
    "chapter": "3. Pair Of Linear Equations In Two Variables",
    "level": 2,
    "marks": 8,
-   "question": "Half the perimeter of a rectangular garden, whose length is 4 m more than its width, is 36 m. Find the dimensions of the garden by graphical method.",
+   "question": "Half the perimeter of a rectangular garden is 36 m and its length is 4 m more than its width. Find the dimensions graphically.",
    "options": null,
    "page": 22,
-   "flags": [
-    "needs-image",
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Let length = x m and width = y m.\nx + y = 36 … (1) and x − y = 4 … (2)\nTable (1): (20, 16), (36, 0), (16, 20). Table (2): (20, 16), (4, 0), (10, 6).\nThe lines meet at (20, 16).\nLength = 20 m, width = 16 m.",
    "explanation": {
     "en": null,
     "te": null
@@ -1206,14 +1155,12 @@
    "chapter": "3. Pair Of Linear Equations In Two Variables",
    "level": 2,
    "marks": 8,
-   "question": "10 students of Class X took part in a Mathematics quiz. If the number of girls is 4 more than the number of boys, find the number of boys and girls who took part in the quiz. Solve graphically.",
+   "question": "10 students took part in a Maths quiz. The number of girls is 4 more than the number of boys. Find the number of boys and girls graphically.",
    "options": null,
    "page": 22,
-   "flags": [
-    "needs-image"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Let boys = x and girls = y.\nx + y = 10 … (1) and y = x + 4 … (2)\nTable (1): (0, 10), (5, 5), (3, 7). Table (2): (0, 4), (1, 5), (3, 7).\nThe lines meet at (3, 7).\nBoys = 3, girls = 7.",
    "explanation": {
     "en": null,
     "te": null
@@ -1225,12 +1172,12 @@
    "chapter": "3. Pair Of Linear Equations In Two Variables",
    "level": 2,
    "marks": 2,
-   "question": "Solve the pair of linear equations x + y = 14; x – y = 4 by the substitution method.",
+   "question": "Solve x + y = 14, x − y = 4 by substitution.",
    "options": null,
    "page": 22,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "From (1): x = 14 − y.\nSubstitute in (2): 14 − y − y = 4 → 2y = 10 → y = 5.\nx = 14 − 5 = 9. Solution: x = 9, y = 5.",
    "explanation": {
     "en": null,
     "te": null
@@ -1242,12 +1189,12 @@
    "chapter": "3. Pair Of Linear Equations In Two Variables",
    "level": 2,
    "marks": 2,
-   "question": "The coach of a cricket team buys 7 bats and 6 balls for 3800. Later, she buys 3 bats and 5 balls for 1750. Write linear equations for the given information.",
+   "question": "A coach buys 7 bats and 6 balls for ₹3800, later 3 bats and 5 balls for ₹1750. Write linear equations.",
    "options": null,
    "page": 22,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Let one bat = ₹x and one ball = ₹y.\n7x + 6y = 3800 and 3x + 5y = 1750.",
    "explanation": {
     "en": null,
     "te": null
@@ -1259,12 +1206,12 @@
    "chapter": "3. Pair Of Linear Equations In Two Variables",
    "level": 2,
    "marks": 2,
-   "question": "The difference between two numbers is 26, and one number is three times the other. Find them.",
+   "question": "The difference between two numbers is 26 and one number is three times the other. Find them.",
    "options": null,
    "page": 22,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Let the numbers be x and y (x > y): x − y = 26 and x = 3y.\n3y − y = 26 → y = 13, x = 39.\nThe numbers are 39 and 13.",
    "explanation": {
     "en": null,
     "te": null
@@ -1276,14 +1223,12 @@
    "chapter": "3. Pair Of Linear Equations In Two Variables",
    "level": 2,
    "marks": 2,
-   "question": "For what condition will 3x + ky = 7 and 6x + 4y = 14 have exactly one solution? Using the condition, find the range/value of k. 9",
+   "question": "For what condition will 3x + ky = 7 and 6x + 4y = 14 have exactly one solution? Find k.",
    "options": null,
    "page": 22,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Condition: a₁/a₂ ≠ b₁/b₂\n3/6 ≠ k/4 → 1/2 ≠ k/4 → k ≠ 2.\nSo the pair has a unique solution for all real k except k = 2.",
    "explanation": {
     "en": null,
     "te": null
@@ -1295,14 +1240,12 @@
    "chapter": "3. Pair Of Linear Equations In Two Variables",
    "level": 2,
    "marks": 2,
-   "question": "A fraction becomes 11, if 2 is added to both the numerator and the denominator. If 3 is 5 added to both the numerator and the denominator it becomes 6. Write linear equations for the given information.",
+   "question": "A fraction becomes 9/11 if 2 is added to numerator and denominator, and 5/6 if 3 is added to both. Write the linear equations.",
    "options": null,
    "page": 22,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Let the fraction be x/y.\n(x + 2)/(y + 2) = 9/11 → 11x + 22 = 9y + 18 → 11x − 9y + 4 = 0\n(x + 3)/(y + 3) = 5/6 → 6x + 18 = 5y + 15 → 6x − 5y + 3 = 0\n(Solving gives x = 7, y = 9, so the fraction is 7/9.)",
    "explanation": {
     "en": null,
     "te": null
@@ -1314,12 +1257,12 @@
    "chapter": "3. Pair Of Linear Equations In Two Variables",
    "level": 2,
    "marks": 2,
-   "question": "Solve the pair of linear equations x + y = 5 and 2x – 3y = 4 by elimination method.",
+   "question": "Solve x + y = 5 and 2x − 3y = 4 by elimination.",
    "options": null,
    "page": 22,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Multiply (1) by 2: 2x + 2y = 10.\nSubtract (2): (2x + 2y) − (2x − 3y) = 10 − 4 → 5y = 6 → y = 6/5.\nx = 5 − 6/5 = 19/5. Solution: x = 19/5, y = 6/5.",
    "explanation": {
     "en": null,
     "te": null
@@ -1331,12 +1274,12 @@
    "chapter": "3. Pair Of Linear Equations In Two Variables",
    "level": 2,
    "marks": 1,
-   "question": "x + y = 5 and 2x + 2y = 19 have no solution. Generate another pair of equations which are having no solution.",
+   "question": "x + y = 5 and 2x + 2y = 19 have no solution. Generate another pair with no solution.",
    "options": null,
    "page": 22,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "x + 2y = 3 and 2x + 4y = 9 (a₁/a₂ = b₁/b₂ ≠ c₁/c₂).",
    "explanation": {
     "en": null,
     "te": null
@@ -1348,12 +1291,12 @@
    "chapter": "3. Pair Of Linear Equations In Two Variables",
    "level": 2,
    "marks": 1,
-   "question": "Create a linear equation parallel to 5x + 6y – 8 = 0 and passing through the point (2,3).",
+   "question": "Create a linear equation parallel to 5x + 6y − 8 = 0 passing through (2, 3).",
    "options": null,
    "page": 22,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Parallel line: 5x + 6y = k. At (2, 3): 10 + 18 = 28.\n5x + 6y = 28",
    "explanation": {
     "en": null,
     "te": null
@@ -1365,12 +1308,12 @@
    "chapter": "3. Pair Of Linear Equations In Two Variables",
    "level": 2,
    "marks": 1,
-   "question": "Create a linear equation parallel to x – 5y – 18 = 0 and passing through origin.",
+   "question": "Create a linear equation parallel to x − 5y − 18 = 0 passing through the origin.",
    "options": null,
    "page": 22,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "x − 5y = 0",
    "explanation": {
     "en": null,
     "te": null
@@ -1382,14 +1325,12 @@
    "chapter": "4. Quadratic Equations",
    "level": 1,
    "marks": 4,
-   "question": "Find the value of k for the quadratic equation 2x² + kx + 3 = 0 so that it has two equal real roots. 1",
+   "question": "Find k for 2x² + kx + 3 = 0 so that it has two equal real roots.",
    "options": null,
    "page": 24,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "a = 2, b = k, c = 3. For equal roots, D = 0.\nk² − 4(2)(3) = 0 → k² = 24 → k = ±√24 = ±2√6.",
    "explanation": {
     "en": null,
     "te": null
@@ -1401,14 +1342,12 @@
    "chapter": "4. Quadratic Equations",
    "level": 1,
    "marks": 4,
-   "question": "Find the discriminant of the quadratic equation 3x² – 2x + 3 = 0, and hence find the nature of its roots. Find them if they are real.",
+   "question": "Find the discriminant of 3x² − 2x + 1/3 = 0 and the nature of its roots. Find them if real.",
    "options": null,
    "page": 24,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "a = 3, b = −2, c = 1/3\nD = (−2)² − 4(3)(1/3) = 4 − 4 = 0\nD = 0, so the roots are real and equal.\nx = −b/2a = 2/6 = 1/3. Roots: 1/3, 1/3.",
    "explanation": {
     "en": null,
     "te": null
@@ -1420,14 +1359,12 @@
    "chapter": "4. Quadratic Equations",
    "level": 1,
    "marks": 4,
-   "question": "Find the nature of the roots of 2x2 + x – 6 = 0. If the real roots exist, find them.",
+   "question": "Find the nature of the roots of 2x² + x − 6 = 0. If real, find them.",
    "options": null,
    "page": 24,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "a = 2, b = 1, c = −6. D = 1 + 48 = 49 > 0, so two distinct real roots.\nx = (−1 ± 7)/4 → x = 6/4 = 3/2 or x = −8/4 = −2.\nRoots: 3/2 and −2.",
    "explanation": {
     "en": null,
     "te": null
@@ -1439,14 +1376,12 @@
    "chapter": "4. Quadratic Equations",
    "level": 1,
    "marks": 4,
-   "question": "Find the nature of the roots of 3x2 – 4 3 x + 4 = 0. If the real roots exist, find them.",
+   "question": "Find the nature of the roots of 3x² − 4√3x + 4 = 0. If real, find them.",
    "options": null,
    "page": 24,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "a = 3, b = −4√3, c = 4. D = 48 − 48 = 0, so the roots are real and equal.\nx = −b/2a = 4√3/6 = 2√3/3 = 2/√3.\nRoots: 2/√3, 2/√3.",
    "explanation": {
     "en": null,
     "te": null
@@ -1458,14 +1393,12 @@
    "chapter": "4. Quadratic Equations",
    "level": 1,
    "marks": 4,
-   "question": "Find the value of k, in kx(x – 2) + 6 =0. If both the roots are equal.",
+   "question": "Find k in kx(x − 2) + 6 = 0 if both roots are equal.",
    "options": null,
    "page": 24,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "kx² − 2kx + 6 = 0, so a = k, b = −2k, c = 6.\nD = 0: 4k² − 24k = 0 → 4k(k − 6) = 0 → k = 0 or 6.\nk = 0 makes it not quadratic, so k = 6.",
    "explanation": {
     "en": null,
     "te": null
@@ -1477,12 +1410,12 @@
    "chapter": "4. Quadratic Equations",
    "level": 1,
    "marks": 4,
-   "question": "Solve 2x2 – 5x +3 = 0",
+   "question": "Solve 2x² − 5x + 3 = 0.",
    "options": null,
    "page": 24,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Split the middle term: 2x² − 2x − 3x + 3 = 0\n2x(x − 1) − 3(x − 1) = 0 → (2x − 3)(x − 1) = 0\nx = 3/2 or x = 1.",
    "explanation": {
     "en": null,
     "te": null
@@ -1494,12 +1427,12 @@
    "chapter": "4. Quadratic Equations",
    "level": 1,
    "marks": 2,
-   "question": "Kalyani claims that (x + 1)² = 2(x – 3) is a quadratic equation. Do you agree with her? Justify.",
+   "question": "Kalyani says (x + 1)² = 2(x − 3) is quadratic. Do you agree? Justify.",
    "options": null,
    "page": 24,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "x² + 2x + 1 = 2x − 6 → x² + 7 = 0.\nIt is of the form ax² + bx + c = 0 with a = 1 ≠ 0. Yes, I agree — it is quadratic.",
    "explanation": {
     "en": null,
     "te": null
@@ -1511,12 +1444,12 @@
    "chapter": "4. Quadratic Equations",
    "level": 1,
    "marks": 2,
-   "question": "Kavitha claims that x² + 3x + 1 = (x – 2)² is not a quadratic equation. How would you appreciate her observation after verifying it?",
+   "question": "Kavitha says x² + 3x + 1 = (x − 2)² is not quadratic. Verify and appreciate her.",
    "options": null,
    "page": 24,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "x² + 3x + 1 = x² − 4x + 4 → 7x − 3 = 0.\nThe x² terms cancel, so it is a linear equation. Kavitha is correct — well observed.",
    "explanation": {
     "en": null,
     "te": null
@@ -1528,12 +1461,12 @@
    "chapter": "4. Quadratic Equations",
    "level": 1,
    "marks": 2,
-   "question": "A student checked the equation x(2x + 3) = x2 + 1 and said that it is a quadratic equation. Do you agree with him? Justify your answer.",
+   "question": "A student says x(2x + 3) = x² + 1 is quadratic. Do you agree? Justify.",
    "options": null,
    "page": 24,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "2x² + 3x = x² + 1 → x² + 3x − 1 = 0.\nThe highest power is 2 (a = 1 ≠ 0), so yes, it is quadratic.",
    "explanation": {
     "en": null,
     "te": null
@@ -1548,11 +1481,9 @@
    "question": "Create a quadratic equation which has 2 as one of its roots.",
    "options": null,
    "page": 24,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "(x − 2)(x − 3) = 0 → x² − 5x + 6 = 0",
    "explanation": {
     "en": null,
     "te": null
@@ -1564,14 +1495,12 @@
    "chapter": "4. Quadratic Equations",
    "level": 1,
    "marks": 1,
-   "question": "Create a quadratic equation in which 1 is one of its roots. 3",
+   "question": "Create a quadratic equation in which 1 is one of its roots.",
    "options": null,
    "page": 24,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "(x − 1)(x − 2) = 0 → x² − 3x + 2 = 0",
    "explanation": {
     "en": null,
     "te": null
@@ -1583,14 +1512,12 @@
    "chapter": "4. Quadratic Equations",
    "level": 1,
    "marks": 1,
-   "question": "Generate a quadratic equation with roots 1 and 2.",
+   "question": "Generate a quadratic equation with roots 1 and 3/2.",
    "options": null,
    "page": 24,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "(x − 1)(2x − 3) = 0 → 2x² − 5x + 3 = 0",
    "explanation": {
     "en": null,
     "te": null
@@ -1607,7 +1534,7 @@
    "page": 24,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "x² − 2x + 1 = 0 (D = 4 − 4 = 0)",
    "explanation": {
     "en": null,
     "te": null
@@ -1619,12 +1546,12 @@
    "chapter": "4. Quadratic Equations",
    "level": 1,
    "marks": 1,
-   "question": "Create a quadratic equation in which the coefficients of each term is “1”.",
+   "question": "Create a quadratic equation in which the coefficient of each term is 1.",
    "options": null,
    "page": 24,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "x² + x + 1 = 0",
    "explanation": {
     "en": null,
     "te": null
@@ -1641,7 +1568,7 @@
    "page": 24,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Let the integers be x and x + 1.\nx² + (x + 1)² = 365 → 2x² + 2x + 1 = 365 → x² + x − 182 = 0\n(x + 14)(x − 13) = 0 → x = 13 (positive).\nThe integers are 13 and 14. (169 + 196 = 365 ✓)",
    "explanation": {
     "en": null,
     "te": null
@@ -1653,12 +1580,12 @@
    "chapter": "4. Quadratic Equations",
    "level": 2,
    "marks": 4,
-   "question": "The altitude of a right-angled triangle is 7 cm less than its base. If the hypotenuse is 13 cm, find the other two sides.",
+   "question": "The altitude of a right triangle is 7 cm less than its base. If the hypotenuse is 13 cm, find the other two sides.",
    "options": null,
    "page": 24,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Let base = x cm, altitude = (x − 7) cm.\nx² + (x − 7)² = 13² → 2x² − 14x + 49 = 169 → x² − 7x − 60 = 0\n(x − 12)(x + 5) = 0 → x = 12 (length is positive).\nBase = 12 cm, altitude = 5 cm.",
    "explanation": {
     "en": null,
     "te": null
@@ -1670,12 +1597,12 @@
    "chapter": "4. Quadratic Equations",
    "level": 2,
    "marks": 4,
-   "question": "Rohan’s mother is 26 years older than him. The product of their ages (in years) 3 years from now will be 360. Find Rohan’s present age.",
+   "question": "Rohan's mother is 26 years older than him. The product of their ages 3 years from now will be 360. Find Rohan's present age.",
    "options": null,
    "page": 24,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Let Rohan's age = x years; mother = x + 26.\nAfter 3 years: (x + 3)(x + 29) = 360 → x² + 32x + 87 = 360 → x² + 32x − 273 = 0\n(x + 39)(x − 7) = 0 → x = 7 (age is positive).\nRohan is 7 years old.",
    "explanation": {
     "en": null,
     "te": null
@@ -1692,7 +1619,7 @@
    "page": 24,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Let the numbers be x and 27 − x.\nx(27 − x) = 182 → x² − 27x + 182 = 0\n(x − 13)(x − 14) = 0 → x = 13 or 14.\nThe numbers are 13 and 14.",
    "explanation": {
     "en": null,
     "te": null
@@ -1704,12 +1631,12 @@
    "chapter": "4. Quadratic Equations",
    "level": 2,
    "marks": 4,
-   "question": "The area of a rectangular plot is 528 m². The length of the plot (in metres) is one more than twice its breadth. Find the length and breadth of the plot.",
+   "question": "The area of a rectangular plot is 528 m². The length is one more than twice the breadth. Find the length and breadth.",
    "options": null,
    "page": 24,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Let breadth = x m; length = (2x + 1) m.\nx(2x + 1) = 528 → 2x² + x − 528 = 0\nD = 1 + 4224 = 4225 = 65². x = (−1 + 65)/4 = 16 (positive value).\nBreadth = 16 m, length = 33 m.",
    "explanation": {
     "en": null,
     "te": null
@@ -1721,14 +1648,12 @@
    "chapter": "4. Quadratic Equations",
    "level": 2,
    "marks": 2,
-   "question": "Two students obtained different roots for the equation x² – 3x – 10 = 0. Manju says the roots are 5 and –2, while Chandu says they are –5 and 2. Who is correct? Justify your answer.",
+   "question": "For x² − 3x − 10 = 0, Manju says the roots are 5 and −2; Chandu says −5 and 2. Who is correct? Justify.",
    "options": null,
    "page": 26,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "x² − 3x − 10 = (x − 5)(x + 2) = 0 → x = 5 or −2.\nManju is correct. (Check: sum = 3 = −b/a, product = −10 = c/a.)",
    "explanation": {
     "en": null,
     "te": null
@@ -1757,14 +1682,12 @@
    "chapter": "4. Quadratic Equations",
    "level": 2,
    "marks": 2,
-   "question": "To find the nature of the roots of 2x² – 3x + 5 = 0, Ravi thought that first the roots have to be found. How would you guide him by suggesting a more appropriate method? Justify.",
+   "question": "To find the nature of the roots of 2x² − 3x + 5 = 0, Ravi wants to find the roots first. Suggest a better method.",
    "options": null,
    "page": 26,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Use the discriminant — no need to find the roots.\nD = b² − 4ac = 9 − 40 = −31 < 0, so the equation has no real roots.",
    "explanation": {
     "en": null,
     "te": null
@@ -1776,14 +1699,12 @@
    "chapter": "4. Quadratic Equations",
    "level": 2,
    "marks": 2,
-   "question": "A cottage industry produces a certain number of toys in a day. The cost of production of each toy (in) was found to be 55 minus the number of toys produced in a day. On a particular day, the total cost of production was 750. Formulate the quadratic equation to represent this situation (for supporting orphan children).",
+   "question": "The cost of each toy (in ₹) is 55 minus the number of toys made in a day. One day the total cost was ₹750. Form the quadratic equation.",
    "options": null,
    "page": 26,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Let the number of toys = x. Cost of each toy = ₹(55 − x).\nx(55 − x) = 750 → x² − 55x + 750 = 0",
    "explanation": {
     "en": null,
     "te": null
@@ -1795,14 +1716,12 @@
    "chapter": "4. Quadratic Equations",
    "level": 2,
    "marks": 1,
-   "question": "Design a quadratic equation such that its roots are not real numbers. −b c",
+   "question": "Design a quadratic equation whose roots are not real.",
    "options": null,
    "page": 26,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "x² + x + 1 = 0 (D = 1 − 4 = −3 < 0)",
    "explanation": {
     "en": null,
     "te": null
@@ -1814,14 +1733,12 @@
    "chapter": "4. Quadratic Equations",
    "level": 2,
    "marks": 1,
-   "question": "Create a quadratic equation of the form ax² + bx + c = 0 in which = 5 and = 6. a a",
+   "question": "Create a quadratic equation ax² + bx + c = 0 in which −b/a = 5 and c/a = 6.",
    "options": null,
    "page": 26,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "x² − 5x + 6 = 0",
    "explanation": {
     "en": null,
     "te": null
@@ -1836,11 +1753,9 @@
    "question": "Generate a quadratic equation having real and equal roots.",
    "options": null,
    "page": 26,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "x² − 6x + 9 = 0 (roots 3, 3)",
    "explanation": {
     "en": null,
     "te": null
@@ -1852,14 +1767,12 @@
    "chapter": "4. Quadratic Equations",
    "level": 2,
    "marks": 1,
-   "question": "Create a quadratic equation whose roots are additive inverse to each other.",
+   "question": "Create a quadratic equation whose roots are additive inverses of each other.",
    "options": null,
    "page": 26,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "x² − 9 = 0 (roots 3 and −3)",
    "explanation": {
     "en": null,
     "te": null
@@ -1871,14 +1784,12 @@
    "chapter": "4. Quadratic Equations",
    "level": 2,
    "marks": 1,
-   "question": "Create a quadratic equation of which one root is reciprocal of other. 1",
+   "question": "Create a quadratic equation in which one root is the reciprocal of the other.",
    "options": null,
    "page": 26,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "2x² − 5x + 2 = 0 (roots 2 and 1/2, product = 1)",
    "explanation": {
     "en": null,
     "te": null
@@ -1890,14 +1801,12 @@
    "chapter": "4. Quadratic Equations",
    "level": 2,
    "marks": 1,
-   "question": "Generate a quadratic equation whose one of its root is 2 and the other is reciprocal to 3.",
+   "question": "Generate a quadratic equation whose one root is 2 and the other is the reciprocal of 1/3.",
    "options": null,
    "page": 26,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Other root = 3. (x − 2)(x − 3) = 0 → x² − 5x + 6 = 0",
    "explanation": {
     "en": null,
     "te": null
@@ -1909,12 +1818,12 @@
    "chapter": "5. Arithmetic Progressions",
    "level": 1,
    "marks": 8,
-   "question": "If the sum of the first n terms of an A.P. is 4n – n², what is the first term (that is S1)? What is the sum of first two terms? What is the second term? Similarly, find the 3rd, the 10th and the nth terms.",
+   "question": "If the sum of the first n terms of an A.P. is 4n − n², find S₁, S₂, the second term, the 3rd, the 10th and the nth terms.",
    "options": null,
    "page": 26,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Sₙ = 4n − n²\nS₁ = 4 − 1 = 3, so the first term a₁ = 3.\nS₂ = 8 − 4 = 4, so a₂ = S₂ − S₁ = 4 − 3 = 1.\nS₃ = 12 − 9 = 3, so a₃ = S₃ − S₂ = 3 − 4 = −1.\nS₁₀ = 40 − 100 = −60 and S₉ = 36 − 81 = −45, so a₁₀ = −60 − (−45) = −15.\naₙ = Sₙ − Sₙ₋₁ = (4n − n²) − [4(n − 1) − (n − 1)²] = 4 − (2n − 1) = 5 − 2n.\nCheck: a₁ = 3, a₂ = 1, a₃ = −1, a₁₀ = −15 ✓",
    "explanation": {
     "en": null,
     "te": null
@@ -1926,12 +1835,12 @@
    "chapter": "5. Arithmetic Progressions",
    "level": 1,
    "marks": 8,
-   "question": "200 logs are stacked in the following manner: 20 logs in the bottom row, 19 in the next row, 18 in the row next to it and so on. In how many rows are the 200 logs placed and how many logs are in the top row?",
+   "question": "200 logs are stacked: 20 in the bottom row, 19 in the next, 18 in the next, and so on. In how many rows are the 200 logs placed, and how many logs are in the top row?",
    "options": null,
    "page": 26,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "A.P.: 20, 19, 18, … with a = 20, d = −1, Sₙ = 200.\nn/2 [40 + (n − 1)(−1)] = 200 → n(41 − n) = 400 → n² − 41n + 400 = 0\n(n − 16)(n − 25) = 0 → n = 16 or 25.\nFor n = 25, a₂₅ = 20 − 24 = −4 (not possible). So n = 16.\nTop row: a₁₆ = 20 + 15(−1) = 5.\n200 logs are placed in 16 rows, with 5 logs in the top row.",
    "explanation": {
     "en": null,
     "te": null
@@ -1962,12 +1871,12 @@
    "chapter": "5. Arithmetic Progressions",
    "level": 1,
    "marks": 8,
-   "question": "If the sum of first 7 terms of an A.P. is 49 and that of 17 terms is 289, then prove that the sum of first ‘n’ terms is n².",
+   "question": "If the sum of the first 7 terms of an A.P. is 49 and that of 17 terms is 289, prove that the sum of the first n terms is n².",
    "options": null,
    "page": 26,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "S₇ = 7/2 (2a + 6d) = 49 → a + 3d = 7 … (1)\nS₁₇ = 17/2 (2a + 16d) = 289 → a + 8d = 17 … (2)\n(2) − (1): 5d = 10 → d = 2, a = 1.\nSₙ = n/2 [2(1) + (n − 1)2] = n/2 × 2n = n².\nHence proved.",
    "explanation": {
     "en": null,
     "te": null
@@ -1984,7 +1893,7 @@
    "page": 28,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "a + 2d = 5 and a + 6d = 9 → 4d = 4 → d = 1, a = 3.\nA.P.: 3, 4, 5, 6, …",
    "explanation": {
     "en": null,
     "te": null
@@ -1996,12 +1905,12 @@
    "chapter": "5. Arithmetic Progressions",
    "level": 1,
    "marks": 4,
-   "question": "Write the formula to find the sum of first ‘n’ terms of an A.P. and explain the terms in it. Find the sum of first 22 terms of the A.P. 8, 3, –2,...",
+   "question": "Write the formula for the sum of the first n terms of an A.P. and explain it. Find the sum of the first 22 terms of 8, 3, −2, …",
    "options": null,
    "page": 28,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Sₙ = n/2 [2a + (n − 1)d], where a = first term, d = common difference, n = number of terms, Sₙ = sum of n terms.\nHere a = 8, d = −5, n = 22.\nS₂₂ = 11 [16 + 21(−5)] = 11 (16 − 105) = 11 × (−89) = −979.",
    "explanation": {
     "en": null,
     "te": null
@@ -2018,7 +1927,7 @@
    "page": 28,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Multiples: 12, 16, 20, …, 248. a = 12, d = 4, aₙ = 248.\n248 = 12 + (n − 1)4 → n − 1 = 59 → n = 60.\nThere are 60 multiples of 4.",
    "explanation": {
     "en": null,
     "te": null
@@ -2030,12 +1939,12 @@
    "chapter": "5. Arithmetic Progressions",
    "level": 1,
    "marks": 4,
-   "question": "How many three digit numbers are divisible by 7?",
+   "question": "How many three-digit numbers are divisible by 7?",
    "options": null,
    "page": 28,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "105, 112, …, 994. a = 105, d = 7, aₙ = 994.\n994 = 105 + (n − 1)7 → n − 1 = 127 → n = 128.",
    "explanation": {
     "en": null,
     "te": null
@@ -2047,12 +1956,12 @@
    "chapter": "5. Arithmetic Progressions",
    "level": 1,
    "marks": 4,
-   "question": "In a flower bed, there are 23 rose plants in the first row, 21 in the second, 19 in the third, and so on. There are 5 rose plants in the last row. How many rows are there in the flower bed?",
+   "question": "A flower bed has 23 rose plants in the first row, 21 in the second, 19 in the third, … and 5 in the last row. How many rows are there?",
    "options": null,
    "page": 28,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "a = 23, d = −2, aₙ = 5.\n5 = 23 + (n − 1)(−2) → n − 1 = 9 → n = 10.\nThere are 10 rows.",
    "explanation": {
     "en": null,
     "te": null
@@ -2064,12 +1973,12 @@
    "chapter": "5. Arithmetic Progressions",
    "level": 1,
    "marks": 4,
-   "question": "Check whether –150 is a term of the A.P. 11, 8, 5, 2,...",
+   "question": "Check whether −150 is a term of the A.P. 11, 8, 5, 2, …",
    "options": null,
    "page": 28,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "a = 11, d = −3. aₙ = 11 + (n − 1)(−3) = 14 − 3n.\n14 − 3n = −150 → 3n = 164 → n = 164/3, not a whole number.\nSo −150 is not a term of this A.P.",
    "explanation": {
     "en": null,
     "te": null
@@ -2081,12 +1990,12 @@
    "chapter": "5. Arithmetic Progressions",
    "level": 1,
    "marks": 4,
-   "question": "Find the sum of first 24 terms of the list of numbers whose nth term is given by an = 3+2n.",
+   "question": "Find the sum of the first 24 terms of the list whose nth term is aₙ = 3 + 2n.",
    "options": null,
    "page": 28,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "a₁ = 5, a₂₄ = 3 + 48 = 51.\nS₂₄ = 24/2 (5 + 51) = 12 × 56 = 672.",
    "explanation": {
     "en": null,
     "te": null
@@ -2132,12 +2041,12 @@
    "chapter": "5. Arithmetic Progressions",
    "level": 1,
    "marks": 1,
-   "question": "Student ‘A’ says if every term of an A.P. is increased by 5, its common difference will also increase by 5. Student ‘B’ disagrees with Student A. Whose reasoning is correct? Give a mathematical explanation",
+   "question": "Student A says if every term of an A.P. is increased by 5, the common difference also increases by 5. Student B disagrees. Who is correct?",
    "options": null,
    "page": 28,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Student B. (aₙ₊₁ + 5) − (aₙ + 5) = aₙ₊₁ − aₙ = d. The common difference does not change.",
    "explanation": {
     "en": null,
     "te": null
@@ -2173,12 +2082,12 @@
    "chapter": "5. Arithmetic Progressions",
    "level": 2,
    "marks": 8,
-   "question": "A manufacturer of TV sets produced 600 sets in the third year and 700 sets in the seventh year. Assuming that the production increases uniformly by a fixed number every year, find: (i) the production in the 1st year (ii) the production in the 10th year (iii) the total production in first 7 years",
+   "question": "A factory produced 600 TV sets in the 3rd year and 700 in the 7th year, increasing uniformly. Find (i) production in the 1st year (ii) in the 10th year (iii) total in the first 7 years.",
    "options": null,
    "page": 28,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "a + 2d = 600 and a + 6d = 700 → 4d = 100 → d = 25, a = 550.\n(i) 1st year: 550 sets.\n(ii) a₁₀ = 550 + 9 × 25 = 775 sets.\n(iii) S₇ = 7/2 [1100 + 6 × 25] = 7/2 × 1250 = 4375 sets.",
    "explanation": {
     "en": null,
     "te": null
@@ -2190,12 +2099,12 @@
    "chapter": "5. Arithmetic Progressions",
    "level": 2,
    "marks": 8,
-   "question": "A spiral is made up of successive semicircles, with centres alternately at A and B, starting with centre at A, of radii 0.5 cm, 1.0 cm, 1.5 cm,",
+   "question": "A spiral is made of successive semicircles with centres alternately at A and B, radii 0.5 cm, 1.0 cm, 1.5 cm, 2.0 cm, … What is the total length of 13 such semicircles? (π = 22/7)",
    "options": null,
    "page": 28,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Length of a semicircle = πr.\nTotal = π(0.5 + 1.0 + 1.5 + … 13 terms). Here a = 0.5, d = 0.5, n = 13.\nSum of radii = 13/2 [1 + 12 × 0.5] = 13/2 × 7 = 45.5 cm.\nTotal length = 22/7 × 45.5 = 143 cm.",
    "explanation": {
     "en": null,
     "te": null
@@ -2243,12 +2152,12 @@
    "chapter": "5. Arithmetic Progressions",
    "level": 2,
    "marks": 8,
-   "question": "The sum of the 4th and 8th terms of an A.P. is 24 and the sum of the 6th and 10th terms is",
+   "question": "The sum of the 4th and 8th terms of an A.P. is 24 and the sum of the 6th and 10th terms is 44. Find the first three terms.",
    "options": null,
    "page": 30,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "(a + 3d) + (a + 7d) = 24 → a + 5d = 12 … (1)\n(a + 5d) + (a + 9d) = 44 → a + 7d = 22 … (2)\n(2) − (1): 2d = 10 → d = 5, a = −13.\nFirst three terms: −13, −8, −3.",
    "explanation": {
     "en": null,
     "te": null
@@ -2277,12 +2186,12 @@
    "chapter": "5. Arithmetic Progressions",
    "level": 2,
    "marks": 8,
-   "question": "The first and the last terms of an A.P. are 17 and 350 respectively. If the common difference is 9, how many terms are there and what is their sum?",
+   "question": "The first and last terms of an A.P. are 17 and 350, and d = 9. How many terms are there and what is their sum?",
    "options": null,
    "page": 30,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "350 = 17 + (n − 1)9 → n − 1 = 37 → n = 38.\nS₃₈ = 38/2 (17 + 350) = 19 × 367 = 6973.",
    "explanation": {
     "en": null,
     "te": null
@@ -2294,12 +2203,12 @@
    "chapter": "5. Arithmetic Progressions",
    "level": 2,
    "marks": 4,
-   "question": "Find the 20th term from the last term of the A.P. 3, 8, 13,..., 253.",
+   "question": "Find the 20th term from the last term of the A.P. 3, 8, 13, …, 253.",
    "options": null,
    "page": 30,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Reverse the A.P.: 253, 248, 243, … (a = 253, d = −5).\n20th term = 253 + 19(−5) = 253 − 95 = 158.",
    "explanation": {
     "en": null,
     "te": null
@@ -2311,14 +2220,12 @@
    "chapter": "5. Arithmetic Progressions",
    "level": 2,
    "marks": 4,
-   "question": "Subba Rao started work in 1995 at an annual salary of 5000 and received an increment of 200 each year. In which year did his income reach 7000?",
+   "question": "Subba Rao started work in 1995 at ₹5000 a year with an increment of ₹200 each year. In which year did his income reach ₹7000?",
    "options": null,
    "page": 30,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "a = 5000, d = 200, aₙ = 7000.\n7000 = 5000 + (n − 1)200 → n − 1 = 10 → n = 11.\nThe 11th year is 1995 + 10 = 2005.",
    "explanation": {
     "en": null,
     "te": null
@@ -2330,12 +2237,12 @@
    "chapter": "5. Arithmetic Progressions",
    "level": 2,
    "marks": 4,
-   "question": "For what value of n, are the nth terms of two A.P.s 63, 65, 67,... and 3, 10, 17,... equal?",
+   "question": "For what n are the nth terms of 63, 65, 67, … and 3, 10, 17, … equal?",
    "options": null,
    "page": 30,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "63 + (n − 1)2 = 3 + (n − 1)7 → 60 = 5(n − 1) → n = 13.\nThe 13th terms are equal (both 87).",
    "explanation": {
     "en": null,
     "te": null
@@ -2347,12 +2254,12 @@
    "chapter": "5. Arithmetic Progressions",
    "level": 2,
    "marks": 4,
-   "question": "How many terms of the A.P. 24, 21, 18,... must be taken so that their sum is 78?",
+   "question": "How many terms of 24, 21, 18, … must be taken so that their sum is 78?",
    "options": null,
    "page": 30,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "a = 24, d = −3. n/2 [48 + (n − 1)(−3)] = 78 → n(51 − 3n) = 156\n3n² − 51n + 156 = 0 → n² − 17n + 52 = 0 → (n − 4)(n − 13) = 0\nn = 4 or 13. Both are correct: the terms from the 5th to the 13th add up to 0.",
    "explanation": {
     "en": null,
     "te": null
@@ -2364,19 +2271,17 @@
    "chapter": "5. Arithmetic Progressions",
    "level": 2,
    "marks": 1,
-   "question": "Assertion (A): If the first term of an A.P. is increased by 4, every term of the A.P. increases by 4. Reason (R): The common difference of the A.P. remains unchanged.",
+   "question": "Assertion (A): If the first term of an A.P. is increased by 4, every term increases by 4. Reason (R): The common difference remains unchanged.",
    "options": [
-    "Both A and R are true and R correctly explains A.",
-    "Both A and R are true, but R does not correctly explain A.",
-    "A is true but R is false.",
-    "A is false but R is true."
+    "Both true; R explains A",
+    "Both true; R does not explain A",
+    "A true, R false",
+    "A false, R true"
    ],
    "page": 30,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "A) Both A and R are true and R correctly explains A.",
    "explanation": {
     "en": null,
     "te": null
@@ -2388,12 +2293,12 @@
    "chapter": "5. Arithmetic Progressions",
    "level": 2,
    "marks": 1,
-   "question": "Two students are planting trees. Student A plants 5 trees in the first week and increases the number by 2 every week. Student B plants 5 trees in the first week and increases the number by 1 every week. Without listing all the terms, determine in which week both students will plant the same number of trees. Explain your reasoning.",
+   "question": "Student A plants 5 trees in week 1 and adds 2 every week; Student B plants 5 and adds 1 every week. In which week do they plant the same number?",
    "options": null,
    "page": 30,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "A: 5 + 2(n − 1), B: 5 + (n − 1). Equal only when n − 1 = 0, i.e. in the 1st week. After that, A always plants more.",
    "explanation": {
     "en": null,
     "te": null
@@ -2405,19 +2310,17 @@
    "chapter": "5. Arithmetic Progressions",
    "level": 2,
    "marks": 1,
-   "question": "A student saves 100 in the first week and increases the saving by 50 every week. Later, the student decides to start with 150 instead of 100, but continues increasing the weekly saving by 50. How will this decision affect the amount saved in the nth week?",
+   "question": "A student saves ₹100 in week 1 and ₹50 more every week; later starts with ₹150 instead. How does this affect the nth week's saving?",
    "options": [
-    "It decreases by 50",
-    "It increases by 50",
-    "It increases by 100",
-    "It remains unchanged"
+    "Decreases by ₹50",
+    "Increases by ₹50",
+    "Increases by ₹100",
+    "Unchanged"
    ],
    "page": 30,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "B) It increases by ₹50.",
    "explanation": {
     "en": null,
     "te": null
@@ -2429,7 +2332,7 @@
    "chapter": "5. Arithmetic Progressions",
    "level": 2,
    "marks": 1,
-   "question": "If x, y, z are three consecutive terms which are in A.P., then which of the following is true?",
+   "question": "If x, y, z are consecutive terms of an A.P., which is true?",
    "options": [
     "x + y = 2z",
     "y = x + z",
@@ -2437,11 +2340,9 @@
     "y + z = 2x"
    ],
    "page": 30,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "C) x + z = 2y",
    "explanation": {
     "en": null,
     "te": null
@@ -2453,12 +2354,12 @@
    "chapter": "6. Triangles",
    "level": 1,
    "marks": 8,
-   "question": "State and prove Basic Proportionality Theorem (Thales Theorem).",
+   "question": "State and prove the Basic Proportionality Theorem (Thales theorem).",
    "options": null,
    "page": 32,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Statement: if a line is drawn parallel to one side of a triangle to meet the other two sides at distinct points, the other two sides are divided in the same ratio.\nGiven: in ΔABC, DE ∥ BC, D on AB and E on AC.\nTo prove: AD/DB = AE/EC.\nConstruction: join BE and CD. Draw DM ⊥ AC and EN ⊥ AB.\nProof:\n• ar(ADE) = ½ × AD × EN and ar(BDE) = ½ × DB × EN, so ar(ADE)/ar(BDE) = AD/DB … (1)\n• ar(ADE) = ½ × AE × DM and ar(DEC) = ½ × EC × DM, so ar(ADE)/ar(DEC) = AE/EC … (2)\n• ΔBDE and ΔDEC are on the same base DE and between the same parallels DE and BC, so ar(BDE) = ar(DEC) … (3)\n• From (1), (2) and (3): AD/DB = AE/EC.\nHence proved.",
    "explanation": {
     "en": null,
     "te": null
@@ -2470,12 +2371,12 @@
    "chapter": "6. Triangles",
    "level": 1,
    "marks": 8,
-   "question": "State and prove the converse of Basic Proportionality Theorem.",
+   "question": "State and prove the converse of the Basic Proportionality Theorem.",
    "options": null,
    "page": 32,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Statement: if a line divides any two sides of a triangle in the same ratio, then the line is parallel to the third side.\nGiven: in ΔABC, a line DE meets AB at D and AC at E such that AD/DB = AE/EC.\nTo prove: DE ∥ BC.\nProof:\n• Suppose DE is not parallel to BC. Draw DE′ ∥ BC, meeting AC at E′.\n• By BPT, AD/DB = AE′/E′C.\n• So AE/EC = AE′/E′C. Adding 1 to both sides: (AE + EC)/EC = (AE′ + E′C)/E′C → AC/EC = AC/E′C.\n• So EC = E′C, which means E and E′ are the same point.\nTherefore DE ∥ BC. Hence proved.",
    "explanation": {
     "en": null,
     "te": null
@@ -2487,14 +2388,12 @@
    "chapter": "6. Triangles",
    "level": 1,
    "marks": 8,
-   "question": "A girl of height 90 cm is walking away from the base of a lamp-post at a speed of 1.2 m/s. If the lamp is 3.6 m above the ground, find the length of her shadow after 4 seconds.",
+   "question": "A girl 90 cm tall walks away from the base of a lamp-post at 1.2 m/s. The lamp is 3.6 m above the ground. Find the length of her shadow after 4 seconds.",
    "options": null,
    "page": 32,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Distance walked in 4 s = 1.2 × 4 = 4.8 m. Let the shadow be x m.\nThe lamp-post and the girl both stand vertically, so the two triangles are similar (AA).\n3.6/0.9 = (4.8 + x)/x → 4x = 4.8 + x → 3x = 4.8 → x = 1.6 m.\nHer shadow is 1.6 m long.",
    "explanation": {
     "en": null,
     "te": null
@@ -2506,14 +2405,12 @@
    "chapter": "6. Triangles",
    "level": 1,
    "marks": 8,
-   "question": "If AD and PM are medians of ΔABC and ΔPQR respectively, where ΔABC ~ ΔPQR, AB AD prove that: = PQ PM",
+   "question": "AD and PM are medians of ΔABC and ΔPQR, where ΔABC ~ ΔPQR. Prove that AB/PQ = AD/PM.",
    "options": null,
    "page": 32,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Given ΔABC ~ ΔPQR, so ∠B = ∠Q and AB/PQ = BC/QR.\nD and M are midpoints of BC and QR, so BD = BC/2 and QM = QR/2.\nSo AB/PQ = (2BD)/(2QM) = BD/QM.\nIn ΔABD and ΔPQM: AB/PQ = BD/QM and ∠B = ∠Q.\nSo ΔABD ~ ΔPQM (SAS similarity).\nTherefore AB/PQ = AD/PM. Hence proved.",
    "explanation": {
     "en": null,
     "te": null
@@ -2525,14 +2422,12 @@
    "chapter": "6. Triangles",
    "level": 1,
    "marks": 2,
-   "question": "State Basic Proportionality Theorem.",
+   "question": "State the Basic Proportionality Theorem.",
    "options": null,
    "page": 32,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "If a line is drawn parallel to one side of a triangle to intersect the other two sides at distinct points, the other two sides are divided in the same ratio.",
    "explanation": {
     "en": null,
     "te": null
@@ -2544,12 +2439,12 @@
    "chapter": "6. Triangles",
    "level": 1,
    "marks": 2,
-   "question": "State converse of Basic Proportionality Theorem.",
+   "question": "State the converse of the Basic Proportionality Theorem.",
    "options": null,
    "page": 32,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "If a line divides any two sides of a triangle in the same ratio, then the line is parallel to the third side.",
    "explanation": {
     "en": null,
     "te": null
@@ -2561,12 +2456,12 @@
    "chapter": "6. Triangles",
    "level": 1,
    "marks": 2,
-   "question": "State SAS criteria of similar triangles.",
+   "question": "State the SAS similarity criterion.",
    "options": null,
    "page": 32,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "If one angle of a triangle is equal to one angle of another triangle and the sides including these angles are proportional, the two triangles are similar.",
    "explanation": {
     "en": null,
     "te": null
@@ -2578,12 +2473,12 @@
    "chapter": "6. Triangles",
    "level": 1,
    "marks": 2,
-   "question": "State SSS criteria of similar triangles.",
+   "question": "State the SSS similarity criterion.",
    "options": null,
    "page": 32,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "If the corresponding sides of two triangles are in the same ratio, their corresponding angles are equal and the triangles are similar.",
    "explanation": {
     "en": null,
     "te": null
@@ -2595,12 +2490,12 @@
    "chapter": "6. Triangles",
    "level": 1,
    "marks": 2,
-   "question": "State AAA criteria of similar triangles.",
+   "question": "State the AA similarity criterion.",
    "options": null,
    "page": 32,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "If two angles of one triangle are equal to two angles of another triangle, the two triangles are similar (the third angles are then also equal).",
    "explanation": {
     "en": null,
     "te": null
@@ -2629,12 +2524,12 @@
    "chapter": "6. Triangles",
    "level": 1,
    "marks": 2,
-   "question": "What are the conditions for the similarity of two triangles?",
+   "question": "What are the conditions for two triangles to be similar?",
    "options": null,
    "page": 32,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "(i) Their corresponding angles are equal.\n(ii) Their corresponding sides are in the same ratio (proportional).",
    "explanation": {
     "en": null,
     "te": null
@@ -2646,12 +2541,12 @@
    "chapter": "6. Triangles",
    "level": 1,
    "marks": 2,
-   "question": "E and F are points on the sides PQ and PR respectively of ΔPQR. If PE = 4 cm, QE = 4.5 cm, PF = 8 cm, find RF and verify whether EF//QR.",
+   "question": "E and F are points on PQ and PR of ΔPQR with PE = 4 cm, QE = 4.5 cm, PF = 8 cm. Find RF so that EF ∥ QR.",
    "options": null,
    "page": 32,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "By BPT, if EF ∥ QR then PE/EQ = PF/FR.\n4/4.5 = 8/RF → RF = (8 × 4.5)/4 = 9 cm.\nSo if RF = 9 cm, then PE/EQ = PF/FR = 8/9, and by the converse of BPT, EF ∥ QR.",
    "explanation": {
     "en": null,
     "te": null
@@ -2663,12 +2558,12 @@
    "chapter": "6. Triangles",
    "level": 1,
    "marks": 1,
-   "question": "All circles are______. (congruent/similar)",
+   "question": "All circles are ______. (congruent/similar)",
    "options": null,
    "page": 32,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "similar",
    "explanation": {
     "en": null,
     "te": null
@@ -2680,12 +2575,12 @@
    "chapter": "6. Triangles",
    "level": 1,
    "marks": 1,
-   "question": "All squares are______(congruent/similar)",
+   "question": "All squares are ______. (congruent/similar)",
    "options": null,
    "page": 32,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "similar",
    "explanation": {
     "en": null,
     "te": null
@@ -2697,12 +2592,12 @@
    "chapter": "6. Triangles",
    "level": 1,
    "marks": 1,
-   "question": "All Equilateral triangles are _______(congruent/similar)",
+   "question": "All equilateral triangles are ______. (congruent/similar)",
    "options": null,
    "page": 32,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "similar",
    "explanation": {
     "en": null,
     "te": null
@@ -2719,7 +2614,7 @@
    "page": 32,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Equilateral triangles.",
    "explanation": {
     "en": null,
     "te": null
@@ -2760,7 +2655,7 @@
    "page": 32,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "80° (∠P = ∠A = 100°, so ∠Q + ∠R = 180° − 100°)",
    "explanation": {
     "en": null,
     "te": null
@@ -2772,15 +2667,12 @@
    "chapter": "6. Triangles",
    "level": 2,
    "marks": 8,
-   "question": "In the adjacent figure, ΔODC ~ ΔOBA. ∠BOC = 125°, and ∠CDO = 70°. (i) Find ∠DOC, ∠DCO, and ∠OAB. (ii) Show that AB  DC",
+   "question": "In the figure, ΔODC ~ ΔOBA, ∠BOC = 125° and ∠CDO = 70°. (i) Find ∠DOC, ∠DCO and ∠OAB. (ii) Show that AB ∥ DC.",
    "options": null,
    "page": 34,
-   "flags": [
-    "needs-image",
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "(i) DOB is a straight line, so ∠DOC = 180° − 125° = 55°.\nIn ΔODC: ∠DCO = 180° − 70° − 55° = 55°.\nΔODC ~ ΔOBA, so ∠OAB = ∠OCD = 55°.\n(ii) ∠OAB = ∠OCD = 55°, and these are alternate angles made by the transversal AC with lines AB and DC.\nTherefore AB ∥ DC.",
    "explanation": {
     "en": null,
     "te": null
@@ -2792,14 +2684,12 @@
    "chapter": "6. Triangles",
    "level": 2,
    "marks": 8,
-   "question": "ABCD is a trapezium with AB  DC. E and F are points on non-parallel sides AD and BC respectively AE BF such that EF AB. Show that: ED FC=",
+   "question": "ABCD is a trapezium with AB ∥ DC. E and F are points on AD and BC such that EF ∥ AB. Show that AE/ED = BF/FC.",
    "options": null,
    "page": 34,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Join AC, meeting EF at G.\nAB ∥ DC and EF ∥ AB, so EF ∥ DC.\nIn ΔADC, EG ∥ DC. By BPT, AE/ED = AG/GC … (1)\nIn ΔCAB, GF ∥ AB. By BPT, CG/GA = CF/FB, so AG/GC = BF/FC … (2)\nFrom (1) and (2): AE/ED = BF/FC. Hence proved.",
    "explanation": {
     "en": null,
     "te": null
@@ -2811,14 +2701,12 @@
    "chapter": "6. Triangles",
    "level": 2,
    "marks": 8,
-   "question": "ABCD is a trapezium in which AB  DC and its diagonals intersect each other at the point AO CO O. Show that: BO DO=",
+   "question": "ABCD is a trapezium with AB ∥ DC and its diagonals meet at O. Show that AO/BO = CO/DO.",
    "options": null,
    "page": 34,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "In ΔAOB and ΔCOD:\n• ∠OAB = ∠OCD (alternate angles, AB ∥ DC)\n• ∠OBA = ∠ODC (alternate angles)\n• ∠AOB = ∠COD (vertically opposite angles)\nSo ΔAOB ~ ΔCOD (AA similarity).\nHence AO/CO = BO/DO, which gives AO/BO = CO/DO. Hence proved.",
    "explanation": {
     "en": null,
     "te": null
@@ -2830,15 +2718,12 @@
    "chapter": "6. Triangles",
    "level": 2,
    "marks": 2,
-   "question": "In the given figure, LM/ /CB and LN/ /CD. AM AN Prove that: AB AD=",
+   "question": "In the figure, LM ∥ CB and LN ∥ CD (L on AC, M on AB, N on AD). Prove that AM/AB = AN/AD.",
    "options": null,
    "page": 34,
-   "flags": [
-    "needs-image",
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "In ΔABC, LM ∥ CB. By BPT, AM/AB = AL/AC … (1)\nIn ΔADC, LN ∥ CD. By BPT, AN/AD = AL/AC … (2)\nFrom (1) and (2): AM/AB = AN/AD.",
    "explanation": {
     "en": null,
     "te": null
@@ -2850,14 +2735,12 @@
    "chapter": "6. Triangles",
    "level": 2,
    "marks": 2,
-   "question": "Give different examples of a pair of: (i) Similar figures (ii) Non-similar figures",
+   "question": "Give examples of (i) similar figures (ii) non-similar figures.",
    "options": null,
    "page": 34,
-   "flags": [
-    "needs-image"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "(i) Similar: two circles of different radii; two squares of sides 2 cm and 5 cm; two equilateral triangles.\n(ii) Non-similar: a square and a rectangle; a square and a rhombus with angle 60°; an equilateral triangle and a right triangle.",
    "explanation": {
     "en": null,
     "te": null
@@ -2869,14 +2752,12 @@
    "chapter": "6. Triangles",
    "level": 2,
    "marks": 2,
-   "question": "Give examples for: (i) Congruent figures",
+   "question": "Give examples of congruent figures.",
    "options": null,
    "page": 34,
-   "flags": [
-    "needs-image"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Two circles of the same radius; two squares of the same side; two coins of the same value; two copies of the same photo of the same size.",
    "explanation": {
     "en": null,
     "te": null
@@ -2888,12 +2769,12 @@
    "chapter": "6. Triangles",
    "level": 2,
    "marks": 2,
-   "question": "What are the conditions for the similarity of two polygons?",
+   "question": "What are the conditions for two polygons to be similar?",
    "options": null,
    "page": 34,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Two polygons with the same number of sides are similar if (i) their corresponding angles are equal and (ii) their corresponding sides are in the same ratio.",
    "explanation": {
     "en": null,
     "te": null
@@ -2905,19 +2786,17 @@
    "chapter": "6. Triangles",
    "level": 2,
    "marks": 1,
-   "question": "In ΔABC and ΔDEF, if DE FD=, then they are similar when:",
+   "question": "In ΔABC and ΔDEF, if AB/DE = BC/FD, they are similar when",
    "options": [
     "∠B = ∠E",
     "∠A = ∠D",
     "∠B = ∠D",
-    "∠A = ∠F AB BC AC"
+    "∠A = ∠F"
    ],
    "page": 34,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "C) ∠B = ∠D (the angles included between the proportional sides — SAS)",
    "explanation": {
     "en": null,
     "te": null
@@ -2929,7 +2808,7 @@
    "chapter": "6. Triangles",
    "level": 2,
    "marks": 1,
-   "question": "In ΔABC and ΔPQR, PR PQ QR= = then:",
+   "question": "In ΔABC and ΔPQR, AB/PR = BC/PQ = AC/QR. Then",
    "options": [
     "ΔCAB ~ ΔPQR",
     "ΔCBA ~ ΔPQR",
@@ -2937,11 +2816,9 @@
     "ΔBCA ~ ΔPQR"
    ],
    "page": 34,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "D) ΔBCA ~ ΔPQR (B ↔ P, C ↔ Q, A ↔ R)",
    "explanation": {
     "en": null,
     "te": null
@@ -2997,7 +2874,7 @@
    "chapter": "6. Triangles",
    "level": 2,
    "marks": 1,
-   "question": "In ΔABC, DE/ /BC. If AD = 1.5 cm, BD = 3 cm, and AE = 1 cm, then the length of EC is:",
+   "question": "In ΔABC, DE ∥ BC. If AD = 1.5 cm, BD = 3 cm and AE = 1 cm, then EC is",
    "options": [
     "2 cm",
     "3 cm",
@@ -3007,7 +2884,7 @@
    "page": 36,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "A) 2 cm (1.5/3 = 1/EC)",
    "explanation": {
     "en": null,
     "te": null
@@ -3019,15 +2896,12 @@
    "chapter": "6. Triangles",
    "level": 2,
    "marks": 1,
-   "question": "Two polygons of the same number of sides are similar, if",
-   "options": [
-    "their corresponding angles are_____________ (Equal/Proportional) and",
-    "their corresponding sides are______________ (Equal/Proportional)"
-   ],
+   "question": "Two polygons with the same number of sides are similar if (a) their corresponding angles are ______ and (b) their corresponding sides are ______.",
+   "options": null,
    "page": 36,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "(a) equal (b) proportional",
    "explanation": {
     "en": null,
     "te": null
@@ -3039,14 +2913,12 @@
    "chapter": "7. Coordinate Geometry",
    "level": 1,
    "marks": 8,
-   "question": "Anant wanted to locate a point P on a line segment joining the points A(– 2, – 2) and B(2, 3 – 4) in such a way that AP = 7 AB. Rupa suggested Anant to use the section formula to locate the coordinates of the point ‘p’. Is she correct? If so find the coordinates of the point.",
+   "question": "Anant wants a point P on AB, A(−2, −2), B(2, −4), such that AP = (3/7)AB. Rupa suggests the section formula. Is she correct? Find P.",
    "options": null,
    "page": 36,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Yes. AP = (3/7)AB means PB = (4/7)AB, so AP : PB = 3 : 4.\nm = 3, n = 4, (x₁, y₁) = (−2, −2), (x₂, y₂) = (2, −4).\nx = (3 × 2 + 4 × (−2))/7 = (6 − 8)/7 = −2/7\ny = (3 × (−4) + 4 × (−2))/7 = (−12 − 8)/7 = −20/7\nP = (−2/7, −20/7).",
    "explanation": {
     "en": null,
     "te": null
@@ -3058,14 +2930,12 @@
    "chapter": "7. Coordinate Geometry",
    "level": 1,
    "marks": 8,
-   "question": "Two students Vidhijna and Bhaavajna found the points of trisection of the line segment   5 joining P(4,-1) and Q(-2,-3) as follows. Vidhijna found that the points are −   and 2, 3   7  − 0, 3  Bhaavajna found that the points are (2, –2) and (0, –3). Evaluate and decide who is correct?",
+   "question": "Vidhijna found the points of trisection of P(4, −1) and Q(−2, −3) as (2, −5/3) and (0, −7/3); Bhaavajna found (2, −2) and (0, −3). Who is correct?",
    "options": null,
    "page": 36,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Point dividing PQ in 1 : 2: x = (1(−2) + 2(4))/3 = 6/3 = 2, y = (1(−3) + 2(−1))/3 = −5/3 → (2, −5/3).\nPoint dividing PQ in 2 : 1: x = (2(−2) + 1(4))/3 = 0, y = (2(−3) + 1(−1))/3 = −7/3 → (0, −7/3).\nVidhijna is correct.",
    "explanation": {
     "en": null,
     "te": null
@@ -3077,12 +2947,12 @@
    "chapter": "7. Coordinate Geometry",
    "level": 1,
    "marks": 8,
-   "question": "Jenny claims that the points (5, –2), (6, 4), (7, –2) form a triangle. Parag denies the claim of Jenny. Is Jenny’s claim correct? Justify your answer.",
+   "question": "Jenny claims (5, −2), (6, 4), (7, −2) form a triangle. Parag denies it. Who is correct?",
    "options": null,
    "page": 36,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Let A(5, −2), B(6, 4), C(7, −2).\nAB = √(1² + 6²) = √37, BC = √(1² + 6²) = √37, AC = √(2² + 0²) = 2.\nAB + BC > AC, AB + AC > BC and BC + AC > AB, so the points are not collinear.\n(Also, area = ½|5(4 + 2) + 6(−2 + 2) + 7(−2 − 4)| = ½|30 − 42| = 6 ≠ 0.)\nSo they form a triangle — an isosceles triangle (AB = BC). Jenny is correct.",
    "explanation": {
     "en": null,
     "te": null
@@ -3094,12 +2964,12 @@
    "chapter": "7. Coordinate Geometry",
    "level": 1,
    "marks": 8,
-   "question": "Srikanth claims that (3, 0), (4, 5), (–1, 4) and (–2, –1) are vertices of a rhombus, whereas Neetu says that those coordinates don’t form a rhombus but form a rectangle. Who is correct? Find the area of the quadrilateral formed.",
+   "question": "Srikanth says (3, 0), (4, 5), (−1, 4), (−2, −1) form a rhombus; Neetu says a rectangle. Who is correct? Find the area.",
    "options": null,
    "page": 36,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "A(3, 0), B(4, 5), C(−1, 4), D(−2, −1).\nAB = √(1 + 25) = √26, BC = √(25 + 1) = √26, CD = √(1 + 25) = √26, DA = √(25 + 1) = √26. All sides are equal.\nDiagonals: AC = √(16 + 16) = 4√2, BD = √(36 + 36) = 6√2. Diagonals are not equal, so it is not a rectangle (or square).\nIt is a rhombus. Srikanth is correct.\nArea = ½ × d₁ × d₂ = ½ × 4√2 × 6√2 = 24 sq. units.",
    "explanation": {
     "en": null,
     "te": null
@@ -3111,12 +2981,12 @@
    "chapter": "7. Coordinate Geometry",
    "level": 1,
    "marks": 8,
-   "question": "Zubeda wants to divide the line segment formed by the points A(2, –2) and B(–7, 4) into three equal parts. Can you suggest a simple way to find the points of that trisection?",
+   "question": "Zubeda wants to divide the segment A(2, −2), B(−7, 4) into three equal parts. Suggest a simple way to find the points of trisection.",
    "options": null,
    "page": 36,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Let P and Q be the points, so AP = PQ = QB.\nP divides AB in 1 : 2: x = (1(−7) + 2(2))/3 = −1, y = (1(4) + 2(−2))/3 = 0 → P(−1, 0).\nSimple way for Q: Q is the midpoint of PB = ((−1 − 7)/2, (0 + 4)/2) = (−4, 2).\n(Check with ratio 2 : 1: x = (−14 + 2)/3 = −4, y = (8 − 2)/3 = 2 ✓)\nPoints of trisection: (−1, 0) and (−4, 2).",
    "explanation": {
     "en": null,
     "te": null
@@ -3442,14 +3312,12 @@
    "chapter": "8. Introduction To Trigonometry",
    "level": 1,
    "marks": 4,
-   "question": "Prove that sec A (1 – sin A) (sec A + tan A) = 1 + θ",
+   "question": "Prove that sec A (1 − sin A)(sec A + tan A) = 1.",
    "options": null,
    "page": 42,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "LHS = (1/cos A)(1 − sin A)(1/cos A + sin A/cos A)\n= (1/cos A)(1 − sin A)(1 + sin A)/cos A\n= (1 − sin²A)/cos²A = cos²A/cos²A = 1 = RHS. Hence proved.",
    "explanation": {
     "en": null,
     "te": null
@@ -3461,14 +3329,12 @@
    "chapter": "8. Introduction To Trigonometry",
    "level": 1,
    "marks": 4,
-   "question": "Prove that 1 cos − θ = cosec θ + cot θ. 1 cos + 2 1 tan A",
+   "question": "Prove that √[(1 + cos θ)/(1 − cos θ)] = cosec θ + cot θ.",
    "options": null,
    "page": 42,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Multiply the numerator and denominator inside the root by (1 + cos θ):\nLHS = √[(1 + cos θ)²/(1 − cos²θ)] = √[(1 + cos θ)²/sin²θ]\n= (1 + cos θ)/sin θ = 1/sin θ + cos θ/sin θ = cosec θ + cot θ = RHS.",
    "explanation": {
     "en": null,
     "te": null
@@ -3480,14 +3346,12 @@
    "chapter": "8. Introduction To Trigonometry",
    "level": 1,
    "marks": 4,
-   "question": "Prove that: = tan²A 1 cot A + 2",
+   "question": "Prove that (1 + tan²A)/(1 + cot²A) = tan²A.",
    "options": null,
    "page": 42,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "LHS = sec²A/cosec²A = (1/cos²A)/(1/sin²A) = sin²A/cos²A = tan²A = RHS.",
    "explanation": {
     "en": null,
     "te": null
@@ -3499,12 +3363,12 @@
    "chapter": "8. Introduction To Trigonometry",
    "level": 1,
    "marks": 4,
-   "question": "Prove that: (1 + tan θ + sec θ)(1 + cot θ – cosec θ) = 2",
+   "question": "Prove that (1 + tan θ + sec θ)(1 + cot θ − cosec θ) = 2.",
    "options": null,
    "page": 42,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "LHS = (1 + sin θ/cos θ + 1/cos θ)(1 + cos θ/sin θ − 1/sin θ)\n= [(cos θ + sin θ + 1)/cos θ] × [(sin θ + cos θ − 1)/sin θ]\n= [(sin θ + cos θ)² − 1]/(sin θ cos θ)\n= [1 + 2 sin θ cos θ − 1]/(sin θ cos θ) = 2 = RHS.",
    "explanation": {
     "en": null,
     "te": null
@@ -3521,7 +3385,7 @@
    "page": 42,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "sin²θ = 1 − cos²θ, so sin θ = √(1 − cos²θ).",
    "explanation": {
     "en": null,
     "te": null
@@ -3533,14 +3397,12 @@
    "chapter": "8. Introduction To Trigonometry",
    "level": 1,
    "marks": 2,
-   "question": "Write cos θ in terms of sin θ. 3",
+   "question": "Write cos θ in terms of sin θ.",
    "options": null,
    "page": 42,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "cos²θ = 1 − sin²θ, so cos θ = √(1 − sin²θ).",
    "explanation": {
     "en": null,
     "te": null
@@ -3552,14 +3414,12 @@
    "chapter": "8. Introduction To Trigonometry",
    "level": 1,
    "marks": 2,
-   "question": "If sin θ = 5, then find the value of tan θ + cot θ.",
+   "question": "If sin θ = 3/5, find tan θ + cot θ.",
    "options": null,
    "page": 42,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "cos θ = √(1 − 9/25) = 4/5.\ntan θ = 3/4, cot θ = 4/3.\ntan θ + cot θ = 3/4 + 4/3 = (9 + 16)/12 = 25/12.",
    "explanation": {
     "en": null,
     "te": null
@@ -3571,12 +3431,12 @@
    "chapter": "8. Introduction To Trigonometry",
    "level": 1,
    "marks": 2,
-   "question": "Evaluate: sin 30° · cos 60° · tan 45°",
+   "question": "Evaluate sin 30° · cos 60° · tan 45°.",
    "options": null,
    "page": 42,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "= (1/2)(1/2)(1) = 1/4",
    "explanation": {
     "en": null,
     "te": null
@@ -3588,12 +3448,12 @@
    "chapter": "8. Introduction To Trigonometry",
    "level": 1,
    "marks": 2,
-   "question": "Prove that: tan θ + cot θ = sec θ · cosec θ",
+   "question": "Prove that tan θ + cot θ = sec θ · cosec θ.",
    "options": null,
    "page": 42,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "LHS = sin θ/cos θ + cos θ/sin θ = (sin²θ + cos²θ)/(sin θ cos θ) = 1/(sin θ cos θ) = sec θ · cosec θ = RHS.",
    "explanation": {
     "en": null,
     "te": null
@@ -3605,14 +3465,12 @@
    "chapter": "8. Introduction To Trigonometry",
    "level": 1,
    "marks": 1,
-   "question": "On simplifying “sin 60° × cos 30°”, Gita gets ‘0’ and Sita gets 3 1. Who is correct? 2",
+   "question": "On simplifying sin 60° × cos 30°, Gita gets 0 and Sita gets (√3 − 1)/2. Who is correct?",
    "options": null,
    "page": 42,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Neither. sin 60° × cos 30° = (√3/2)(√3/2) = 3/4. (Gita's 0 would be right for sin 60° − cos 30°.)",
    "explanation": {
     "en": null,
     "te": null
@@ -3624,14 +3482,12 @@
    "chapter": "8. Introduction To Trigonometry",
    "level": 1,
    "marks": 1,
-   "question": "On stating trigonometric identities, Ramu said sin² θ = 1 – cos²θ but Somu said cos²θ = 1 – sin²θ. Who said it correctly?",
+   "question": "Ramu said sin²θ = 1 − cos²θ; Somu said cos²θ = 1 − sin²θ. Who is correct?",
    "options": null,
    "page": 42,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Both are correct — both come from sin²θ + cos²θ = 1.",
    "explanation": {
     "en": null,
     "te": null
@@ -3643,12 +3499,12 @@
    "chapter": "8. Introduction To Trigonometry",
    "level": 1,
    "marks": 1,
-   "question": "On stating trigonometric identities, Student A said sec²θ A = 1 + tan²θ and Student B said cosec²θ = 1 + cot²θ. Who said it correctly?",
+   "question": "Student A said sec²θ = 1 + tan²θ; Student B said cosec²θ = 1 + cot²θ. Who is correct?",
    "options": null,
    "page": 42,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Both are correct.",
    "explanation": {
     "en": null,
     "te": null
@@ -3660,14 +3516,12 @@
    "chapter": "8. Introduction To Trigonometry",
    "level": 2,
    "marks": 4,
-   "question": "Prove that: 1 sin − θ = sec θ + tan θ 1 sin 1",
+   "question": "Prove that √[(1 + sin θ)/(1 − sin θ)] = sec θ + tan θ.",
    "options": null,
    "page": 42,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Multiply inside by (1 + sin θ)/(1 + sin θ):\nLHS = √[(1 + sin θ)²/(1 − sin²θ)] = √[(1 + sin θ)²/cos²θ]\n= (1 + sin θ)/cos θ = sec θ + tan θ = RHS.",
    "explanation": {
     "en": null,
     "te": null
@@ -3679,14 +3533,12 @@
    "chapter": "8. Introduction To Trigonometry",
    "level": 2,
    "marks": 4,
-   "question": "If tan(A + B) = 3 and tan(A – B) = 3, where 0° < A + B ≤ 90° and A > B, find the values of A and B. 1 1",
+   "question": "If tan(A + B) = √3 and tan(A − B) = 1/√3, where 0° < A + B ≤ 90° and A > B, find A and B.",
    "options": null,
    "page": 42,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "tan(A + B) = √3 = tan 60°, so A + B = 60° … (1)\ntan(A − B) = 1/√3 = tan 30°, so A − B = 30° … (2)\nAdding: 2A = 90° → A = 45°. Then B = 15°.",
    "explanation": {
     "en": null,
     "te": null
@@ -3698,14 +3550,12 @@
    "chapter": "8. Introduction To Trigonometry",
    "level": 2,
    "marks": 4,
-   "question": "If sin(A – B) = 2 and cos(A + B) = 2, where 0° < A + B ≤ 90° and A > B, find the values of A and B.",
+   "question": "If sin(A − B) = 1/2 and cos(A + B) = 1/2, where 0° < A + B ≤ 90° and A > B, find A and B.",
    "options": null,
    "page": 42,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "sin(A − B) = 1/2 = sin 30°, so A − B = 30° … (1)\ncos(A + B) = 1/2 = cos 60°, so A + B = 60° … (2)\nAdding: 2A = 90° → A = 45°, B = 15°.",
    "explanation": {
     "en": null,
     "te": null
@@ -3717,12 +3567,12 @@
    "chapter": "8. Introduction To Trigonometry",
    "level": 2,
    "marks": 4,
-   "question": "Prove that (sin A + cosec A)² + (cos A + sec A)² = 7 + tan²A + cot²A 21 secA sin A +",
+   "question": "Prove that (sin A + cosec A)² + (cos A + sec A)² = 7 + tan²A + cot²A.",
    "options": null,
    "page": 44,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "LHS = sin²A + cosec²A + 2 sin A cosec A + cos²A + sec²A + 2 cos A sec A\n= (sin²A + cos²A) + cosec²A + sec²A + 2 + 2 (since sin A cosec A = 1, cos A sec A = 1)\n= 1 + (1 + cot²A) + (1 + tan²A) + 4\n= 7 + tan²A + cot²A = RHS.",
    "explanation": {
     "en": null,
     "te": null
@@ -3734,14 +3584,12 @@
    "chapter": "8. Introduction To Trigonometry",
    "level": 2,
    "marks": 4,
-   "question": "Prove that =. secA 1 cosA − +",
+   "question": "Prove that (1 + sec A)/sec A = sin²A/(1 − cos A).",
    "options": null,
    "page": 44,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "LHS = (1 + 1/cos A)/(1/cos A) = cos A + 1.\nRHS = (1 − cos²A)/(1 − cos A) = (1 − cos A)(1 + cos A)/(1 − cos A) = 1 + cos A.\nLHS = RHS. Hence proved.",
    "explanation": {
     "en": null,
     "te": null
@@ -3753,14 +3601,12 @@
    "chapter": "8. Introduction To Trigonometry",
    "level": 2,
    "marks": 4,
-   "question": "Prove that cos A 1 sin A + = 2 sec AA 1 sin A cos A + sin A 2 sin A − 3",
+   "question": "Prove that cos A/(1 + sin A) + (1 + sin A)/cos A = 2 sec A.",
    "options": null,
    "page": 44,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "LHS = [cos²A + (1 + sin A)²]/[(1 + sin A) cos A]\n= [cos²A + 1 + 2 sin A + sin²A]/[(1 + sin A) cos A]\n= [2 + 2 sin A]/[(1 + sin A) cos A] = 2(1 + sin A)/[(1 + sin A) cos A]\n= 2/cos A = 2 sec A = RHS.",
    "explanation": {
     "en": null,
     "te": null
@@ -3772,14 +3618,12 @@
    "chapter": "8. Introduction To Trigonometry",
    "level": 2,
    "marks": 4,
-   "question": "Prove that = tan AA 2 cos A cos A 3 − 1 cos − θ",
+   "question": "Prove that (sin A − 2 sin³A)/(2 cos³A − cos A) = tan A.",
    "options": null,
    "page": 44,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "LHS = sin A(1 − 2 sin²A)/[cos A(2 cos²A − 1)]\n1 − 2 sin²A = 1 − 2(1 − cos²A) = 2 cos²A − 1.\nSo LHS = sin A/cos A = tan A = RHS.",
    "explanation": {
     "en": null,
     "te": null
@@ -3791,14 +3635,12 @@
    "chapter": "8. Introduction To Trigonometry",
    "level": 2,
    "marks": 4,
-   "question": "Prove that (cosec θ – cot θ)2 = 1 cos + θ − −",
+   "question": "Prove that (cosec θ − cot θ)² = (1 − cos θ)/(1 + cos θ).",
    "options": null,
    "page": 44,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "LHS = (1/sin θ − cos θ/sin θ)² = (1 − cos θ)²/sin²θ\n= (1 − cos θ)²/(1 − cos²θ) = (1 − cos θ)²/[(1 − cos θ)(1 + cos θ)]\n= (1 − cos θ)/(1 + cos θ) = RHS.",
    "explanation": {
     "en": null,
     "te": null
@@ -3810,14 +3652,12 @@
    "chapter": "8. Introduction To Trigonometry",
    "level": 2,
    "marks": 4,
-   "question": "Prove that cot A cos A cos ecA 1 = cot A cos A cos ecA 1 + +",
+   "question": "Prove that (cot A − cos A)/(cot A + cos A) = (cosec A − 1)/(cosec A + 1).",
    "options": null,
    "page": 44,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "LHS = (cos A/sin A − cos A)/(cos A/sin A + cos A)\n= cos A(1/sin A − 1)/[cos A(1/sin A + 1)]\n= (cosec A − 1)/(cosec A + 1) = RHS.",
    "explanation": {
     "en": null,
     "te": null
@@ -3829,14 +3669,12 @@
    "chapter": "8. Introduction To Trigonometry",
    "level": 2,
    "marks": 4,
-   "question": "Express cos A, tan A, and sec A in terms of sin A. 2",
+   "question": "Express cos A, tan A and sec A in terms of sin A.",
    "options": null,
    "page": 44,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "cos A = √(1 − sin²A)\ntan A = sin A/cos A = sin A/√(1 − sin²A)\nsec A = 1/cos A = 1/√(1 − sin²A)",
    "explanation": {
     "en": null,
     "te": null
@@ -3848,14 +3686,12 @@
    "chapter": "8. Introduction To Trigonometry",
    "level": 2,
    "marks": 4,
-   "question": "If sec A + tan A = P, then prove that sin  = − P 1 P 1 2 +",
+   "question": "If sec A + tan A = P, prove that sin A = (P² − 1)/(P² + 1).",
    "options": null,
    "page": 44,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "sec²A − tan²A = 1, so (sec A − tan A)(sec A + tan A) = 1 → sec A − tan A = 1/P.\nAdding: 2 sec A = P + 1/P → sec A = (P² + 1)/2P.\nSubtracting: 2 tan A = P − 1/P → tan A = (P² − 1)/2P.\nsin A = tan A/sec A = [(P² − 1)/2P] ÷ [(P² + 1)/2P] = (P² − 1)/(P² + 1). Hence proved.",
    "explanation": {
     "en": null,
     "te": null
@@ -3870,11 +3706,9 @@
    "question": "Express tan θ in terms of sin θ.",
    "options": null,
    "page": 44,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "tan θ = sin θ/cos θ = sin θ/√(1 − sin²θ)",
    "explanation": {
     "en": null,
     "te": null
@@ -3891,7 +3725,7 @@
    "page": 44,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "cosec θ = √(1 + cot²θ), so sin θ = 1/√(1 + cot²θ).\ncos θ = cot θ × sin θ = cot θ/√(1 + cot²θ)",
    "explanation": {
     "en": null,
     "te": null
@@ -3903,12 +3737,12 @@
    "chapter": "8. Introduction To Trigonometry",
    "level": 2,
    "marks": 2,
-   "question": "Evaluate: (i) sin 30° cos 60° + cos 30° sin 60° (ii) 2 tan²45° + cos²30° – sin²60°",
+   "question": "Evaluate (i) sin 30° cos 60° + cos 30° sin 60° (ii) 2 tan²45° + cos²30° − sin²60°",
    "options": null,
    "page": 44,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "(i) (1/2)(1/2) + (√3/2)(√3/2) = 1/4 + 3/4 = 1\n(ii) 2(1)² + (√3/2)² − (√3/2)² = 2 + 3/4 − 3/4 = 2",
    "explanation": {
     "en": null,
     "te": null
@@ -3920,12 +3754,12 @@
    "chapter": "8. Introduction To Trigonometry",
    "level": 2,
    "marks": 2,
-   "question": "Show that cot θ + tan θ = sec θ · cosec θ",
+   "question": "Show that cot θ + tan θ = sec θ · cosec θ.",
    "options": null,
    "page": 44,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "LHS = cos θ/sin θ + sin θ/cos θ = (cos²θ + sin²θ)/(sin θ cos θ) = 1/(sin θ cos θ) = sec θ · cosec θ = RHS.",
    "explanation": {
     "en": null,
     "te": null
@@ -3937,12 +3771,12 @@
    "chapter": "8. Introduction To Trigonometry",
    "level": 2,
    "marks": 2,
-   "question": "Show that tan θ (sec θ – cos θ) = tan²θ · sin θ",
+   "question": "Show that tan θ (sec θ − cos θ) = tan²θ · sin θ.",
    "options": null,
    "page": 44,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "LHS = tan θ (1/cos θ − cos θ) = tan θ (1 − cos²θ)/cos θ = tan θ · sin²θ/cos θ\n= tan θ · (sin θ/cos θ) · sin θ = tan²θ · sin θ = RHS.",
    "explanation": {
     "en": null,
     "te": null
@@ -3954,12 +3788,12 @@
    "chapter": "8. Introduction To Trigonometry",
    "level": 2,
    "marks": 2,
-   "question": "In ΔABC, right-angled at B (∠B = 90°), AB = 5 cm and ∠ACB = 30°. Determine the lengths of the sides BC and AC.",
+   "question": "In ΔABC, right-angled at B, AB = 5 cm and ∠ACB = 30°. Find BC and AC.",
    "options": null,
    "page": 44,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "tan 30° = AB/BC → 1/√3 = 5/BC → BC = 5√3 cm.\nsin 30° = AB/AC → 1/2 = 5/AC → AC = 10 cm.",
    "explanation": {
     "en": null,
     "te": null
@@ -3971,12 +3805,12 @@
    "chapter": "8. Introduction To Trigonometry",
    "level": 2,
    "marks": 2,
-   "question": "Find the value of (sin θ + cos θ)² + (sin θ – cos θ)²",
+   "question": "Find the value of (sin θ + cos θ)² + (sin θ − cos θ)².",
    "options": null,
    "page": 44,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "= (sin²θ + cos²θ + 2 sin θ cos θ) + (sin²θ + cos²θ − 2 sin θ cos θ) = 1 + 1 = 2",
    "explanation": {
     "en": null,
     "te": null
@@ -3988,12 +3822,12 @@
    "chapter": "8. Introduction To Trigonometry",
    "level": 2,
    "marks": 2,
-   "question": "Simplify: (cosec θ – sin θ)(sec θ – cos θ)(tan θ + cot θ)",
+   "question": "Simplify (cosec θ − sin θ)(sec θ − cos θ)(tan θ + cot θ).",
    "options": null,
    "page": 44,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "cosec θ − sin θ = (1 − sin²θ)/sin θ = cos²θ/sin θ\nsec θ − cos θ = (1 − cos²θ)/cos θ = sin²θ/cos θ\ntan θ + cot θ = 1/(sin θ cos θ)\nProduct = (cos²θ/sin θ)(sin²θ/cos θ)(1/(sin θ cos θ)) = (sin θ cos θ)/(sin θ cos θ) = 1",
    "explanation": {
     "en": null,
     "te": null
@@ -4005,14 +3839,12 @@
    "chapter": "8. Introduction To Trigonometry",
    "level": 2,
    "marks": 1,
-   "question": "If sec θ = 2 cos θ (where 0° < θ < 90°), to calculate θ, Rama gets θ = 60° but Krishna gets θ = 45°. Who is correct? a b",
+   "question": "If sec θ = 2 cos θ (0° < θ < 90°), Rama gets θ = 60° and Krishna gets 45°. Who is correct?",
    "options": null,
    "page": 44,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "1/cos θ = 2 cos θ → cos²θ = 1/2 → cos θ = 1/√2 → θ = 45°. Krishna is correct.",
    "explanation": {
     "en": null,
     "te": null
@@ -4024,14 +3856,12 @@
    "chapter": "8. Introduction To Trigonometry",
    "level": 2,
    "marks": 1,
-   "question": "If tan θ = b, using this to find cos θ, Lahari gets cos θ = a b+ but Gayatri gets cos θ 2 2 a = 2 2. Who is correct? a b+",
+   "question": "If tan θ = a/b, Lahari gets cos θ = b/√(a² + b²) and Gayatri gets a/√(a² + b²). Who is correct?",
    "options": null,
    "page": 44,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Opposite = a, adjacent = b, hypotenuse = √(a² + b²). cos θ = b/√(a² + b²). Lahari is correct.",
    "explanation": {
     "en": null,
     "te": null
@@ -4043,14 +3873,12 @@
    "chapter": "8. Introduction To Trigonometry",
    "level": 2,
    "marks": 1,
-   "question": "A kite is flying at an altitude of 20 m with an angle of elevation of 30°. Which trigonometric ratio is used to find the length of the string? 1",
+   "question": "A kite flies at an altitude of 20 m with angle of elevation 30°. Which ratio gives the length of the string?",
    "options": null,
    "page": 44,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "sin θ (sin 30° = height/string, so string = 20 ÷ 1/2 = 40 m).",
    "explanation": {
     "en": null,
     "te": null
@@ -4062,14 +3890,12 @@
    "chapter": "8. Introduction To Trigonometry",
    "level": 2,
    "marks": 1,
-   "question": "Given that sec θ – tan θ = 3 With this information, Raju said sec θ + tan θ = 3. Do you agree? Justify. α + β  1",
+   "question": "Given sec θ − tan θ = 1/3, Raju said sec θ + tan θ = 3. Do you agree?",
    "options": null,
    "page": 44,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Yes. (sec θ − tan θ)(sec θ + tan θ) = sec²θ − tan²θ = 1, so sec θ + tan θ = 1 ÷ (1/3) = 3.",
    "explanation": {
     "en": null,
     "te": null
@@ -4081,14 +3907,12 @@
    "chapter": "8. Introduction To Trigonometry",
    "level": 2,
    "marks": 1,
-   "question": "Given that cos(α + β) = 0. With this, a student calculated cos =   . Do you 2 2 agree?",
+   "question": "Given cos(α + β) = 0, a student said cos((α + β)/2) = 1/√2. Do you agree?",
    "options": null,
    "page": 46,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Yes. cos(α + β) = 0 → α + β = 90° → (α + β)/2 = 45° → cos 45° = 1/√2.",
    "explanation": {
     "en": null,
     "te": null
@@ -4100,12 +3924,12 @@
    "chapter": "8. Introduction To Trigonometry",
    "level": 2,
    "marks": 1,
-   "question": "Given that 4 tan θ = 3. With this information, Raghav said 5 sin θ is also equal to 3. Do you agree?",
+   "question": "Given 4 tan θ = 3, Raghav said 5 sin θ = 3. Do you agree?",
    "options": null,
    "page": 46,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Yes. tan θ = 3/4, so hypotenuse = 5 and sin θ = 3/5. So 5 sin θ = 3.",
    "explanation": {
     "en": null,
     "te": null
@@ -4117,12 +3941,12 @@
    "chapter": "8. Introduction To Trigonometry",
    "level": 2,
    "marks": 1,
-   "question": "On simplifying cot θ + tan θ, Student A gets sin θ · cos θ, but Student B gets sec θ · cosec θ. Who is correct?",
+   "question": "On simplifying cot θ + tan θ, Student A gets sin θ · cos θ and Student B gets sec θ · cosec θ. Who is correct?",
    "options": null,
    "page": 46,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Student B. cot θ + tan θ = 1/(sin θ cos θ) = sec θ · cosec θ.",
    "explanation": {
     "en": null,
     "te": null
@@ -4134,14 +3958,12 @@
    "chapter": "8. Introduction To Trigonometry",
    "level": 2,
    "marks": 1,
-   "question": "On simplifying cosec²θ + sec²θ, Student A gets cosec²θ · sec²θ, and Student B gets sin²θ · cos²θ. Who is correct? 2 θ tan",
+   "question": "On simplifying cosec²θ + sec²θ, A gets cosec²θ · sec²θ and B gets sin²θ · cos²θ. Who is correct?",
    "options": null,
    "page": 46,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Student A. 1/sin²θ + 1/cos²θ = (cos²θ + sin²θ)/(sin²θ cos²θ) = cosec²θ · sec²θ.",
    "explanation": {
     "en": null,
     "te": null
@@ -4153,14 +3975,12 @@
    "chapter": "8. Introduction To Trigonometry",
    "level": 2,
    "marks": 1,
-   "question": "On simplifying θ −, Gopi gets 1 and Srinu gets 2. Who is correct? sec 1 2",
+   "question": "On simplifying tan²θ/(sec²θ − 1), Gopi gets 1 and Srinu gets 2. Who is correct?",
    "options": null,
    "page": 46,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Gopi. sec²θ − 1 = tan²θ, so the value is 1.",
    "explanation": {
     "en": null,
     "te": null
@@ -4172,12 +3992,12 @@
    "chapter": "8. Introduction To Trigonometry",
    "level": 2,
    "marks": 1,
-   "question": "Given that sin θ + cos θ = 1, to find the value of sin θ · cos θ, Ravi gets the value 0. Do you agree?",
+   "question": "Given sin θ + cos θ = 1, Ravi says sin θ · cos θ = 0. Do you agree?",
    "options": null,
    "page": 46,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Yes. Squaring: 1 + 2 sin θ cos θ = 1, so sin θ cos θ = 0.",
    "explanation": {
     "en": null,
     "te": null
@@ -4208,12 +4028,12 @@
    "chapter": "9. Some Applications Of Trigonometry",
    "level": 1,
    "marks": 8,
-   "question": "Two poles of equal heights are standing opposite to each other on either side of the road, which is 80 m wide. From a point between them on the road, the angles of elevation of the top of the poles are 60° and 30° respectively. Find the height of the poles and the distance of the point from the poles.",
+   "question": "Two poles of equal height stand on either side of an 80 m wide road. From a point between them, the angles of elevation of their tops are 60° and 30°. Find the height of the poles and the distances of the point from them.",
    "options": null,
    "page": 46,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Let the height = h and the distance of the point from the first pole = x; from the other pole = 80 − x.\ntan 60° = h/x → h = √3x … (1)\ntan 30° = h/(80 − x) → h = (80 − x)/√3 … (2)\n√3x = (80 − x)/√3 → 3x = 80 − x → x = 20 m.\nh = 20√3 ≈ 34.64 m.\nThe point is 20 m from one pole and 60 m from the other.",
    "explanation": {
     "en": null,
     "te": null
@@ -4225,12 +4045,12 @@
    "chapter": "9. Some Applications Of Trigonometry",
    "level": 1,
    "marks": 8,
-   "question": "The angles of depression of the top and the bottom of an 8 m tall building from the top of a multistoried building are 30° and 45°, respectively. Find the height of the multistoried building and the distance between the two buildings",
+   "question": "The angles of depression of the top and bottom of an 8 m building from the top of a multistoried building are 30° and 45°. Find the height of the multistoried building and the distance between them.",
    "options": null,
    "page": 46,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Let the multistoried building be H m high and the distance between the buildings d m.\nBottom (45°): tan 45° = H/d → d = H.\nTop (30°): tan 30° = (H − 8)/d → 1/√3 = (H − 8)/H\nH = √3(H − 8) → H(√3 − 1) = 8√3 → H = 8√3/(√3 − 1) = 8√3(√3 + 1)/2 = 4(3 + √3) m ≈ 18.93 m.\nDistance d = H = 4(3 + √3) m ≈ 18.93 m.",
    "explanation": {
     "en": null,
     "te": null
@@ -4242,12 +4062,12 @@
    "chapter": "9. Some Applications Of Trigonometry",
    "level": 1,
    "marks": 8,
-   "question": "The shadow of a tower standing on a level ground is found to be 40 m longer when the Sun’s altitude is 30° than when it is 60°. Find the height of the tower.",
+   "question": "A tower's shadow is 40 m longer when the Sun's altitude is 30° than when it is 60°. Find the height of the tower.",
    "options": null,
    "page": 46,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Let height = h and the shorter shadow = x.\ntan 60° = h/x → x = h/√3.\ntan 30° = h/(x + 40) → x + 40 = h√3.\nh√3 − h/√3 = 40 → h(3 − 1)/√3 = 40 → h = 20√3 m ≈ 34.64 m.",
    "explanation": {
     "en": null,
     "te": null
@@ -4259,14 +4079,12 @@
    "chapter": "9. Some Applications Of Trigonometry",
    "level": 1,
    "marks": 2,
-   "question": "From the top of a building, two cars travelling in the same direction are observed at angles of depression 30° and 60°. Draw a suitable diagram for the given situation.",
+   "question": "From the top of a building, two cars moving in the same direction are seen at angles of depression 30° and 60°. Draw a suitable diagram.",
    "options": null,
    "page": 46,
-   "flags": [
-    "needs-image"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Draw a vertical line AB for the building (A at the top). Draw a horizontal line from A.\nOn the ground line through B, mark the nearer car C and the farther car D on the same side.\nJoin AC and AD. The angle between the horizontal line at A and AC is 60°; with AD it is 30°. Mark the right angle at B.",
    "explanation": {
     "en": null,
     "te": null
@@ -4278,12 +4096,12 @@
    "chapter": "9. Some Applications Of Trigonometry",
    "level": 1,
    "marks": 2,
-   "question": "Draw the diagram for the situation: A person is flying a kite at an angle of elevation θ and the length of thread from his hand to the kite is l.",
+   "question": "Draw the diagram: a person flies a kite at angle of elevation θ with thread length l.",
    "options": null,
    "page": 46,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Draw a horizontal line from the person's hand O. Mark the kite K above and ahead.\nJoin OK (the thread, length l). Drop a perpendicular KM from K to the horizontal line.\nMark ∠KOM = θ and the right angle at M.",
    "explanation": {
     "en": null,
     "te": null
@@ -4295,14 +4113,12 @@
    "chapter": "9. Some Applications Of Trigonometry",
    "level": 1,
    "marks": 2,
-   "question": "A drone is flying vertically above a point on the ground. From a point 50 m away from that point, the angle of elevation of the drone is 30°. Draw a rough diagram for this situation.",
+   "question": "A drone flies vertically above a point; from a point 50 m away the angle of elevation is 30°. Draw a rough diagram.",
    "options": null,
    "page": 48,
-   "flags": [
-    "needs-image"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Draw the ground line with the point B below the drone and the observer at C, with BC = 50 m.\nDraw the vertical BA (drone at A). Join CA.\nMark ∠ACB = 30° and the right angle at B.",
    "explanation": {
     "en": null,
     "te": null
@@ -4314,14 +4130,12 @@
    "chapter": "9. Some Applications Of Trigonometry",
    "level": 1,
    "marks": 2,
-   "question": "From the top of a lighthouse, the angle of depression of a boat is 30°. The boat is 60 m away from the foot of the lighthouse. Draw the diagram for this data.",
+   "question": "From a lighthouse top, the angle of depression of a boat 60 m from its foot is 30°. Draw the diagram.",
    "options": null,
    "page": 48,
-   "flags": [
-    "needs-image"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Draw the lighthouse AB (A top, B foot) vertically and the sea level through B.\nMark the boat C with BC = 60 m. Join AC. Draw a horizontal line at A.\nThe angle between this horizontal and AC is 30° (angle of depression); this equals ∠ACB = 30°. Mark the right angle at B.",
    "explanation": {
     "en": null,
     "te": null
@@ -4333,14 +4147,12 @@
    "chapter": "9. Some Applications Of Trigonometry",
    "level": 1,
    "marks": 2,
-   "question": "Rinky observes a car on the ground from the balcony of the first floor of a building at an angle of depression. The height of the first floor of the building is ‘x’ meters. Draw the diagram for the given situation",
+   "question": "Rinky sees a car from the first-floor balcony (height x m) at an angle of depression. Draw the diagram.",
    "options": null,
    "page": 48,
-   "flags": [
-    "needs-image"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Draw the building with the balcony point A at height x m above the ground point B.\nMark the car C on the ground. Join AC. Draw a horizontal line at A.\nMark the angle of depression θ between the horizontal and AC; ∠ACB = θ. Right angle at B, AB = x m.",
    "explanation": {
     "en": null,
     "te": null
@@ -4352,7 +4164,7 @@
    "chapter": "9. Some Applications Of Trigonometry",
    "level": 1,
    "marks": 1,
-   "question": "A ramp for a wheelchair makes an angle of 10° with the ground and reaches a height of 1 m. To find the length of the ramp, which trigonometric ratio is to be used?",
+   "question": "A wheelchair ramp makes 10° with the ground and rises 1 m. Which ratio gives the length of the ramp?",
    "options": [
     "sin θ",
     "cos θ",
@@ -4360,11 +4172,9 @@
     "sec θ"
    ],
    "page": 48,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "A) sin θ (sin 10° = 1/length)",
    "explanation": {
     "en": null,
     "te": null
@@ -4376,7 +4186,7 @@
    "chapter": "9. Some Applications Of Trigonometry",
    "level": 1,
    "marks": 1,
-   "question": "To plan a lift for an old age home, the angle of elevation from a point 50 m away from the building to the top of the building is 30°. Which trigonometric ratio is to be used to find the height of the building?",
+   "question": "From 50 m away, the angle of elevation of the top of a building is 30°. Which ratio gives the height?",
    "options": [
     "sin θ",
     "cos θ",
@@ -4386,7 +4196,7 @@
    "page": 48,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "C) tan θ",
    "explanation": {
     "en": null,
     "te": null
@@ -4398,19 +4208,17 @@
    "chapter": "9. Some Applications Of Trigonometry",
    "level": 1,
    "marks": 1,
-   "question": "During a flood rescue operation, a helicopter pilot spots a stranded person on a rooftop. If the pilot directly looks down at the person, the angle formed between the pilot’s horizontal line of sight and the line joining the helicopter to the person is called the:",
+   "question": "A helicopter pilot looks down at a person on a rooftop. The angle between the horizontal and the line of sight is the",
    "options": [
-    "Angle of Elevation",
-    "Angle of Depression",
-    "Line of Sight",
+    "Angle of elevation",
+    "Angle of depression",
+    "Line of sight",
     "None"
    ],
    "page": 48,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "B) Angle of depression",
    "explanation": {
     "en": null,
     "te": null
@@ -4422,12 +4230,12 @@
    "chapter": "9. Some Applications Of Trigonometry",
    "level": 1,
    "marks": 1,
-   "question": "Raju says, cos θ > 1 for any acute angle θ, but Ravi disagrees. Who is correct?",
+   "question": "Raju says cos θ > 1 for an acute angle θ; Ravi disagrees. Who is correct?",
    "options": null,
    "page": 48,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Ravi. cos θ = adjacent/hypotenuse, and the hypotenuse is the longest side, so cos θ < 1 for an acute angle.",
    "explanation": {
     "en": null,
     "te": null
@@ -4439,12 +4247,12 @@
    "chapter": "9. Some Applications Of Trigonometry",
    "level": 2,
    "marks": 8,
-   "question": "From a point on a bridge across a river, the angles of depression of the banks on opposite sides of the river are 30° and 45°, respectively. If the bridge is at a height of 3 m from the banks, find the width of the river.",
+   "question": "From a point on a bridge 3 m above the banks, the angles of depression of the two banks are 30° and 45°. Find the width of the river.",
    "options": null,
    "page": 48,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Let the point be P, 3 m above the foot D on the river. Banks are A and B on either side.\nBank at 30°: tan 30° = 3/AD → AD = 3√3 m.\nBank at 45°: tan 45° = 3/DB → DB = 3 m.\nWidth = AD + DB = 3√3 + 3 = 3(√3 + 1) m ≈ 8.2 m.",
    "explanation": {
     "en": null,
     "te": null
@@ -4456,12 +4264,12 @@
    "chapter": "9. Some Applications Of Trigonometry",
    "level": 2,
    "marks": 8,
-   "question": "From a point on the ground, the angles of elevation of the bottom and the top of a transmission tower fixed at the top of a 20 m high building are 45° and 60° respectively. Find the height of the tower.",
+   "question": "From a point on the ground, the angles of elevation of the bottom and top of a transmission tower on a 20 m building are 45° and 60°. Find the height of the tower.",
    "options": null,
    "page": 48,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Let the point be P, the building BC = 20 m and the tower CD = h m. Let PB = x.\ntan 45° = 20/x → x = 20 m.\ntan 60° = (20 + h)/20 → 20 + h = 20√3 → h = 20(√3 − 1) m ≈ 14.64 m.",
    "explanation": {
     "en": null,
     "te": null
@@ -4473,12 +4281,12 @@
    "chapter": "9. Some Applications Of Trigonometry",
    "level": 2,
    "marks": 8,
-   "question": "From the top of a 7 m high building, the angle of elevation of the top of a cable tower is 60° and the angle of depression of its foot is 45°. Determine the height of the tower.",
+   "question": "From the top of a 7 m building, the angle of elevation of the top of a cable tower is 60° and the angle of depression of its foot is 45°. Find the height of the tower.",
    "options": null,
    "page": 48,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Let the building be AB = 7 m, the tower CD, and the horizontal from A meet the tower at E (so CE = 7 m).\nDepression 45° to the foot C: tan 45° = 7/BC → BC = 7 m = AE.\nElevation 60° to the top D: tan 60° = DE/AE → DE = 7√3 m.\nHeight of the tower = CE + DE = 7 + 7√3 = 7(1 + √3) m ≈ 19.12 m.",
    "explanation": {
     "en": null,
     "te": null
@@ -4490,12 +4298,12 @@
    "chapter": "9. Some Applications Of Trigonometry",
    "level": 2,
    "marks": 8,
-   "question": "The angle of elevation of the top of a building from the foot of the tower is 30° and the angle of elevation of the top of the tower from the foot of the building is 60°. If the tower is 50 m high, find the height of the building.",
+   "question": "The angle of elevation of the top of a building from the foot of a 50 m tower is 30°, and of the top of the tower from the foot of the building is 60°. Find the height of the building.",
    "options": null,
    "page": 48,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Let the distance between them be d and the building's height h.\nFrom the foot of the building: tan 60° = 50/d → d = 50/√3 m.\nFrom the foot of the tower: tan 30° = h/d → h = d/√3 = 50/3 m.\nHeight of the building = 50/3 m ≈ 16.67 m.",
    "explanation": {
     "en": null,
     "te": null
@@ -4507,12 +4315,12 @@
    "chapter": "9. Some Applications Of Trigonometry",
    "level": 2,
    "marks": 8,
-   "question": "A 1.5 m tall boy is standing at some distance from a 30 m tall building. The angle of elevation from his eyes to the top of the building increases from 30° to 60° as he walks towards the building. Find the distance he walked towards the building..",
+   "question": "A 1.5 m tall boy stands in front of a 30 m building. The angle of elevation of the top from his eyes increases from 30° to 60° as he walks towards it. How far did he walk?",
    "options": null,
    "page": 50,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Height above his eye level = 30 − 1.5 = 28.5 m.\nAt 30°: distance x₁ = 28.5/tan 30° = 28.5√3 m.\nAt 60°: distance x₂ = 28.5/tan 60° = 28.5/√3 m.\nDistance walked = 28.5√3 − 28.5/√3 = 28.5 × 2/√3 = 19√3 m ≈ 32.91 m.",
    "explanation": {
     "en": null,
     "te": null
@@ -4543,14 +4351,12 @@
    "chapter": "9. Some Applications Of Trigonometry",
    "level": 2,
    "marks": 2,
-   "question": "From a point on the ground, the angles of elevation of the bottom and the top of a transmission tower fixed at the top of a 20 m high building are 45° and 60° respectively. Draw the diagram for this data.",
+   "question": "From a point on the ground, the angles of elevation of the bottom and top of a transmission tower on a 20 m building are 45° and 60°. Draw the diagram.",
    "options": null,
    "page": 50,
-   "flags": [
-    "needs-image"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Draw the building BC (20 m) vertically with the tower CD on top of it, in one straight vertical line.\nMark the point P on the ground. Join PC and PD.\nMark ∠CPB = 45° and ∠DPB = 60°, and the right angle at B.",
    "explanation": {
     "en": null,
     "te": null
@@ -4562,14 +4368,12 @@
    "chapter": "9. Some Applications Of Trigonometry",
    "level": 2,
    "marks": 2,
-   "question": "As observed from the top of a 75 m high lighthouse from the sea-level, the angles of depression of two ships are 30° and 45°. If one ship is exactly behind the other on the same side of the lighthouse, draw the diagram for the given data.",
+   "question": "From the top of a 75 m lighthouse, the angles of depression of two ships, one behind the other, are 30° and 45°. Draw the diagram.",
    "options": null,
    "page": 50,
-   "flags": [
-    "needs-image"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Draw the lighthouse AB = 75 m (A top) and the sea level through B.\nMark the nearer ship C and the farther ship D on the same side of B.\nJoin AC and AD. Draw a horizontal line at A: the angle with AC is 45° and with AD is 30°. Right angle at B.",
    "explanation": {
     "en": null,
     "te": null
@@ -4581,12 +4385,12 @@
    "chapter": "9. Some Applications Of Trigonometry",
    "level": 2,
    "marks": 2,
-   "question": "Draw a rough diagram for the following situation: A circus artist is climbing a 20 m long rope, which is tightly stretched and tied from the top of a vertical pole to the ground. The angle made by the rope with the ground level is 30°",
+   "question": "Draw a rough diagram: a 20 m rope is tied from the top of a vertical pole to the ground, making 30° with the ground.",
    "options": null,
    "page": 50,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Draw the vertical pole AB (A top) and the ground through B.\nMark the point C on the ground where the rope is tied. Join AC (rope = 20 m).\nMark ∠ACB = 30° and the right angle at B. (Height of pole = 20 sin 30° = 10 m.)",
    "explanation": {
     "en": null,
     "te": null
@@ -4598,7 +4402,7 @@
    "chapter": "9. Some Applications Of Trigonometry",
    "level": 2,
    "marks": 1,
-   "question": "A vertical pole of height ‘h’ casts a shadow of length ‘x’ on the ground. If the sun’s angle of elevation is 45°, what is the correct relationship between the height of the pole and the length of its shadow?",
+   "question": "A pole of height h casts a shadow x when the Sun's elevation is 45°. What is the relation?",
    "options": [
     "h > x",
     "h < x",
@@ -4606,11 +4410,9 @@
     "h = 2x"
    ],
    "page": 50,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "C) h = x (tan 45° = 1)",
    "explanation": {
     "en": null,
     "te": null
@@ -4646,12 +4448,12 @@
    "chapter": "9. Some Applications Of Trigonometry",
    "level": 2,
    "marks": 1,
-   "question": "Kavitha says, sin θ = 4/3 for an acute angle θ, but Savitha argues with Kavitha. Who is correct?",
+   "question": "Kavitha says sin θ = 4/3 for an acute angle θ; Savitha disagrees. Who is correct?",
    "options": null,
    "page": 50,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Savitha. sin θ = opposite/hypotenuse can never be more than 1.",
    "explanation": {
     "en": null,
     "te": null
@@ -4687,14 +4489,12 @@
    "chapter": "10. Circles",
    "level": 1,
    "marks": 4,
-   "question": "A student measures two tangents PA and PB drawn from the same external point P and finds PA = 48 m and PB = 50 m. What would you observe about these measurements? Give a mathematical reason for your observation.",
+   "question": "A student measures two tangents from the same external point P and finds PA = 48 m and PB = 50 m. What do you observe? Give a reason.",
    "options": null,
    "page": 52,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "The measurements must be wrong. Tangents drawn from an external point to a circle are always equal, so PA should equal PB.\nReason: in ΔOAP and ΔOBP, OA = OB (radii), OP is common and ∠OAP = ∠OBP = 90°. So ΔOAP ≅ ΔOBP (RHS), and PA = PB.\nThe student should measure again carefully.",
    "explanation": {
     "en": null,
     "te": null
@@ -4706,12 +4506,12 @@
    "chapter": "10. Circles",
    "level": 1,
    "marks": 4,
-   "question": "A student claims that in a quadrilateral circumscribing a circle, the sums of the lengths of opposite sides are not equal. How would you verify whether the claim is correct? Justify using the tangent property.",
+   "question": "A student claims that in a quadrilateral circumscribing a circle, the sums of opposite sides are not equal. Verify using the tangent property.",
    "options": null,
    "page": 52,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "The claim is wrong. Let ABCD touch the circle at P (on AB), Q (on BC), R (on CD), S (on DA).\nTangents from an external point are equal: AP = AS, BP = BQ, CR = CQ, DR = DS.\nAdding: AP + BP + CR + DR = AS + BQ + CQ + DS\n(AP + BP) + (CR + DR) = (AS + DS) + (BQ + CQ) → AB + CD = AD + BC.\nSo the sums of opposite sides are equal.",
    "explanation": {
     "en": null,
     "te": null
@@ -4742,12 +4542,12 @@
    "chapter": "10. Circles",
    "level": 1,
    "marks": 2,
-   "question": "Prove that the tangent at any point of a circle is perpendicular to the radius through the point of a contact.",
+   "question": "Prove that the tangent at any point of a circle is perpendicular to the radius through the point of contact.",
    "options": null,
    "page": 52,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Given: circle with centre O, tangent XY at P. To prove: OP ⊥ XY.\nTake any point Q on XY other than P. Q lies outside the circle (a tangent touches the circle at only one point), so OQ > OP.\nThis is true for every point on XY except P, so OP is the shortest distance from O to XY.\nThe shortest line from a point to a line is the perpendicular. So OP ⊥ XY.",
    "explanation": {
     "en": null,
     "te": null
@@ -4759,12 +4559,12 @@
    "chapter": "10. Circles",
    "level": 1,
    "marks": 2,
-   "question": "Define a tangent and a secanto to a cirlce.",
+   "question": "Define a tangent and a secant to a circle.",
    "options": null,
    "page": 52,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Tangent: a line that touches the circle at exactly one point.\nSecant: a line that cuts the circle at two distinct points.",
    "explanation": {
     "en": null,
     "te": null
@@ -4776,12 +4576,12 @@
    "chapter": "10. Circles",
    "level": 1,
    "marks": 2,
-   "question": "A tangent PQ at a point P of a circle of radius 5 cm meets a line through the centre O at a point Q so that OQ = 12 cm. Find the length of PQ?",
+   "question": "A tangent PQ at P of a circle of radius 5 cm meets a line through the centre O at Q with OQ = 12 cm. Find PQ.",
    "options": null,
    "page": 52,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "OP ⊥ PQ, so in right ΔOPQ: PQ² = OQ² − OP² = 144 − 25 = 119.\nPQ = √119 cm.",
    "explanation": {
     "en": null,
     "te": null
@@ -4793,12 +4593,12 @@
    "chapter": "10. Circles",
    "level": 1,
    "marks": 2,
-   "question": "From a point Q, the length of the tangent to a circle is 24 cm and the distance of Q from the centre is 25 cm. Find the radius of the circle",
+   "question": "The tangent from Q is 24 cm long and Q is 25 cm from the centre. Find the radius.",
    "options": null,
    "page": 52,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "r² = 25² − 24² = 625 − 576 = 49 → r = 7 cm.",
    "explanation": {
     "en": null,
     "te": null
@@ -4810,12 +4610,12 @@
    "chapter": "10. Circles",
    "level": 1,
    "marks": 2,
-   "question": "Prove that the tangents drawn at the ends of a diameter of a circle are parallel.",
+   "question": "Prove that tangents drawn at the ends of a diameter are parallel.",
    "options": null,
    "page": 52,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Let AB be a diameter, and PQ and RS the tangents at A and B.\nA radius is perpendicular to the tangent at its end, so ∠PAB = 90° and ∠ABS = 90°.\nThese are alternate angles made by the transversal AB and they are equal. So PQ ∥ RS.",
    "explanation": {
     "en": null,
     "te": null
@@ -4827,12 +4627,12 @@
    "chapter": "10. Circles",
    "level": 1,
    "marks": 1,
-   "question": "Draw two tangents to a circle from a point outside the circle (external point).",
+   "question": "Draw two tangents to a circle from an external point.",
    "options": null,
    "page": 52,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Draw a circle with centre O and a point P outside it. Draw two lines from P that just touch the circle at A and B. PA and PB are the tangents (PA = PB).",
    "explanation": {
     "en": null,
     "te": null
@@ -4849,7 +4649,7 @@
    "page": 52,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Draw a diameter AB. Draw lines at A and B perpendicular to AB. These two tangents are parallel.",
    "explanation": {
     "en": null,
     "te": null
@@ -4861,12 +4661,12 @@
    "chapter": "10. Circles",
    "level": 1,
    "marks": 1,
-   "question": "Draw tangents at the end points of a diameter of a circle.",
+   "question": "Draw tangents at the end points of a diameter.",
    "options": null,
    "page": 52,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Draw a circle and a diameter AB. At A and B draw lines perpendicular to AB — these are the tangents (and they are parallel).",
    "explanation": {
     "en": null,
     "te": null
@@ -4883,7 +4683,7 @@
    "page": 52,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Draw a circle and a line that cuts it at two points P and Q. Line PQ is a secant.",
    "explanation": {
     "en": null,
     "te": null
@@ -4895,12 +4695,12 @@
    "chapter": "10. Circles",
    "level": 1,
    "marks": 1,
-   "question": "Draw a circle and two lines parallel to a given line such that one line is a tangent and the other is a secant to the circle.",
+   "question": "Draw a circle and two lines parallel to a given line such that one is a tangent and the other is a secant.",
    "options": null,
    "page": 52,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Draw a circle and a line l. Draw a line parallel to l that just touches the circle (tangent), and another line parallel to l that passes through the circle, cutting it at two points (secant).",
    "explanation": {
     "en": null,
     "te": null
@@ -4912,12 +4712,12 @@
    "chapter": "10. Circles",
    "level": 1,
    "marks": 1,
-   "question": "Draw a rough sketch of two concentric circles and draw a chord of the larger circle which touches the smaller circle.",
+   "question": "Draw two concentric circles and a chord of the larger circle that touches the smaller circle.",
    "options": null,
    "page": 54,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Draw two circles with the same centre O. Draw a chord AB of the bigger circle that touches the smaller circle at P. (P is the midpoint of AB and OP ⊥ AB.)",
    "explanation": {
     "en": null,
     "te": null
@@ -4929,12 +4729,12 @@
    "chapter": "10. Circles",
    "level": 1,
    "marks": 1,
-   "question": "Draw a circle. Draw a tangent and a secant to the circle from an external point A.",
+   "question": "Draw a circle, and a tangent and a secant from an external point A.",
    "options": null,
    "page": 54,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Draw a circle and a point A outside. From A draw one line touching the circle at T (tangent) and another cutting it at two points P and Q (secant).",
    "explanation": {
     "en": null,
     "te": null
@@ -4946,12 +4746,12 @@
    "chapter": "10. Circles",
    "level": 1,
    "marks": 1,
-   "question": "Draw a circle and a line in such a way that they have no common points",
+   "question": "Draw a circle and a line having no common point with it.",
    "options": null,
    "page": 54,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Draw a circle and a line far away from it that does not meet the circle at all (a non-intersecting line).",
    "explanation": {
     "en": null,
     "te": null
@@ -4963,12 +4763,12 @@
    "chapter": "10. Circles",
    "level": 2,
    "marks": 8,
-   "question": "Vasu measures two tangents PA and PB from the same external point and obtains different lengths. What inconsistency do you notice? How would you verify the measurements mathematically? Provide the complete proof that lengths of tangents drawn from an external point to a circle are equal.",
+   "question": "Vasu gets different lengths for two tangents PA and PB from the same external point. What is wrong? Prove that the lengths of tangents from an external point are equal.",
    "options": null,
    "page": 54,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "The measurements are inconsistent; the two tangents must be equal, so Vasu should measure again.\nGiven: circle with centre O, external point P, tangents PA and PB.\nTo prove: PA = PB.\nConstruction: join OA, OB and OP.\nProof: in ΔOAP and ΔOBP,\n• OA = OB (radii)\n• OP = OP (common)\n• ∠OAP = ∠OBP = 90° (radius ⊥ tangent)\nSo ΔOAP ≅ ΔOBP (RHS congruence).\nTherefore PA = PB (CPCT). Hence proved.",
    "explanation": {
     "en": null,
     "te": null
@@ -5014,12 +4814,12 @@
    "chapter": "10. Circles",
    "level": 2,
    "marks": 8,
-   "question": "Lata observes that a parallelogram circumscribing a circle must have all four sides equal i.e., it must be a rhombus. Another student doubts her observation. How would you check whether Lata’s observation is valid? Justify mathematically with a step-by-step proof.",
+   "question": "Lata says a parallelogram circumscribing a circle must be a rhombus. Check this with a step-by-step proof.",
    "options": null,
    "page": 54,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Lata is correct.\nLet parallelogram ABCD touch the circle at P, Q, R, S on AB, BC, CD, DA.\nStep 1: AP = AS, BP = BQ, CR = CQ, DR = DS (tangents from a point are equal).\nStep 2: Adding, AB + CD = AD + BC.\nStep 3: In a parallelogram, AB = CD and AD = BC. So 2AB = 2AD, i.e. AB = AD.\nStep 4: So AB = BC = CD = DA — all sides equal. ABCD is a rhombus.",
    "explanation": {
     "en": null,
     "te": null
@@ -5031,12 +4831,12 @@
    "chapter": "10. Circles",
    "level": 2,
    "marks": 8,
-   "question": "Two concentric circles are of radii 5 cm and 3 cm. Vasavi says that the length of the chord of the larger circle which touches the smaller circle is 4 cm. But Manasa says it is 8 cm. Who is correct? Justify mathematically by calculating the exact chord length.",
+   "question": "Two concentric circles have radii 5 cm and 3 cm. Vasavi says the chord of the larger circle touching the smaller one is 4 cm; Manasa says 8 cm. Who is correct?",
    "options": null,
    "page": 54,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Let chord AB touch the smaller circle at P. Then OP ⊥ AB and P is the midpoint of AB.\nIn right ΔOPA: OA = 5 cm, OP = 3 cm.\nAP = √(5² − 3²) = √16 = 4 cm.\nAB = 2 × AP = 8 cm. Manasa is correct.",
    "explanation": {
     "en": null,
     "te": null
@@ -5048,12 +4848,12 @@
    "chapter": "10. Circles",
    "level": 2,
    "marks": 8,
-   "question": "Akash says that the angle between the two tangents drawn from an external point to a circle is supplementary to the angle subtended by the line segment joining the points of contact at the centre. But Ajay says that they are complementary. Who is correct? Justify your answer with complete mathematical reasoning and proof.",
+   "question": "Akash says the angle between two tangents from an external point is supplementary to the angle subtended at the centre by the segment joining the points of contact; Ajay says complementary. Who is correct? Prove it.",
    "options": null,
    "page": 54,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Akash is correct.\nLet PA and PB be tangents from P to a circle with centre O.\n∠OAP = 90° and ∠OBP = 90° (radius ⊥ tangent).\nIn quadrilateral OAPB, the sum of angles = 360°.\n∠APB + ∠AOB + 90° + 90° = 360° → ∠APB + ∠AOB = 180°.\nSo the two angles are supplementary.",
    "explanation": {
     "en": null,
     "te": null
@@ -5065,12 +4865,12 @@
    "chapter": "10. Circles",
    "level": 2,
    "marks": 2,
-   "question": "A parallelogram ABCD is drawn to circumscribe a circle then write the relation between its sides.",
+   "question": "A parallelogram ABCD circumscribes a circle. Write the relation between its sides.",
    "options": null,
    "page": 56,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "AB + CD = AD + BC, and since it is a parallelogram, AB = BC = CD = DA (it is a rhombus).",
    "explanation": {
     "en": null,
     "te": null
@@ -5082,12 +4882,12 @@
    "chapter": "10. Circles",
    "level": 2,
    "marks": 2,
-   "question": "If TP and TQ are the two tangents to a circle with centre O so that ∠POQ = 110°, then what is the value of ∠PTQ",
+   "question": "TP and TQ are tangents to a circle with centre O and ∠POQ = 110°. Find ∠PTQ.",
    "options": null,
    "page": 56,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "∠PTQ + ∠POQ = 180°, so ∠PTQ = 180° − 110° = 70°.",
    "explanation": {
     "en": null,
     "te": null
@@ -5099,12 +4899,12 @@
    "chapter": "10. Circles",
    "level": 2,
    "marks": 2,
-   "question": "Two concentric circles are of radii 5 cm and 3 cm. Find the length of the chord of the larger circle which touches the smaller circle.",
+   "question": "Two concentric circles have radii 5 cm and 3 cm. Find the length of the chord of the larger circle that touches the smaller circle.",
    "options": null,
    "page": 56,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Half chord = √(5² − 3²) = 4 cm.\nChord = 2 × 4 = 8 cm.",
    "explanation": {
     "en": null,
     "te": null
@@ -5157,7 +4957,7 @@
    "chapter": "11. Areas Related To Circles",
    "level": 1,
    "marks": 1,
-   "question": "Find the area of a circular garden if its radius is 7 meters(m²). ()",
+   "question": "Find the area of a circular garden of radius 7 m (in m²).",
    "options": [
     "154",
     "288",
@@ -5165,11 +4965,9 @@
     "44"
    ],
    "page": 56,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "A) 154 (22/7 × 49)",
    "explanation": {
     "en": null,
     "te": null
@@ -5181,17 +4979,17 @@
    "chapter": "11. Areas Related To Circles",
    "level": 1,
    "marks": 1,
-   "question": "Area of a sector of angle θ (in degrees) of a circle with radius r is given by: () θ × π θ × π θ × π θ × π",
+   "question": "Area of a sector of angle θ (in degrees) of a circle of radius r is",
    "options": [
-    "2 r  ° ",
-    "2 r  °  (B) 2 r  °  (D) 2 r  °  360 360 180 180"
+    "(θ/360°) × πr²",
+    "(θ/360°) × 2πr",
+    "(θ/180°) × πr²",
+    "(θ/180°) × 2πr"
    ],
    "page": 58,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "A) (θ/360°) × πr²",
    "explanation": {
     "en": null,
     "te": null
@@ -5203,7 +5001,7 @@
    "chapter": "11. Areas Related To Circles",
    "level": 1,
    "marks": 1,
-   "question": "If the sector angle is 90°, then it occupies ________ of the total area of the circle.()",
+   "question": "If the sector angle is 90°, it occupies ______ of the circle's area.",
    "options": [
     "1/2",
     "1/4",
@@ -5211,11 +5009,9 @@
     "2/3"
    ],
    "page": 58,
-   "flags": [
-    "needs-image"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "B) 1/4",
    "explanation": {
     "en": null,
     "te": null
@@ -5227,7 +5023,7 @@
    "chapter": "11. Areas Related To Circles",
    "level": 1,
    "marks": 1,
-   "question": "The area of a sector of a circle with radius 14 cm and of angle 90° is (cm²) ()",
+   "question": "The area of a sector of radius 14 cm and angle 90° is (cm²)",
    "options": [
     "616",
     "154",
@@ -5235,11 +5031,9 @@
     "288"
    ],
    "page": 58,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "B) 154 (1/4 × 22/7 × 196)",
    "explanation": {
     "en": null,
     "te": null
@@ -5251,12 +5045,12 @@
    "chapter": "11. Areas Related To Circles",
    "level": 2,
    "marks": 8,
-   "question": "Nivedita’s car has two 24 cm wipers sweeping 90° each, but one is exactly half-broken; her daughter Bhavani insists on replacing it immediately as reduced visibility compromises road safety. But Nivedita not agreed to replace immediately. (i) Whom do you agree with? Justify with a practical or safety-based reason. (ii) Calculate the total area cleaned by the wipers: (a) before and (b) after the wiper was broken.",
+   "question": "Nivedita's car has two 24 cm wipers sweeping 90° each; one is half broken. Her daughter wants it replaced at once. (i) Whom do you agree with? Why? (ii) Find the area cleaned (a) before and (b) after the wiper broke. (π = 22/7)",
    "options": null,
    "page": 58,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "(i) I agree with Bhavani. A broken wiper cleans much less glass, so the driver cannot see clearly in rain — this is unsafe.\n(ii)(a) Area of one wiper = (90/360) × 22/7 × 24 × 24 = 452.57 cm² (approx.).\nBefore: 2 × 452.57 = 905.14 cm².\n(b) Broken wiper (r = 12 cm): (1/4) × 22/7 × 144 = 113.14 cm².\nAfter: 452.57 + 113.14 = 565.71 cm².",
    "explanation": {
     "en": null,
     "te": null
@@ -5302,14 +5096,12 @@
    "chapter": "11. Areas Related To Circles",
    "level": 2,
    "marks": 8,
-   "question": "A circular town layout with radius is 14 km is divided by a highway chord subtending 600 at the centre into a commercial minor segment and an eco-forest major segment. i. Explain how mathematical area planning helps in preserving continuous urban green cover in this present case. ii. Calculate the area allocated for the commercial hub (minor segment) and the eco-forest 22 zone (major segment). [Use π = and 3 = 1.73] 7",
+   "question": "A circular town of radius 14 km is divided by a highway chord subtending 60° into a commercial minor segment and an eco-forest major segment. i) How does area planning help green cover? ii) Find both areas. (π = 22/7, √3 = 1.73)",
    "options": null,
    "page": 58,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "i) Exact areas let planners keep the large major segment as one continuous forest and restrict building to the small segment.\nii) Sector (60°) = (60/360) × 22/7 × 14 × 14 = 616/6 ≈ 102.67 km².\nThe triangle is equilateral (60°, two radii): area = (√3/4) × 14² = 1.73 × 49 = 84.77 km².\nMinor segment (commercial) = 102.67 − 84.77 = 17.90 km².\nCircle = 22/7 × 196 = 616 km². Major segment (eco-forest) = 616 − 17.90 = 598.10 km².",
    "explanation": {
     "en": null,
     "te": null
@@ -5321,14 +5113,12 @@
    "chapter": "11. Areas Related To Circles",
    "level": 2,
    "marks": 8,
-   "question": "Meena’s women-led Self-Help Group crafts round table covers with radius is 28 cm featuring 6 equal sector shaped border designs costing 0.35/cm2. i. How does accurate cost estimation using geometry help micro- enterprises ensure fair wages for artisans? ii. Calculate the total area of the 6 segment designs and the total cost of 22 making them. [Use π = and 3 = 1.7] 7",
+   "question": "A round table cover of radius 28 cm has 6 equal segment-shaped designs (outside a regular hexagon) costing ₹0.35/cm². i) How does accurate costing help? ii) Find the total area of the designs and the cost. (π = 22/7, √3 = 1.7)",
    "options": null,
    "page": 58,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "i) Correct costing means artisans are paid fairly for their work and the group does not sell at a loss.\nii) Area of circle = 22/7 × 28 × 28 = 2464 cm².\nHexagon = 6 equilateral triangles of side 28: 6 × (1.7/4) × 784 = 1999.2 cm².\nArea of 6 designs = 2464 − 1999.2 = 464.8 cm².\nCost = 464.8 × 0.35 = ₹162.68.",
    "explanation": {
     "en": null,
     "te": null
@@ -5364,18 +5154,12 @@
    "chapter": "11. Areas Related To Circles",
    "level": 2,
    "marks": 1,
-   "question": "The area of a sector of a circle with radius r and central angle 90° is r 2 r 2 π r 2",
-   "options": [
-    "π",
-    "πr2",
-    "π 4 2 8"
-   ],
+   "question": "The area of a sector of radius r and angle 90° is",
+   "options": null,
    "page": 60,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "πr²/4",
    "explanation": {
     "en": null,
     "te": null
@@ -5387,7 +5171,7 @@
    "chapter": "11. Areas Related To Circles",
    "level": 2,
    "marks": 1,
-   "question": "The area of a circle inscribed in square of side 14 cm is",
+   "question": "The area of a circle inscribed in a square of side 14 cm is",
    "options": [
     "154 cm²",
     "288 cm²",
@@ -5395,11 +5179,9 @@
     "44 cm²"
    ],
    "page": 60,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "A) 154 cm² (r = 7 cm)",
    "explanation": {
     "en": null,
     "te": null
@@ -5411,12 +5193,12 @@
    "chapter": "12. Surface Areas And Volumes",
    "level": 1,
    "marks": 8,
-   "question": "A medicine capsule is in the shape of cylinder with two hemispheres stuck to each of its ends. The length of the entire capsule is 14 mm and the diameter of the capsule is 5 mm. Find its surface area. [Use π = 22/7]",
+   "question": "A capsule is a cylinder with two hemispheres at its ends. Its total length is 14 mm and diameter 5 mm. Find its surface area. (π = 22/7)",
    "options": null,
    "page": 60,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Radius r = 2.5 mm. Length of cylindrical part h = 14 − 2 × 2.5 = 9 mm.\nSurface area = CSA of cylinder + 2 × CSA of hemisphere = 2πrh + 4πr²\n= 2π(2.5)(9) + 4π(2.5)² = 45π + 25π = 70π\n= 70 × 22/7 = 220 mm².",
    "explanation": {
     "en": null,
     "te": null
@@ -5428,12 +5210,12 @@
    "chapter": "12. Surface Areas And Volumes",
    "level": 1,
    "marks": 8,
-   "question": "A vessel is in the form of a hollow hemisphere mounted by a hollow cylinder. The diameter of the hemisphere is 14 cm and the total height of the vessel is 13 cm. Find the inner surface area of the vessel.",
+   "question": "A vessel is a hollow hemisphere with a hollow cylinder on top. The diameter is 14 cm and the total height is 13 cm. Find the inner surface area.",
    "options": null,
    "page": 60,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "r = 7 cm. Height of cylinder h = 13 − 7 = 6 cm.\nInner surface area = 2πr² + 2πrh = 2πr(r + h)\n= 2 × 22/7 × 7 × (7 + 6) = 44 × 13 = 572 cm².",
    "explanation": {
     "en": null,
     "te": null
@@ -5445,12 +5227,12 @@
    "chapter": "12. Surface Areas And Volumes",
    "level": 1,
    "marks": 8,
-   "question": "A toy is in the form of a cone of base radius 3.5 cm mounted on a hemisphere of base diameter 7 cm. If the total height of the toy is 15.5 cm, find the total surface area of the toy. [Use π = 22/7]",
+   "question": "A toy is a cone of base radius 3.5 cm on a hemisphere of diameter 7 cm. The total height is 15.5 cm. Find the total surface area. (π = 22/7)",
    "options": null,
    "page": 60,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "r = 3.5 cm. Height of cone h = 15.5 − 3.5 = 12 cm.\nSlant height l = √(12² + 3.5²) = √(144 + 12.25) = √156.25 = 12.5 cm.\nTSA = CSA of cone + CSA of hemisphere = πrl + 2πr² = πr(l + 2r)\n= 22/7 × 3.5 × (12.5 + 7) = 11 × 19.5 = 214.5 cm².",
    "explanation": {
     "en": null,
     "te": null
@@ -5462,12 +5244,12 @@
    "chapter": "12. Surface Areas And Volumes",
    "level": 1,
    "marks": 8,
-   "question": "The largest possible sphere is carved out of a wooden solid cube of side 7 cm. Find the volume of the wood left.",
+   "question": "The largest possible sphere is carved out of a wooden cube of side 7 cm. Find the volume of wood left.",
    "options": null,
    "page": 60,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Diameter of sphere = 7 cm, so r = 3.5 cm.\nVolume of cube = 7³ = 343 cm³.\nVolume of sphere = 4/3 × 22/7 × 3.5³ = 4/3 × 22/7 × 42.875 = 179.67 cm³ (approx.).\nWood left = 343 − 179.67 = 163.33 cm³ (approx.).",
    "explanation": {
     "en": null,
     "te": null
@@ -5479,12 +5261,12 @@
    "chapter": "12. Surface Areas And Volumes",
    "level": 1,
    "marks": 4,
-   "question": "A solid is in the shape of a cone standing on a hemisphere with both their radii being equal to 1 cm and the height of the cone is equal to its radius. Find the volume of the solid in terms of r.",
+   "question": "A solid is a cone on a hemisphere, both of radius 1 cm, and the height of the cone equals its radius. Find the volume in terms of π.",
    "options": null,
    "page": 60,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Volume = cone + hemisphere = (1/3)πr²h + (2/3)πr³\n= (1/3)π(1)²(1) + (2/3)π(1)³ = π/3 + 2π/3 = π cm³.",
    "explanation": {
     "en": null,
     "te": null
@@ -5496,12 +5278,12 @@
    "chapter": "12. Surface Areas And Volumes",
    "level": 1,
    "marks": 4,
-   "question": "Two identical cubes each of volume 64 cm³ are joined together end to end. What is the surface area of the resulting cuboid?",
+   "question": "Two cubes each of volume 64 cm³ are joined end to end. Find the surface area of the cuboid.",
    "options": null,
    "page": 60,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Side of each cube = ∛64 = 4 cm. Cuboid: l = 8, b = 4, h = 4.\nSurface area = 2(lb + bh + hl) = 2(32 + 16 + 32) = 160 cm².",
    "explanation": {
     "en": null,
     "te": null
@@ -5513,12 +5295,12 @@
    "chapter": "12. Surface Areas And Volumes",
    "level": 1,
    "marks": 4,
-   "question": "Volumes of two spheres are in the ratio 64: 27. Find the ratio of their surface areas. Consider r1 and r2 as the radius of two spheres.",
+   "question": "The volumes of two spheres are in the ratio 64 : 27. Find the ratio of their surface areas.",
    "options": null,
    "page": 62,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "(4/3)πr₁³ : (4/3)πr₂³ = 64 : 27 → r₁ : r₂ = 4 : 3.\nSurface areas: 4πr₁² : 4πr₂² = 16 : 9.",
    "explanation": {
     "en": null,
     "te": null
@@ -5530,12 +5312,12 @@
    "chapter": "12. Surface Areas And Volumes",
    "level": 1,
    "marks": 4,
-   "question": "The height of a cylinder is 15 cm. Its curved surface area is 660 cm². Find it’s diameter.",
+   "question": "The height of a cylinder is 15 cm and its curved surface area is 660 cm². Find its diameter.",
    "options": null,
    "page": 62,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "2πrh = 660 → 2 × 22/7 × r × 15 = 660 → r = 660 × 7/660 = 7 cm.\nDiameter = 14 cm.",
    "explanation": {
     "en": null,
     "te": null
@@ -5547,14 +5329,12 @@
    "chapter": "12. Surface Areas And Volumes",
    "level": 1,
    "marks": 4,
-   "question": "A heap of rice is in the form of a cone of diameter 9 m and height 3.5 m. Find the volume of the rice. How much canvas cloth is required to just cover the heap?",
+   "question": "A heap of rice is a cone of diameter 9 m and height 3.5 m. Find its volume and the canvas needed to cover it.",
    "options": null,
    "page": 62,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "r = 4.5 m, h = 3.5 m.\nVolume = (1/3) × 22/7 × 4.5² × 3.5 = (1/3) × 22 × 20.25 × 0.5 = 74.25 m³.\nl = √(4.5² + 3.5²) = √32.5 ≈ 5.7 m.\nCanvas = πrl = 22/7 × 4.5 × 5.7 ≈ 80.61 m².",
    "explanation": {
     "en": null,
     "te": null
@@ -5566,7 +5346,7 @@
    "chapter": "12. Surface Areas And Volumes",
    "level": 1,
    "marks": 1,
-   "question": "A toy lattu has the shape of the combination of",
+   "question": "A toy lattu is a combination of",
    "options": [
     "a cone and a sphere",
     "a cone and a hemisphere",
@@ -5574,11 +5354,9 @@
     "a cylinder and a hemisphere"
    ],
    "page": 62,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "B) a cone and a hemisphere",
    "explanation": {
     "en": null,
     "te": null
@@ -5590,17 +5368,17 @@
    "chapter": "12. Surface Areas And Volumes",
    "level": 1,
    "marks": 1,
-   "question": "A cylindrical pencil sharpened at one edge is the combination of",
+   "question": "A cylindrical pencil sharpened at one edge is a combination of",
    "options": [
     "a cone and a cylinder",
     "frustum of a cone and a cylinder",
     "a hemisphere and a cylinder",
-    "two cylinders."
+    "two cylinders"
    ],
    "page": 62,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "A) a cone and a cylinder",
    "explanation": {
     "en": null,
     "te": null
@@ -5612,7 +5390,7 @@
    "chapter": "12. Surface Areas And Volumes",
    "level": 1,
    "marks": 1,
-   "question": "The shape of a gilli, in the gilli-danda game is a combination of",
+   "question": "The shape of a gilli in gilli-danda is a combination of",
    "options": [
     "two cylinders",
     "a cone and a cylinder",
@@ -5622,7 +5400,7 @@
    "page": 62,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "C) two cones and a cylinder",
    "explanation": {
     "en": null,
     "te": null
@@ -5634,7 +5412,7 @@
    "chapter": "12. Surface Areas And Volumes",
    "level": 1,
    "marks": 1,
-   "question": "Volume of the cube is 125 m3, then its side is ………………… m.",
+   "question": "The volume of a cube is 125 m³. Its side is ______ m.",
    "options": [
     "12",
     "6",
@@ -5642,11 +5420,9 @@
     "10"
    ],
    "page": 62,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "C) 5",
    "explanation": {
     "en": null,
     "te": null
@@ -5658,19 +5434,17 @@
    "chapter": "12. Surface Areas And Volumes",
    "level": 1,
    "marks": 1,
-   "question": "The Total Surface Area of a cylinder of radius r and height h is:",
+   "question": "The total surface area of a cylinder of radius r and height h is",
    "options": [
-    "πr (r + h)",
+    "πr(r + h)",
     "2πr(r + h)",
     "2πr(2r + h)",
     "πr(2r + h)"
    ],
    "page": 62,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "B) 2πr(r + h)",
    "explanation": {
     "en": null,
     "te": null
@@ -5682,19 +5456,17 @@
    "chapter": "12. Surface Areas And Volumes",
    "level": 1,
    "marks": 1,
-   "question": "The formula to find the volume of a sphere of radius r cm is: 4 4 3 4",
+   "question": "The volume of a sphere of radius r is",
    "options": [
-    "3 πr2",
-    "3 πr3",
-    "4 πr3",
-    "3 πr"
+    "(4/3)πr²",
+    "(4/3)πr³",
+    "(3/4)πr³",
+    "(4/3)πr"
    ],
    "page": 62,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "B) (4/3)πr³",
    "explanation": {
     "en": null,
     "te": null
@@ -5706,7 +5478,7 @@
    "chapter": "12. Surface Areas And Volumes",
    "level": 1,
    "marks": 1,
-   "question": "During conversion of a solid from one shape to another, the volume of the new shape will",
+   "question": "When a solid is converted from one shape to another, the volume of the new shape will",
    "options": [
     "increase",
     "decrease",
@@ -5714,11 +5486,9 @@
     "be doubled"
    ],
    "page": 62,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "C) remain unaltered",
    "explanation": {
     "en": null,
     "te": null
@@ -5730,12 +5500,12 @@
    "chapter": "12. Surface Areas And Volumes",
    "level": 1,
    "marks": 1,
-   "question": "If two solid hemispheres of same base radius r are joined together along their bases, then curved surface area of this new solid is ______________________",
+   "question": "Two solid hemispheres of radius r are joined along their bases. The curved surface area of the new solid is ______.",
    "options": null,
    "page": 62,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "4πr² (it becomes a sphere)",
    "explanation": {
     "en": null,
     "te": null
@@ -5747,12 +5517,12 @@
    "chapter": "12. Surface Areas And Volumes",
    "level": 1,
    "marks": 1,
-   "question": "The radius of a sphere whose volume is 12π cm³ is ________.",
+   "question": "The radius of a sphere whose volume is 12π cm³ is ______.",
    "options": null,
    "page": 62,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "(4/3)πr³ = 12π → r³ = 9 → r = ∛9 cm.",
    "explanation": {
     "en": null,
     "te": null
@@ -5764,14 +5534,12 @@
    "chapter": "12. Surface Areas And Volumes",
    "level": 1,
    "marks": 1,
-   "question": "Write the formulae for: i. Total surface area of a cuboid ii. CSA of a cylinder iii.Volume of a cone. iv. TSA of Hemisphere",
+   "question": "Write the formulae for: i) TSA of a cuboid ii) CSA of a cylinder iii) volume of a cone iv) TSA of a hemisphere.",
    "options": null,
    "page": 62,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "i) 2(lb + bh + hl) ii) 2πrh iii) (1/3)πr²h iv) 3πr²",
    "explanation": {
     "en": null,
     "te": null
@@ -5783,14 +5551,12 @@
    "chapter": "12. Surface Areas And Volumes",
    "level": 2,
    "marks": 8,
-   "question": "A solid cylinder has a height of 24 cm and a radius of 7 cm. A conical cavity of the same height and radius is hollowed out. Find the total surface area of the remaining solid (nearest cm²).",
+   "question": "A solid cylinder of height 24 cm and radius 7 cm has a conical cavity of the same height and radius hollowed out. Find the total surface area of the remaining solid.",
    "options": null,
    "page": 64,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Slant height of cavity l = √(24² + 7²) = √625 = 25 cm.\nTSA = CSA of cylinder + area of the closed base + CSA of the cone (inside)\n= 2πrh + πr² + πrl = πr(2h + r + l)\n= 22/7 × 7 × (48 + 7 + 25) = 22 × 80 = 1760 cm².",
    "explanation": {
     "en": null,
     "te": null
@@ -5802,14 +5568,12 @@
    "chapter": "12. Surface Areas And Volumes",
    "level": 2,
    "marks": 8,
-   "question": "A toy is in the form of a cone of base radius 3.5 cm mounted on a hemisphere of base diameter 7 cm. If the total height of the toy is 15.5 cm, find the total surface area of the toy. (Use π = 22/7).",
+   "question": "A toy is a cone of base radius 3.5 cm on a hemisphere of diameter 7 cm; total height 15.5 cm. Find the total surface area. (π = 22/7)",
    "options": null,
    "page": 64,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "r = 3.5 cm, cone height h = 15.5 − 3.5 = 12 cm, l = √(144 + 12.25) = 12.5 cm.\nTSA = πrl + 2πr² = πr(l + 2r) = 22/7 × 3.5 × 19.5 = 214.5 cm².",
    "explanation": {
     "en": null,
     "te": null
@@ -5821,12 +5585,12 @@
    "chapter": "12. Surface Areas And Volumes",
    "level": 2,
    "marks": 8,
-   "question": "A gulab jamun contains sugar syrup up to about 30% of its volume. Find approximately how much syrup would be found in 45 gulab jamuns, each shaped like a cylinder with two hemispherical ends, with length 5 cm and diameter 2.8 cm. (Use π = 22/7).",
+   "question": "A gulab jamun has syrup up to 30% of its volume. Each is a cylinder with two hemispherical ends, length 5 cm and diameter 2.8 cm. How much syrup is in 45 gulab jamuns? (π = 22/7)",
    "options": null,
    "page": 64,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "r = 1.4 cm. Cylinder length h = 5 − 2.8 = 2.2 cm.\nVolume of one = πr²h + (4/3)πr³ = 22/7 × [1.96 × 2.2 + (4/3) × 2.744]\n= 22/7 × [4.312 + 3.659] = 22/7 × 7.971 ≈ 25.05 cm³.\n45 gulab jamuns = 45 × 25.05 ≈ 1127.4 cm³.\nSyrup = 30% of 1127.4 ≈ 338 cm³.",
    "explanation": {
     "en": null,
     "te": null
@@ -5838,12 +5602,12 @@
    "chapter": "12. Surface Areas And Volumes",
    "level": 2,
    "marks": 8,
-   "question": "A pen stand made of wood is in the shape of a cuboid with four conical depressions to hold pens. The dimensions of the cuboid are 15 cm by 10 cm by 3.5 cm. The radius of each of the depressions is 0.5 cm and the depth is 1.4 cm. Find the volume of wood in the entire stand",
+   "question": "A wooden pen stand is a cuboid 15 cm × 10 cm × 3.5 cm with four conical depressions of radius 0.5 cm and depth 1.4 cm. Find the volume of wood.",
    "options": null,
    "page": 64,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Volume of cuboid = 15 × 10 × 3.5 = 525 cm³.\nVolume of one cone = (1/3) × 22/7 × 0.5² × 1.4 = 0.367 cm³ (approx.).\nFour cones = 1.47 cm³.\nWood = 525 − 1.47 = 523.53 cm³.",
    "explanation": {
     "en": null,
     "te": null
@@ -5855,14 +5619,12 @@
    "chapter": "12. Surface Areas And Volumes",
    "level": 2,
    "marks": 8,
-   "question": "A circus tent is cylindrical to a height of 8 m and is surmounted by a conical part. If the total height is 13 m and the diameter of the tent is 24 m, calculate: (i) Total surface area of the tent (ii) Volume of the air contained in it.",
+   "question": "A circus tent is cylindrical to a height of 8 m with a conical top. The total height is 13 m and the diameter is 24 m. Find (i) the total surface area of the tent (ii) the volume of air inside.",
    "options": null,
    "page": 64,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "r = 12 m, cylinder h = 8 m, cone height = 13 − 8 = 5 m, l = √(12² + 5²) = 13 m.\n(i) Surface area (no floor) = 2πrh + πrl = πr(2h + l) = 22/7 × 12 × (16 + 13) = 22/7 × 348 ≈ 1093.71 m².\n(ii) Volume = πr²h + (1/3)πr²(5) = π × 144 × (8 + 5/3) = π × 1392 ≈ 4374.86 m³.",
    "explanation": {
     "en": null,
     "te": null
@@ -5874,12 +5636,12 @@
    "chapter": "12. Surface Areas And Volumes",
    "level": 2,
    "marks": 8,
-   "question": "A solid consisting of a right circular cone of height 120 cm and radius 60 cm standing on a hemisphere of radius 60 cm is placed upright in a right circular cylinder full of water such that it touches the bottom. Find the volume of water left in the cylinder, if the radius of the cylinder is 60 cm and its height is 180 cm.",
+   "question": "A solid of a cone (height 120 cm, radius 60 cm) on a hemisphere (radius 60 cm) is placed in a cylinder full of water (radius 60 cm, height 180 cm). Find the water left.",
    "options": null,
    "page": 64,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Volume of cylinder = π × 60² × 180 = 648000π cm³.\nVolume of cone = (1/3)π × 60² × 120 = 144000π cm³.\nVolume of hemisphere = (2/3)π × 60³ = 144000π cm³.\nWater left = 648000π − 288000π = 360000π = 360000 × 22/7 ≈ 1131428.57 cm³ ≈ 1.131 m³.",
    "explanation": {
     "en": null,
     "te": null
@@ -5891,12 +5653,12 @@
    "chapter": "12. Surface Areas And Volumes",
    "level": 2,
    "marks": 4,
-   "question": "From a solid cube of side 7 cm, a conical cavity of height 7 cm and radius 3 cm is hollowed out. Find the volume of the remaining solid.",
+   "question": "From a solid cube of side 7 cm, a conical cavity of height 7 cm and radius 3 cm is removed. Find the remaining volume.",
    "options": null,
    "page": 64,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Cube = 343 cm³. Cone = (1/3) × 22/7 × 9 × 7 = 66 cm³.\nRemaining = 343 − 66 = 277 cm³.",
    "explanation": {
     "en": null,
     "te": null
@@ -5908,12 +5670,12 @@
    "chapter": "12. Surface Areas And Volumes",
    "level": 2,
    "marks": 4,
-   "question": "Two cones with same base radius 8 cm and height 15 cm are joined together along their bases. Find the surface area of the shape so formed.",
+   "question": "Two cones of radius 8 cm and height 15 cm are joined along their bases. Find the surface area.",
    "options": null,
    "page": 64,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "l = √(8² + 15²) = 17 cm.\nSurface area = 2 × πrl = 2 × 22/7 × 8 × 17 ≈ 854.86 cm².",
    "explanation": {
     "en": null,
     "te": null
@@ -5925,14 +5687,12 @@
    "chapter": "12. Surface Areas And Volumes",
    "level": 2,
    "marks": 4,
-   "question": "A wooden article was made by scooping out a hemisphere from each end of a solid cylinder, as shown in the figure. If the height of the cylinder is 10 cm and its base radius is 3.5 cm, find the total surface area of the article",
+   "question": "A hemisphere is scooped out from each end of a solid cylinder of height 10 cm and radius 3.5 cm. Find the total surface area.",
    "options": null,
    "page": 64,
-   "flags": [
-    "needs-image"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "TSA = CSA of cylinder + 2 × CSA of hemisphere = 2πrh + 4πr² = 2πr(h + 2r)\n= 2 × 22/7 × 3.5 × (10 + 7) = 22 × 17 = 374 cm².",
    "explanation": {
     "en": null,
     "te": null
@@ -5944,12 +5704,12 @@
    "chapter": "12. Surface Areas And Volumes",
    "level": 2,
    "marks": 4,
-   "question": "A cubical block of side 7 cm is surmounted by a hemisphere. (i) What is the greatest diameter the hemisphere can have? (ii) Find the surface area of the solid",
+   "question": "A cube of side 7 cm is surmounted by a hemisphere. (i) What is the greatest diameter of the hemisphere? (ii) Find the surface area of the solid.",
    "options": null,
    "page": 64,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "(i) 7 cm (equal to the side of the cube), so r = 3.5 cm.\n(ii) SA = 6a² − πr² + 2πr² = 6a² + πr² = 294 + 22/7 × 12.25 = 294 + 38.5 = 332.5 cm².",
    "explanation": {
     "en": null,
     "te": null
@@ -5961,7 +5721,7 @@
    "chapter": "12. Surface Areas And Volumes",
    "level": 2,
    "marks": 1,
-   "question": "A right circular cylinder of radius r cm and height h cm (h>2r) just encloses a sphere of diameter",
+   "question": "A cylinder of radius r and height h (h > 2r) just encloses a sphere of diameter",
    "options": [
     "r cm",
     "2r cm",
@@ -5971,7 +5731,7 @@
    "page": 66,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "B) 2r cm",
    "explanation": {
     "en": null,
     "te": null
@@ -5983,19 +5743,17 @@
    "chapter": "12. Surface Areas And Volumes",
    "level": 2,
    "marks": 1,
-   "question": "The Total Surface Area of a cone of radius r and height h is:",
+   "question": "The total surface area of a cone of radius r and slant height l is",
    "options": [
     "πr(r + l)",
     "πr(2r + l)",
-    "πr(r + l)",
+    "2πr(r + l)",
     "πr(r + 2l)"
    ],
    "page": 66,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "A) πr(r + l)",
    "explanation": {
     "en": null,
     "te": null
@@ -6007,19 +5765,17 @@
    "chapter": "12. Surface Areas And Volumes",
    "level": 2,
    "marks": 1,
-   "question": "The formula to find the volume of a hemi sphere of radius r cm is:   3 4",
+   "question": "The volume of a hemisphere of radius r is",
    "options": [
-    "2 π",
-    "3 r π",
-    "3 r π",
-    "3 r π r 3 3 4 3"
+    "(2/3)πr²",
+    "(2/3)πr³",
+    "(3/4)πr³",
+    "(4/3)πr³"
    ],
    "page": 66,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "B) (2/3)πr³",
    "explanation": {
     "en": null,
     "te": null
@@ -6031,7 +5787,7 @@
    "chapter": "12. Surface Areas And Volumes",
    "level": 2,
    "marks": 1,
-   "question": "The volume of a cuboid is 440 cm3 and the area of its base is 88 cm2, then its height is",
+   "question": "The volume of a cuboid is 440 cm³ and the area of its base is 88 cm². Its height is",
    "options": [
     "4 cm",
     "5 cm",
@@ -6039,11 +5795,9 @@
     "7 cm"
    ],
    "page": 66,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "B) 5 cm",
    "explanation": {
     "en": null,
     "te": null
@@ -6055,14 +5809,12 @@
    "chapter": "12. Surface Areas And Volumes",
    "level": 2,
    "marks": 1,
-   "question": "The sides of a cube are increased by 100%. Find the percentage increase in its volume— ——",
+   "question": "The sides of a cube are increased by 100%. Find the percentage increase in its volume.",
    "options": null,
    "page": 66,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Side becomes 2a, volume becomes 8a³. Increase = 7a³, i.e. 700%.",
    "explanation": {
     "en": null,
     "te": null
@@ -6074,14 +5826,12 @@
    "chapter": "12. Surface Areas And Volumes",
    "level": 2,
    "marks": 1,
-   "question": "The volume of two spheres are in the ratio 27: 64. The ratio of their surface areas is _________.",
+   "question": "The volumes of two spheres are in the ratio 27 : 64. The ratio of their surface areas is ______.",
    "options": null,
    "page": 66,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "9 : 16 (radii 3 : 4)",
    "explanation": {
     "en": null,
     "te": null
@@ -6093,14 +5843,12 @@
    "chapter": "12. Surface Areas And Volumes",
    "level": 2,
    "marks": 1,
-   "question": "A rectangular sheet paper 40 cm × 22 cm is rolled to form a hollow cylinder of height 40 cm. The radius of the cylinder is _________.",
+   "question": "A sheet 40 cm × 22 cm is rolled into a hollow cylinder of height 40 cm. The radius is ______.",
    "options": null,
    "page": 66,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "2πr = 22 → r = 3.5 cm",
    "explanation": {
     "en": null,
     "te": null
@@ -6112,19 +5860,17 @@
    "chapter": "12. Surface Areas And Volumes",
    "level": 2,
    "marks": 1,
-   "question": "Ratio of lateral surface areas of two cylinders with equal height is _________.",
+   "question": "The ratio of lateral surface areas of two cylinders of equal height is",
    "options": [
-    "r1: r2",
-    "r1 2: r2 2",
-    "r1 3: r2 3",
-    "1 2r: r"
+    "r₁ : r₂",
+    "r₁² : r₂²",
+    "r₁³ : r₂³",
+    "√r₁ : √r₂"
    ],
    "page": 66,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "A) r₁ : r₂",
    "explanation": {
     "en": null,
     "te": null
@@ -6136,14 +5882,12 @@
    "chapter": "12. Surface Areas And Volumes",
    "level": 2,
    "marks": 1,
-   "question": "If the radius of the base of a right circular cylinder is halved, keeping the height the same, then the ratio of the volume of the cylinder thus obtained to the volume of original cylinder is ……………..",
+   "question": "If the radius of a cylinder is halved with the same height, the ratio of the new volume to the original is ______.",
    "options": null,
    "page": 66,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "1 : 4",
    "explanation": {
     "en": null,
     "te": null
@@ -6183,14 +5927,12 @@
    "chapter": "12. Surface Areas And Volumes",
    "level": 2,
    "marks": 1,
-   "question": "The radii of two cylinders are in the ratio 2: 3 and their heights are in the ratio 5: 3 then the ratio of their volumes =____________.",
+   "question": "The radii of two cylinders are in the ratio 2 : 3 and heights 5 : 3. The ratio of their volumes is ______.",
    "options": null,
    "page": 66,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "(4 × 5) : (9 × 3) = 20 : 27",
    "explanation": {
     "en": null,
     "te": null
@@ -6202,12 +5944,12 @@
    "chapter": "12. Surface Areas And Volumes",
    "level": 2,
    "marks": 1,
-   "question": "The volume of a cylinder is 448π cm3 and height is 7 cm. its radius is ——————",
+   "question": "The volume of a cylinder is 448π cm³ and its height is 7 cm. Its radius is ______.",
    "options": null,
    "page": 66,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "r² = 448/7 = 64 → r = 8 cm",
    "explanation": {
     "en": null,
     "te": null
@@ -6219,12 +5961,12 @@
    "chapter": "12. Surface Areas And Volumes",
    "level": 2,
    "marks": 1,
-   "question": "A cylinder, a cone and a hemisphere have same base and same height, then the ratio of their volumes = ____________.",
+   "question": "A cylinder, a cone and a hemisphere have the same base and height. The ratio of their volumes is ______.",
    "options": null,
    "page": 66,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "h = r: πr³ : (1/3)πr³ : (2/3)πr³ = 3 : 1 : 2",
    "explanation": {
     "en": null,
     "te": null
@@ -6236,19 +5978,17 @@
    "chapter": "12. Surface Areas And Volumes",
    "level": 2,
    "marks": 1,
-   "question": "Statement-I: If radii of two spheres are in the ratio 2:3, then surface areas are in the ratio 4: 9. 2 Statement-II: Volume of sphere is 3 π r 3",
+   "question": "Statement I: If radii of two spheres are 2 : 3, surface areas are 4 : 9. Statement II: Volume of a sphere is (2/3)πr³.",
    "options": [
-    "Statement -I is true, Statement -II is true",
-    "Statement -I is true, Statement -II is false.",
-    "Statement -I is false, and Statement -II is true.",
-    "Statement -I is false, and Statement -II is false."
+    "Both true",
+    "I true, II false",
+    "I false, II true",
+    "Both false"
    ],
    "page": 68,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "B) Statement I is true, Statement II is false (volume is (4/3)πr³).",
    "explanation": {
     "en": null,
     "te": null
@@ -6260,23 +6000,17 @@
    "chapter": "12. Surface Areas And Volumes",
    "level": 2,
    "marks": 1,
-   "question": "Assertion: If a right circular cylinder of radius r and height h (h > 2r) just encloses a sphere, then the diameter of sphere is 2r. Reason: The surface area of the sphere is 2πr (h + r).",
+   "question": "Assertion: a cylinder of radius r and height h (h > 2r) just enclosing a sphere means the sphere's diameter is 2r. Reason: the surface area of the sphere is 2πr(h + r).",
    "options": [
-    "Both Assertion",
-    "and Reason (R) are true and Reason (R) is the correct explanation of Assertion (A).",
-    "Both Assertion",
-    "and Reason (R) are true but Reason (R) is not the correct explanation of Assertion (A).",
-    "Assertion",
-    "is true but Reason (R) is false.",
-    "Assertion",
-    "is false but Reason (R) is true."
+    "Both true; R explains A",
+    "Both true; R does not explain A",
+    "A true, R false",
+    "A false, R true"
    ],
    "page": 68,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "C) Assertion is true but Reason is false (sphere's surface area is 4πr²).",
    "explanation": {
     "en": null,
     "te": null
@@ -6312,19 +6046,12 @@
    "chapter": "13. Statistics",
    "level": 1,
    "marks": 8,
-   "question": "Consider the following distribution of daily wages of 50 workers of a factory. Daily wages () 500 - 520 520 - 540 540 -560 560 -580 580 –600 No. of workers 12 14 8 6 10 Answer the following Questions:",
-   "options": [
-    "Find the mid values of the data",
-    "Find deviations of the data.",
-    "Write the formula to find mean of the data.",
-    "Calculate the mean daily wage of the data. “"
-   ],
+   "question": "Daily wages of 50 workers: 500–520: 12, 520–540: 14, 540–560: 8, 560–580: 6, 580–600: 10. Find the mean wage. (a) mid values (b) deviations (c) formula (d) mean.",
+   "options": null,
    "page": 68,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "(a) Mid values: 510, 530, 550, 570, 590\n(b) a = 550: d = −40, −20, 0, 20, 40; fd = −480, −280, 0, 120, 400 → Σfd = −240.\n(c) x̄ = a + Σfd/Σf\n(d) x̄ = 550 + (−240/50) = 550 − 4.8 = ₹545.20",
    "explanation": {
     "en": null,
     "te": null
@@ -6336,19 +6063,12 @@
    "chapter": "13. Statistics",
    "level": 1,
    "marks": 8,
-   "question": "The table below shows the daily expenditure on food of 25 households in a locality.. Daily expenditure 100-150 150-200 200-250 250-300 300-350 No.of households 4 5 12 2 2 Answer the following Questions:",
-   "options": [
-    "Find the mid values of the data",
-    "Find deviations of the data.",
-    "Write the formula to find mean of the data by step deviation method",
-    "Calculate the mean daily expenditure on food."
-   ],
+   "question": "Daily food expenditure of 25 households: 100–150: 4, 150–200: 5, 200–250: 12, 250–300: 2, 300–350: 2. Find the mean by step deviation.",
+   "options": null,
    "page": 70,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "(a) Mid values: 125, 175, 225, 275, 325\n(b) a = 225, h = 50: u = −2, −1, 0, 1, 2; fu = −8, −5, 0, 2, 4 → Σfu = −7.\n(c) x̄ = a + (Σfu/Σf) × h\n(d) x̄ = 225 + (−7/25) × 50 = 225 − 14 = ₹211",
    "explanation": {
     "en": null,
     "te": null
@@ -6360,19 +6080,12 @@
    "chapter": "13. Statistics",
    "level": 1,
    "marks": 8,
-   "question": "The distribution below gives the weights of 30 students of a class. Weight (in kg) 40-45 45-50 50-55 55-60 60-65 65-70 70-75 Number of 2 3 8 6 6 3 2 students Answer the following Questions:",
-   "options": [
-    "Write cumulative frequencies of the data",
-    "Identify median class and frequency of that class",
-    "Substitute the values in the formula",
-    "Calculate the median of the data."
-   ],
+   "question": "Weights of 30 students: 40–45: 2, 45–50: 3, 50–55: 8, 55–60: 6, 60–65: 6, 65–70: 3, 70–75: 2. Find the median.",
+   "options": null,
    "page": 70,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "(a) Cumulative frequencies: 2, 5, 13, 19, 25, 28, 30.\n(b) n/2 = 15 → median class 55–60, f = 6, cf = 13, l = 55, h = 5.\n(c) Median = 55 + [(15 − 13)/6] × 5\n(d) Median = 55 + 1.67 = 56.67 kg",
    "explanation": {
     "en": null,
     "te": null
@@ -6433,19 +6146,12 @@
    "chapter": "13. Statistics",
    "level": 1,
    "marks": 8,
-   "question": "The following frequency distribution gives the monthly consumption of electricity of 68 consumers of a locality. Monthly 65 – 85 85 – 105 105 – 125 125 – 145 145 – 165 165 – 185 185 – 205 consumption Number of 4 5 13 20 14 8 4 consumers Answer the following Questions:",
-   "options": [
-    "Write cumulative frequencies of the data",
-    "Identify median class and frequency of that class",
-    "Substitute the values in the formula",
-    "Calculate the median of the data."
-   ],
+   "question": "Monthly electricity use of 68 consumers: 65–85: 4, 85–105: 5, 105–125: 13, 125–145: 20, 145–165: 14, 165–185: 8, 185–205: 4. Find the median.",
+   "options": null,
    "page": 72,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "(a) Cumulative frequencies: 4, 9, 22, 42, 56, 64, 68.\n(b) n/2 = 34 → median class 125–145, f = 20, cf = 22, l = 125, h = 20.\n(c) Median = 125 + [(34 − 22)/20] × 20\n(d) Median = 125 + 12 = 137 units",
    "explanation": {
     "en": null,
     "te": null
@@ -6457,12 +6163,12 @@
    "chapter": "13. Statistics",
    "level": 1,
    "marks": 4,
-   "question": "Write the formula to find median of a grouped data and explain the terms in it.",
+   "question": "Write the formula for the median of grouped data and explain the terms.",
    "options": null,
    "page": 72,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Median = l + [(n/2 − cf)/f] × h\nl = lower limit of the median class, n = number of observations, cf = cumulative frequency of the class before the median class, f = frequency of the median class, h = class size.",
    "explanation": {
     "en": null,
     "te": null
@@ -6474,12 +6180,12 @@
    "chapter": "13. Statistics",
    "level": 1,
    "marks": 4,
-   "question": "Write the formula to find mean by assumed mean method of a grouped data and explain the terms in it.",
+   "question": "Write the formula for the mean by the assumed mean method and explain the terms.",
    "options": null,
    "page": 72,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "x̄ = a + Σfᵢdᵢ/Σfᵢ\na = assumed mean, dᵢ = xᵢ − a (deviation), fᵢ = frequency, xᵢ = class mark (mid value).",
    "explanation": {
     "en": null,
     "te": null
@@ -6491,12 +6197,12 @@
    "chapter": "13. Statistics",
    "level": 1,
    "marks": 4,
-   "question": "Write the formula to find mode of a grouped data and explain the terms in it.",
+   "question": "Write the formula for the mode of grouped data and explain the terms.",
    "options": null,
    "page": 72,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Mode = l + [(f₁ − f₀)/(2f₁ − f₀ − f₂)] × h\nl = lower limit of the modal class, f₁ = frequency of the modal class, f₀ = frequency of the class before it, f₂ = frequency of the class after it, h = class size.",
    "explanation": {
     "en": null,
     "te": null
@@ -6508,12 +6214,12 @@
    "chapter": "13. Statistics",
    "level": 1,
    "marks": 4,
-   "question": "Write the formula to find mean by step deviation method of a grouped data and explain the terms in it.",
+   "question": "Write the formula for the mean by the step deviation method and explain the terms.",
    "options": null,
    "page": 72,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "x̄ = a + (Σfᵢuᵢ/Σfᵢ) × h\na = assumed mean, h = class size, uᵢ = (xᵢ − a)/h, fᵢ = frequency.",
    "explanation": {
     "en": null,
     "te": null
@@ -6525,12 +6231,12 @@
    "chapter": "13. Statistics",
    "level": 1,
    "marks": 4,
-   "question": "Write the formula to find mean by direct method and explain the terms in it.",
+   "question": "Write the formula for the mean by the direct method and explain the terms.",
    "options": null,
    "page": 72,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "x̄ = Σfᵢxᵢ/Σfᵢ\nxᵢ = class mark, fᵢ = frequency, Σfᵢxᵢ = sum of products, Σfᵢ = total frequency.",
    "explanation": {
     "en": null,
     "te": null
@@ -6605,20 +6311,12 @@
    "chapter": "13. Statistics",
    "level": 2,
    "marks": 4,
-   "question": "The following table gives the distribution of the life time of 400 neon lamps. Life time 1500-2000 2000-2500 2500-3000 3000-3500 3500-4000 4000-4500 4500-5000 (in hours) Number 86 56 60 62 74 14 48 of lamps Answer the following Questions.",
-   "options": [
-    "Find f1, f0, f2 of the model data.",
-    "Write the formula to find the mode of the data.",
-    "Substitute the values in the formula.",
-    "Calculate the mode of the data."
-   ],
+   "question": "Lifetimes of 400 neon lamps: 1500–2000: 86, 2000–2500: 56, 2500–3000: 60, 3000–3500: 62, 3500–4000: 74, 4000–4500: 14, 4500–5000: 48. Find the mode.",
+   "options": null,
    "page": 74,
-   "flags": [
-    "needs-image",
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "(a) Highest frequency 86 → modal class 1500–2000: f₁ = 86, f₀ = 0 (no class before), f₂ = 56, l = 1500, h = 500.\n(b) Mode = l + [(f₁ − f₀)/(2f₁ − f₀ − f₂)] × h\n(c) Mode = 1500 + [(86 − 0)/(172 − 0 − 56)] × 500 = 1500 + (86/116) × 500\n(d) Mode = 1500 + 370.69 = 1870.69 hours (approx.)",
    "explanation": {
     "en": null,
     "te": null
@@ -6630,12 +6328,12 @@
    "chapter": "14. Probability",
    "level": 1,
    "marks": 8,
-   "question": "A box contains 3 blue, 2 white, and 4 red marbles. If a marble is drawn at random from the box, what is the probability that it will be: i) white? ii) blue? iii) red? iv) not white?",
+   "question": "A box has 3 blue, 2 white and 4 red marbles. Find the probability of drawing i) white ii) blue iii) red iv) not white.",
    "options": null,
    "page": 76,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Total = 9.\ni) P(white) = 2/9 ii) P(blue) = 3/9 = 1/3 iii) P(red) = 4/9 iv) P(not white) = 1 − 2/9 = 7/9",
    "explanation": {
     "en": null,
     "te": null
@@ -6647,12 +6345,12 @@
    "chapter": "14. Probability",
    "level": 1,
    "marks": 8,
-   "question": "Harpreet tosses two different coins simultaneously. What is the probability that she gets: i) at least one head? ii) at least one tail? iii) at least two heads? iv) at most two heads?",
+   "question": "Two coins are tossed together. Find the probability of i) at least one head ii) at least one tail iii) at least two heads iv) at most two heads.",
    "options": null,
    "page": 76,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Outcomes: HH, HT, TH, TT (4).\ni) 3/4 ii) 3/4 iii) 1/4 (only HH) iv) 4/4 = 1",
    "explanation": {
     "en": null,
     "te": null
@@ -6664,14 +6362,12 @@
    "chapter": "14. Probability",
    "level": 1,
    "marks": 8,
-   "question": "One card is drawn from a well-shuffled deck of 52 cards. Find the probability of getting: i) a King of red colour ii) a face card iii) a Black face card iv) the Jack of Diamonds v) a Spade vi) the Queen of Hearts vii) an Ace of red colour viii) not a Black Jack",
+   "question": "One card is drawn from 52 cards. Find P of i) a red king ii) a face card iii) a black face card iv) the jack of diamonds v) a spade vi) the queen of hearts vii) a red ace viii) not a black jack.",
    "options": null,
    "page": 76,
-   "flags": [
-    "symbols-lost"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "i) 2/52 = 1/26 ii) 12/52 = 3/13 iii) 6/52 = 3/26 iv) 1/52\nv) 13/52 = 1/4 vi) 1/52 vii) 2/52 = 1/26 viii) 1 − 2/52 = 50/52 = 25/26",
    "explanation": {
     "en": null,
     "te": null
@@ -6683,14 +6379,12 @@
    "chapter": "14. Probability",
    "level": 1,
    "marks": 8,
-   "question": "A game of chance consists of spinning an arrow which comes to rest pointing at one of the numbers 1, 2, 3, 4, 5, 6, 7, 8 (see figure below). These are equally likely outcomes. What is the probability that it will point at: i) ‘7’? ii) An even number? iii) A number greater than ‘3’? iv) A number less than 9?",
+   "question": "An arrow on a spinner stops at one of 1 to 8. Find P that it points at i) 7 ii) an even number iii) a number greater than 3 iv) a number less than 9.",
    "options": null,
    "page": 76,
-   "flags": [
-    "needs-image"
-   ],
+   "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Total = 8.\ni) 1/8 ii) 4/8 = 1/2 (2, 4, 6, 8) iii) 5/8 (4 to 8) iv) 8/8 = 1",
    "explanation": {
     "en": null,
     "te": null
@@ -6702,12 +6396,12 @@
    "chapter": "14. Probability",
    "level": 1,
    "marks": 8,
-   "question": "A box contains 90 discs which are numbered from 1 to 90. If one disc is drawn at random from the box, find the probability that it bears: i) a two-digit number ii) a perfect square number iii) a number divisible by ‘5’ iv) a perfect cube number",
+   "question": "A box has 90 discs numbered 1 to 90. Find P that a disc bears i) a two-digit number ii) a perfect square iii) a number divisible by 5 iv) a perfect cube.",
    "options": null,
    "page": 76,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "i) Two-digit numbers 10–90 = 81 → 81/90 = 9/10\nii) Squares 1, 4, 9, …, 81 = 9 → 9/90 = 1/10\niii) Multiples of 5 = 18 → 18/90 = 1/5\niv) Cubes 1, 8, 27, 64 = 4 → 4/90 = 2/45",
    "explanation": {
     "en": null,
     "te": null
@@ -6719,12 +6413,12 @@
    "chapter": "14. Probability",
    "level": 1,
    "marks": 8,
-   "question": "A die is thrown once. Find the probability of getting: i) a prime number ii) a number greater than 4 iii) an odd number iv) factors of ‘2’",
+   "question": "A die is thrown once. Find P of i) a prime number ii) a number greater than 4 iii) an odd number iv) a factor of 2.",
    "options": null,
    "page": 76,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "i) 2, 3, 5 → 3/6 = 1/2 ii) 5, 6 → 2/6 = 1/3 iii) 1, 3, 5 → 1/2 iv) 1, 2 → 2/6 = 1/3",
    "explanation": {
     "en": null,
     "te": null
@@ -7364,17 +7058,12 @@
    "chapter": "14. Probability",
    "level": 2,
    "marks": 1,
-   "question": "A friend says the probability of an event can be 5/3. How would you respond?",
-   "options": [
-    "Agree, because probability can be any positive value.",
-    "Politely explain that the probability of an event always lies between 0 ≤ P(E) ≤ 1. So, it cannot be 5/3.",
-    "Ignore the friend’s opinion.",
-    "Say the answer is wrong without giving any reason."
-   ],
+   "question": "A friend says the probability of an event can be 5/3. How do you respond?",
+   "options": null,
    "page": 84,
    "flags": [],
    "lang": "en",
-   "answer": null,
+   "answer": "Politely explain that 0 ≤ P(E) ≤ 1, so 5/3 is not possible.",
    "explanation": {
     "en": null,
     "te": null
